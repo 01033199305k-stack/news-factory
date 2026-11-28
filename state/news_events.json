@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "gaza_flooding_displaced_tents_2026",
-    "topic": "가자지구 폭우 텐트 수만 채 침수",
-    "slug": "2026-11-08-news-gaza-flooding-displaced-tents-2026",
-    "cluster": "CBMiXkFVX3lxTFBuV0VTd3VHaGFpM00xT0Y0Qi1odUlNTnltLVo1ZUxFV2Ixdk9CX3VrR2ZHZ3NWOFREc0VmWEN6eTBoVU9EWVFramU0MTBoaGoyNGEtZ0JxVTlOaXJvMWc",
-    "badge": "breaking",
-    "at": 1794078567.077187,
-    "country": "팔레스타인",
-    "category": "재난"
-  },
-  {
     "event_key": "israel_eisenkot_form_government_2026",
     "topic": "이스라엘 대통령, 야권 아이젠코트 지명 새 정부 구성 위임",
     "slug": "2026-11-08-news-israel-eisenkot-form-government-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1795867649.7616594,
     "country": "우크라이나",
+    "category": "국제"
+  },
+  {
+    "event_key": "myanmar_military_airstrike_wedding_school_2026",
+    "topic": "미얀마 군부 공습 행사장서 십수 명 사망",
+    "slug": "2026-11-28-news-myanmar-military-airstrike-wedding-school-2026",
+    "cluster": "CBMisAFBVV95cUxQWWRZZ1Z3RV9Rc0hod0h3dUxMX2VJVlJycDN4ZmtrOWU2VWk2MTgxaERRZXUxSHU3UGFzeGMxTlllcERzX0k2VUk3S1ZvaEItWW14NUY4b2swbElJTE10RjNlTmQ1T0h3Z0U3Wk5LOExUMTFOYk1NcHdGOGppcjJQeEtvUERBbmVoalpicFNUZldRclNqS2RZUTRkZnY5RVAwUGI5SmlwdXZ6cS1tTldrZ9IBuAFBVV95cUxNN1hBUUgxVUljSy1TQWNWcy1rXzVxeDRNMUliYkxjWE1oc1lYQnlmQXZMMHRMNi1WTnBFX0ZiUmVxVmJMZ1hxcmVHVEpka0xoSEJfdWRvanhTdDllY2pGdFQ3LWpWODk1ODVYczVST0tmN0g1eU12S3huc2NEeHF0SHFoTU1Pb0E4V1JMQ0kzN2owVjdTSHBsRXQ1dlR0SXlDSU1TeENQOEI0SFNiTFN0LUxaTDJSNWhu",
+    "badge": "breaking",
+    "at": 1795871275.4212034,
+    "country": "미얀마",
     "category": "국제"
   }
 ]
