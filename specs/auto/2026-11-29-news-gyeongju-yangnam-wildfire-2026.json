@@ -1,0 +1,142 @@
+{
+  "slug": "2026-11-29-news-gyeongju-yangnam-wildfire-2026",
+  "topic": "경북 경주 양남면서 산불 발생 대응 1단계 발령",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 06:15 KST",
+  "source": "KBS 뉴스·MBC 뉴스·YTN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMid0FVX3lxTE5xSzh4NFBuXzVDSjMxSElwV2ZXSkZjbF9ZTmdiRFhpYnBHVzR0WE1yRk1UWXJfaGVvZUNVTXZrV0NjWFdCM2ZVcUJzdC1lekQ4MFZPQm5PRVFrLU9leUJ4TWNfdVhPN1IzcEF2aVFERU11bUhxTnY40gF3QVVfeXFMT2xqRENnOGM1VDNQdldVUG1aNk9NSnNYZ3ZIS2JFbVlGX2FXY2IwVlh5aUk4REtpV1R3RzROWVpHek1RcnRiRXZPc2p5blZPRXZsS3lUQWFuaEtNUmgxTlB0ZnI5TUN3d1gxRVhBRWlpTW1LdGV4cTg",
+    "related": [
+      [
+        "경북 경주 양남면서 산불‥대응 1단계 발령",
+        "MBC 뉴스"
+      ],
+      [
+        "경북 경주 상라리 산불...대응 1단계 발령",
+        "YTN"
+      ],
+      [
+        "경북 경주서 산불…진화 중",
+        "KBS 뉴스"
+      ],
+      [
+        "경주 양남면 상라리 산불…대응 1단계 발령 진화 총력",
+        "뉴스1"
+      ],
+      [
+        "경북 경주 양남면서 산불 발생…대응 1단계 발령",
+        "연합뉴스"
+      ]
+    ],
+    "event_key": "gyeongju_yangnam_wildfire_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "경북 경주 [[양남면]]서 산불 발생\n대응 1단계 발령",
+      "sub": "진화 총력",
+      "chips": [
+        {
+          "k": "대응",
+          "v": "1단계"
+        }
+      ],
+      "alt": "경북 경주 양남면서 산불 발생 대응 1단계 발령",
+      "map": {
+        "lat": 35.8556705,
+        "lon": 129.2248811,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n경주",
+      "video_only": true,
+      "map": {
+        "lat": 35.8556705,
+        "lon": 129.2248811,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "경주"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "산불 발생",
+          "d": "경북 경주 양남면 상라리에서 산불이 발생했습니다 (뉴스1)."
+        },
+        {
+          "t": "대응 단계",
+          "d": "대응 1단계가 발령돼 진화에 총력을 기울이고 있습니다 (뉴스1·YTN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "경북 경주 양남면 산불",
+        "대응 1단계 발령"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 및 화재 원인",
+        "진화 완료 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "YTN",
+        "뉴스1",
+        "연합뉴스",
+        "2026.11.29 07:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 경북 경주 양남면 상라리서 산불 발생…대응 1단계 발령\n\n· 경북 경주 양남면서 산불이 발생해 진화 중입니다 (KBS·MBC·연합뉴스)\n· 대응 1단계가 발령돼 진화에 총력을 기울이고 있습니다 (뉴스1·YTN)\n\n출처: 연합뉴스·KBS·MBC·YTN·뉴스1 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "경북 경주 양남면에서 산불이 발생해 진화 중입니다.",
+      "card": "cover"
+    },
+    {
+      "text": "대응 1단계가 발령됐습니다.",
+      "card": "points",
+      "screen": "대응 1단계 발령"
+    },
+    {
+      "text": "현재 진화에 총력을 기울이고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 원인과 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "피해 규모 확인 중"
+    }
+  ],
+  "hook": "경북 경주 [[양남면]]에서\n발생한 일은?",
+  "broll": [
+    "forest fire smoke",
+    "firefighter truck night"
+  ],
+  "place_en": "Gyeongju, South Korea"
+}

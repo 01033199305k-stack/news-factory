@@ -52527,5 +52527,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795900166
+  },
+  {
+    "slug": "2026-11-29-news-gyeongju-yangnam-wildfire-2026",
+    "event_ms": 1795900540000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 경북 경주 양남면 상라리서 산불 발생…대응 1단계 발령\n\n· 경북 경주 양남면서 산불이 발생해 진화 중입니다 (KBS·MBC·연합뉴스)\n· 대응 1단계가 발령돼 진화에 총력을 기울이고 있습니다 (뉴스1·YTN)\n\n출처: 연합뉴스·KBS·MBC·YTN·뉴스1 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18061083014805496",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgTSuD0lIWu",
+        "kind": "carousel",
+        "at": 1795903719
+      },
+      "instagram": {
+        "id": "18121525058321501",
+        "permalink": "https://www.instagram.com/reel/DgTS8Z8iH6H/",
+        "kind": "reel",
+        "at": 1795903855
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1795903866
+      },
+      "tiktok": {
+        "id": "7713348395653434644",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713348395653434644",
+        "kind": "video",
+        "at": 1795903987
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795903997
   }
 ]

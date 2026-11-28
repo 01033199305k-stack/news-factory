@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russia_seizes_japan_tobacco_assets_2026",
-    "topic": "러시아, JT 자산 강제 몰수 일본 정부 강력 반발",
-    "slug": "2026-11-08-news-russia-seizes-japan-tobacco-assets-2026",
-    "cluster": "CBMinwFBVV95cUxPRGJSYldodXRIdGxoX0t1RmdMSV9HRDM4TEh6SXBpc1BvMU5GWW1sNUN1SW1QNmd3Q0cycW1GWnlHanduYXNfQ3JiTmxoTTJaXzg2OXZzLWNkN095UThYNFFJYVdRWm9uSDJhQ1QxaEg5bFU0RE5fMURtcFktajE1TU4zZ291bDBkajlyTzI4UFppZ2l3cFhPYWF5eS1DNnc",
-    "badge": "brief",
-    "at": 1794096613.362326,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "us_brooklyn_jogger_stabbing_murder_2026",
     "topic": "뉴욕서 조깅하던 여성 흉기 맞아 숨져",
     "slug": "2026-11-08-news-us-brooklyn-jogger-stabbing-murder-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795899832.1400313,
     "country": "영국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "gyeongju_yangnam_wildfire_2026",
+    "topic": "경북 경주 양남면서 산불 발생 대응 1단계 발령",
+    "slug": "2026-11-29-news-gyeongju-yangnam-wildfire-2026",
+    "cluster": "CBMid0FVX3lxTE5xSzh4NFBuXzVDSjMxSElwV2ZXSkZjbF9ZTmdiRFhpYnBHVzR0WE1yRk1UWXJfaGVvZUNVTXZrV0NjWFdCM2ZVcUJzdC1lekQ4MFZPQm5PRVFrLU9leUJ4TWNfdVhPN1IzcEF2aVFERU11bUhxTnY40gF3QVVfeXFMT2xqRENnOGM1VDNQdldVUG1aNk9NSnNYZ3ZIS2JFbVlGX2FXY2IwVlh5aUk4REtpV1R3RzROWVpHek1RcnRiRXZPc2p5blZPRXZsS3lUQWFuaEtNUmgxTlB0ZnI5TUN3d1gxRVhBRWlpTW1LdGV4cTg",
+    "badge": "breaking",
+    "at": 1795903674.5042014,
+    "country": "대한민국",
+    "category": "재난"
   }
 ]
