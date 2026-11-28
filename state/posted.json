@@ -52365,5 +52365,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795873145
+  },
+  {
+    "slug": "2026-11-28-usgs-us6000ue3p",
+    "event_ms": 1795871706781,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 러시아 인근 규모 6.7 지진\n\n한국 시각 11월 28일 22시 15분, 러시아 Yelizovo에서 북북서쪽 62km. 깊이 188km.\n\n• 현지 피해 집계는 아직 없음\n\n출처: USGS us6000ue3p",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "러시아",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18112373957621509",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgSXN2mkeu_",
+        "kind": "carousel",
+        "at": 1795872517
+      },
+      "instagram": {
+        "id": "18222279610348352",
+        "permalink": "https://www.instagram.com/reel/DgSXnthhVmt/",
+        "kind": "reel",
+        "at": 1795872762
+      },
+      "youtube": {
+        "id": "a6pHg5nAc3s",
+        "permalink": "https://youtube.com/shorts/a6pHg5nAc3s",
+        "kind": "shorts",
+        "at": 1795873022
+      },
+      "tiktok": {
+        "failed": "틱톡 게시 실패 (Buffer 6b0aee06be536564e43cac07): TikTok has detected a large number of posts published through the API for this channel. Wait 24 hours before trying to publish again.",
+        "at": 1795878518
+      }
+    },
+    "attempts": {
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795878518
   }
 ]
