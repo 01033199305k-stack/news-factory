@@ -1,0 +1,137 @@
+{
+  "slug": "2026-11-29-news-albania-tirana-protest-clash-2026",
+  "topic": "알바니아 수도서 반정부 시위 경찰과 충돌",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 01:07 KST",
+  "source": "AP News·Al Jazeera·Bloomberg.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimwFBVV95cUxQcEhWdmg3Qk02QTJudW5iazY2X21peHNBNG5rTWw5NjJtR29pQVNPVDJ1NVBmOGFkc0hxRmRvVUNVQlFKWWZqLUx3TkFPM1dXczk0b2xWSm9WMmtpQXdBaTFHNklRQVlNa1NacmRJWGF3dmxGTlhpUmdsT3RDdTFVaWJrWGtmdS1pTTZmQ0c1UUJQRkR0RWVVcTVmaw",
+    "related": [
+      [
+        "Clashes erupt in Tirana as protesters call for Prime Minister Edi Rama to resign",
+        "AP News"
+      ],
+      [
+        "Albania police, protesters clash as thousands rally against the government",
+        "Al Jazeera"
+      ],
+      [
+        "Student-led protest against government turns violent in Albania",
+        "Reuters"
+      ],
+      [
+        "Anti-Government Protests Turn Violent in Albanian Capital",
+        "Bloomberg.com"
+      ],
+      [
+        "Albania Protest",
+        "chronicleonline.com"
+      ]
+    ],
+    "event_key": "albania_tirana_protest_clash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "알바니아 수도서 반정부 시위\n경찰과 [[충돌]]",
+      "sub": "총리 사퇴 요구하며 시위대 격렬 대치",
+      "chips": [],
+      "alt": "알바니아 수도서 반정부 시위 경찰과 충돌",
+      "map": {
+        "lat": 41.3283781,
+        "lon": 19.8179825,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "알바니아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "알바니아\n티라나",
+      "video_only": true,
+      "map": {
+        "lat": 41.3283781,
+        "lon": 19.8179825,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "티라나"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사퇴 요구",
+          "d": "시위대는 에디 라마 총리의 사임을 요구하며 거리로 나섰습니다 (AP·알자지라)."
+        },
+        {
+          "t": "학생 주도",
+          "d": "학생들이 주도한 이번 시위는 정부 규탄 집회 중 폭력 사태로 번졌습니다 (로이터)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "티라나 반정부 시위",
+        "총리 사퇴 촉구",
+        "경찰과 시위대 충돌"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 및 체포자 수",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "Bloomberg.com",
+        "Reuters",
+        "chronicleonline.com",
+        "2026.11.29 02:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 알바니아 수도 티라나서 반정부 시위 중 경찰과 충돌 발생 (AP·알자지라)\n\n· 시위대는 에디 라마 총리의 사임을 요구하며 거리로 나섰습니다 (AP)\n· 학생들이 주도한 이번 시위는 정부 규탄 집회 중 폭력 사태로 번졌습니다 (로이터)\n\n이번 알바니아 시위 사태에 대해 여러분은 어떻게 생각하십니까?\n\n출처: AP·알자지라·로이터·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "알바니아 수도 티라나에서 에디 라마 총리의 사퇴를 요구하는 반정부 시위가 벌어졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 학생들이 주도한 이번 집회가 경찰과의 충돌로 폭력 사태로 번졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 부상자와 충돌 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 알바니아 시위 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "알바니아 수도서\n벌어진 [[시위]]",
+  "broll": [
+    "protest crowd street",
+    "police riot shield"
+  ],
+  "place_en": "Tirana, Albania"
+}
