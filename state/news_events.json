@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "richard_lloyd_television_guitarist_dies",
-    "topic": "전설적 록 밴드 텔레비전 기타리스트 리처드 로이드 별세",
-    "slug": "2026-11-08-news-richard-lloyd-television-guitarist-dies",
-    "cluster": "CBMimAFBVV95cUxNdWJ3aEVVLWRoWHRQOXF0YzljWXgtX2lFY21LNkpQVHkxTHZJNzVGQURWMkZoQlJsTkRsYUlSbUZaYWtETzI2OG90V2ZlYWQxbWNBUzVLekZiNE56eXRiNGJNb0s0a0RnalN6dWYzdTZlU2UyUkxGQ09Oc3ZpY3pZRm55QVRtWXV4TW9fU0Z6SjNvYjdEa0xfbg",
-    "badge": "breaking",
-    "at": 1794085612.4106286,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "russia_seizes_japan_tobacco_assets_2026",
     "topic": "러시아, JT 자산 강제 몰수 일본 정부 강력 반발",
     "slug": "2026-11-08-news-russia-seizes-japan-tobacco-assets-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795885685.7704766,
     "country": "알바니아",
     "category": "국제"
+  },
+  {
+    "event_key": "uk_dwp_pension_system_cyberattack_2026",
+    "topic": "영국 연금 전산망 마비 사이버 공격으로 중단",
+    "slug": "2026-11-29-news-uk-dwp-pension-system-cyberattack-2026",
+    "cluster": "CBMiW0FVX3lxTE90ZjR6MFNuUzZkWjJ0T3ZoWFk5c254NnBqaFBwUUxaTWtJbTBtZGh5TEY4SjEyZ3hta1d2UUg1b3I2V0RpeVpNeXVpUVNJMFJzQk5JUnpweTN1SEU",
+    "badge": "breaking",
+    "at": 1795899832.1400313,
+    "country": "영국",
+    "category": "기타 사건"
   }
 ]
