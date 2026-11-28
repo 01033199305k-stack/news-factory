@@ -1,0 +1,140 @@
+{
+  "slug": "2026-11-29-news-us-trump-world-liberty-crypto-crash-2026",
+  "topic": "트럼프 암호화폐 50% 이상 폭락",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 06:25 KST",
+  "source": "Bloomberg·Reuters·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ",
+    "related": [
+      [
+        "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+        "CNBC"
+      ],
+      [
+        "Trump-backed World Liberty crypto token falls around 50% overnight",
+        "Reuters"
+      ],
+      [
+        "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic",
+        "Forbes"
+      ],
+      [
+        "Justin Sun Calls for Exchanges to Delist WLFI as Token Plunges More Than 50%",
+        "Yahoo Finance"
+      ],
+      [
+        "Trump Crypto Venture’s Token Sinks 50% as Billionaire Ups Attack",
+        "Bloomberg"
+      ]
+    ],
+    "event_key": "us_trump_world_liberty_crypto_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "트럼프 암호화폐\n[[50% 이상 폭락]]",
+      "sub": "바이낸스 책임 주장 속 주요 거래소 상장 폐지 요구 나와",
+      "chips": [
+        {
+          "k": "토큰 하락률",
+          "v": "50% 이상"
+        }
+      ],
+      "alt": "트럼프 암호화폐 50% 이상 폭락",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "거래소에 책임 전가",
+          "d": "프로젝트 측은 암호화폐 거래소 바이낸스 때문에 토큰 가격이 폭락했다고 주장했습니다 (CNBC)."
+        },
+        {
+          "t": "상장 폐지 요구",
+          "d": "급락 이후 저스틴 선은 해당 토큰의 상장 폐지를 요구했습니다 (야후 파이낸스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "트럼프 암호화폐 토큰 50% 이상 폭락 (CNBC·로이터)"
+      ],
+      "unconfirmed": [
+        "정확한 폭락 원인",
+        "향후 거래 재개 및 정상화 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg",
+        "CNBC",
+        "Forbes",
+        "Reuters",
+        "Yahoo Finance",
+        "2026.11.29 08:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 트럼프 전 대통령이 후원하는 암호화폐 토큰 가격이 50% 이상 폭락했습니다.\n\n· 프로젝트 측은 암호화폐 거래소 바이낸스에 폭락 책임이 있다고 주장했습니다 (CNBC)\n· 저스틴 선은 주요 거래소에 해당 토큰의 상장 폐지를 요구했습니다 (야후 파이낸스)\n\n독자 여러분은 이번 암호화폐 폭락 사태를 어떻게 보십니까?\n\n출처: CNBC·로이터·포브스·야후 파이낸스·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "도널드 트럼프 전 대통령이 후원하는 암호화폐 토큰 가격이 50퍼센트 이상 폭락했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "프로젝트 측은 거래소 바이낸스 탓이라고 주장했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 급락 원인은 아직 공식 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 암호화폐 폭락 사태를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "트럼프 코인\n[[반토막 난]] 이유",
+  "broll": [
+    "cryptocurrency screen",
+    "stock market chart"
+  ],
+  "place_en": "United States"
+}

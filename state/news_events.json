@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_brooklyn_jogger_stabbing_murder_2026",
-    "topic": "뉴욕서 조깅하던 여성 흉기 맞아 숨져",
-    "slug": "2026-11-08-news-us-brooklyn-jogger-stabbing-murder-2026",
-    "cluster": "CBMiowFBVV95cUxOaFVBUDBXYXFrTHowUXZiZFZhRTQtZUhmOEdUYjB2WlV5M0RHMkZtVTIzdktYT3RWYlVBYTB3V0FaR1FVZVZnVUtMS0VlQUZfOVo0YlZjb3lidDhXUVV1dDJGY2NrZXphdFpGLXdkMktBZnpmTDFrVU9xVm14RjZWemE1OTBHM1YyQVo2VVNHVWV3Z3R5eEJMcmg3cy1rOFZVSWdN",
-    "badge": "breaking",
-    "at": 1794100038.4815495,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "germany_hitler_eagles_nest_fire_2026",
     "topic": "히틀러 산장 화재 독일 '독수리 둥지' 파괴",
     "slug": "2026-11-08-news-germany-hitler-eagles-nest-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795903674.5042014,
     "country": "대한민국",
     "category": "재난"
+  },
+  {
+    "event_key": "us_trump_world_liberty_crypto_crash_2026",
+    "topic": "트럼프 암호화폐 50% 이상 폭락",
+    "slug": "2026-11-29-news-us-trump-world-liberty-crypto-crash-2026",
+    "cluster": "CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ",
+    "badge": "breaking",
+    "at": 1795907218.350008,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
