@@ -53337,5 +53337,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795965242
+  },
+  {
+    "slug": "2026-11-30-news-spain-snap-election-2026",
+    "event_ms": 1795965920000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 스페인 조기 총선 실시, 투표율 역대 최고 기록\n\n· 스페인에서 조기 총선 투표가 실시됐습니다.\n· 초기 집계 결과 투표율이 역대 최고를 기록했습니다.\n\n이번 스페인 총선 결과가 어떻게 나올 것으로 보십니까?\n\n출처: BBC·POLITICO.eu 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "스페인"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18080710982742747",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgVOPTckXqZ",
+        "kind": "carousel",
+        "at": 1795968475
+      },
+      "instagram": {
+        "id": "18081962003433922",
+        "permalink": "https://www.instagram.com/reel/DgVOuP8M_aa/",
+        "kind": "reel",
+        "at": 1795968751
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1795968804
+      },
+      "tiktok": {
+        "id": "7713641356350033153",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713641356350033153",
+        "kind": "video",
+        "at": 1795972417
+      }
+    },
+    "attempts": {
+      "tiktok": 1
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795972427
   }
 ]
