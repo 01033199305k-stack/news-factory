@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russia_rassvet_satellite_ukraine_2026",
-    "topic": "러시아 독자 위성망 전선 투입 시작",
-    "slug": "2026-11-08-news-russia-rassvet-satellite-ukraine-2026",
-    "cluster": "CBMihAFBVV95cUxPYXlweW85SzBiZWVLdzRGLVpBZV9IcFVMVTF3M0JPazJwaTVUcWZqcXJ4clVDQ2dyNTlISXhYZ21qLUYzSVRxNVhZYWtBeHNxZXdOZXZEbjNDMGlHX1RBOG5tNGRHd3RydTNUbWhqV3JqVzlVb3BOUGgxRlpUQjI4SG0tS2w",
-    "badge": "brief",
-    "at": 1794132830.880687,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "ukraine_zaporizhzhia_aid_point_attack_2026",
     "topic": "우크라 구호소 공습 사망 53명으로 늘어",
     "slug": "2026-11-08-news-ukraine-zaporizhzhia-aid-point-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795918094.8119817,
     "country": "대한민국",
     "category": "재난"
+  },
+  {
+    "event_key": "iowa_detonation_epa_water_test",
+    "topic": "아이오와 폭발 현장 인근 수돗물 납 검출 안 됨",
+    "slug": "2026-11-29-news-iowa-detonation-epa-water-test",
+    "cluster": "CBMi8gFBVV95cUxPUlhjM2hTRG5rbGN4OWppcm9NQUJEeERyS21ZaXdVaUhUNzBYdmFCN1ppUS1ScHRqVm5SbGlObzNjdXk5WGduZ1dBZDJFbVUtWkEyQmxZM0k0SDI4OENDbENZVkxUZDVyckxockVhQUIxRnhsenQ0UDFnajlxb2hyWjE2ZmREWExNSmRmQ1VsWnhidUFvTGN3SDJjTFlvQldYMThOZUgzN0FiR3k2MjFWRTFha2ItdTRmVklWUThzSGZpMHBKWE5PWmNaem9nUWhxTzFsYW5ZY0lkclBjYXNXVVJIaVJleldxUTZLOTFLT1hNZw",
+    "badge": "breaking",
+    "at": 1795918761.2394378,
+    "country": "미국",
+    "category": "사고"
   }
 ]

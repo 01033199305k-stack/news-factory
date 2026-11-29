@@ -1,0 +1,132 @@
+{
+  "slug": "2026-11-29-news-iowa-detonation-epa-water-test",
+  "topic": "아이오와 폭발 현장 인근 수돗물 납 검출 안 됨",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 08:37 KST",
+  "source": "BBC·CNN·The Times of India 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi8gFBVV95cUxPUlhjM2hTRG5rbGN4OWppcm9NQUJEeERyS21ZaXdVaUhUNzBYdmFCN1ppUS1ScHRqVm5SbGlObzNjdXk5WGduZ1dBZDJFbVUtWkEyQmxZM0k0SDI4OENDbENZVkxUZDVyckxockVhQUIxRnhsenQ0UDFnajlxb2hyWjE2ZmREWExNSmRmQ1VsWnhidUFvTGN3SDJjTFlvQldYMThOZUgzN0FiR3k2MjFWRTFha2ItdTRmVklWUThzSGZpMHBKWE5PWmNaem9nUWhxTzFsYW5ZY0lkclBjYXNXVVJIaVJleldxUTZLOTFLT1hNZw",
+    "related": [
+      [
+        "Iowa blast: EPA finds no lead contamination in drinking water, further test results awaited",
+        "The Times of India"
+      ],
+      [
+        "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says",
+        "CNN"
+      ],
+      [
+        "EPA Provides Update on Sampling Following Yesterday’s Controlled Detonation at Iowa Army Ammunition Plant",
+        "U.S. Environmental Protection Agency (.gov)"
+      ],
+      [
+        "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+        "BBC"
+      ],
+      [
+        "Trump halts Iowa detonation, says new governor to blame if it blows accidentally",
+        "Ars Technica"
+      ]
+    ],
+    "event_key": "iowa_detonation_epa_water_test"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아이오와 폭발 현장 인근\n수돗물 [[납 검출 안 됨]]",
+      "sub": "미 환경보호청(EPA) 수질 검사 결과 발표",
+      "chips": [
+        {
+          "k": "납 검출",
+          "v": "없음"
+        }
+      ],
+      "alt": "아이오와 폭발 현장 인근 수돗물 납 검출 안 됨",
+      "map": {
+        "lat": 41.9216734,
+        "lon": -93.3122705,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n아이오와",
+      "video_only": true,
+      "map": {
+        "lat": 41.9216734,
+        "lon": -93.3122705,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "아이오와"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "수질 검사",
+          "d": "아이오와 육군 탄약고 폭발 인근 식수원에서 납 오염이 발견되지 않았다고 미 환경보호청이 밝혔습니다 (CNN·BBC)"
+        },
+        {
+          "t": "추가 검사",
+          "d": "당국은 추가 수질 검사 결과를 기다리는 중이라고 전했습니다 (타임스오브인디아)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "식수원 납 오염 없음",
+        "EPA의 수질 검사 결과 발표"
+      ],
+      "unconfirmed": [
+        "폭발의 정확한 경위",
+        "추가 검사 완료 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Ars Technica",
+        "BBC",
+        "CNN",
+        "The Times of India",
+        "U.S. Environmental Protection Agency (.gov)",
+        "2026.11.29 11:19 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아이오와 폭발 현장 인근 수돗물 납 검출 안 됨 (CNN·BBC)\n\n· 아이오와 육군 탄약고 폭발 인근 식수원에서 납 오염이 발견되지 않았다고 미 환경보호청이 밝혔습니다 (CNN)\n· 당국은 추가 수질 검사 결과를 기다리는 중이라고 전했습니다 (타임스오브인디아)\n\n출처: CNN·BBC·EPA 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아이오와 육군 탄약고 폭발 인근 식수원에서 납 오염이 발견되지 않았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미 환경보호청은 예비 수질 검사 결과 기준치를 넘는 납 성분은 없었다고 밝혔습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "아이오와 폭발 사고 인근\n수돗물 [[상태]]는?",
+  "broll": [
+    "water testing laboratory",
+    "factory explosion smoke"
+  ],
+  "place_en": "Iowa, USA"
+}
