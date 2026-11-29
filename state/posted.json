@@ -52906,5 +52906,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795925439
+  },
+  {
+    "slug": "2026-11-29-usgs-us6000ue97",
+    "event_ms": 1795925831625,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 일본 인근 규모 5.0 지진\n\n한국 시각 11월 29일 13시 17분, 일본 Naha에서 서북서쪽 36km. 깊이 38km.\n\n• 현지 피해 집계는 아직 없음\n\n출처: USGS us6000ue97",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "일본",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18185561026430472",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgT_v2YltEq",
+        "kind": "carousel",
+        "at": 1795927325
+      },
+      "instagram": {
+        "id": "18647255461041605",
+        "permalink": "https://www.instagram.com/reel/DgUAIrVBgKO/",
+        "kind": "reel",
+        "at": 1795927545
+      },
+      "youtube": {
+        "id": "zE6v358yGMs",
+        "permalink": "https://youtube.com/shorts/zE6v358yGMs",
+        "kind": "shorts",
+        "at": 1795927564
+      },
+      "tiktok": {
+        "id": "7713450216099187974",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713450216099187974",
+        "kind": "video",
+        "at": 1795927695
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795927705
   }
 ]
