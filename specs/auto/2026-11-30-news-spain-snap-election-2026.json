@@ -1,0 +1,145 @@
+{
+  "slug": "2026-11-30-news-spain-snap-election-2026",
+  "topic": "스페인 조기 총선 실시 투표율 역대 최고 기록",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 00:25 KST",
+  "source": "BBC·CNN·NPR 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiVkFVX3lxTE1RN1NUbkZoRFFZNUFuNVpUY2ZRZ1gzNDgyZzB0WGlBWk9od3M4UDNvQWh3eVd6MFZoY1docWc1b1NfNGVQQWVKSVFpYWV6QW9nZjFPY3lR",
+    "related": [
+      [
+        "Spain heads to the polls in snap election as early figures show rise in voter turnout",
+        "BBC"
+      ],
+      [
+        "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+        "The New York Times"
+      ],
+      [
+        "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
+        "CNN"
+      ],
+      [
+        "Spanish election turnout hits record high — live updates",
+        "POLITICO.eu"
+      ],
+      [
+        "Teens in Spain are backing the far right. Machismo is fueling the fire",
+        "NPR"
+      ]
+    ],
+    "event_key": "spain_snap_election_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "스페인 조기 총선 실시\n투표율 [[역대 최고]] 기록",
+      "sub": "스페인 조기 총선 실시",
+      "chips": [
+        {
+          "k": "선거",
+          "v": "조기 총선"
+        },
+        {
+          "k": "투표율",
+          "v": "역대 최고"
+        }
+      ],
+      "alt": "스페인 조기 총선 실시 투표율 역대 최고 기록",
+      "map": {
+        "lat": 40.416782,
+        "lon": -3.703507,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "스페인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "스페인\n마드리드",
+      "video_only": true,
+      "map": {
+        "lat": 40.416782,
+        "lon": -3.703507,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "마드리드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "조기 총선",
+          "d": "스페인에서 조기 총선 투표가 실시되었습니다."
+        },
+        {
+          "t": "투표율 급증",
+          "d": "초기 집계 결과 투표율이 역대 최고를 기록했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "스페인 조기 총선 실시",
+        "투표율 역대 최고 기록"
+      ],
+      "unconfirmed": [
+        "최종 선거 결과 및 의석 분포",
+        "정권 교체 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "NPR",
+        "POLITICO.eu",
+        "The New York Times",
+        "2026.11.30 01:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 스페인 조기 총선 실시, 투표율 역대 최고 기록\n\n· 스페인에서 조기 총선 투표가 실시됐습니다.\n· 초기 집계 결과 투표율이 역대 최고를 기록했습니다.\n\n이번 스페인 총선 결과가 어떻게 나올 것으로 보십니까?\n\n출처: BBC·POLITICO.eu 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "스페인에서 조기 총선 투표가 실시됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 초기 집계 결과 투표율이 역대 최고를 기록했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "선거의 최종 결과는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 스페인 총선 결과를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "선거 결과는?"
+    }
+  ],
+  "hook": "스페인 조기 총선,\n[[투표율]] 역대 최고 기록?",
+  "broll": [
+    "voting station queue",
+    "people ballot box"
+  ],
+  "place_en": "Madrid, Spain"
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "2026-11-29-news-mike-love-beach-boys-death-2026",
+  "topic": "비치 보이스 공동 창립자 마이크 러브 별세",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 23:58 KST",
+  "source": "CNN·The New York Times·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMic0FVX3lxTFBMMG55dlZZcGhqU3Bra2tyQUZOVmZKX0JDV2cxZFZGb2NCa3JZYmpxd3lWVlNQUUxTNFFXcFNWcWdqekpzd3pCYWhReTQ4SnpuS19GbW9QNTR1cEI2Z2ZVSDFSQXF2OGJPN050Ym9kOW5vUGM",
+    "related": [
+      [
+        "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
+        "The New York Times"
+      ],
+      [
+        "Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85",
+        "WSJ"
+      ],
+      [
+        "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
+        "CNN"
+      ],
+      [
+        "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
+        "Variety"
+      ],
+      [
+        "John Stamos Shares Emotional Tribute to Beach Boys’ Mike Love After His Death: ‘Tonight, I’ll Cry Myself to Sleep’",
+        "People.com"
+      ]
+    ],
+    "event_key": "mike_love_beach_boys_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "비치 보이스 공동 창립자\n마이크 러브 [[별세]]",
+      "sub": "향년 85세로 생애 마감해",
+      "chips": [
+        {
+          "k": "나이",
+          "v": "향년 85세"
+        },
+        {
+          "k": "고인",
+          "v": "마이크 러브"
+        }
+      ],
+      "alt": "비치 보이스 공동 창립자 마이크 러브 별세",
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n로스앤젤레스",
+      "video_only": true,
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "로스앤젤레스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "향년 85세",
+          "d": "비치 보이스의 공동 창립자이자 싱어인 마이크 러브가 사망했다고 보도되었습니다."
+        },
+        {
+          "t": "향년 85세 별세",
+          "d": "고인은 6십 년 이상 밴드의 중심 멤버로 활동해 왔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "마이크 러브 별세",
+        "향년 85세"
+      ],
+      "unconfirmed": [
+        "정확한 사망 원인",
+        "장례 절차 세부 사항"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "People.com",
+        "The New York Times",
+        "Variety",
+        "WSJ",
+        "2026.11.30 01:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 비치 보이스 공동 창립자 마이크 러브 별세\n\n· 비치 보이스의 공동 창립자 마이크 러브가 향년 85세로 사망했다고 외신이 보도했습니다.\n· 고인은 6십 년 이상 밴드의 중심 멤버로 활동했습니다.\n\n출처: The New York Times·WSJ·CNN·Variety 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "비치 보이스의 공동 창립자 마이크 러브가 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "고인이 향년 85세의 나이로 사망했다고 보도되었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "마이크 러브는 6십 년 이상 밴드의 싱어로 활동해 왔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사망 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "비치 보이스 [[마이크 러브]]\n향년 85세로 별세",
+  "broll": [
+    "vinyl record player",
+    "beach sunset waves"
+  ],
+  "place_en": "Los Angeles, California"
+}
