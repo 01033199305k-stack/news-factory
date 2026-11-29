@@ -52962,5 +52962,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795927705
+  },
+  {
+    "slug": "2026-11-29-news-seoul-gwanak-taxi-hit-and-run",
+    "event_ms": 1795936005742,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 서울 관악구서 택시가 행인 치고 도주해 연쇄 추돌로 5명에서 7명이 부상당했습니다\n\n· 보행자를 치고 달아나던 택시가 차량 2대를 잇따라 들이받았습니다 (KBS·경향신문)\n· 사고를 낸 택시기사는 심정지 상태로 발견됐습니다 (MBC 뉴스)\n\n출처: KBS·경향신문·연합뉴스·MBC 뉴스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18110901527263301",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgUQY1KlmkP",
+        "kind": "carousel",
+        "at": 1795936051
+      },
+      "instagram": {
+        "id": "17997768123062177",
+        "permalink": "https://www.instagram.com/reel/DgUQwzdvy6a/",
+        "kind": "reel",
+        "at": 1795936266
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1795936276
+      },
+      "tiktok": {
+        "id": "7713487585124863253",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713487585124863253",
+        "kind": "video",
+        "at": 1795936397
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795936407
   }
 ]

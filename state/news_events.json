@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_russia_abu_dhabi_peace_talks_2026",
-    "topic": "우크라 회담에 유럽 국가들 합류",
-    "slug": "2026-11-08-news-ukraine-russia-abu-dhabi-peace-talks-2026",
-    "cluster": "CBMivgFBVV95cUxQZ2FDU05aeklyMGVkQjdLeFI3el9yaEtTUTF0RUlTQndFY2hZTVM2MFM0ZkhUX0RoUkI3VWxMQmZ0WGdmbmxyNVN2ZVRsQ2J0U29QaEljZXZVdFkwVG9IYmtHaGhIeUYyNXZ2U3didGRaUm95S3M5WEJBMjhCTkRhbndRUURPcXdmUVZWR2pHV0hWT0ZvTEFuUTVKcFdNZElmeklRNHhpWEc4TkQ0VEZ3ZUxqbVJKb0NzaTJ2cnBR",
-    "badge": "brief",
-    "at": 1794150937.3523986,
-    "country": "아랍에미리트",
-    "category": "국제"
-  },
-  {
     "event_key": "egypt_giza_train_collision_2026",
     "topic": "이집트서 열차 충돌 최소 4명 사망",
     "slug": "2026-11-09-news-egypt-giza-train-collision-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795921588.364973,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "seoul_gwanak_taxi_hit_and_run",
+    "topic": "서울 관악구서 택시가 행인 치고 도주 연쇄 추돌로 여러 명 부상",
+    "slug": "2026-11-29-news-seoul-gwanak-taxi-hit-and-run",
+    "cluster": "CBMiW0FVX3lxTE5NZWJTdXhZSlF3Nk1aNHFHRXJtRDMtYy1QMVV4eFJ5dzd6cDNNempPc2NXSVpSam1jQU9BbjBwcDYwRDVqOWxPSElCV29XejluVkRZald3U1hlc1k",
+    "badge": "brief",
+    "at": 1795936005.7425532,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]
