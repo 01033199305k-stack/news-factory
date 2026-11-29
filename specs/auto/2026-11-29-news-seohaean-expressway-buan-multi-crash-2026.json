@@ -1,0 +1,139 @@
+{
+  "slug": "2026-11-29-news-seohaean-expressway-buan-multi-crash-2026",
+  "topic": "서해안고속도 5중 추돌 1명 심정지 등 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 17:08 KST",
+  "source": "KBS 뉴스·YTN·뉴시스 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE8zODBlSTM3cEpmclpTVmdEeWx5c3ZmR0g1UE9mMFBKYktXbFZvTmgyTHRsMHdNRmF2REktaEZvNEgtX1ZacGN5SmNoNUFud0p3TGtkNm5fSl8wb1E",
+    "related": [
+      [
+        "서해안고속도서 추돌사고 잇따라…인명피해 없어",
+        "KBS 뉴스"
+      ],
+      [
+        "전북 부안 고속도로서 차량 5대 부딪혀…4명 다쳐",
+        "KBS 뉴스"
+      ],
+      [
+        "서해안고속도로 부안 줄포나들목서 5중 추돌…1명 중상·3명 경상",
+        "뉴시스"
+      ],
+      [
+        "승용차 들이받은 트럭이 중앙분리대 넘어 연쇄 충돌(종합)",
+        "연합뉴스"
+      ],
+      [
+        "서해안고속도로 다중 사고...1명 심정지 등 5명 부상",
+        "YTN"
+      ]
+    ],
+    "event_key": "seohaean_expressway_buan_multi_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "서해안고속도 [[5중 추돌]]\n1명 심정지 등 부상",
+      "sub": "전북 부안 줄포나들목 인근서 차량 5대 연쇄 충돌",
+      "chips": [
+        {
+          "k": "사고 규모",
+          "v": "차량 5대"
+        }
+      ],
+      "alt": "서해안고속도 5중 추돌 1명 심정지 등 부상",
+      "map": {
+        "lat": 35.7316783,
+        "lon": 126.7330195,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n부안",
+      "video_only": true,
+      "map": {
+        "lat": 35.7316783,
+        "lon": 126.7330195,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "부안"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "트럭 중앙분리대 넘어 충돌",
+          "d": "승용차를 들이받은 트럭이 중앙분리대를 넘어가 연쇄 충돌했다고 연합뉴스가 보도했습니다."
+        },
+        {
+          "t": "1명 심정지·부상자 발생",
+          "d": "1명이 심정지 상태이며 4~5명이 다쳤다고 YTN·KBS·뉴시스가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "서해안고속도로 부안 줄포IC 인근 사고",
+        "차량 5대 연쇄 충돌"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 수 (매체별 집계 차이 있음)",
+        "사고 경위 조사 중"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "YTN",
+        "뉴시스",
+        "연합뉴스",
+        "2026.11.29 17:32 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 서해안고속도로 부안 줄포나들목 인근에서 차량 5대가 연쇄 추돌했습니다.\n\n· 승용차를 들이받은 트럭이 중앙분리대를 넘어 연쇄 충돌했습니다 (연합뉴스).\n· 1명이 심정지 상태이며 4~5명이 다친 것으로 전해졌습니다 (YTN·KBS·뉴시스).\n· 정확한 인명 피해와 사고 경위는 조사 중입니다.\n\n출처: KBS·뉴시스·연합뉴스·YTN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "서해안고속도로에서 차량 5대가 잇따라 충돌했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사고는 전북 부안 줄포나들목 인근에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "승용차를 들이받은 트럭이 중앙분리대를 넘어가며 연쇄 충돌했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "언론들은 1명이 심정지 상태며 4~5명이 다쳤다고 전했습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[서해안고속도]]서\n차량 5대 충돌",
+  "broll": [
+    "highway traffic night",
+    "ambulance lights"
+  ],
+  "place_en": "Buan-gun, Jeollabuk-do, South Korea"
+}

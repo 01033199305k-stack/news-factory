@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ss_united_states_artificial_reef_2026",
-    "topic": "역사 속으로 사라지는 전설의 여객선 인공 산호초로 재탄생",
-    "slug": "2026-11-08-news-ss-united-states-artificial-reef-2026",
-    "cluster": "CBMiggFBVV95cUxQNFU4dll4MjhHNEdpT0pwR1FfM3RkbDdPajZhRkMwYVNDSFhvNUNvODNjaGRTVmx0am5lSTZtV2pBSk92T0k2YzdybElWeC11bTVGTElVbzFVOWxqUmxTZmM3aEtzWl9RSThOaEpZUlFubzBrUURCc1AwWWNaa05UVlFn",
-    "badge": "breaking",
-    "at": 1794157606.118479,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "us_wssu_homecoming_shootings_2026",
     "topic": "미국 주립대서 총격 1명 사망·3명 부상",
     "slug": "2026-11-09-news-us-wssu-homecoming-shootings-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795939865.9318733,
     "country": "러시아",
     "category": "국제"
+  },
+  {
+    "event_key": "seohaean_expressway_buan_multi_crash_2026",
+    "topic": "서해안고속도 5중 추돌 1명 심정지 등 부상",
+    "slug": "2026-11-29-news-seohaean-expressway-buan-multi-crash-2026",
+    "cluster": "CBMiW0FVX3lxTE8zODBlSTM3cEpmclpTVmdEeWx5c3ZmR0g1UE9mMFBKYktXbFZvTmgyTHRsMHdNRmF2REktaEZvNEgtX1ZacGN5SmNoNUFud0p3TGtkNm5fSl8wb1E",
+    "badge": "breaking",
+    "at": 1795941129.8460054,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]
