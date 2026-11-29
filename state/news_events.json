@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "egypt_giza_train_collision_2026",
-    "topic": "이집트서 열차 충돌 최소 4명 사망",
-    "slug": "2026-11-09-news-egypt-giza-train-collision-2026",
-    "cluster": "CBMijwFBVV95cUxNcDdtY1czVzhqM1B6QktQcDBNX0hZcjFtV0ZPUjhyaExGOFM0XzFVbV9FOTR5bG5UdXJxeFpGVjRoa09CdE9LR0szMEVqM1lnbGxyUTZHMEtFZUNTZ1h4OE1WYmFERER2dkRjSkxoUTIwV3lPQTR3dDd3RGx2anY0ZHhXd2x0bzlVdVNOeUxOVQ",
-    "badge": "breaking",
-    "at": 1794154044.80948,
-    "country": "이집트",
-    "category": "사고"
-  },
-  {
     "event_key": "hormuz_strait_tankers_fire_2026",
     "topic": "호르무즈 해협서 유조선 3척 화재",
     "slug": "2026-11-08-news-hormuz-strait-tankers-fire-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1795936005.7425532,
     "country": "대한민국",
+    "category": "사고"
+  },
+  {
+    "event_key": "hormuz_strait_oil_tankers_mine_explosion_2026",
+    "topic": "호르무즈 해협서 유조선 잇따라 폭발 기뢰 충돌 화재 발생",
+    "slug": "2026-11-29-news-hormuz-strait-oil-tankers-mine-explosion-2026",
+    "cluster": "CBMickFVX3lxTE1uM09raGhkSXpzVUFGSGh5UGlCYTlsUVNWejZuNjZXcjRROHN3NjZkQTVWTGxqekwycWl1enZaNXdpVl9URVpjSnZEYnNDbDgycHBtWGZFYjdrREhlUlZUaW45dGg0RWlCSmx3azlFN3FaQQ",
+    "badge": "breaking",
+    "at": 1795936465.2207525,
+    "country": "이란",
     "category": "사고"
   }
 ]

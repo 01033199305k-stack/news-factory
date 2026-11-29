@@ -53015,5 +53015,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795936407
+  },
+  {
+    "slug": "2026-11-29-news-hormuz-strait-oil-tankers-mine-explosion-2026",
+    "event_ms": 1795936016000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 호르무즈 해협서 유조선 기뢰 충돌 화재 발생\n\n· 이란 해군은 제한 구역에서 유조선이 기뢰에 부딪혀 불탔다고 밝혔습니다 (알자지라·내셔널 헤럴드)\n· 호르무즈 해협 일대에서 유조선들이 잇따라 타격을 입었습니다 (레디프·인숏)\n\n출처: 알자지라·레디프·내셔널 헤럴드 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18123654983094704",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgURRKxHMVv",
+        "kind": "carousel",
+        "at": 1795936510
+      },
+      "instagram": {
+        "id": "18143259427557823",
+        "permalink": "https://www.instagram.com/reel/DgURfN3BsaH/",
+        "kind": "reel",
+        "at": 1795936643
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1795936653
+      },
+      "tiktok": {
+        "id": "7713489208245112070",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713489208245112070",
+        "kind": "video",
+        "at": 1795936774
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795936784
   }
 ]
