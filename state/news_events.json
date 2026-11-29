@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "gwangju_tour_bus_pedestrian_crash_2026",
-    "topic": "광주서 초등생 태운 관광버스 밀려 인도 덮쳐 70대 보행자 부상",
-    "slug": "2026-11-09-news-gwangju-tour-bus-pedestrian-crash-2026",
-    "cluster": "CBMid0FVX3lxTE9NZWJSUjBFLVZaUUlyVk1OakZWT0tQXzJNbi1tUWJRQUF3UGlBT2h3MEVxUkpuZDZrVU9ZaTRZMC1YaFYwTzhYcXNUUy1GcUp5NkFfcERRVlVqTjdTR3I3ZTFCWEZfTHJIckhSakZSaHJxUk94VWhn0gF3QVVfeXFMT0Z3VTYwaWVBSlVZbWs4anJpSndrd3Itb2dDUjBQX09wSTZfaGVldFBnd2hZaF9WbTQxUnFXUW5VU1VlNGFtc3I4VEFhTTQ2dTVDQXU2dHczZF94M0lURERrMUFXSEM5VU1XMlFMN2dLbHN0bzhqQTA",
-    "badge": "breaking",
-    "at": 1794196058.0482962,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "cruise_pianist_rescued_pacific_2026",
     "topic": "태평양 바다에 빠진 크루즈 피아니스트 구조",
     "slug": "2026-11-09-news-cruise-pianist-rescued-pacific-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795972009.7133656,
     "country": "벨기에",
     "category": "국제"
+  },
+  {
+    "event_key": "greece_crete_migrant_influx_2026",
+    "topic": "그리스 크레타섬 해상에 이주민 1,700명 이상 구조",
+    "slug": "2026-11-30-news-greece-crete-migrant-influx-2026",
+    "cluster": "CBMiugFBVV95cUxPZjFoNFlYVXRyMHA2czI5aWZzdUZmTE1jb24yTGtFUDdBQnhhVHVRd1A2c3FhOE56ODZLNEg0T0dpeDZ0TkpXNEJzQnhzSWhaazlMdGlEcTU3WWhZMXJFYmROV1VTM0FjWVBBX2N2dzhFQmI5OUJZdUR0MS1SN3lzUFNpdldXWXF5RkRxa1R5cVNPWllFdzdwZ1gxTUlJVUloRWFHMzY3dzdCb0diNEpRa1B3N0hiS192N1E",
+    "badge": "breaking",
+    "at": 1795980208.4600148,
+    "country": "그리스",
+    "category": "사고"
   }
 ]

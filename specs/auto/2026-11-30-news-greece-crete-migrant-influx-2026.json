@@ -1,0 +1,144 @@
+{
+  "slug": "2026-11-30-news-greece-crete-migrant-influx-2026",
+  "topic": "그리스 크레타섬 해상에 이주민 1,700명 이상 구조",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 02:54 KST",
+  "source": "Al Jazeera·BBC·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiugFBVV95cUxPZjFoNFlYVXRyMHA2czI5aWZzdUZmTE1jb24yTGtFUDdBQnhhVHVRd1A2c3FhOE56ODZLNEg0T0dpeDZ0TkpXNEJzQnhzSWhaazlMdGlEcTU3WWhZMXJFYmROV1VTM0FjWVBBX2N2dzhFQmI5OUJZdUR0MS1SN3lzUFNpdldXWXF5RkRxa1R5cVNPWllFdzdwZ1gxTUlJVUloRWFHMzY3dzdCb0diNEpRa1B3N0hiS192N1E",
+    "related": [
+      [
+        "Greece faces 'most difficult' migrant influx as hundreds rescued or arrive on Crete",
+        "Reuters"
+      ],
+      [
+        "Greece faces ‘most difficult’ migrant influx as 1,700 rescued or arrive near Crete",
+        "NBC News"
+      ],
+      [
+        "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "BBC"
+      ],
+      [
+        "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead",
+        "News4JAX"
+      ],
+      [
+        "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "greece_crete_migrant_influx_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "그리스 크레타섬 해상에\n이주민 [[1,700명 이상]] 구조",
+      "sub": "최근 48시간 동안 이주민 유입으로 2명 사망",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        },
+        {
+          "k": "구조",
+          "v": "1,700명 이상"
+        }
+      ],
+      "alt": "그리스 크레타섬 해상에 이주민 1,700명 이상 구조",
+      "map": {
+        "lat": 35.3084952,
+        "lon": 24.4633423,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "그리스"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "그리스\n크레타",
+      "video_only": true,
+      "map": {
+        "lat": 35.3084952,
+        "lon": 24.4633423,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "크레타"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 발생",
+          "d": "그리스 섬들에 이주민이 몰리면서 2명이 숨졌다고 알자지라 등이 보도했습니다."
+        },
+        {
+          "t": "난민 유입",
+          "d": "그리스 당국은 최근 이주민 유입이 가장 어려운 상황이라고 밝혔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 2명 (News4JAX·알자지라)",
+        "이주민 1,700명 이상 구조·도착 (NBC 뉴스)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "추가 실종자 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "NBC News",
+        "News4JAX",
+        "Reuters",
+        "2026.11.30 04:23 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 그리스 크레타섬 해상에 이주민 1,700명 이상이 구조되거나 도착했습니다\n\n· 사망자 2명이 발생했다고 매체가 보도했습니다 (News4JAX·알자지라)\n· 그리스 당국은 이번 이주민 유입이 가장 어려운 상황이라고 밝혔습니다 (BBC·로이터)\n\n출처: 로이터·BBC·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "그리스 크레타섬 해상에 이주민 1,700명 이상이 구조되거나 도착했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라 등은 이 과정에서 2명이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "그리스 당국은 최근 이주민 유입이 가장 어려운 상황이라고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "그리스 크레타섬에서\n무슨 일이?",
+  "broll": [
+    "migrant boat sea",
+    "coast guard rescue"
+  ],
+  "place_en": "Crete, Greece"
+}
