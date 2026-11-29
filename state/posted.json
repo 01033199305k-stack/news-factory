@@ -52690,5 +52690,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795911165
+  },
+  {
+    "slug": "2026-11-29-news-minneapolis-uber-driver-attacked-dies",
+    "event_ms": 1795915090000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미네소타서 승객에게 폭행당한 우버 기사 사망 (AP·FOX 9 등)\n\n· 미국 미네소타주 호킨스 인근에서 우버 기사가 승객에게 공격을 받았습니다 (AP)\n· 병원에서 치료받던 피해자가 숨짐에 따라 당국은 용의자 혐의를 변경할 방침입니다 (5 EYEWITNESS NEWS)\n\n출처: AP·폭스뉴스·ABC뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18039047045909624",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgTuOpLjFP4",
+        "kind": "carousel",
+        "at": 1795918140
+      },
+      "instagram": {
+        "id": "17976008790188603",
+        "permalink": "https://www.instagram.com/reel/DgTurpqN3BI/",
+        "kind": "reel",
+        "at": 1795918388
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1795918441
+      },
+      "tiktok": {
+        "id": "7713410999134670100",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713410999134670100",
+        "kind": "video",
+        "at": 1795918563
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795918573
   }
 ]

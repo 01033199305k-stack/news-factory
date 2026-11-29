@@ -1,0 +1,137 @@
+{
+  "slug": "2026-11-29-news-minneapolis-uber-driver-attacked-dies",
+  "topic": "미네소타서 승객에게 폭행당한 우버 기사 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 10:18 KST",
+  "source": "ABC News·AP News·5 EYEWITNESS NEWS 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxNS2o2aUZtSnVsZ21VaWVkMTMtLXExWHUyNXNhajZueTJNUFlvZ2JxeEdoTXBENnVIOVZ1aGx3dFJ6Z0R5aFh0VXNYYnJKSXIzTXI2RHJNTVByUGFtUURuUjRGc0lZb3RvRjZ4NDc5VFVKX05aTGtSWmlDNmZKVnJXYWZhOA",
+    "related": [
+      [
+        "Uber driver attacked in Hopkins has died, HCAO says it will amend suspect's criminal charge",
+        "5 EYEWITNESS NEWS"
+      ],
+      [
+        "Uber driver allegedly attacked by passenger in Hopkins dies in hospital",
+        "FOX 9 Minneapolis-St. Paul"
+      ],
+      [
+        "Somali American Uber driver attacked near Minneapolis has died",
+        "AP News"
+      ],
+      [
+        "Uber driver attacked by passenger in Minnesota dies in hospital: Officials",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "Somali American Uber driver attacked in Hopkins dies",
+        "MPR News"
+      ]
+    ],
+    "event_key": "minneapolis_uber_driver_attacked_dies"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미네소타서 승객에게 폭행당한\n[[우버 기사]] 사망",
+      "sub": "병원서 치료받던 중 숨져, 당국 혐의 변경 방침",
+      "chips": [
+        {
+          "k": "매체",
+          "v": "5개사 종합"
+        }
+      ],
+      "alt": "미네소타서 승객에게 폭행당한 우버 기사 사망",
+      "map": {
+        "lat": 44.9772995,
+        "lon": -93.2654692,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n미네소타 미니애폴리스",
+      "video_only": true,
+      "map": {
+        "lat": 44.9772995,
+        "lon": -93.2654692,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미네소타 미니애폴리스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사건 장소",
+          "d": "미국 미네소타주 호킨스 인근에서 사건이 발생했다고 AP 통신 등이 보도했습니다."
+        },
+        {
+          "t": "피해자 신원",
+          "d": "소말리아계 미국인 우버 기사가 승객에게 공격을 받아 병원으로 옮겨졌으나 숨졌습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미네소타주 우버 기사 사망",
+        "당국의 용의자 혐의 변경 계획"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 범행 동기"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "5 EYEWITNESS NEWS",
+        "ABC News - Breaking News, Latest News and Videos",
+        "AP News",
+        "FOX 9 Minneapolis-St. Paul",
+        "MPR News",
+        "2026.11.29 11:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미네소타서 승객에게 폭행당한 우버 기사 사망 (AP·FOX 9 등)\n\n· 미국 미네소타주 호킨스 인근에서 우버 기사가 승객에게 공격을 받았습니다 (AP)\n· 병원에서 치료받던 피해자가 숨짐에 따라 당국은 용의자 혐의를 변경할 방침입니다 (5 EYEWITNESS NEWS)\n\n출처: AP·폭스뉴스·ABC뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 미네소타주에서 우버 기사가 승객에게 공격을 받아 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "병원에서 치료받던 피해자가 사망함에 따라 당국은 용의자 혐의를 변경할 방침입니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "한국인 피해 여부"
+    }
+  ],
+  "hook": "미네소타주에서 발생한\n[[우버 기사]] 피습 사건",
+  "broll": [
+    "police car lights night",
+    "hospital building exterior"
+  ],
+  "place_en": "Minneapolis, Minnesota, United States"
+}
