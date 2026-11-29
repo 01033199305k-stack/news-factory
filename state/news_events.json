@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_zaporizhzhia_aid_point_attack_2026",
-    "topic": "우크라 구호소 공습 사망 53명으로 늘어",
-    "slug": "2026-11-08-news-ukraine-zaporizhzhia-aid-point-attack-2026",
-    "cluster": "CBMiqwFBVV95cUxQUlFnYVBkWHBXdnhJcHBhOTM4U0t0WnZHVkYwY3FQc3lUd3hpallTaHFGN1BuaVFWUEtITnVDSWFaWUdTZktXdjg5MUk0bWtsSkFsYk9xS21Lc2N0cnpPeHBEeVZDdW5RZ1h0NUs3Sk8wbGhiTmtTQjVjSjRrcEVsdTNjMk8wTDRuaDUxSlFrT0FvS2VsVkZVVVNYUmpXaW9jbUZZZGVzVzBDWE0",
-    "badge": "breaking",
-    "at": 1794143484.9685535,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "ukraine_russia_abu_dhabi_peace_talks_2026",
     "topic": "우크라 회담에 유럽 국가들 합류",
     "slug": "2026-11-08-news-ukraine-russia-abu-dhabi-peace-talks-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795918761.2394378,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "us_la_offshore_earthquake_2026",
+    "topic": "미국 LA 인근 해상에서 12년 만의 최대 지진",
+    "slug": "2026-11-29-news-us-la-offshore-earthquake-2026",
+    "cluster": "CBMic0FVX3lxTE9MTmNJWm01Y3Z0SWZFMTNJbGllSWpfeDNmOHJ0SXVWSktVMDQxQWxReE41REVnZXZyWHpyd3I1TEtldUpIc2hKWEJwVVdOZmswTUg2RVZsTEFMajd2X29xWHlzcWVnaklaZ1JlTTdMOXAtRFXSAWZBVV95cUxNemFnYUN3VWJEcmlFbWlLTXpDX2VqdnpUZm4waEFuNzN3YkpCREd4Z2xoVU40TFRJZE9BVm5iTEhCajQwRGZ0T2pVU0h2c0M1YXFaekFTcFQtYUUxZ3dyUTVFRmdwYVE",
+    "badge": "breaking",
+    "at": 1795921588.364973,
+    "country": "미국",
+    "category": "재난"
   }
 ]

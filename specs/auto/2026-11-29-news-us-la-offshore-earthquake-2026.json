@@ -1,0 +1,146 @@
+{
+  "slug": "2026-11-29-news-us-la-offshore-earthquake-2026",
+  "topic": "미국 LA 인근 해상에서 12년 만의 최대 지진",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 10:17 KST",
+  "source": "KBS 뉴스·동아일보·머니투데이 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMic0FVX3lxTE9MTmNJWm01Y3Z0SWZFMTNJbGllSWpfeDNmOHJ0SXVWSktVMDQxQWxReE41REVnZXZyWHpyd3I1TEtldUpIc2hKWEJwVVdOZmswTUg2RVZsTEFMajd2X29xWHlzcWVnaklaZ1JlTTdMOXAtRFXSAWZBVV95cUxNemFnYUN3VWJEcmlFbWlLTXpDX2VqdnpUZm4waEFuNzN3YkpCREd4Z2xoVU40TFRJZE9BVm5iTEhCajQwRGZ0T2pVU0h2c0M1YXFaekFTcFQtYUUxZ3dyUTVFRmdwYVE",
+    "related": [
+      [
+        "美 LA 해상서 12년만의 최대 지진…여객기 착륙 중단, 공항 유리창 깨져",
+        "동아일보"
+      ],
+      [
+        "미국 LA 인근 해상 규모 5.0 지진…착륙하던 비행기 재이륙 소동 [지금뉴스]",
+        "KBS 뉴스"
+      ],
+      [
+        "국제공항 천정 타일 떨어질 정도로... 美 LA 해안에서 강진 두차례 발생",
+        "파이낸셜뉴스"
+      ],
+      [
+        "美 LA 인근 해상에 규모 5.0 지진…\"쓰나미 위험은 없어\"",
+        "연합뉴스"
+      ],
+      [
+        "美 LA서 규모 5.0 지진, 여진만 수십 차례…12년 만 최대 규모 [영상] - 머니투데이",
+        "머니투데이"
+      ]
+    ],
+    "event_key": "us_la_offshore_earthquake_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 LA 인근 해상에서\n[[12년]] 만의 최대 지진",
+      "sub": "규모 5.0 강진으로 여객기 착륙 중단 및 공항 시설 일부 파손",
+      "chips": [
+        {
+          "k": "규모",
+          "v": "5.0"
+        },
+        {
+          "k": "지진",
+          "v": "규모 5.0"
+        }
+      ],
+      "alt": "미국 LA 인근 해상에서 12년 만의 최대 지진",
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n로스앤젤레스",
+      "video_only": true,
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "로스앤젤레스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "공항 피해",
+          "d": "국제공항 천장 타일이 떨어지고 여객기 착륙이 중단되는 소동이 빚어졌다고 파이낸셜뉴스와 KBS가 보도했습니다."
+        },
+        {
+          "t": "쓰나미 경보",
+          "d": "미국 LA 인근 해상에서 발생한 이번 지진으로 쓰나미 위험은 없다고 연합뉴스가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "지진 규모 5.0 (동아일보·KBS)",
+        "쓰나미 위험 없음 (연합뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "동아일보",
+        "머니투데이",
+        "연합뉴스",
+        "파이낸셜뉴스",
+        "2026.11.29 12:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 LA 인근 해상서 규모 5.0 지진 발생 (연합뉴스·동아일보)\n\n· 12년 만에 최대 규모 지진으로 여객기 착륙이 중단됐다고 보도됐습니다 (동아일보·KBS)\n· 국제공항 천장 타일이 떨어지는 등 공항 시설 일부가 파손됐습니다 (파이낸셜뉴스)\n· 쓰나미 위험은 없는 것으로 확인됐습니다 (연합뉴스)\n\n출처: 동아일보·KBS 뉴스·파이낸셜뉴스·연합뉴스·머니투데이 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 LA 인근 해상에서 12년 만에 최대 규모의 지진이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "동아일보는 규모 5.0의 지진으로 여객기 착륙이 중단되었다고 전했습니다.",
+      "card": "points",
+      "screen": "규모 5.0 지진"
+    },
+    {
+      "text": "파이낸셜뉴스는 국제공항 천장 타일이 떨어지는 등 피해가 있었다고 보도했습니다.",
+      "card": "points",
+      "screen": "공항 시설 피해"
+    },
+    {
+      "text": "연합뉴스는 현재까지 쓰나미 위험은 없다고 밝혔습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "미국 LA 인근 해상\n[[12년]] 만의 최대 지진",
+  "broll": [
+    "airport terminal interior",
+    "seismograph screen"
+  ],
+  "place_en": "Los Angeles, United States"
+}
