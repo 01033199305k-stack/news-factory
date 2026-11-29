@@ -1,0 +1,145 @@
+{
+  "slug": "2026-11-29-news-yemen-houthi-saudi-airstrike-clash-2026",
+  "topic": "예멘 후티군, 사우디 향해 공습… 사우디 정유시설서 1명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 07:50 KST",
+  "source": "KBS 뉴스·MBC 뉴스·뉴스1 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFBWZWJ6aWFtakxMUEdZUF9zR25iRmJGU283M3JrRU9rcXpBb2FoeXZSQl9qMC1iT19xa2FBV3U4c2N1T0RJdF92cjFBYnJCa25vRnFxa3NyZUNyYU3SAWBBVV95cUxPZkNlRDJkRjZxb0lJLXVKZDhULUhPZi1vOVMwZG1FdjNPSGRhZjVmbm5OdFN4QmpJRGtWU0RUOUgzaU9zVlNPVGJnMU1zaXk1UDJPTTlPLWtRODMzdTdZck8",
+    "related": [
+      [
+        "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+        "연합뉴스"
+      ],
+      [
+        "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
+        "MBC 뉴스"
+      ],
+      [
+        "[속보]예멘 후티군, 사우디 공항· 레이다기지 등에 5대 공습작전",
+        "뉴시스"
+      ],
+      [
+        "사우디 정유시설 피격으로 1명 사망…가동 일시 중단",
+        "KBS 뉴스"
+      ],
+      [
+        "후티 반군, 영국 겨냥 \"사우디 군사 지원은 참전\" 보복 경고",
+        "뉴스1"
+      ]
+    ],
+    "event_key": "yemen_houthi_saudi_airstrike_clash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "예멘 후티군, 사우디 향해 공습…\n사우디 정유시설서 [[1명 사망]]",
+      "sub": "사우디 연합군, 남부 향하던 탄도미사일 요격",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "예멘 후티군, 사우디 향해 공습… 사우디 정유시설서 1명 사망",
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n리야드",
+      "video_only": true,
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리야드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "탄도미사일 요격",
+          "d": "사우디 연합군은 사우디 남부를 향하던 탄도미사일을 요격했다고 밝혔습니다 (MBC)."
+        },
+        {
+          "t": "시설 피격",
+          "d": "사우디 정유시설이 피격되면서 가동이 일시 중단됐습니다 (KBS)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 1명 (KBS)",
+        "정유시설 가동 중단 (KBS)"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모",
+        "추가 충돌 가능성"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "뉴스1",
+        "뉴시스",
+        "연합뉴스",
+        "2026.11.29 09:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 예멘 후티군, 사우디 향해 공습…사우디 정유시설서 1명 사망\n\n· 사우디 연합군은 남부를 향하던 탄도미사일을 요격했다고 밝혔습니다 (MBC)\n· 사우디 정유시설이 피격되면서 가동이 일시 중단됐습니다 (KBS)\n\n여러분은 이번 예멘과 사우디 간 무력 충돌 격화에 대해 어떻게 보십니까?\n\n출처: 연합뉴스·MBC·뉴시스·KBS 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "예멘 후티군과 사우디아라비아 간 무력 충돌이 격화되면서 정유시설이 피격됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "KBS는 사우디 정유시설 피격으로 1명이 숨졌고 가동이 일시 중단됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사우디 연합군은 사우디 남부를 향하던 탄도미사일을 요격했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "추가 피해 규모와 향후 대응은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 무력 충돌 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "사우디 정유시설을\n강타한 [[공습]]",
+  "broll": [
+    "oil refinery plant fire",
+    "military missile defense night"
+  ],
+  "place_en": "Riyadh, Saudi Arabia"
+}

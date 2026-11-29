@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "germany_hitler_eagles_nest_fire_2026",
-    "topic": "히틀러 산장 화재 독일 '독수리 둥지' 파괴",
-    "slug": "2026-11-08-news-germany-hitler-eagles-nest-fire-2026",
-    "cluster": "CBMiW0FVX3lxTE9MZm1hb2hiV1hFRWp0dVZCcktkRHJrbkgwcU9iclREQXRfR3NzOGF2MEVGc2dzdHFPMTlMcTF0LTFBd0taejRnZGJudFV1N2YxMHNDc0w4dUo1aUU",
-    "badge": "breaking",
-    "at": 1794107383.5996528,
-    "country": "독일",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "us_north_carolina_cyclist_crash_2026",
     "topic": "자전거 무리 덮친 차 1명 숨지고 부상 발생",
     "slug": "2026-11-08-news-us-north-carolina-cyclist-crash-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795907218.350008,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "yemen_houthi_saudi_airstrike_clash_2026",
+    "topic": "예멘 후티군, 사우디 향해 공습… 사우디 정유시설서 1명 사망",
+    "slug": "2026-11-29-news-yemen-houthi-saudi-airstrike-clash-2026",
+    "cluster": "CBMiW0FVX3lxTFBWZWJ6aWFtakxMUEdZUF9zR25iRmJGU283M3JrRU9rcXpBb2FoeXZSQl9qMC1iT19xa2FBV3U4c2N1T0RJdF92cjFBYnJCa25vRnFxa3NyZUNyYU3SAWBBVV95cUxPZkNlRDJkRjZxb0lJLXVKZDhULUhPZi1vOVMwZG1FdjNPSGRhZjVmbm5OdFN4QmpJRGtWU0RUOUgzaU9zVlNPVGJnMU1zaXk1UDJPTTlPLWtRODMzdTdZck8",
+    "badge": "breaking",
+    "at": 1795910782.6121798,
+    "country": "사우디아라비아",
+    "category": "국제"
   }
 ]

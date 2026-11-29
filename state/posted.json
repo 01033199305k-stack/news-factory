@@ -52635,5 +52635,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795907723
+  },
+  {
+    "slug": "2026-11-29-news-yemen-houthi-saudi-airstrike-clash-2026",
+    "event_ms": 1795906202000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 예멘 후티군, 사우디 향해 공습…사우디 정유시설서 1명 사망\n\n· 사우디 연합군은 남부를 향하던 탄도미사일을 요격했다고 밝혔습니다 (MBC)\n· 사우디 정유시설이 피격되면서 가동이 일시 중단됐습니다 (KBS)\n\n여러분은 이번 예멘과 사우디 간 무력 충돌 격화에 대해 어떻게 보십니까?\n\n출처: 연합뉴스·MBC·뉴시스·KBS 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "국제",
+      "사우디아라비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18428173486153686",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgTgSJrEQTW",
+        "kind": "carousel",
+        "at": 1795910830
+      },
+      "instagram": {
+        "id": "18036573545676409",
+        "permalink": "https://www.instagram.com/reel/DgTgkg8SwxA/",
+        "kind": "reel",
+        "at": 1795910997
+      },
+      "youtube": {
+        "id": "5Bk5TpNvWsQ",
+        "permalink": "https://youtube.com/shorts/5Bk5TpNvWsQ",
+        "kind": "shorts",
+        "at": 1795911023
+      },
+      "tiktok": {
+        "id": "7713379163565985042",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713379163565985042",
+        "kind": "video",
+        "at": 1795911155
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795911165
   }
 ]
