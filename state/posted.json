@@ -53553,5 +53553,59 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795980586
+  },
+  {
+    "slug": "2026-11-30-news-greece-crete-migrant-influx-2026",
+    "event_ms": 1795974894000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 그리스 크레타섬 해상에 이주민 1,700명 이상이 구조되거나 도착했습니다\n\n· 사망자 2명이 발생했다고 매체가 보도했습니다 (News4JAX·알자지라)\n· 그리스 당국은 이번 이주민 유입이 가장 어려운 상황이라고 밝혔습니다 (BBC·로이터)\n\n출처: 로이터·BBC·알자지라 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "그리스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18038946833886442",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgVksullsjj",
+        "kind": "carousel",
+        "at": 1795980249
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1795980359
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1795986528
+      },
+      "tiktok": {
+        "id": "7713718405244800276",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713718405244800276",
+        "kind": "video",
+        "at": 1795990144
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 2
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795990154
   }
 ]
