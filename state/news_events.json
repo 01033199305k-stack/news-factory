@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_wssu_homecoming_shootings_2026",
-    "topic": "미국 주립대서 총격 1명 사망·3명 부상",
-    "slug": "2026-11-09-news-us-wssu-homecoming-shootings-2026",
-    "cluster": "CBMikAFBVV95cUxOeVowZ1g3UUpIakstZDlGU3Y0dTdWQXZJeldUTU9PMVA3NVlYTkczY3lnY3Z6TkpsT0RoS01tVkhmbnhXekkxbVpjQUNWdzk4bEpOQlh2b0xUc2hnc0NPU1NldDhlbUhheHJFeU91SHlaWDR1OUxrUHdaYm1TMF9maWVCd0xNZU9pc3RBeUtsb00",
-    "badge": "breaking",
-    "at": 1794164172.9021711,
-    "country": "미국",
-    "category": "총격·테러"
-  },
-  {
     "event_key": "russia_iran_missile_launcher_deal_2026",
     "topic": "러시아, 이란에 미사일 발사대 90대 공급",
     "slug": "2026-11-09-news-russia-iran-missile-launcher-deal-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795941129.8460054,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "pakistan_sends_troops_saudi_arabia_defense_2026",
+    "topic": "파키스탄, 사우디에 병력 파견 결정",
+    "slug": "2026-11-29-news-pakistan-sends-troops-saudi-arabia-defense-2026",
+    "cluster": "CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ",
+    "badge": "breaking",
+    "at": 1795943731.0597522,
+    "country": "파키스탄",
+    "category": "국제"
   }
 ]
