@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "south_africa_anc_worst_election_results_2026",
-    "topic": "남아공 집권 여당 ANC 지방선거서 역대 최악 성적",
-    "slug": "2026-11-09-news-south-africa-anc-worst-election-results-2026",
-    "cluster": "CBMiXkFVX3lxTFBkTnZsYzU3dzVPVmtEbmxMLWlGVGlzcnk0bWhudHVkSGtkdk4tdEJacVFPTlY0RWZtcGs1c1cwV0RQY0lvZEY4alpkMExKSE9Oazl1N1pvMGVwLTJkWUE",
-    "badge": "breaking",
-    "at": 1794170496.533902,
-    "country": "남아프리카공화국",
-    "category": "국제"
-  },
-  {
     "event_key": "us_hegseth_impeachment_push_2026",
     "topic": "미 하원 민주당 대표, 피트 헤그세스 탄핵 지지",
     "slug": "2026-11-09-news-us-hegseth-impeachment-push-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1795950535.205099,
     "country": "미국",
+    "category": "국제"
+  },
+  {
+    "event_key": "el_salvador_troops_haiti_gang_fight_2026",
+    "topic": "엘살바도르 군대 아이티 파병",
+    "slug": "2026-11-29-news-el-salvador-troops-haiti-gang-fight-2026",
+    "cluster": "CBMiuAFBVV95cUxPWVh5OFhucDNMV2lyNjlrVzBIWGs3OGpiNTVQdTZ3TllOWTVQZjBXT293a2RoTlhzaU9DdFdBVDFLdlVsUjVqVUY4b3dQRDBRekVRemFhWFY0WU1UM3hna0VYamQwQzlXTFhQXzZIWWZ5Y2RaQjN5WGVSTzhhWklaQlZmU1F1X3c1empxazBDNnpyWWFPQUZldlJ2OFFBZjlaLUlWYmtqWDRkMjJvRjNYNU5kUHc3TmFX",
+    "badge": "brief",
+    "at": 1795964838.247651,
+    "country": "아이티",
     "category": "국제"
   }
 ]

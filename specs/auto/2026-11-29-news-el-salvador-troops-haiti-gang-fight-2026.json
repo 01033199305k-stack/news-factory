@@ -1,0 +1,139 @@
+{
+  "slug": "2026-11-29-news-el-salvador-troops-haiti-gang-fight-2026",
+  "topic": "엘살바도르 군대 아이티 파병",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 23:39 KST",
+  "source": "Reuters·The New York Times·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiuAFBVV95cUxPWVh5OFhucDNMV2lyNjlrVzBIWGs3OGpiNTVQdTZ3TllOWTVQZjBXT293a2RoTlhzaU9DdFdBVDFLdlVsUjVqVUY4b3dQRDBRekVRemFhWFY0WU1UM3hna0VYamQwQzlXTFhQXzZIWWZ5Y2RaQjN5WGVSTzhhWklaQlZmU1F1X3c1empxazBDNnpyWWFPQUZldlJ2OFFBZjlaLUlWYmtqWDRkMjJvRjNYNU5kUHc3TmFX",
+    "related": [
+      [
+        "El Salvador’s Bukele exports gang fight to Haiti to popular acclaim, concern",
+        "The Washington Post"
+      ],
+      [
+        "Haiti’s Latest Folk Hero? The Leader of Another Country.",
+        "The New York Times"
+      ],
+      [
+        "Bukele wins fans but few results a month into El Salvador's deployment to Haiti",
+        "Reuters"
+      ],
+      [
+        "El Salvador put soldiers on the streets of Haiti’s capital. It’s not clear how long they’ll stay.",
+        "The Christian Science Monitor"
+      ],
+      [
+        "FILE PHOTO: Salvadoran troops operate in Port-au-Prince",
+        "The Lufkin Daily News"
+      ]
+    ],
+    "event_key": "el_salvador_troops_haiti_gang_fight_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "엘살바도르 [[군대]]\n아이티 파병",
+      "sub": "아이티 수도에 군대 파견해 작전 전개",
+      "chips": [],
+      "alt": "엘살바도르 군대 아이티 파병",
+      "map": {
+        "lat": 18.547327,
+        "lon": -72.3395928,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "아이티"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아이티\n포르토프랭스",
+      "video_only": true,
+      "map": {
+        "lat": 18.547327,
+        "lon": -72.3395928,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "포르토프랭스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "아이티 파병",
+          "d": "엘살바도르는 아이티에 군대를 파견해 작전을 시작했습니다 (워싱턴포스트·로이터)."
+        },
+        {
+          "t": "현지 반응",
+          "d": "현지에서는 파병에 대한 호응과 우려가 동시에 제기되고 있습니다 (워싱턴포스트·뉴욕타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "엘살바도르군 아이티 파병",
+        "아이티 수도 포르토프랭스 배치"
+      ],
+      "unconfirmed": [
+        "엘살바도르군 주둔 기간"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Reuters",
+        "The Christian Science Monitor",
+        "The Lufkin Daily News",
+        "The New York Times",
+        "The Washington Post",
+        "2026.11.30 00:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 엘살바도르가 아이티에 군대를 파견했습니다.\n\n· 엘살바도르군이 아이티 수도 포르토프랭스에 배치되어 작전을 수행하고 있습니다 (워싱턴포스트·크리스천 사이언스 모니터)\n· 파병에 대한 호응과 우려가 동시에 나오고 있습니다 (워싱턴포스트·뉴욕타임스)\n\n엘살바도르의 이번 아이티 파병 결정, 어떻게 생각하십니까?\n\n출처: 워싱턴포스트·뉴욕타임스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "엘살바도르가 아이티에 군대를 파견했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 엘살바도르군이 아이티 수도 포르토프랭스 거리에 배치되어 작전을 수행하고 있다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "현지에서는 파병에 대한 호응과 우려가 동시에 나오고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "엘살바도르군이 얼마 동안 아이티에 머물지는 아직 확실하지 않습니다.",
+      "card": "check"
+    },
+    {
+      "text": "엘살바도르의 이번 아이티 파병 결정, 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "엘살바도르 [[군대]]가\n아이티에 간 배경은",
+  "broll": [
+    "military troops street",
+    "city capital buildings"
+  ],
+  "place_en": "Port-au-Prince, Haiti"
+}

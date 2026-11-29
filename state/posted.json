@@ -53284,5 +53284,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795950867
+  },
+  {
+    "slug": "2026-11-29-news-el-salvador-troops-haiti-gang-fight-2026",
+    "event_ms": 1795964838247,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 엘살바도르가 아이티에 군대를 파견했습니다.\n\n· 엘살바도르군이 아이티 수도 포르토프랭스에 배치되어 작전을 수행하고 있습니다 (워싱턴포스트·크리스천 사이언스 모니터)\n· 파병에 대한 호응과 우려가 동시에 나오고 있습니다 (워싱턴포스트·뉴욕타임스)\n\n엘살바도르의 이번 아이티 파병 결정, 어떻게 생각하십니까?\n\n출처: 워싱턴포스트·뉴욕타임스·로이터 보도 종합",
+    "topic_tag": "세계뉴스",
+    "hashtags": [
+      "세계뉴스",
+      "국제",
+      "아이티"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18084199589438663",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgVHY0Wkc9J",
+        "kind": "carousel",
+        "at": 1795964888
+      },
+      "instagram": {
+        "id": "18108469340159397",
+        "permalink": "https://www.instagram.com/reel/DgVHwmLJV6c/",
+        "kind": "reel",
+        "at": 1795965100
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1795965110
+      },
+      "tiktok": {
+        "id": "7713611430410554632",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713611430410554632",
+        "kind": "video",
+        "at": 1795965232
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795965242
   }
 ]
