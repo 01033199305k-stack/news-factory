@@ -35,10 +35,14 @@
         "permalink": "https://youtube.com/shorts/RBwEppDsGNw",
         "kind": "shorts",
         "at": 1795972270
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1795979236
       }
     },
     "attempts": {
-      "instagram": 2,
+      "instagram": 3,
       "tiktok": 2
     },
     "video": "video.mp4"
@@ -79,10 +83,14 @@
         "permalink": "https://youtube.com/shorts/RuuF3PxQ0U8",
         "kind": "shorts",
         "at": 1795972286
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1795979236
       }
     },
     "attempts": {
-      "instagram": 2,
+      "instagram": 3,
       "tiktok": 2
     },
     "video": "video.mp4"
