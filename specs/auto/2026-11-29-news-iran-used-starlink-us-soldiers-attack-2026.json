@@ -1,0 +1,140 @@
+{
+  "slug": "2026-11-29-news-iran-used-starlink-us-soldiers-attack-2026",
+  "topic": "이란, 미군 공격에 스타링크 이용 보도",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.29 15:29 KST",
+  "source": "Reuters·The Independent·The Telegraph 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipAFBVV95cUxQVzZIMjBMLWE1XzRQbHA4TDdtMXB3eGM1MzBlbDBlaDlTZE1ONzIydWpuUjNTM1ZzRHp3Ujl4VV9LLTBkUzItVmNaTE9HbUQ1YWlNVDgxY0hTd0RlV082VEQwNzVJbHZLTVZMdHBwS1BHODRYUTRCOVV6TWcwdDZ0eW02NjVkYTRJWldyWjNyLUxtR3RYTnQyUDZDUUVzaXpON0tkVQ",
+    "related": [
+      [
+        "Iran ‘used Musk’s Starlink in deadly attack on US soldiers’",
+        "The Telegraph"
+      ],
+      [
+        "Elon Musk ‘enraged’ after learning Iran used Starlink for retaliatory attacks on US forces",
+        "The Independent"
+      ],
+      [
+        "Iran used Starlink in attacks on US forces, Washington Post reports",
+        "Reuters"
+      ],
+      [
+        "Six US soldiers dead, Starlink link exposed",
+        "News.com.au"
+      ],
+      [
+        "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+        "CNBC"
+      ]
+    ],
+    "event_key": "iran_used_starlink_us_soldiers_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "이란, 미군 공격에\n[[스타링크]] 이용 보도",
+      "sub": "미군 사망 공격 당시 스타링크를 이용했다는 정황이 전해졌습니다",
+      "chips": [],
+      "alt": "이란, 미군 공격에 스타링크 이용 보도",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "위성망 이용 보도",
+          "d": "미 워싱턴포스트는 이란이 미군 타격 과정에서 일론 머스크의 스타링크를 이용했다고 전했습니다 (로이터·CNBC)."
+        },
+        {
+          "t": "머스크 반응",
+          "d": "일론 머스크는 이란이 스타링크를 이용했다는 소식을 접한 뒤 격분한 것으로 전해졌습니다 (인디펜던트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이란의 스타링크 이용 보도 (워싱턴포스트)",
+        "미군 6명 사망 피해 보도 (뉴스닷컴AU)"
+      ],
+      "unconfirmed": [
+        "위성망 구체적 접속 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "News.com.au",
+        "Reuters",
+        "The Independent",
+        "The Telegraph",
+        "2026.11.29 20:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 이란, 미군 공격에 일론 머스크 '스타링크' 이용 보도\n\n· 미 워싱턴포스트는 이란이 미군 타격 시 스타링크를 활용했다고 보도했습니다 (로이터·CNBC)\n· 이번 공격으로 미군 6명이 사망했다고 전해졌습니다 (뉴스닷컴AU)\n· 일론 머스크는 이란의 스타링크 활용 소식에 크게 격분한 것으로 알려졌습니다 (인디펜던트)\n\n이 같은 정황에 대해 어떻게 보십니까?\n\n출처: 로이터·인디펜던트·텔레그래프·CNBC·뉴스닷컴AU 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란이 미군 공격에 일론 머스크의 스타링크를 이용했다고 외신들이 보도했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미 워싱턴포스트는 이란이 미군 타격 과정에서 스타링크를 활용했다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "뉴스닷컴AU는 이번 공격으로 미군 6명이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "위성망의 구체적인 접속 경위는 아직 밝혀지지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이 같은 보도에 대해 여러분은 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "이란, 미군 공격에\n[[스타링크]] 사용?",
+  "broll": [
+    "satellite dish antenna",
+    "military base server"
+  ],
+  "place_en": "Washington, D.C., United States"
+}
