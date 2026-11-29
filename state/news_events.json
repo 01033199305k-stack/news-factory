@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "hormuz_strait_tankers_fire_2026",
-    "topic": "호르무즈 해협서 유조선 3척 화재",
-    "slug": "2026-11-08-news-hormuz-strait-tankers-fire-2026",
-    "cluster": "CBMivgFBVV95cUxONWFPcDhpSjcwTEozRGRNdHFnWWpzb1pCYXIzdnVOUWhJQ3JvaGVTcjItLWNwNktieTVDcTk0WlpKbDRiMHB3Tkl0R19Mb1NUckllcVYwenlvNUV2QTBLcjlNdGtZdFI2NEJxbnhVbmZieXg2SnNTUXNPTFZVZjFnX2o3Q3lBbC1kRzlWcnNNU3VXdFNYNW5YTTJ4SFdBaDVfai1CRU50cm1VMHBkeWd4Zkc0Q2UxTlBJcmZ6TnJR",
-    "badge": "breaking",
-    "at": 1794154071.1987503,
-    "country": "이란",
-    "category": "국제"
-  },
-  {
     "event_key": "ss_united_states_artificial_reef_2026",
     "topic": "역사 속으로 사라지는 전설의 여객선 인공 산호초로 재탄생",
     "slug": "2026-11-08-news-ss-united-states-artificial-reef-2026",
@@ -2998,5 +2988,15 @@
     "at": 1795936465.2207525,
     "country": "이란",
     "category": "사고"
+  },
+  {
+    "event_key": "russia_ukraine_energy_infrastructure_strikes_2026",
+    "topic": "러시아·우크라이나 에너지 시설 타격 사망자 10명 발생",
+    "slug": "2026-11-29-news-russia-ukraine-energy-infrastructure-strikes-2026",
+    "cluster": "CBMiogFBVV95cUxQWS1RcVk2N2E4MG5fVTFKMklrcTNTUlFlMklvV3NiN25KdmhHUWZSOTRMZHI2MS1QYTNvc1plTEdkQ2owZGM5QUhMeUlYZmRQU09aUDRyS25majQwMi14N0dfdy1NR3Z4WUZTMUdpczBHMHFQYVNnYVVsWXpDYnFxcjRJZGhYTEFCOFc2V09zd3oza3VuczBkUU9zREtYb1hTcXfSAacBQVVfeXFMTTdYNVdqdmhMd0tGeDF2QTQ4VDkyOU52MjNMRGVlU3FOWldMcUNnUG1ZQzJkWnVNeE9mVkNra0g1anFvOXgya1QwdDd2Y1A2ZExDbUhGdUo2cndEb3M1dlBvLUZHN21DUUJDbXhBVUhHTFhmY0hxVlhCYng2SFhPU3ZfVnE0d2otZ0tIMmkzMGMtNnFVaW8tdEtzZUUwczUyT0ZIX0VUdFE",
+    "badge": "breaking",
+    "at": 1795939865.9318733,
+    "country": "러시아",
+    "category": "국제"
   }
 ]

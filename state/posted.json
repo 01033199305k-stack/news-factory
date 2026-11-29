@@ -53068,5 +53068,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1795936784
+  },
+  {
+    "slug": "2026-11-29-news-russia-ukraine-energy-infrastructure-strikes-2026",
+    "event_ms": 1795930493000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 러시아와 우크라이나가 에너지 시설을 타격해 사망자 10명이 발생했습니다\n\n· 우크라이나는 러시아 내 석유 시설 3곳을 타격했다고 밝혔습니다 (알아라비아 영문판)\n· 러시아 페름 지역의 정유 공장이 공격받고 1명이 숨졌습니다 (모스크바 타임스)\n\n여러분은 이번 교전 격화 상황, 어떻게 보십니까?\n출처: 포렉스 팩토리·알아라비아 영문판·알자지라·모스크바 타임스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "러시아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18136283929747627",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgUXwOTETXZ",
+        "kind": "carousel",
+        "at": 1795939913
+      },
+      "instagram": {
+        "id": "18183102490452075",
+        "permalink": "https://www.instagram.com/reel/DgUYKSHBFDy/",
+        "kind": "reel",
+        "at": 1795940145
+      },
+      "youtube": {
+        "id": "j2quA7mx8vs",
+        "permalink": "https://youtube.com/shorts/j2quA7mx8vs",
+        "kind": "shorts",
+        "at": 1795940429
+      },
+      "tiktok": {
+        "id": "7713505434476334354",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713505434476334354",
+        "kind": "video",
+        "at": 1795940560
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1795940570
   }
 ]
