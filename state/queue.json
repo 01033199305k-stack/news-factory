@@ -123,10 +123,14 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgXmH9JlV0S",
         "kind": "carousel",
         "at": 1796048109
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796055024
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 3
     },
     "video": "video.mp4"
   },
@@ -159,10 +163,14 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgXmMF-lbta",
         "kind": "carousel",
         "at": 1796048143
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796055024
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 3
     },
     "video": "video.mp4"
   }
