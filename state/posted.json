@@ -54431,5 +54431,53 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796058902
+  },
+  {
+    "slug": "2026-11-30-news-south-africa-hippo-attack-russian-tourist",
+    "event_ms": 1796040549000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 남아공 휴양지서 하마 습격으로 러시아 여성 관광객 사망\n\n· 남아프리카공화국 관광지 세인트루시아에서 발생했습니다 (BBC·CBS 뉴스)\n· 남편과 함께 숙소로 걸어가던 중 변고를 당했습니다 (CBS 뉴스)\n· 당국은 사파리 지역에 긴급 안전 경고를 발령했습니다 (더내셔널)\n\n출처: BBC·CBS 뉴스·더내셔널 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "남아프리카공화국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18170739307485465",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgXmH9JlV0S",
+        "kind": "carousel",
+        "at": 1796048109
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796055024
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1796058513
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 1
+    },
+    "video": "video.mp4",
+    "status": "expired",
+    "at": 1796062302
   }
 ]

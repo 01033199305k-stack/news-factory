@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-01-news-germany-trier-christmas-market-threat-2026",
+  "topic": "독일 트리어 크리스마스 시장 안전 위협으로 폐쇄",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 00:23 KST",
+  "source": "Anadolu Ajansı·DW.com·Daily Express 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijgFBVV95cUxQUG9uRU9WeS00d2N3N3JlOFdJaTVvZlNTYktWX240NVMyTTY0V00xVUZEVWRnVktjNHNGV2UwVll1M2pwc0hLd2YwV3hQZEVoWnJTOEhWRVptZGZNSGpBRDNySVBPZnZUN0dxRnB6LUg4aUZoUWxCOVZjNDdUcjlyWWEyamhjcUxjU0hEdEx3",
+    "related": [
+      [
+        "Horror as Christmas market evacuated and shutdown in major city as cops swarm in",
+        "Daily Express"
+      ],
+      [
+        "Germany: Police arrest man as security threat closes Trier's Christmas market and public offices",
+        "DW.com"
+      ],
+      [
+        "German police close Christmas market in city of Trier, citing possible threat",
+        "Anadolu Ajansı"
+      ],
+      [
+        "European Christmas market evacuated as police tell public to avoid area",
+        "Joe.co.uk"
+      ],
+      [
+        "Jordanian student reportedly arrested over alleged terror threat to German Christmas market",
+        "www.thenationalnews.com"
+      ]
+    ],
+    "event_key": "germany_trier_christmas_market_threat_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "독일 트리어 크리스마스 시장\n안전 위협으로 [[폐쇄]]",
+      "sub": "경찰이 출동해 현장을 통제하고 남성 1명을 체포했습니다.",
+      "chips": [
+        {
+          "k": "조치",
+          "v": "시장 폐쇄"
+        }
+      ],
+      "alt": "독일 트리어 크리스마스 시장 안전 위협으로 폐쇄",
+      "map": {
+        "lat": 49.7596208,
+        "lon": 6.6441878,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "독일"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "독일\n트리어",
+      "video_only": true,
+      "map": {
+        "lat": 49.7596208,
+        "lon": 6.6441878,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "트리어"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "경찰 체포",
+          "d": "독일 경찰은 보안 위협을 이유로 크리스마스 시장을 폐쇄하고 남성 1명을 체포했다고 DW 등이 보도했습니다."
+        },
+        {
+          "t": "용의자 신원",
+          "d": "요르단 국적의 학생이 테러 위협 혐의로 체포된 것으로 전해졌습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "독일 트리어 크리스마스 시장 폐쇄",
+        "보안 위협 관련 남성 1명 체포"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 범행 동기 및 배후"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Anadolu Ajansı",
+        "DW.com",
+        "Daily Express",
+        "Joe.co.uk",
+        "www.thenationalnews.com",
+        "2026.12.01 03:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 독일 트리어의 크리스마스 시장이 안전 위협으로 폐쇄되고 경찰이 남성을 체포했습니다\n\n· 독일 경찰은 보안 위협을 이유로 크리스마스 시장을 폐쇄하고 남성 1명을 체포했습니다 (DW·아나돌루 통신)\n· 요르단 국적의 학생이 테러 위협 혐의로 체포된 것으로 전해졌습니다 (더 내셔널)\n\n출처: DW·아나돌루 통신·더 내셔널 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "독일 트리어의 크리스마스 시장이 안전 위협으로 폐쇄되고 경찰이 남성을 체포했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "DW 등은 경찰이 보안 위협을 이유로 현장을 통제하고 남성 1명을 붙잡았다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "요르단 국적의 학생이 테러 위협 혐의로 체포된 것으로 전해졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "독일 크리스마스 시장에서\n무슨 일이 [[발생]]했나?",
+  "broll": [
+    "police car lights night",
+    "empty christmas market"
+  ],
+  "place_en": "Trier, Germany"
+}
