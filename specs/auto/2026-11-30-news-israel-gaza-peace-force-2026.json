@@ -1,0 +1,142 @@
+{
+  "slug": "2026-11-30-news-israel-gaza-peace-force-2026",
+  "topic": "이스라엘, 가자지구 내 국제 평화유지군 주둔 수용",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 07:32 KST",
+  "source": "Axios·Bloomberg.com·Politico 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijAFBVV95cUxOa1NDVVdZZUpFZXg4UDZJQnYxU0lpeXMyeGJ1YjBSOVBRNlBWcHZ4NFg0WDV1WUN2NmctbzhHMlZQRU10TXo0WGk3NFgwZ09UaHVSUmhTOV9oeFAxTzBGUmU4bzhqVEIwM25LbFlXblVmZl81UDRHSWtLVG1DbWkzUVM2dkZQMV9haTZ5NA",
+    "related": [
+      [
+        "Under pressure from U.S., Israel approves Gaza peace force deployment",
+        "Axios"
+      ],
+      [
+        "Israel says it will accept international force in Gaza",
+        "Politico"
+      ],
+      [
+        "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+        "CNBC"
+      ],
+      [
+        "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza",
+        "Bloomberg.com"
+      ],
+      [
+        "After weeks of US pressure, Israel to allow international force into Gaza to disarm Hamas",
+        "The Times of Israel"
+      ]
+    ],
+    "event_key": "israel_gaza_peace_force_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "이스라엘, 가자지구 내\n[[국제 평화유지군]] 주둔 수용",
+      "sub": "미국의 압박 속 하마스 무장 해제 위한 초기 시범 배치 승인",
+      "chips": [
+        {
+          "k": "배치 대상",
+          "v": "국제 안정화 부대"
+        }
+      ],
+      "alt": "이스라엘, 가자지구 내 국제 평화유지군 주둔 수용",
+      "map": {
+        "lat": -23.328398,
+        "lon": 32.8066057,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n가자지구",
+      "video_only": true,
+      "map": {
+        "lat": -23.328398,
+        "lon": 32.8066057,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "가자지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미국 압박",
+          "d": "미국의 압박 속에 가자지구 평화유지군 배치를 승인했습니다 (Axios·타임스 오브 이스라엘)."
+        },
+        {
+          "t": "하마스 해제",
+          "d": "배치되는 국제 부대는 하마스의 무장 해제를 맡을 예정입니다 (타임스 오브 이스라엘)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "국제 안정화 부대 가자지구 배치",
+        "초기 시범 파견 형태"
+      ],
+      "unconfirmed": [
+        "구체적인 파견 시기와 참여 국가",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Axios",
+        "Bloomberg.com",
+        "CNBC",
+        "Politico",
+        "The Times of Israel",
+        "2026.11.30 09:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 이스라엘 정부가 가자지구 내 국제 평화유지군 주둔을 수용했습니다\n\n· 미국의 압박 속에 하마스 무장 해제를 위한 초기 시범 부대 배치가 승인됐습니다 (Axios·타임스 오브 이스라엘)\n· 구체적인 파견 시기와 참여 국가는 아직 알려지지 않았습니다\n\n여러분은 이번 국제 평화유지군 파견 결정, 어떻게 보십니까?\n\n출처: 악시오스·타임스 오브 이스라엘·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘 정부가 가자지구 내 국제 평화유지군 주둔을 수용했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신들은 미국의 압박 속에서 하마스 무장 해제를 위한 초기 시범 부대 배치가 승인됐다고 전했습니다.",
+      "card": "points",
+      "screen": "가자지구 평화유지군"
+    },
+    {
+      "text": "구체적인 파견 시기와 참여 국가는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 파견 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "이스라엘이\n[[가자지구]]에 평화유지군을?",
+  "broll": [
+    "military checkpoint desert",
+    "diplomatic meeting room"
+  ],
+  "place_en": "Gaza"
+}
