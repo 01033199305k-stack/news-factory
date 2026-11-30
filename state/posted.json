@@ -54479,5 +54479,56 @@
     "video": "video.mp4",
     "status": "expired",
     "at": 1796062302
+  },
+  {
+    "slug": "2026-11-30-news-iran-energy-crisis-power-cuts-2026",
+    "event_ms": 1796047462000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 에너지 위기 맞은 이란, 전력 공급 제한 추진\n\n· 수도 테헤란에서 하루 두 시간씩 전력 공급을 차단할 계획입니다 (인디언 익스프레스)\n· 미국의 압박과 전쟁 피해로 에너지 위기가 깊어졌다고 전했습니다 (타임스 오브 인디아)\n· 가스 부족과 통화 가치 하락으로 식량 공급까지 위협받고 있습니다 (텔레그래프 인디아)\n\n여러분은 이번 에너지 위기가 중동 정세에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: 인디언 익스프레스·타임스 오브 인디아·텔레그래프 인디아 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg"
+    ],
+    "done": {
+      "threads": {
+        "id": "18142998904558825",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgXmMF-lbta",
+        "kind": "carousel",
+        "at": 1796048143
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796055024
+      },
+      "youtube": {
+        "skipped": "하루 업로드 한도 초과",
+        "at": 1796058637
+      },
+      "tiktok": {
+        "failed": "createPost: Invalid post: Video could not be read from its URL.",
+        "at": 1796065832
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796065832
   }
 ]
