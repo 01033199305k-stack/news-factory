@@ -41,6 +41,49 @@
     },
     "attempts": {
       "instagram": 3,
+      "tiktok": 2
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-11-30-usgs-pt26334002",
+    "event_ms": 1796045759000,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 멕시코 인근 규모 6.8 지진\n\n한국 시각 11월 30일 22시 35분, 멕시코 Julián Grajales에서 남서쪽 8km. 깊이 112km.\n\n• 현지 피해 집계는 아직 없음\n\n출처: USGS pt26334002",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "멕시코",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18237899440324142",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgXjPZ7FN5B",
+        "kind": "carousel",
+        "at": 1796046610
+      },
+      "youtube": {
+        "skipped": "하루 업로드 한도 초과",
+        "at": 1796046794
+      }
+    },
+    "attempts": {
+      "instagram": 1,
       "tiktok": 1
     },
     "video": "video.mp4"
