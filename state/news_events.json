@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_stock_market_rebound_dow_jones_2026",
-    "topic": "미국 증시 반등 성공해 다우지수 900포인트 급등",
-    "slug": "2026-11-10-news-us-stock-market-rebound-dow-jones-2026",
-    "cluster": "CBMitgFBVV95cUxOdG53R1lmOWxNelNURjQwQjh1a25leVVnRjdkU2lrX2VDemx5VDlJdk56Y24zeXE3dzVOdGtETjlEblo1UGNxdkRXQkR6UXZrT3VVU0pNamhlM0RpMldLdXhxSEdEUnF1WXo0MVZLLW4zb28wclBSdE5ZWmJ6aWVnelpVWUxjcTZLZ1pKNGhpNUVCREExWnJJV3JDMzVFQUF0V0hud2ZYSUJnTVVRV0diNFdpanlSZw",
-    "badge": "breaking",
-    "at": 1794244054.522926,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "us_white_house_car_crash_lockdown_2026",
     "topic": "미국 백악관 보안 구역서 차량 충돌 사고 발생",
     "slug": "2026-11-10-news-us-white-house-car-crash-lockdown-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796030301.3878736,
     "country": "에스토니아",
     "category": "국제"
+  },
+  {
+    "event_key": "incheon_daechojido_vessel_collision_2026",
+    "topic": "인천 대초지도 해상서 선박 충돌 후 실종",
+    "slug": "2026-11-30-news-incheon-daechojido-vessel-collision-2026",
+    "cluster": "CBMid0FVX3lxTE9XVFREdXh2bWMtcnZUUVF6c0EtaU5rNmNaNzRCWW82ZWJyZDk5UWc1TUlEN2lvNFZOaVBtOGhMaGd4M0lLS1h3UWNUYlV0QXl6MlJaODJTa295MkNvTVlURXlrSFNWLU1UY2VxWWRHdHZDUTJBaHJR0gF3QVVfeXFMT3VpRl9lSFZoZXRzN0FhNGVmVFB1VWNIbEhZeVZIbjVZbjh6aV9TSVlSQTZQQVl0RXV0OWNkN0lJaC1FcFNlZnRWdWxDVWYxOWdpSmN5cnI1WmVGNl9Id01BNmh0XzRzbnhUS2laR2V5TmNZeHVucmM",
+    "badge": "breaking",
+    "at": 1796033898.70444,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]

@@ -1,0 +1,136 @@
+{
+  "slug": "2026-11-30-news-incheon-daechojido-vessel-collision-2026",
+  "topic": "인천 대초지도 해상서 선박 충돌 후 실종",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 16:28 KST",
+  "source": "KBS 뉴스·MBC 뉴스·경향신문 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMid0FVX3lxTE9XVFREdXh2bWMtcnZUUVF6c0EtaU5rNmNaNzRCWW82ZWJyZDk5UWc1TUlEN2lvNFZOaVBtOGhMaGd4M0lLS1h3UWNUYlV0QXl6MlJaODJTa295MkNvTVlURXlrSFNWLU1UY2VxWWRHdHZDUTJBaHJR0gF3QVVfeXFMT3VpRl9lSFZoZXRzN0FhNGVmVFB1VWNIbEhZeVZIbjVZbjh6aV9TSVlSQTZQQVl0RXV0OWNkN0lJaC1FcFNlZnRWdWxDVWYxOWdpSmN5cnI1WmVGNl9Id01BNmh0XzRzbnhUS2laR2V5TmNZeHVucmM",
+    "related": [
+      [
+        "인천 대초지도 침몰 어선 조타실서 시신 발견‥\"실종 선장 추정\"",
+        "MBC 뉴스"
+      ],
+      [
+        "인천 대초지도 선박 충돌 실종자 발견…해경, 사고 원인 조사",
+        "KBS 뉴스"
+      ],
+      [
+        "인천 대초지도 인근 해상서 예인선·어선 충돌…어선 승선원 1명 구조 중",
+        "기호일보"
+      ],
+      [
+        "인천 대초지도서 선박 충돌로 실종된 선장 이틀째 수색",
+        "연합뉴스"
+      ],
+      [
+        "인천 앞바다 선박 충돌로 실종된 50대 선장, 하루 만에 시신으로 발견",
+        "경향신문"
+      ]
+    ],
+    "event_key": "incheon_daechojido_vessel_collision_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "인천 대초지도 해상서\n선박 충돌 후 [[실종]]",
+      "sub": "어선 조타실서 선장 시신 발견",
+      "chips": [
+        {
+          "k": "장소",
+          "v": "인천 대초지도"
+        }
+      ],
+      "alt": "인천 대초지도 해상서 선박 충돌 후 실종",
+      "map": {
+        "lat": 37.456,
+        "lon": 126.7052,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n인천",
+      "video_only": true,
+      "map": {
+        "lat": 37.456,
+        "lon": 126.7052,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "인천"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "선박 충돌",
+          "d": "인천 대초지도 인근 해상에서 예인선과 어선이 충돌했습니다 (MBC·KBS·연합뉴스)."
+        },
+        {
+          "t": "수색 결과",
+          "d": "어선 조타실에서 실종된 선장의 시신이 발견됐습니다 (MBC·경향신문)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "인천 대초지도 인근 해상 예인선·어선 충돌",
+        "어선 조타실서 실종 선장 시신 발견"
+      ],
+      "unconfirmed": [
+        "정확한 사고 원인",
+        "해경의 후속 수색 및 조사 결과"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "경향신문",
+        "기호일보",
+        "연합뉴스",
+        "2026.11.30 19:17 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 인천 대초지도 해상서 선박 충돌 후 실종\n\n· 인천 대초지도 인근 해상서 예인선과 어선이 충돌했습니다 (MBC·KBS·연합뉴스)\n· 어선 조타실에서 실종된 선장의 시신이 발견됐습니다 (MBC·경향신문)\n\n출처: MBC·KBS·기호일보·연합뉴스·경향신문 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "인천 대초지도 인근 해상에서 예인선과 어선이 충돌했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "연합뉴스는 사고로 실종됐던 선장이 하루 만에 시신으로 발견됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "해경은 정확한 사고 원인을 조사하고 있습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "인천 [[대초지도]] 해상서\n무슨 일이?",
+  "broll": [
+    "sea coast boat",
+    "ocean water"
+  ],
+  "place_en": "Incheon, South Korea"
+}
