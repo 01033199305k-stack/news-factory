@@ -1,0 +1,135 @@
+{
+  "slug": "2026-11-30-news-southern-california-major-storm-flood-2026",
+  "topic": "미 캘리포니아 남부 홍수 위기 직면",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 08:21 KST",
+  "source": "CNN·The New York Times·KTLA 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi0gFBVV95cUxNenVsUkU1b0NCUnQzMG1xeDNUUXRvempfc3RObUJVYzdkTHlRaVR0aFduY3oyU25kcXpZd3Z2LXVSeGZUdFlVeS05LVJveDFzMWE3cnJiNjk3cjJvaWRpajFrZTRCY2lkejViOE9BX2YyZTBicFhUaXBPYkt0dllLODNoeHdKaldHYktMaHJ6Yi1heHJBOGhoNG5jZ2E4Qkw0LWw4WkdtdW1DMDJDRm5mbmxmS3F6UFEwUHAydlBaUy1rM1owV0tuOEYyWnRMWDB4OFE",
+    "related": [
+      [
+        "Big storm to hit Southern California Monday night into Tuesday. What you need to know",
+        "Los Angeles Times"
+      ],
+      [
+        "Los Angeles under rare, life-threatening flood threat this week",
+        "CNN"
+      ],
+      [
+        "Southern California Faces ‘Life-Threatening’ Flooding as Powerful Storm Looms",
+        "The New York Times"
+      ],
+      [
+        "Evacuation warnings issued for L.A. County burn areas ahead of significant storm",
+        "KTLA"
+      ],
+      [
+        "High-impact SoCal storm on Tuesday may bring serious flash flood risk and widespread thunderstorms; active pattern developing statewide",
+        "Weather West"
+      ]
+    ],
+    "event_key": "southern_california_major_storm_flood_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 캘리포니아 남부\n[[홍수 위기]] 직면",
+      "sub": "대형 폭풍 북상으로 대피령 내려져",
+      "chips": [
+        {
+          "k": "지역",
+          "v": "캘리포니아"
+        }
+      ],
+      "alt": "미 캘리포니아 남부 홍수 위기 직면",
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n로스앤젤레스",
+      "video_only": true,
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "로스앤젤레스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대피령 발령",
+          "d": "로스앤젤레스 카운티 산불 피해 지역 등에 대피 경고가 내려졌습니다 (KTLA)."
+        },
+        {
+          "t": "홍수 위험",
+          "d": "이번 주 강력한 폭풍으로 생명을 위협하는 홍수 위험이 제기됐습니다 (CNN·NYT)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "강력한 폭풍 북상",
+        "생명을 위협하는 홍수 위험"
+      ],
+      "unconfirmed": [
+        "정확한 강수량과 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "KTLA",
+        "Los Angeles Times",
+        "The New York Times",
+        "Weather West",
+        "2026.11.30 10:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 캘리포니아 남부에 강력한 폭풍 북상으로 홍수 위기 (CNN·NYT)\n\n· 로스앤젤레스 카운티 산불 피해 지역 등에 대피 경고 발령 (KTLA)\n· 주 전역에 걸쳐 심각한 돌발 홍수 위험과 뇌우 예고 (Weather West)\n\n출처: CNN·The New York Times·Los Angeles Times 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 캘리포니아 남부에 강력한 폭풍이 북상하면서 생명을 위협하는 홍수 위험이 제기됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로스앤젤레스 카운티 산불 피해 지역에 대피 경고가 내려졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "주 전역에는 심각한 돌발 홍수와 뇌우가 예고됐습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "미 캘리포니아 남부\n[[폭풍]] 북상",
+  "broll": [
+    "storm clouds sky",
+    "flooded street rain"
+  ],
+  "place_en": "Los Angeles, California"
+}
