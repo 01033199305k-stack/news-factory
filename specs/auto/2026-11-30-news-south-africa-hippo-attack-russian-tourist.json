@@ -1,0 +1,146 @@
+{
+  "slug": "2026-11-30-news-south-africa-hippo-attack-russian-tourist",
+  "topic": "남아공 휴양지서 하마 습격으로 러시아 여성 관광객 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 21:09 KST",
+  "source": "BBC·CBS News·Yahoo News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE1IM1ZQUWVOWE43bE4xd09pSFVrQXc2T0xrVUN0X2hoaW1zTDUydG83NGdHMVlqVDBjZ25LVl9rdjd0WEJRS0p1dkIyWDgxYVZTMERETV9uSE1kV0U",
+    "related": [
+      [
+        "Russian doctor killed in hippo attack in South African tourist town",
+        "BBC"
+      ],
+      [
+        "Hippo kills tourist as she walked back to lodge with husband in South Africa",
+        "CBS News"
+      ],
+      [
+        "Fatal St Lucia hippo attack sparks urgent safari safety warning",
+        "thenational.co.za"
+      ],
+      [
+        "Tourist killed by hippo while walking with husband at night",
+        "Yahoo"
+      ],
+      [
+        "RUSSIAN WOMAN KILLED BY HIPPO IN KZN",
+        "Heart 104.9 FM"
+      ]
+    ],
+    "event_key": "south_africa_hippo_attack_russian_tourist"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "남아공 휴양지서 [[하마]] 습격으로\n러시아 여성 관광객 사망",
+      "sub": "남편과 숙소로 걸어가던 중 변고를 당했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "남아공 휴양지서 하마 습격으로 러시아 여성 관광객 사망",
+      "map": {
+        "lat": -28.3769444,
+        "lon": 32.4141667,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "남아프리카공화국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "남아프리카공화국\n세인트루시아",
+      "video_only": true,
+      "map": {
+        "lat": -28.3769444,
+        "lon": 32.4141667,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "세인트루시아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사건 장소",
+          "d": "남아프리카공화국 관광지 세인트루시아에서 발생했습니다 (BBC·CBS 뉴스)"
+        },
+        {
+          "t": "피해자 신원",
+          "d": "러시아 국적의 여성 관광객으로 확인됐습니다 (BBC)"
+        },
+        {
+          "t": "안전 경고",
+          "d": "당국은 사파리 지역에 긴급 안전 경고를 발령했습니다 (더내셔널)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아 여성 관광객 사망",
+        "남아공 세인트루시아",
+        "하마의 습격"
+      ],
+      "unconfirmed": [
+        "정확한 사고 경위와 현장 통제 상황",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CBS News",
+        "Heart 104.9 FM",
+        "Yahoo",
+        "thenational.co.za",
+        "2026.11.30 23:13 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 남아공 휴양지서 하마 습격으로 러시아 여성 관광객 사망\n\n· 남아프리카공화국 관광지 세인트루시아에서 발생했습니다 (BBC·CBS 뉴스)\n· 남편과 함께 숙소로 걸어가던 중 변고를 당했습니다 (CBS 뉴스)\n· 당국은 사파리 지역에 긴급 안전 경고를 발령했습니다 (더내셔널)\n\n출처: BBC·CBS 뉴스·더내셔널 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "남아프리카공화국 관광지에서 하마의 습격으로 러시아 여성 관광객이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC 등 외신은 피해자가 남편과 함께 숙소로 걸어가는 도중 변고를 당했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지 당국은 사파리 지역에 긴급 안전 경고를 발령했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "한국인 피해 여부"
+    }
+  ],
+  "hook": "남아공 숙소 근처서\n무슨 일이?",
+  "broll": [
+    "safari wildlife nature",
+    "hotel resort evening"
+  ],
+  "place_en": "St Lucia, South Africa"
+}

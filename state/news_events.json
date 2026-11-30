@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "turkey_steel_plant_explosion_2026",
-    "topic": "튀르키예 제철소 폭발 최소 6명 사망",
-    "slug": "2026-11-10-news-turkey-steel-plant-explosion-2026",
-    "cluster": "CBMipAFBVV95cUxOTm1FWXItRmhBdXlpMXZzcVpPcGtnWjZ5RTc2SjlyejJiLTFqMDY5Ul9pTjRKbUxIbFFXRUh5akotT2s0Mmk4RTBia3RTOWZOM2lBYVp0UzViN3AtdU9fV09zRFRzSF9Jb1JCaUdJaG01TV9JcFFFZXRXSVIzeUN2cDRsZnFoZ1lFalBaR05RQVlCSGxWb1dSSWxDZ2tDZGdzU0JZMw",
-    "badge": "breaking",
-    "at": 1794247633.5477889,
-    "country": "튀르키예",
-    "category": "폭발·화재"
-  },
-  {
-    "event_key": "saudi_east_west_pipeline_attack_medina_2026",
-    "topic": "사우디 석유 파이프라인 피격 메디나 지역서 화재 발생",
-    "slug": "2026-11-10-news-saudi-east-west-pipeline-attack-medina-2026",
-    "cluster": "CBMiwwFBVV95cUxNcEN5Rnp2anlVblctWFNKal9hWHFXbGJaWk9KSWVIaHV1NmZGTDZPeWNPRDVlblVhTWNqRV9XOHFSbnducTItYmI3WnA5bS1PQUVTSmJ2dWVXSlp0eTZTOWI5ZEFTNGVLUVpQM3hmdWxwbU4yblFDcTZYanM4Wk9LUHpYNTJtb3ZhWTFFbzRYc1VaYlh1NWl1NEh1ZkpEOW1FMi1SeEtDYUdSZERYWlRfaXZ1OTNvWE5kQXJaSmt2R1M1d0HSAcgBQVVfeXFMTUVIRWVNODhhQzRESnhrXzAzWjhQNzJkT3BycHNQOE4xZDhXTUxiTmlfTG1FbFRyTldfMEVoZm5jUlBNMkRFXzlSM0I0NGhQUFJ2TllGWjFwQ1VyYzF0bm1MaTZLUWxLTm11N3ZXdmJnSnVLOWVjZEJSS19IaGpWUVFMaXFOeHU0Zm81TXBISjM2YnFsNmFqMWUwN1Q0T2ZTVkhGcmxLZUQ5LTRzenZiTy1FUnc1V3lqWExmbU9FYlRfVzhrdHpMN04",
-    "badge": "breaking",
-    "at": 1794251551.3835843,
-    "country": "사우디아라비아",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "krakow_square_shooting_suspect_death_2026",
     "topic": "폴란드 크라쿠프 총기 난동 용의자 병원서 사망",
     "slug": "2026-11-10-news-krakow-square-shooting-suspect-death-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796039495.920698,
     "country": "필리핀",
     "category": "국제"
+  },
+  {
+    "event_key": "south_africa_hippo_attack_russian_tourist",
+    "topic": "남아공 휴양지서 하마 습격으로 러시아 여성 관광객 사망",
+    "slug": "2026-11-30-news-south-africa-hippo-attack-russian-tourist",
+    "cluster": "CBMiW0FVX3lxTE1IM1ZQUWVOWE43bE4xd09pSFVrQXc2T0xrVUN0X2hoaW1zTDUydG83NGdHMVlqVDBjZ25LVl9rdjd0WEJRS0p1dkIyWDgxYVZTMERETV9uSE1kV0U",
+    "badge": "breaking",
+    "at": 1796048033.559259,
+    "country": "남아프리카공화국",
+    "category": "기타 사건"
+  },
+  {
+    "event_key": "iran_energy_crisis_power_cuts_2026",
+    "topic": "에너지 위기 맞은 이란 전력 공급 제한 추진",
+    "slug": "2026-11-30-news-iran-energy-crisis-power-cuts-2026",
+    "cluster": "CBMiggJBVV95cUxNc1d2QTB2NlNWWkpHU0w2TTBvMXlwN3NtZGNTODJ2cTc5VU8yc3dZNGg0bnFpQzIxN0NEc1BxazNrREMwZkpJY0pSUFRwZXU3Uzd5eEtvM01GWkZLUGhKd182MmppRXludmw3ODNTZEI2U0pZN1czaFRkVXJIN2xGYmFIV2tRZUVBd2ZuS3lMaW9hbFhid0lZOGJPY1p1dlVWWGFnb2hmUW5tUUpiWWpkR2VKaTh3dHFsNXU4aE9qZ19sRktULUtzV1prQjVOSmczeW1Id01Da2pORmg1ekdNZ0xvZVJvcHZfekxXQy1ZbVMxQS1tZVpTclNpbklTSlJrLWfSAYgCQVVfeXFMTkEtdjRmdnVvSElfQ2U4WVpqMHlPVzA0c3BsbFY2M21EcFhvTmpXaFJQLVdQYVc5T0h6T19HUFhKLUhhRGJ5eThDNkFkaXc2cXVCcVREcFpBUEdnUzVsRHVjNVZ2YWdvck1JMUc4c0E5NVdOT1h1OWkxNmVORURNa1NFX2lBbkhXN2VQY2JLSTNtR09KRUl1OXIzblRvR3c0eVh3QW1fZUdrNURfc1BfT2R6c21ZX0JqYVFZWDlydVNLTHVZSlllM1R0YWJENDFWd1RST3p5SDRyZUJrbGp5Skk0SUx0M0g5bXlaZDRrandkanRCUWZkOVdqdWV0SlJsNS1MaHlNcXlI",
+    "badge": "breaking",
+    "at": 1796048059.7993696,
+    "country": "이란",
+    "category": "경제·과학"
   }
 ]
