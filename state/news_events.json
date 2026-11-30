@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "nvidia_jensen_huang_chinese_spy_investigation_2026",
-    "topic": "엔비디아 젠슨 황 중국 스파이 연루 조사",
-    "slug": "2026-11-09-news-nvidia-jensen-huang-chinese-spy-investigation-2026",
-    "cluster": "CBMiigFBVV95cUxPcndzRG1jRHQ5c25nX1RuQVVNeXJUXzNnemotNFRpWGhwUGNCN3hmV2VkMndSVkl4V1hIMmhUMDhjWTJFa1BYckVYM1BkX0ZMMEQ2WmFxRGRhYXFtNzVJQUEtNW9PaUhfekFYM1RWeG0xbldSZlcwVldGZXVXVjNvcDdNN2dReWFqM3c",
-    "badge": "brief",
-    "at": 1794219686.940111,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "greece_crete_migrant_boat_sinks_2026",
     "topic": "그리스 크레타 인근 난민선 발견",
     "slug": "2026-11-09-news-greece-crete-migrant-boat-sinks-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796000840.0852656,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "sejong_middle_school_knife_attack_2026",
+    "topic": "세종시 중학교 행정실서 흉기 난동 교직원 등 다수 부상 발생",
+    "slug": "2026-11-30-news-sejong-middle-school-knife-attack-2026",
+    "cluster": "CBMiWkFVX3lxTE1Pby1iMnlacGRaV1JWNjRTdUdXVVZFSzhfSUlQSXpQVlJXMjZMN2dzNlJCZ19JUnMxUmFKVXl6NkFsbldLMDhTY040UXVSalJmT0lGT0NvVWt6dw",
+    "badge": "breaking",
+    "at": 1796008125.8361773,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]
