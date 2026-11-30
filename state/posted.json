@@ -53768,5 +53768,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796009375
+  },
+  {
+    "slug": "2026-11-30-usgs-attpaoox",
+    "event_ms": 1796008065000,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 알래스카 인근 규모 7.5 지진\n\n한국 시각 11월 30일 12시 07분, 미국 알래스카 Attu Station에서 동남동쪽 293km. 깊이 31km.\n\n• 현지 피해 집계는 아직 없음\n\n출처: USGS attpaoox",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "미국알래스카",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18172596769467956",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgWa_OekZ0p",
+        "kind": "carousel",
+        "at": 1796008716
+      },
+      "youtube": {
+        "id": "KkKGItmO8-4",
+        "permalink": "https://youtube.com/shorts/KkKGItmO8-4",
+        "kind": "shorts",
+        "at": 1796008937
+      },
+      "tiktok": {
+        "id": "7713799647315250450",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713799647315250450",
+        "kind": "video",
+        "at": 1796009068
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796010107
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796010107
   }
 ]
