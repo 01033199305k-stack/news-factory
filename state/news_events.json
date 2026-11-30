@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "greece_crete_migrant_boat_sinks_2026",
-    "topic": "그리스 크레타 인근 난민선 발견",
-    "slug": "2026-11-09-news-greece-crete-migrant-boat-sinks-2026",
-    "cluster": "CBMiiAFBVV95cUxOQjh1WlI3MUtnZGRPaXRiM2dFcXhfcllPbmNXRGhVOE5VZnh5YmZnY1V3YnpuTXlqZXhaaVQxUFlDcmdXZC0tWmw4dG1NVW50V3VuVGp4bGpETF9EWXVGTEJ5bUlVZUFPOFZGN2hLbWl1MFJuY0lRT0VDU3F1MGdWblB2NUFiMHlW",
-    "badge": "breaking",
-    "at": 1794229840.3804982,
-    "country": "그리스",
-    "category": "사고"
-  },
-  {
     "event_key": "israel_ben_gurion_russian_military_plane_lands_2026",
     "topic": "미 제재 러 군용기 이스라엘 착륙",
     "slug": "2026-11-09-news-israel-ben-gurion-russian-military-plane-lands-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796008125.8361773,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "north_korea_kim_jong_un_visit_china_2026",
+    "topic": "북한 김정은 국무위원장 중국 방문",
+    "slug": "2026-11-30-news-north-korea-kim-jong-un-visit-china-2026",
+    "cluster": "CBMiW0FVX3lxTE1tVG1lbVY1UGF5MC1xeVV5QmpVdFdLR1g5UVh0SHFaNDdwc25NMTBnUXk5d2pjQ3RwalYxdFNqSld4TTlBVzRGX3VMS2V1TkdRYnU0c01YRG94QzA",
+    "badge": "breaking",
+    "at": 1796018801.34607,
+    "country": "중국",
+    "category": "국제"
   }
 ]

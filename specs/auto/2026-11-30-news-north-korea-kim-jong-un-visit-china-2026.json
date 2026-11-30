@@ -1,0 +1,148 @@
+{
+  "slug": "2026-11-30-news-north-korea-kim-jong-un-visit-china-2026",
+  "topic": "북한 김정은 국무위원장 중국 방문",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 12:37 KST",
+  "source": "BBC·CNN·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE1tVG1lbVY1UGF5MC1xeVV5QmpVdFdLR1g5UVh0SHFaNDdwc25NMTBnUXk5d2pjQ3RwalYxdFNqSld4TTlBVzRGX3VMS2V1TkdRYnU0c01YRG94QzA",
+    "related": [
+      [
+        "North Korea's Kim Jong Un to visit China, says state media",
+        "BBC"
+      ],
+      [
+        "North Korea’s Kim Jong Un to visit China at invitation of Xi Jinping",
+        "CNN"
+      ],
+      [
+        "North Korea's Kim to visit China as ties deepen, Trump speculation grows",
+        "Reuters"
+      ],
+      [
+        "North Korean Leader Kim Jong Un to Visit China",
+        "The New York Times"
+      ],
+      [
+        "North Korea’s Kim Jong Un to visit China at the invitation of President Xi Jinping",
+        "The Hindu"
+      ]
+    ],
+    "event_key": "north_korea_kim_jong_un_visit_china_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "북한 [[김정은]] 국무위원장\n중국 방문",
+      "sub": "시진핑 중국 국가주석의 초청으로 방중이 이뤄진다고 외신들이 전했습니다.",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "김정은 방중"
+        },
+        {
+          "k": "초청",
+          "v": "시진핑 주석"
+        }
+      ],
+      "alt": "북한 김정은 국무위원장 중국 방문",
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "중국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중국\n베이징",
+      "video_only": true,
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이징"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "북중 관계 심화",
+          "d": "양국 관계가 깊어지는 시점에 방중이 추진되고 있다고 로이터가 보도했습니다."
+        },
+        {
+          "t": "트럼프 재집권기 주목",
+          "d": "미국 트럼프 행정부 출범을 앞둔 시점의 방문으로 관심이 집중됩니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "김정은 위원장 중국 방문 예정",
+        "시진핑 주석의 초청"
+      ],
+      "unconfirmed": [
+        "구체적인 방중 일정 및 정상회담 의제"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "Reuters",
+        "The Hindu",
+        "The New York Times",
+        "2026.11.30 15:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 북한 김정은 국무위원장이 중국을 방문할 예정이라고 외신들이 보도했습니다\n\n· 시진핑 중국 국가주석의 초청으로 방중이 성사됐습니다 (CNN·힌두)\n· 양국 관계가 긴밀해지는 가운데 트럼프 재집권기를 앞두고 추진됩니다 (로이터)\n\n이번 북중 정상회담이 외교 지형에 어떤 변화를 가져올까요?\n\n출처: BBC·CNN·로이터·뉴욕타임스·힌두 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "북한 김정은 국무위원장이 중국을 방문할 예정이라고 외신들이 보도했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN 등은 시진핑 중국 국가주석의 초청으로 방중이 이뤄진다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "양국 관계가 긴밀해지는 시점이며 트럼프 재집권기를 앞두고 추진됩니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 방중 일정과 회담 의제는 아직 공개되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 북중 정상회담의 배경을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "북중 정상회담"
+    }
+  ],
+  "hook": "북한 [[김정은]] 위원장\n중국 방문?",
+  "broll": [
+    "city skyline night",
+    "formal handshake meeting"
+  ],
+  "place_en": "Beijing, China"
+}
