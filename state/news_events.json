@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "france_accuses_iran_supermarket_fridge_hack_2026",
-    "topic": "프랑스, 슈퍼마켓 해킹 배후로 이란 공식 지목",
-    "slug": "2026-11-10-news-france-accuses-iran-supermarket-fridge-hack-2026",
-    "cluster": "CBMitAFBVV95cUxNaDBnQlE3aDk3bFMwa25Ec21wc0ZRMWVMNmRoNUt3QVVqZWZGZUttOFYteURiaVZxa0RJbko3cmxKS1RBX3NtUHlsRmw0VDB4ZXdCTGZHR0ZVc2pVNHBoVVQzX01kQy03TVZrTV9XbWxvZEI1eUI2TjVDZFJnZFk3RHk3Rzk2czlzbUdQdlYtSERiVVVjOW05QXJhZ0pPT09UN1NIUU5STEd6eHEyZjRkd2FmQnI",
-    "badge": "brief",
-    "at": 1794283876.8002646,
-    "country": "프랑스",
-    "category": "국제"
-  },
-  {
-    "event_key": "bangladesh_faridpur_bus_arson_driver_killed_2026",
-    "topic": "방글라데시서 버스 방화 사건 발생 버스 운전자 1명 사망",
-    "slug": "2026-11-10-news-bangladesh-faridpur-bus-arson-driver-killed-2026",
-    "cluster": "CBMi5wFBVV95cUxPMmFoSTlOald1dGcxZXNVdENXeFRhaGh6eFctNXlvdTdzNEF3cF9RcWloWXJoNDRJTjgxbEhWeHRRR2FoaEoyY0VRVmdlbWRVNmpmTU9hblVDcFhXRWh1VXlQZVhEdzZyZXpxR1dtZmNobFBxVVZzcVZhcjF6ZGVnSjF2T0QzRDBOWnNjVWFheTVWUkoxZmRnbE9fWU9fV2IwOG55d0Y2RUFlTy1VMHJQR2xnRDlBeDVPSDdPWnJnQUVNTXZXRWtSMHBGYW9ibUJmQTN3blp6U1NqUkdmQjhCbHRtei1oY2c",
-    "badge": "breaking",
-    "at": 1794290866.5314343,
-    "country": "방글라데시",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "us_evacuates_uk_airbases_iran_threat_2026",
     "topic": "미군, 영국 기지서 항공기 대피",
     "slug": "2026-11-10-news-us-evacuates-uk-airbases-iran-threat-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796069357.391382,
     "country": "레바논",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "uk_dwp_cyber_attack_ai_2026",
+    "topic": "영국 연금청, 해킹으로 서비스 중단",
+    "slug": "2026-12-01-news-uk-dwp-cyber-attack-ai-2026",
+    "cluster": "CBMiW0FVX3lxTE9oWkRXWnI0RUk5cnBUQWU2SzFMVlBKX1l1YjR4ZjBjVlVBVm04RF82M1BpUUVnNFFNdVowanF0X3V3R3dPdW05SEctNjVVN182QjlIUG51WVdHSUU",
+    "badge": "breaking",
+    "at": 1796072815.228017,
+    "country": "영국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "gangneung_wildfire_stage_2_2026",
+    "topic": "강원 강릉시 성산면서 산불 발생",
+    "slug": "2026-12-01-news-gangneung-wildfire-stage-2-2026",
+    "cluster": "CBMid0FVX3lxTE1BQ09nVHpMbGxfaVVSdndNQU9heDNlc0NIRndDeFgzemhxejc1bGw1dmNRY1RhQXBlY1F4c2xnbjhTZDdJcHpoWUhoenRHczNxRkR1MU44TnVWQjd1WkU3VkFJc0NBLWprWWJpRE1QclJ4Tko0RGU00gF3QVVfeXFMTlZiYXJMSnpTRGRXT0Q0LXp3blM4c25lVDNxd0hhVDRhT2pFcWItMFlwcjlpNmxRallKMmRtZ0xrcFpSTWNraTYxYkpkTnJxSmUwSmdyaFFfWUV5TlFscUE3QnRWRm1WemFyeDlzc0VKelpFQ2psWWs",
+    "badge": "breaking",
+    "at": 1796072827.1179774,
+    "country": "대한민국",
+    "category": "재난"
   }
 ]

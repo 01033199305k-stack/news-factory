@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-01-news-uk-dwp-cyber-attack-ai-2026",
+  "topic": "영국 연금청, 해킹으로 서비스 중단",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 03:23 KST",
+  "source": "BBC·NBC News·The Guardian 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE9oWkRXWnI0RUk5cnBUQWU2SzFMVlBKX1l1YjR4ZjBjVlVBVm04RF82M1BpUUVnNFFNdVowanF0X3V3R3dPdW05SEctNjVVN182QjlIUG51WVdHSUU",
+    "related": [
+      [
+        "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+        "BBC"
+      ],
+      [
+        "DWP hack was enabled by AI, Andy Burnham tells MPs",
+        "The Guardian"
+      ],
+      [
+        "Hackers used AI tools to breach U.K. pension agency, prime minister says",
+        "NBC News"
+      ],
+      [
+        "DWP deploys 600 extra staff with services still offline after cyber attack",
+        "BBC"
+      ],
+      [
+        "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+        "SecurityWeek"
+      ]
+    ],
+    "event_key": "uk_dwp_cyber_attack_ai_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영국 연금청, 해킹으로\n[[서비스 중단]]",
+      "sub": "해커들이 인공지능 도구를 사용해 영국 정부 기관을 공격했습니다.",
+      "chips": [
+        {
+          "k": "추가 인력",
+          "v": "600명"
+        }
+      ],
+      "alt": "영국 연금청, 해킹으로 서비스 중단",
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n런던",
+      "video_only": true,
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "런던"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "해킹 수단",
+          "d": "해커들이 인공지능 도구를 사용해 영국 연금청을 침해했다고 밝혔습니다 (NBC News)"
+        },
+        {
+          "t": "대응 조치",
+          "d": "서비스가 중단된 상태에서 600명의 추가 직원이 배치됐습니다 (BBC)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국 연금청 사이버 공격 피해",
+        "인공지능 이용 해킹 확인",
+        "추가 인력 600명 투입"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 및 유출 정보",
+        "해커의 배후 및 구체적 침입 경로"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "NBC News",
+        "SecurityWeek",
+        "The Guardian",
+        "2026.12.01 06:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영국 연금청, 해킹으로 서비스 중단\n\n· 해커들이 인공지능 도구를 사용해 영국 연금청을 침해했다고 밝혔습니다 (NBC News)\n· 서비스가 중단된 상태에서 600명의 추가 직원이 배치됐습니다 (BBC)\n\n여러분은 공공 기관을 겨냥한 인공지능 해킹 위협, 어떻게 보십니까?\n\n출처: BBC·The Guardian·NBC News·SecurityWeek 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국 연금청이 해킹 공격을 받아 서비스가 중단됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NBC News는 해커들이 인공지능 도구를 사용해 정부 기관을 침해했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "BBC는 서비스가 멈춘 상태에서 600명의 추가 인력이 투입됐다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 정보 유출 규모와 해커의 신원은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 공공 기관을 겨냥한 인공지능 해킹 위협, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "해킹 위협 대응"
+    }
+  ],
+  "hook": "영국 연금청을 덮친\n[[해킹]]의 정체",
+  "broll": [
+    "cyber security screen",
+    "government office building"
+  ],
+  "place_en": "London, United Kingdom"
+}

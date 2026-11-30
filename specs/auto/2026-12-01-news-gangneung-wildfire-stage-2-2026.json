@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-01-news-gangneung-wildfire-stage-2-2026",
+  "topic": "강원 강릉시 성산면서 산불 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 05:08 KST",
+  "source": "KBS 뉴스·MBC 뉴스·YTN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMid0FVX3lxTE1BQ09nVHpMbGxfaVVSdndNQU9heDNlc0NIRndDeFgzemhxejc1bGw1dmNRY1RhQXBlY1F4c2xnbjhTZDdJcHpoWUhoenRHczNxRkR1MU44TnVWQjd1WkU3VkFJc0NBLWprWWJpRE1QclJ4Tko0RGU00gF3QVVfeXFMTlZiYXJMSnpTRGRXT0Q0LXp3blM4c25lVDNxd0hhVDRhT2pFcWItMFlwcjlpNmxRallKMmRtZ0xrcFpSTWNraTYxYkpkTnJxSmUwSmdyaFFfWUV5TlFscUE3QnRWRm1WemFyeDlzc0VKelpFQ2psWWs",
+    "related": [
+      [
+        "강릉 산불, 강풍에 빠른 확산‥대응 2단계 발령",
+        "MBC 뉴스"
+      ],
+      [
+        "강원 강릉시 성산면 산불…산림청 산불 1단계 발령",
+        "KBS 뉴스"
+      ],
+      [
+        "강릉 야산 화재로 주민 대피...소방 대응 2단계 발령",
+        "YTN"
+      ],
+      [
+        "산불 번지는 강릉…동해고속도로 강릉TG 진출부까지 통제",
+        "뉴스1"
+      ],
+      [
+        "강릉 성산면서 산불, 강풍 타고 확산…인근 주민 대피 명령",
+        "연합뉴스"
+      ]
+    ],
+    "event_key": "gangneung_wildfire_stage_2_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "강원 강릉시 성산면서\n[[산불 발생]]",
+      "sub": "강풍을 타고 산불이 빠르게 확산하며 대응 2단계가 발령됐습니다.",
+      "chips": [
+        {
+          "k": "대응 단계",
+          "v": "2단계"
+        }
+      ],
+      "alt": "강원 강릉시 성산면서 산불 발생",
+      "map": {
+        "lat": 37.7525313,
+        "lon": 128.8759523,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n강릉",
+      "video_only": true,
+      "map": {
+        "lat": 37.7525313,
+        "lon": 128.8759523,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "강릉"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "확산 상황",
+          "d": "강풍을 타고 산불이 빠르게 확산하면서 인근 주민 대피 명령이 내려졌습니다 (연합뉴스·MBC)"
+        },
+        {
+          "t": "도로 통제",
+          "d": "산불이 번지면서 동해고속도로 강릉 진출부까지 통제됐습니다 (뉴스1)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "강원 강릉시 성산면 산불 발생",
+        "소방 대응 2단계 발령",
+        "동해고속도로 강릉 진출부 통제"
+      ],
+      "unconfirmed": [
+        "정확한 피해 면적",
+        "인명 피해 여부",
+        "산불 발화 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "YTN",
+        "뉴스1",
+        "연합뉴스",
+        "2026.12.01 06:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 강원 강릉시 성산면서 산불 발생\n\n· 강풍을 타고 산불이 빠르게 확산하면서 인근 주민 대피 명령이 내려졌습니다 (연합뉴스·MBC)\n· 산불이 번지면서 동해고속도로 강릉 진출부까지 통제됐습니다 (뉴스1)\n\n출처: MBC 뉴스·KBS 뉴스·YTN·뉴스1·연합뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "강원 강릉시 성산면에서 산불이 발생해 강풍을 타고 빠르게 확산하고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "소방 당국이 대응 2단계를 발령하고 인근 주민에게 대피 명령을 내렸습니다.",
+      "card": "points"
+    },
+    {
+      "text": "불길이 확산하면서 동해고속도로 강릉 진출부 구간이 통제됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 원인과 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "강릉 성산면에서\n[[산불]] 확산",
+  "broll": [
+    "wildfire smoke forest",
+    "firefighter truck emergency"
+  ],
+  "place_en": "Gangneung, South Korea"
+}
