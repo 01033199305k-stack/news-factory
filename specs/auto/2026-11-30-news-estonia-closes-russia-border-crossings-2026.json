@@ -1,0 +1,140 @@
+{
+  "slug": "2026-11-30-news-estonia-closes-russia-border-crossings-2026",
+  "topic": "에스토니아, 러시아 국경 전면 봉쇄 결정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 15:31 KST",
+  "source": "The Independent·CBC·Euronews.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixAFBVV95cUxQbVVHNHd5R1ZnWG9rS2dMZzdNSm44ZEl2a3RmdDFKVmdLdU9iTEhwYVphM09BWDdXT2JiaHZsUTZ6ZFZ1R1czMWhFaktGN1FXXzd1YWQtWkF0dlVsTFROdnh2dnlhN21CaVVtM2ZZT3J6V21FTV9HRkV5MTdIOGNfUE9TcS1NOGJOZ2dQZGRuLWpNN2VRNm5taXZXbzVfTGw2a0txS3dJSndFRm44MWZoaVdSaDdoUHl6eFRyZURiY2ZEMDRl",
+    "related": [
+      [
+        "Last people cross from Estonia into Russia ahead of border closure after alleged sabotage attempt",
+        "Euronews.com"
+      ],
+      [
+        "The European city 'on the edge of the free world' seals its gates to Russia",
+        "CBC"
+      ],
+      [
+        "\"If Russia loses on front line, its hybrid attacks in Europe will become more dangerous,\" - Estonian Prime Minister Michal",
+        "Цензор.НЕТ"
+      ],
+      [
+        "Estonia will close all road crossings on its border with Russia",
+        "Mezha.net"
+      ],
+      [
+        "Estonia issues blunt response after Russia accuses it of letting Ukraine use airspace",
+        "The Independent"
+      ]
+    ],
+    "event_key": "estonia_closes_russia_border_crossings_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "에스토니아, [[러시아 국경]]\n전면 봉쇄 결정",
+      "sub": "사보타주 시도 여파로 국경 도로 검문소를 닫습니다.",
+      "chips": [
+        {
+          "k": "조치",
+          "v": "국경 전면 봉쇄"
+        }
+      ],
+      "alt": "에스토니아, 러시아 국경 전면 봉쇄 결정",
+      "map": {
+        "lat": 59.437242,
+        "lon": 24.7572693,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "에스토니아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "에스토니아\n탈린",
+      "video_only": true,
+      "map": {
+        "lat": 59.437242,
+        "lon": 24.7572693,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "탈린"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "도로 검문소 폐쇄",
+          "d": "에스토니아 정부가 러시아와의 국경 도로 검문소를 모두 폐쇄하기로 결정했습니다 (Euronews·Mezha.net)."
+        },
+        {
+          "t": "사보타주 시도 여파",
+          "d": "사보타주 시도 의혹 이후 국경 봉쇄가 진행됐습니다 (Euronews)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "에스토니아의 러시아 국경 도로 검문소 봉쇄"
+      ],
+      "unconfirmed": [
+        "국경 봉쇄 유지 기간",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBC",
+        "Euronews.com",
+        "Mezha.net",
+        "The Independent",
+        "Цензор.НЕТ",
+        "2026.11.30 18:18 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 에스토니아가 러시아 국경 검문소를 전면 봉쇄하기로 결정했습니다.\n\n· 사보타주 시도 의혹 이후 국경 차단 조치 진행 (Euronews)\n· 에스토니아 당국이 국경 내 모든 도로 검문소 폐쇄 발표 (Mezha.net)\n\n이번 국경 봉쇄 결정, 어떻게 보십니까?\n\n출처: Euronews·CBC·Mezha.net 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "에스토니아가 러시아 국경을 전면 봉쇄하기로 했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 사보타주 시도 의혹 이후 차단 조치가 진행됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "국경 봉쇄가 얼마나 유지될지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 국경 봉쇄 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[러시아 국경]]을\n전면 봉쇄한 이유",
+  "broll": [
+    "border checkpoint",
+    "road checkpoint"
+  ],
+  "place_en": "Tallinn, Estonia"
+}
