@@ -1,0 +1,139 @@
+{
+  "slug": "2026-11-30-news-canary-islands-migrant-boat-deaths-2026",
+  "topic": "스페인 카나리아제도 해상서 이주민 보트서 14명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.11.30 14:46 KST",
+  "source": "BBC·Reuters·EL PAÍS English 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE1uYklUb0JvOEhwQ2RaaGlhakdsYlR5cGVFUkxBVGRMeFRGOEpjX0pkc3AtdmlPcWVIUG1helEwNzFsdXN3QVZyYkJVa1EzV3dCUlJFQVpMSjQ3bGs",
+    "related": [
+      [
+        "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+        "BBC"
+      ],
+      [
+        "National priority takes over the narrative",
+        "EL PAÍS English"
+      ],
+      [
+        "Fourteen found dead on migrant boat off Spain's Canary Islands",
+        "Reuters"
+      ],
+      [
+        "More than 2,100 migrants reach Spain's Canary Islands in 24 hours",
+        "Marine News Magazine"
+      ],
+      [
+        "Migrants on board Spanish coast guard vessel arrive at the port of La Restinga",
+        "The Lufkin Daily News"
+      ]
+    ],
+    "event_key": "canary_islands_migrant_boat_deaths_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "스페인 카나리아제도 해상서\n이주민 보트서 [[14명]] 사망",
+      "sub": "24시간 동안 2,100명이 넘는 이주민이 카나리아제도에 도착했습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "14명"
+        },
+        {
+          "k": "도착",
+          "v": "2,100명"
+        }
+      ],
+      "alt": "스페인 카나리아제도 해상서 이주민 보트서 14명 사망",
+      "map": {
+        "lat": 28.2935785,
+        "lon": -16.6214471,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "스페인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "스페인\n카나리아제도",
+      "video_only": true,
+      "map": {
+        "lat": 28.2935785,
+        "lon": -16.6214471,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카나리아제도"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대규모 유입",
+          "d": "24시간 동안 이주민 2,100명 이상이 카나리아제도에 도착했습니다 (Marine News Magazine)."
+        },
+        {
+          "t": "구조 활동",
+          "d": "생존자들은 스페인 해경 선박을 타고 라레스팅가 항구에 도착했습니다 (The Lufkin Daily News)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "시신 14구 발견 (Reuters)",
+        "24시간 내 이주민 2,100명 이상 도착 (Marine News Magazine)"
+      ],
+      "unconfirmed": [
+        "보트에 타고 있던 전체 인원 수"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "EL PAÍS English",
+        "Marine News Magazine",
+        "Reuters",
+        "The Lufkin Daily News",
+        "2026.11.30 16:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 스페인 카나리아제도 해상서 이주민 보트서 14명 사망\n\n· 24시간 동안 2,100명이 넘는 이주민이 카나리아제도에 도착했습니다 (Marine News Magazine)\n· 생존자들은 스페인 해경 선박을 타고 라레스팅가 항구에 도착했습니다 (The Lufkin Daily News)\n\n출처: Reuters·Marine News Magazine·BBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "스페인 카나리아제도 해상에서 이주민 보트에서 14명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터통신 등은 24시간 동안 이주민 2,100명 이상이 이곳에 도착했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "생존자들은 스페인 해경 선박을 타고 라레스팅가 항구에 도착했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "스페인 [[카나리아제도]]에서\n무슨 일이?",
+  "broll": [
+    "coast guard boat sea",
+    "ocean waves horizon"
+  ],
+  "place_en": "Canary Islands, Spain"
+}

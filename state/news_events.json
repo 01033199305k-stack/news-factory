@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "israel_ben_gurion_russian_military_plane_lands_2026",
-    "topic": "미 제재 러 군용기 이스라엘 착륙",
-    "slug": "2026-11-09-news-israel-ben-gurion-russian-military-plane-lands-2026",
-    "cluster": "CBMiXEFVX3lxTE8yTC1QRGNqcmxwNnplb3Y0TURKQVlKVHNyVk9tQTFlQ01ZU3ZtdGFvaWxMd1JCVmQ0ZFpRREZZYWRkanFhT2Y5LWFXSnBPV0hUX3YzcWNyS2twcHNa",
-    "badge": "breaking",
-    "at": 1794229884.298186,
-    "country": "이스라엘",
-    "category": "국제"
-  },
-  {
-    "event_key": "paraguay_president_impeached_bank_collapse_2026",
-    "topic": "파라과이 대통령 탄핵 디지털 은행 파산 여파",
-    "slug": "2026-11-09-news-paraguay-president-impeached-bank-collapse-2026",
-    "cluster": "CBMifkFVX3lxTFAwYWJFT1dCdDRmNzJ6UXBoa3d0b0p1NERidXFza0VhaDJoTFl4NzVzN3pnSkFHUDF0N3ZFeVE3Sk03SnZXVUxVTmxURDdDZzlwcmpBT1B5MkUzX2Y3X0ppRW9BVHNCVHB3MUJzc3pPZDZYQWhvcHVCX3Q5a0VFUQ",
-    "badge": "breaking",
-    "at": 1794233250.6720676,
-    "country": "파라과이",
-    "category": "국제"
-  },
-  {
     "event_key": "ukraine_russia_overnight_strikes_blackout_2026",
     "topic": "러·우 심야 공습 맞불 최소 4명 사망 발생",
     "slug": "2026-11-09-news-ukraine-russia-overnight-strikes-blackout-2026",
@@ -2997,6 +2977,26 @@
     "badge": "breaking",
     "at": 1796018801.34607,
     "country": "중국",
+    "category": "국제"
+  },
+  {
+    "event_key": "canary_islands_migrant_boat_deaths_2026",
+    "topic": "스페인 카나리아제도 해상서 이주민 보트서 14명 사망",
+    "slug": "2026-11-30-news-canary-islands-migrant-boat-deaths-2026",
+    "cluster": "CBMiW0FVX3lxTE1uYklUb0JvOEhwQ2RaaGlhakdsYlR5cGVFUkxBVGRMeFRGOEpjX0pkc3AtdmlPcWVIUG1helEwNzFsdXN3QVZyYkJVa1EzV3dCUlJFQVpMSjQ3bGs",
+    "badge": "breaking",
+    "at": 1796022423.0582988,
+    "country": "스페인",
+    "category": "재난"
+  },
+  {
+    "event_key": "ukraine_hits_russian_drone_unit_fuel_depot_2026",
+    "topic": "우크라이나군, 자포리자서 러시아 드론 부대 기지 타격",
+    "slug": "2026-11-30-news-ukraine-hits-russian-drone-unit-fuel-depot-2026",
+    "cluster": "CBMixgFBVV95cUxQdG9KNWpxczBYeFhxTnZlaE1LdVhGQjZIdURRYzJCeThIemd3a2dUd25jc2ZzUkgwNmJEdzFRZW00YmZNaDI3UloxWkYxZFZnZmoxcHBDSEVWOFczZ2ZNaVNsaElwMmRFd2ZCbzJwbXlVYUw1ZXUxdDJjT2Y3bXYyeGVuWWVfeVQwalhOeGFzeUpReDlWX0FsU3FVMURlckh0dV9HVm5LUFIydnlVcFZOLUNLdGZwNE00a3JFb3lRR1pyRERtYVE",
+    "badge": "breaking",
+    "at": 1796022463.408014,
+    "country": "우크라이나",
     "category": "국제"
   }
 ]
