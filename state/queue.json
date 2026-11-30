@@ -30,10 +30,14 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgWb2FiFduH",
         "kind": "carousel",
         "at": 1796009165
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796010744
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 3
     },
     "video": "video.mp4"
   },
@@ -70,6 +74,46 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgWdRdaDbhu",
         "kind": "carousel",
         "at": 1796009910
+      }
+    },
+    "attempts": {
+      "instagram": 2
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-11-30-usgs-us6000uee7",
+    "event_ms": 1796008370907,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_fact.png",
+      "04_check.png",
+      "05_outro.png"
+    ],
+    "text": "[속보] 미국 알래스카 인근 규모 6.0 지진\n\n한국 시각 11월 30일 12시 12분, 미국 알래스카 Attu Station에서 동남동쪽 287km. 깊이 10km.\n\n• 이후 규모 4 이상 여진 2회\n• 현지 피해 집계는 아직 없음\n\n출처: USGS us6000uee7",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "미국알래스카",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_fact.jpg",
+      "04_check.jpg",
+      "05_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18134959942699392",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgWecNAlXVa",
+        "kind": "carousel",
+        "at": 1796010528
       }
     },
     "attempts": {
