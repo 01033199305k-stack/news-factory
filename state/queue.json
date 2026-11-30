@@ -1,51 +1,5 @@
 [
   {
-    "slug": "2026-11-30-news-duterte-icc-trial-pleads-not-guilty-2026",
-    "event_ms": 1796030259000,
-    "category": "국제",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 두테르테 전 필리핀 대통령이 ICC 재판에서 무죄를 주장했습니다.\n\n· 필리핀 재임 시절 '마약과의 전쟁' 중 발생한 살인 사건 관련 반인륜 범죄 혐의로 ICC 재판이 시작됐습니다 (CNN·가디언)\n· 두테르테 전 대통령은 첫 재판에 출석해 혐의를 전면 부인하며 무죄를 피력했습니다 (NYT·로이터)\n\n국제형사재판소의 이번 재판 진행, 어떻게 생각하십니까?\n\n출처: CNN·NYT·NPR·가디언·로이터 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "국제",
-      "필리핀"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18095860805201155",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DgXVyRqoHRO",
-        "kind": "carousel",
-        "at": 1796039546
-      },
-      "youtube": {
-        "skipped": "유튜브는 한국·주요국 관련 소식만",
-        "at": 1796040406
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796044260
-      }
-    },
-    "attempts": {
-      "instagram": 3,
-      "tiktok": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-11-30-usgs-pt26334002",
     "event_ms": 1796045759000,
     "images": [
@@ -80,6 +34,49 @@
       "youtube": {
         "skipped": "하루 업로드 한도 초과",
         "at": 1796046794
+      }
+    },
+    "attempts": {
+      "instagram": 2,
+      "tiktok": 2
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-11-30-usgs-us6000uei4",
+    "event_ms": 1796045761655,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 멕시코 인근 규모 6.8 지진\n\n한국 시각 11월 30일 22시 36분, 멕시코 Nuevo México에서 서북서쪽 8km. 깊이 145km.\n\n• 현지 피해 집계는 아직 없음\n\n출처: USGS us6000uei4",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "멕시코",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18103023587657887",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgXkyrAlPnW",
+        "kind": "carousel",
+        "at": 1796047409
+      },
+      "youtube": {
+        "skipped": "하루 업로드 한도 초과",
+        "at": 1796047616
       }
     },
     "attempts": {
