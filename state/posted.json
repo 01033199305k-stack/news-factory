@@ -54215,5 +54215,59 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796031951
+  },
+  {
+    "slug": "2026-11-30-news-incheon-daechojido-vessel-collision-2026",
+    "event_ms": 1796023736000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 인천 대초지도 해상서 선박 충돌 후 실종\n\n· 인천 대초지도 인근 해상서 예인선과 어선이 충돌했습니다 (MBC·KBS·연합뉴스)\n· 어선 조타실에서 실종된 선장의 시신이 발견됐습니다 (MBC·경향신문)\n\n출처: MBC·KBS·기호일보·연합뉴스·경향신문 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18352186504248949",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgXLG1WEYgR",
+        "kind": "carousel",
+        "at": 1796033945
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796034059
+      },
+      "tiktok": {
+        "id": "7713920895839964436",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7713920895839964436",
+        "kind": "video",
+        "at": 1796037284
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796039729
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 1
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796039729
   }
 ]

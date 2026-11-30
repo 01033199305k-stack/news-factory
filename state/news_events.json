@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_white_house_car_crash_lockdown_2026",
-    "topic": "미국 백악관 보안 구역서 차량 충돌 사고 발생",
-    "slug": "2026-11-10-news-us-white-house-car-crash-lockdown-2026",
-    "cluster": "CBMi0gFBVV95cUxOM29OTlJNU3A0YTRXWmpZWDVxSDZBU1ZYT29KLVBFMW5yekhXRmk5TnZEaVB5RGdNZ0lVX0NiZjM0cUNNenBwVTNTa0pNMkxrY29VM1BGUDNELWNuajBFLUlhajFXSnYxQzBKQUNWSjVCei1FOGRKSk1paENlcFV1cy04WWlWemFJbjJyVHh0Uk1sbmt2QUlaY2lidDlHOGZIekhGTXhZaWU3Sk5hdy1xSF9GMUNfaVRCY1JLUVdaQTZxd3BqaHptVHYxVHdidHl6bGc",
-    "badge": "breaking",
-    "at": 1794244067.950217,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "turkey_steel_plant_explosion_2026",
     "topic": "튀르키예 제철소 폭발 최소 6명 사망",
     "slug": "2026-11-10-news-turkey-steel-plant-explosion-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796033898.70444,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "duterte_icc_trial_pleads_not_guilty_2026",
+    "topic": "두테르테 전 대통령 ICC 재판서 무죄 주장",
+    "slug": "2026-11-30-news-duterte-icc-trial-pleads-not-guilty-2026",
+    "cluster": "CBMid0FVX3lxTFBmLTNXSUNEb2VPM0V6Qi1sNm00Q3RZUm1BR3pnR3hVeTBJeS1KQ2dWS25ZUmVxT1ZqWE1CMi1GS0dtQ2N4Nm05VGc3RUs3VnBqN2hsZ1Axb2ZiOGRMdUxxTkVfYUpIQnNVTm4yWFY4UWI2UFc5Z2NN",
+    "badge": "breaking",
+    "at": 1796039495.920698,
+    "country": "필리핀",
+    "category": "국제"
   }
 ]
