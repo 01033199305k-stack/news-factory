@@ -1,54 +1,5 @@
 [
   {
-    "slug": "2026-11-30-news-sejong-middle-school-knife-attack-2026",
-    "event_ms": 1796003859000,
-    "category": "사고",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 세종시 중학교 행정실서 흉기 난동…교직원 등 다수 부상 발생\n\n· 학교 행정실에 외부인이 침입해 흉기를 휘둘렀습니다 (한국경제)\n· 교사 1명이 심정지 상태에 빠지는 등 부상자가 발생했습니다 (JTBC·경향신문)\n· 경찰이 피의자를 붙잡아 조사하고 있습니다 (한국경제)\n\n출처: 한국경제·JTBC·경향신문·동아일보·한겨레 보도 종합",
-    "topic_tag": "사건사고",
-    "hashtags": [
-      "사건사고",
-      "사고",
-      "대한민국"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18153145090562356",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DgWZ9YMFLtj",
-        "kind": "carousel",
-        "at": 1796008177
-      },
-      "youtube": {
-        "id": "Cew9FCgP34Q",
-        "permalink": "https://youtube.com/shorts/Cew9FCgP34Q",
-        "kind": "shorts",
-        "at": 1796008310
-      },
-      "tiktok": {
-        "id": "7713796997349788949",
-        "permalink": "https://tiktok.com/@jigeum.segye/video/7713796997349788949",
-        "kind": "video",
-        "at": 1796008441
-      }
-    },
-    "attempts": {
-      "instagram": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-11-30-usgs-attpaoox",
     "event_ms": 1796008065000,
     "images": [
@@ -91,6 +42,44 @@
         "permalink": "https://tiktok.com/@jigeum.segye/video/7713799647315250450",
         "kind": "video",
         "at": 1796009068
+      }
+    },
+    "attempts": {
+      "instagram": 2
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-11-30-usgs-us6000uee5",
+    "event_ms": 1796008061480,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 알래스카 인근 규모 7.4 지진\n\n한국 시각 11월 30일 12시 07분, 미국 알래스카 Attu Station에서 동남동쪽 295km. 깊이 10km.\n\n• 현지 피해 집계는 아직 없음\n\n출처: USGS us6000uee5",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "미국알래스카",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18104591639408645",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgWb2FiFduH",
+        "kind": "carousel",
+        "at": 1796009165
       }
     },
     "attempts": {
