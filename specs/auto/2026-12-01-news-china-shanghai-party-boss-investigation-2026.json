@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-01-news-china-shanghai-party-boss-investigation-2026",
+  "topic": "중국 상하이 당서기 조사 착수",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 16:08 KST",
+  "source": "Financial Times·Reuters·The Economist 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxQVGxTdi1oMkExai1pQkNUbUpNN0xjRHBPQjlrRzZGNXBRbGNVdU9LWk55em9EeHJTWVJZNmNJNFJjMXdqQURfWHdUZC0yakJIUENzUmd1RVZoaUx3T2k5LWZCRm9hQTJ2cmhoNDhCc19lbFM0RGVIYnBGaFZyNXZMeGcydjU",
+    "related": [
+      [
+        "The mysterious downfall of Shanghai’s party boss",
+        "Financial Times"
+      ],
+      [
+        "Xi Jinping’s purges unnerve officials and puzzle everyone else",
+        "The Economist"
+      ],
+      [
+        "Xi Jinping Has Made His Government Afraid to Govern",
+        "WSJ"
+      ],
+      [
+        "Downfall of Shanghai Party chief opens route to pinnacle of politics",
+        "Reuters"
+      ],
+      [
+        "Shanghai’s Party Leader Is Put Under Investigation as Xi’s Purges Expand",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "china_shanghai_party_boss_investigation_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "중국 [[상하이 당서기]]\n조사 착수",
+      "sub": "외신들은 시진핑 주석의 사정 작업이 확대된 것으로 분석했습니다",
+      "chips": [],
+      "alt": "중국 상하이 당서기 조사 착수",
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "중국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중국\n베이징",
+      "video_only": true,
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이징"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "상하이 수장 조사",
+          "d": "중국 당국이 상하이시 최고책임자를 조사 대상에 올렸다고 외신들이 전했습니다."
+        },
+        {
+          "t": "사정 작업 확대",
+          "d": "시진핑 국가주석의 권력 내부 사정 작업이 확대되고 있다는 평가가 나옵니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "상하이 당서기 조사 착수 (NYT)",
+        "시진핑 주석 사정 작업 확대 (NYT·이코노미스트)"
+      ],
+      "unconfirmed": [
+        "구체적인 조사 혐의 및 처벌 수위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Financial Times",
+        "Reuters",
+        "The Economist",
+        "The New York Times",
+        "WSJ",
+        "2026.12.01 19:12 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 중국 당국이 상하이시 당서기를 조사 중인 것으로 알려졌습니다.\n\n· 뉴욕타임스는 상하이 최고책임자가 조사 대상에 올랐다고 전했습니다 (NYT).\n· 외신들은 시진핑 국가주석의 사정 작업이 확대된 것으로 분석했습니다 (NYT·이코노미스트).\n\n중국 당국의 이번 고위급 조사를 어떻게 보십니까?\n\n출처: 파이낸셜타임스·이코노미스트·WSJ·로이터·뉴욕타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "중국 당국이 상하이시 최고책임자인 당서기에 대해 조사에 착수했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신들은 시진핑 주석의 사정 작업이 확대되고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 혐의나 공식적인 처벌 수준은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 중국 당국의 이번 고위급 조치를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "중국 [[상하이 수장]]\n조사 착수 배경은?",
+  "broll": [
+    "beijing government building",
+    "china flag red square"
+  ],
+  "place_en": "Beijing, China"
+}
