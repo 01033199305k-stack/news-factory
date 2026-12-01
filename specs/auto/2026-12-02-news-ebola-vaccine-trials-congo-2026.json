@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-02-news-ebola-vaccine-trials-congo-2026",
+  "topic": "콩고민주공화국서 에볼라 백신 임상 시험 시작",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 05:35 KST",
+  "source": "AP News·Al Jazeera·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijgFBVV95cUxOQzhQOTlZOXl6WFVfSU1ZbVhyUXM0X2JyWVpTSXZ5OVYyNHdkWFFxRTZzRlZiUVNhLXgwU2JHUG1SOEJub1dOZ3JZSmplaWNEbWlEcW1uRFVWbDE2Q2dGTl9JVkt3M0ZVcmM2VXBtY3NuQUVJVmw2Y0lnVDBYNFNCZG5IT0hmUlFzeEJ0N3N3",
+    "related": [
+      [
+        "First vaccine designed to protect against a rare virus that causes Ebola begins testing in Congo",
+        "AP News"
+      ],
+      [
+        "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks",
+        "Reuters"
+      ],
+      [
+        "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+        "Al Jazeera"
+      ],
+      [
+        "Vaccine designed specifically for Bundibugyo ebolavirus enters efficacy testing in the DRC",
+        "Medical Xpress"
+      ],
+      [
+        "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing",
+        "CIDRAP"
+      ]
+    ],
+    "event_key": "ebola_vaccine_trials_congo_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "콩고민주공화국서\n[[에볼라 백신]] 임상 시험 시작",
+      "sub": "희귀 바이러스 예방 목적의 첫 백신 시험 돌입",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "6,000명 이상 (CIDRAP)"
+        }
+      ],
+      "alt": "콩고민주공화국서 에볼라 백신 임상 시험 시작",
+      "map": {
+        "lat": -2.9814344,
+        "lon": 23.8222636,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "콩고민주공화국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "콩고민주공화국",
+      "video_only": true,
+      "map": {
+        "lat": -2.9814344,
+        "lon": 23.8222636,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "콩고민주공화국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "백신 개발",
+          "d": "희귀 바이러스를 예방하기 위해 설계된 최초의 백신이 시험에 들어갔습니다 (AP 통신)."
+        },
+        {
+          "t": "콩고 상황",
+          "d": "콩고민주공화국 내 에볼라 사망자는 6,000명을 넘었습니다 (CIDRAP)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "콩고민주공화국 에볼라 백신 임상 시험 착수 (AP 통신·알자지라)",
+        "누적 사망자 6,000명 초과 (CIDRAP)"
+      ],
+      "unconfirmed": [
+        "임상 시험 최종 결과 도출 시기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "CIDRAP",
+        "Medical Xpress",
+        "Reuters",
+        "2026.12.02 06:36 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 콩고민주공화국서 에볼라 백신 임상 시험 시작\n\n· 희귀 바이러스 예방 목적의 백신 시험 돌입 (AP 통신)\n· 콩고민주공화국 내 에볼라 사망자 6,000명 초과 (CIDRAP)\n\n여러분은 신종 백신 개발과 보급 속도에 대해 어떻게 보십니까?\n\n출처: AP 통신·로이터·알자지라·CIDRAP 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "콩고민주공화국에서 희귀 에볼라 바이러스를 예방하기 위한 백신 임상 시험이 시작됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 이번 시험이 아프리카 지역에서 처음으로 진행되는 백신 연구라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "CIDRAP은 현지 에볼라 사망자가 6,000명을 넘어섰다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "한국인 피해 여부"
+    },
+    {
+      "text": "여러분은 신종 백신 개발과 보급 속도에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "콩고에서 시작된\n[[에볼라 백신]] 시험",
+  "broll": [
+    "medical laboratory research",
+    "science vaccine vial"
+  ],
+  "place_en": "Democratic Republic of the Congo"
+}

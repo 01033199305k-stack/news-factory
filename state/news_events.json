@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "el_salvador_troops_haiti_gang_offensive_2026",
-    "topic": "아이티 갱단 소탕 나선 엘살바도르군, 20명 사망",
-    "slug": "2026-11-11-news-el-salvador-troops-haiti-gang-offensive-2026",
-    "cluster": "CBMimwFBVV95cUxNWm9UUEdJYm1TbFlWR0FfTzJ3WjdJb2NGM1JsaHBuVmN3bjR6emwyVTI1XzlLLXZUTW5XODhsYi1jd0I0MmYtbGd2dUR1RkduX3VjVUpDR3pLd21SWXJ2UVo3VmVfUEtJU0hIc3lNRHE2YkE3djFkME01RXJtd3ctVGdJZEFHQXdXVURpcEZud1NjTG1uWVBzV0RKNNIBoAFBVV95cUxPLUhDRWNQcHR3cHFsckJLU0x1QnZBWS05ZHBRV2xLTG1MWkQzazNqQ1JRNzNEY2FaUEN6NkVJZ09ObVZ0ZUJsNmx2UGVCaW81b0pHWTdiNEVlSldRYzl5WmdCRmZZeVIyenVTX3FYVmZqdjd0OTZfTjQ1dkMxVmJXUTJkQUdsUVY5azl0MHJOQ0VFcFBLS0pYdFo1SXlrV0py",
-    "badge": "breaking",
-    "at": 1794370251.0349147,
-    "country": "아이티",
-    "category": "국제"
-  },
-  {
     "event_key": "la_north_hollywood_car_crowd_crash_2026",
     "topic": "미 LA 군중 속 차량 돌진 최소 3명 숨져",
     "slug": "2026-11-11-news-la-north-hollywood-car-crowd-crash-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796160397.136374,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "ebola_vaccine_trials_congo_2026",
+    "topic": "콩고민주공화국서 에볼라 백신 임상 시험 시작",
+    "slug": "2026-12-02-news-ebola-vaccine-trials-congo-2026",
+    "cluster": "CBMijgFBVV95cUxOQzhQOTlZOXl6WFVfSU1ZbVhyUXM0X2JyWVpTSXZ5OVYyNHdkWFFxRTZzRlZiUVNhLXgwU2JHUG1SOEJub1dOZ3JZSmplaWNEbWlEcW1uRFVWbDE2Q2dGTl9JVkt3M0ZVcmM2VXBtY3NuQUVJVmw2Y0lnVDBYNFNCZG5IT0hmUlFzeEJ0N3N3",
+    "badge": "breaking",
+    "at": 1796160986.0691476,
+    "country": "콩고민주공화국",
+    "category": "경제·과학"
   }
 ]
