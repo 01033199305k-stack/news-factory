@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-02-news-uk-ambassador-residence-kyiv-attack-2026",
+  "topic": "러시아 공습에 우크라이나 주재 영국 대사관저 파손",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 02:05 KST",
+  "source": "ABC News·BBC·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5EOVd6bkl0d0xGT2xYVndUbjJSTDZlVG5lNXNRckVsZGRzclB6NF9WLUhkcFYyV2h6ZmthTjd1LXZLZ0Q5MlZoM2U2a2gwd19tZm1wb09LQ1dTdVk",
+    "related": [
+      [
+        "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+        "BBC"
+      ],
+      [
+        "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+        "The Guardian"
+      ],
+      [
+        "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+        "The Hill"
+      ],
+      [
+        "British ambassador to Ukraine's home in Kyiv damaged by Russian shrapnel, UK prime minister says",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "PM blasts Putin after British ambassador’s home struck in ‘reckless’ Russian attack",
+        "The Independent"
+      ]
+    ],
+    "event_key": "uk_ambassador_residence_kyiv_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러시아 공습에 [[우크라이나]] 주재\n영국 대사관저 파손",
+      "sub": "러시아의 드론과 미사일 공습 과정에서 파편 피해 발생",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "영국 대사관저"
+        }
+      ],
+      "alt": "러시아 공습에 우크라이나 주재 영국 대사관저 파손",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "파편 피해",
+          "d": "러시아의 공습 과정에서 날아온 파편에 대사관저가 타격당했다고 BBC 등 외신이 보도했습니다."
+        },
+        {
+          "t": "영국 총리 비판",
+          "d": "영국 총리는 무모한 공격이라고 비판했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "키이우 주재 영국 대사관저 파손",
+        "러시아의 드론 및 미사일 공습"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 및 사상자 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "BBC",
+        "The Guardian",
+        "The Hill",
+        "The Independent",
+        "2026.12.02 04:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아 공습에 우크라이나 주재 영국 대사관저가 파손됐습니다\n\n· 러시아의 드론과 미사일 공습 과정에서 파편 피해가 발생했습니다 (BBC·가디언)\n· 영국 총리는 무모한 공격이라며 블라디미르 푸틴 러시아 대통령을 비판했습니다 (독립신문)\n\n출처: BBC·가디언·더힐·ABC뉴스·인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아의 드론과 미사일 공습으로 우크라이나 주재 영국 대사관저가 파손됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC 등 외신은 키이우에 있는 대사관저가 공습 파편에 맞았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "영국 총리는 러시아의 무모한 공격이라고 강하게 비판했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "추가 인명 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 공격, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "러시아 공습에 [[영국 대사관저]]\n파손된 이유는?",
+  "broll": [
+    "building exterior night",
+    "city street smoke"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}

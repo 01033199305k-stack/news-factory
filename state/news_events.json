@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "suwon_hospital_fire_evacuation",
-    "topic": "수원 권선구 종합병원 화재 환자 등 159명 대피",
-    "slug": "2026-11-11-news-suwon-hospital-fire-evacuation",
-    "cluster": "CBMiW0FVX3lxTE9XY2JrelQ5WlZvM2IyZm9PTE5hZXJ4aUVyV0pKRTAxeVoyVU5GOWl0UUt2WEFkV09tVlZWSjBlRWMtczlQT3d2UGszOEJ1YnFGTkx6ZXRJYlo5dVU",
-    "badge": "breaking",
-    "at": 1794348393.913822,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "us_charges_iranian_operatives_uk_airbase_plot_2026",
     "topic": "미국, 테러 모의 3명 기소 공식 발표",
     "slug": "2026-11-11-news-us-charges-iranian-operatives-uk-airbase-plot-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1796144903.2040315,
     "country": "이스라엘",
+    "category": "국제"
+  },
+  {
+    "event_key": "uk_ambassador_residence_kyiv_attack_2026",
+    "topic": "러시아 공습에 우크라이나 주재 영국 대사관저 파손",
+    "slug": "2026-12-02-news-uk-ambassador-residence-kyiv-attack-2026",
+    "cluster": "CBMiW0FVX3lxTE5EOVd6bkl0d0xGT2xYVndUbjJSTDZlVG5lNXNRckVsZGRzclB6NF9WLUhkcFYyV2h6ZmthTjd1LXZLZ0Q5MlZoM2U2a2gwd19tZm1wb09LQ1dTdVk",
+    "badge": "breaking",
+    "at": 1796152014.7879412,
+    "country": "우크라이나",
     "category": "국제"
   }
 ]
