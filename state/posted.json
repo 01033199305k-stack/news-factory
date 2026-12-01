@@ -55061,5 +55061,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796105303
+  },
+  {
+    "slug": "2026-12-01-news-saudi-gas-facility-houthi-drone-attack-2026",
+    "event_ms": 1796099262000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 후티 반군이 사우디아라비아 가스 시설을 드론으로 공격했습니다.\n\n· 후티 반군의 드론 공격으로 사우디 가스 공장에서 화재 발생 (아랍뉴스·BBC)\n· 후티 반군은 제다 항구와 가스 시설을 표적으로 삼았다고 밝힘 (BBC·NDTV)\n· 사우디 연합군과 후티 반군이 대피 경고 속 타격을 주고받음 (더힌두)\n\n중동 지역의 긴장, 어떻게 보십니까?\n\n출처: 아랍뉴스·BBC·NDTV·더힌두 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "사우디아라비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18121934375467971",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgZMSpTlXGV",
+        "kind": "carousel",
+        "at": 1796101675
+      },
+      "youtube": {
+        "id": "NqcmFRVEgfM",
+        "permalink": "https://youtube.com/shorts/NqcmFRVEgfM",
+        "kind": "shorts",
+        "at": 1796101827
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796108796
+      },
+      "tiktok": {
+        "id": "7714245113857395988",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714245113857395988",
+        "kind": "video",
+        "at": 1796112774
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 2
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796112784
   }
 ]
