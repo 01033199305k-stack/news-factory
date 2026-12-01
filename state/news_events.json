@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "california_billionaire_tax_defeat_2026",
-    "topic": "캘리포니아주 억만장자세 부결",
-    "slug": "2026-11-10-news-california-billionaire-tax-defeat-2026",
-    "cluster": "CBMixgFBVV95cUxPMkoteDFpQnRRQ015c3VEMDQ2UE5aUkpPTk1QbHc4Z0djNUtrZTdrLUlkemNvT1gtUTRNTHlKMGZCQTltYURsYTJLZ3dHemFhb1NNX2R3RFlZY1MtLTlkTGxCRG9oc3JNU240T2dyY2NSZXUxSllMQWM2SmRBZzRxOVB4UkVIM2hySGRZdW1HdkNkT1R4c3V0Qk5DMWwyRW1KTTVFYk5LS0M2X1lKTDkycnhRNWU4WklCTEFIQXVpTFMyazFleVE",
-    "badge": "breaking",
-    "at": 1794316242.495059,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
-    "event_key": "bulgaria_motorway_pile_up_2026",
-    "topic": "불가리아 고속도로에서 연쇄 추돌 사고",
-    "slug": "2026-11-10-news-bulgaria-motorway-pile-up-2026",
-    "cluster": "CBMiuAFBVV95cUxOazZidm9QNlNzUFlWcHFvM3BNR0dsWlMwa1Y4bjBuVExBd21WNXJzVVE0WkRkV24tTjVTR0UyOW5XVDVMNlU0VWtUd2k0eE9ScElINmlUeUZXR0J4bk9ZeEtrT3NsZWFjY2xzaVV6bnZvU2FLVnlsWXhPNmR5bkJKNnpxWDdFQ2FuTVFOelZuTjlHZkxSbDZCU3ZnWFl5NVJzY191c2NBeXpORkFTTy1kZm9FRlB5VzI3",
-    "badge": "breaking",
-    "at": 1794316282.2397661,
-    "country": "불가리아",
-    "category": "사고"
-  },
-  {
     "event_key": "gcc_joint_military_command_kuwait",
     "topic": "걸프협력회의, 쿠웨이트에 통합 군사령부 본부 설치 승인",
     "slug": "2026-11-10-news-gcc-joint-military-command-kuwait",
@@ -2998,5 +2978,25 @@
     "at": 1796090815.421404,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "anthropic_quantum_encryption_weakness_2026",
+    "topic": "앤스로픽, 양자 암호화 표준의 취약점 발견",
+    "slug": "2026-12-01-news-anthropic-quantum-encryption-weakness-2026",
+    "cluster": "CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA",
+    "badge": "breaking",
+    "at": 1796092125.4373252,
+    "country": "미국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "tokyo_station_push_murder_2026",
+    "topic": "일본 전철역서 20대 중국인이 여성을 선로로 밀쳐 숨지게 해",
+    "slug": "2026-12-01-news-tokyo-station-push-murder-2026",
+    "cluster": "CBMiZ0FVX3lxTE9oeVh6R0FwSjRUUWUtM29HOEJZczk3Y2dpMEVyLWJGYndQdG5BeVQ3RUhEbllHdVNHRkp3MmxBdDVMR21wMkNXRGxrWXFfUEQzdzBLUGdrV09aM3FScmNCUHRVdERxM0E",
+    "badge": "breaking",
+    "at": 1796092138.2230957,
+    "country": "일본",
+    "category": "사고"
   }
 ]
