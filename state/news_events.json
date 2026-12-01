@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_charges_iranian_operatives_uk_airbase_plot_2026",
-    "topic": "미국, 테러 모의 3명 기소 공식 발표",
-    "slug": "2026-11-11-news-us-charges-iranian-operatives-uk-airbase-plot-2026",
-    "cluster": "CBMingFBVV95cUxQM0EzV2laWjJ3YTZhWW4wRTlqaER3MnhEWlk4bG52RUIzeTlFYVFHekl2UWhFSExiUVNqUDktR25SQUVUdEU1eFlwQmJhNEV2YTRCQ1VxUEZiUjlGeHlpV0w0cENrd2NFbVgyMnZVcFRtSExnTU9lckVOTl9abERDc1hyLXdXWHhKM2pnRmRLM1RlM0h2MEFrU1c4b1ZrQQ",
-    "badge": "breaking",
-    "at": 1794352085.9864337,
-    "country": "미국",
-    "category": "총격·테러"
-  },
-  {
     "event_key": "korea_bundang_bus_pile_up_2026",
     "topic": "분당서 버스 10여 대 연쇄 추돌 사고",
     "slug": "2026-11-11-news-korea-bundang-bus-pile-up-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796152014.7879412,
     "country": "우크라이나",
     "category": "국제"
+  },
+  {
+    "event_key": "mauritania_migrant_boat_capsise_2026",
+    "topic": "모리타니 해상서 이주민 보트 전복 사망자 수 보도 엇갈림",
+    "slug": "2026-12-02-news-mauritania-migrant-boat-capsise-2026",
+    "cluster": "CBMiW0FVX3lxTE9sc3FjZVM5MEJwMWJsN3lPU1JYQ081cnRnTzFvVEZSV29JSVVYTnVvZDhKMU41NVkzb201aG52NHJjYlR5WVVNVVphU2RXVXFyY2dhNjh2cUs1RDQ",
+    "badge": "breaking",
+    "at": 1796153669.7614717,
+    "country": "모리타니",
+    "category": "사고"
   }
 ]

@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-02-news-mauritania-migrant-boat-capsise-2026",
+  "topic": "모리타니 해상서 이주민 보트 전복 사망자 수 보도 엇갈림",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 02:24 KST",
+  "source": "AP News·Al Jazeera·BBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE9sc3FjZVM5MEJwMWJsN3lPU1JYQ081cnRnTzFvVEZSV29JSVVYTnVvZDhKMU41NVkzb201aG52NHJjYlR5WVVNVVphU2RXVXFyY2dhNjh2cUs1RDQ",
+    "related": [
+      [
+        "More than 220 migrants die after boat capsizes off Mauritania, official says",
+        "BBC"
+      ],
+      [
+        "More than 100 killed after boat carrying migrants capsizes off Mauritania",
+        "Al Jazeera"
+      ],
+      [
+        "Boat carrying migrants capsizes off Mauritania, with at least 50 dead and dozens missing",
+        "AP News"
+      ],
+      [
+        "At least 100 dead in boat capsizing as officials warn number may rise",
+        "Yahoo"
+      ],
+      [
+        "At least 100 migrants die as Senegal boat sinks off Mauritania",
+        "Reuters"
+      ]
+    ],
+    "event_key": "mauritania_migrant_boat_capsise_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "모리타니 해상서 이주민 보트 전복\n사망자 수 보도 엇갈림",
+      "sub": "아프리카 모리타니 해역에서 이주민 배가 뒤집히는 사고가 발생했습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "최소 50~220명"
+        }
+      ],
+      "alt": "모리타니 해상서 이주민 보트 전복 사망자 수 보도 엇갈림",
+      "map": {
+        "lat": 20.2540382,
+        "lon": -9.2399263,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "모리타니"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "모리타니\n모리타니 해상",
+      "video_only": true,
+      "map": {
+        "lat": 20.2540382,
+        "lon": -9.2399263,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "모리타니 해상"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 규모",
+          "d": "매체별로 최소 50명에서 220명 이상이 숨졌다고 보도했습니다 (BBC·Al Jazeera·AP News·Yahoo·Reuters)."
+        },
+        {
+          "t": "실종자 수",
+          "d": "수십 명이 실종되었습니다 (AP News)."
+        },
+        {
+          "t": "출발지",
+          "d": "사고 선박은 세네갈에서 출발한 것으로 전해졌습니다 (Reuters)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "모리타니 해상 이주민 보트 전복",
+        "대규모 인명 피해 발생"
+      ],
+      "unconfirmed": [
+        "정확한 최종 사망자 및 실종자 수",
+        "사고 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "BBC",
+        "Reuters",
+        "Yahoo",
+        "2026.12.02 04:34 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 모리타니 해상서 이주민 보트 전복, 대규모 인명 피해 발생\n\n· 사망자 수 보도 엇갈림, 최소 50명에서 220명 이상 사망 (BBC·Al Jazeera·AP News·Yahoo·Reuters)\n· 수십 명 실종 (AP News)\n· 세네갈 선박 관련 보도 (Reuters)\n\n출처: BBC·Al Jazeera·AP News·Yahoo·Reuters 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "모리타니 해상에서 이주민 보트가 전복되는 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신 등은 사고로 최소 50명에서 220명 이상이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 원인과 최종 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "모리타니 해상서\n이주민 보트 [[전복]]",
+  "broll": [
+    "ocean waves sea",
+    "coastline aerial view"
+  ],
+  "place_en": "Mauritania"
+}
