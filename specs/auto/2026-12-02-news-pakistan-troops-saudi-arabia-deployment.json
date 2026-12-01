@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-02-news-pakistan-troops-saudi-arabia-deployment",
+  "topic": "파키스탄, 사우디아라비아에 군대 파견 공식 확인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 05:45 KST",
+  "source": "Al Jazeera·Fox News·NPR 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinAFBVV95cUxOMm93d3JnVENKS29nZFo0T3NzVjBNQmllQVJwSm9rb0xOWVZ6M21CRFh4aG1SMjdCeG5xRHNDT2FzNWtGdzRuVG5QM2VkVnp4VnlQX2l6UmMtcGo4akphT3FRWFVnaHRnZ3RUamhoVFA1SlRrZ2lFZmtkWTFLRjRXYjRKblVoVC1qLU1IVlhSX1ZVN3lJcHR1a0VOV3LSAaIBQVVfeXFMTzQtOTNwNzQwUXdsUkdLSUQxVEU2QmQ0dWRhSVRJU3ZtdXBNRHVMeGpfWHdsbEV0Y3dnZWxXYVV1a3VYNmV1U05iay1ZMGJrYWUyNnlkUTJkeUlrNmpJWTZJWUduU1F0QlJfT29xTnlnT2NrSGg2c1FHZFV3YWVkcURPd0gyMkRCYVpBckdVQ2pEVnlOSXZqYWxCYzV1aU1GTzVR",
+    "related": [
+      [
+        "Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops",
+        "Fox News"
+      ],
+      [
+        "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+        "NPR"
+      ],
+      [
+        "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
+        "Al Jazeera"
+      ],
+      [
+        "Pakistan confirms Saudi Arabia troop deployment amid ongoing Houthi attacks",
+        "DW.com"
+      ],
+      [
+        "Pakistan to send troops to Saudi Arabia as Riyadh fends off Houthi attacks",
+        "Breaking Defense"
+      ]
+    ],
+    "event_key": "pakistan_troops_saudi_arabia_deployment"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "파키스탄, 사우디아라비아에\n군대 [[파견]] 공식 확인",
+      "sub": "후티 반군 공격 이어지며 방어 강화",
+      "chips": [
+        {
+          "k": "파견",
+          "v": "군대"
+        }
+      ],
+      "alt": "파키스탄, 사우디아라비아에 군대 파견 공식 확인",
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n리야드",
+      "video_only": true,
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리야드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "후티 공격 대응",
+          "d": "사우디아라비아를 향한 후티 반군의 지속된 공격에 대응하기 위한 조치입니다 (NPR·Al Jazeera)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "파키스탄 군대 사우디 파견",
+        "후티 반군 공격 대응"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 파병 병력 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Breaking Defense",
+        "DW.com",
+        "Fox News",
+        "NPR",
+        "2026.12.02 07:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 파키스탄, 사우디아라비아에 군대 파견 공식 확인\n\n· 후티 반군의 지속된 공격에 대응하기 위한 방어 강화 조치입니다 (NPR·Al Jazeera)\n\n여러분은 이번 파키스탄의 사우디 군대 파견 결정, 어떻게 보십니까?\n\n출처: Fox News·NPR·Al Jazeera·DW.com·Breaking Defense 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "파키스탄이 사우디아라비아에 군대를 파견하기로 했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "후티 반군의 잇따른 공격에 대응해 방어를 강화하기 위한 조치라고 매체들은 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 파병 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 파병 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "이번 파병 결정, 어떻게 보십니까?"
+    }
+  ],
+  "hook": "파키스탄이 [[사우디]]에\n군대를 보낸 이유는?",
+  "broll": [
+    "military desert landscape",
+    "soldier patrol vehicle"
+  ],
+  "place_en": "Riyadh, Saudi Arabia"
+}
