@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russia_arkhangelsk_railway_bridge_collapse",
-    "topic": "러시아 아르한겔스크주 철도교 붕괴 화물열차 탈선 및 여객 운행 차질",
-    "slug": "2026-11-11-news-russia-arkhangelsk-railway-bridge-collapse",
-    "cluster": "CBMikwFBVV95cUxNRmRrQW02Qllrd2ZMV09QTGVNOEpKVmhheDM2MDRIWlRhc0NVcmVILVZoV21weDFaTXdmMGtCWTM5YmtSUWcwdU5jbXRrUE5pR3FMSm1yVGx2NC1yYjBLUjFGak45TGg3U2N4amhMVjFpNjY5RENEWlZwX0tjLTdpTnJ3dGhEMFY5Y1RhSGR2Z01qSE0",
-    "badge": "breaking",
-    "at": 1794347641.2036448,
-    "country": "러시아",
-    "category": "사고"
-  },
-  {
     "event_key": "suwon_hospital_fire_evacuation",
     "topic": "수원 권선구 종합병원 화재 환자 등 159명 대피",
     "slug": "2026-11-11-news-suwon-hospital-fire-evacuation",
@@ -2998,5 +2988,15 @@
     "at": 1796126949.9104753,
     "country": "팔레스타인",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "israel_government_coalition_eisenkot",
+    "topic": "이스라엘 야권, 네타냐후 축출 위한 연립 정부 구성 합의 임박",
+    "slug": "2026-12-02-news-israel-government-coalition-eisenkot",
+    "cluster": "CBMisgFBVV95cUxOUWdiWVd0SElObS1Bd2ZPOTRraTNHX3ZpYkV3YXU1Tmx4OHdIRFpIQWZVcGtaVUdPR0ZoZXllZ3RERWFOMWVsMXd4c2VTSDFNTzd5cEh2emRtTTRHc3JObFNSSmFaTlozNjJyWlg2aVhQN2JvUVc3bGd1U0pTRnU1RG5IN2EzUXZ0aVNYRjlMTDJ2eEhHSWJITVBoMFpoaGo3RDZNazFHWmM0UlVmTW80RUZ30gG3AUFVX3lxTE9pR21sT05HSjk4RWZyWFJILWpGWjJ2YXNuNWl4b2I1LUg3RjdMZjlYQzNzcmFNaUZrVWJER0VSSy1PV3dhVnB3Zk53b2JESW1MWFRRM0xLQW9pamN2S0NzZ2NPNE9fQjlLN2IyY1I4NWV2Y2V3cW0tMzVLZG9kQlhCRWZhQXl0M2o2NGxIZVFoRG5YQ2xXYzNmOVpzNjNQNFlTeXhJOUV6QmVfVm8zejEwaVhKb05kVQ",
+    "badge": "brief",
+    "at": 1796144903.2040315,
+    "country": "이스라엘",
+    "category": "국제"
   }
 ]
