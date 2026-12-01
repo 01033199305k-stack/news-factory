@@ -54795,5 +54795,113 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796092564
+  },
+  {
+    "slug": "2026-12-01-news-ansan-multifamily-house-arson-2026",
+    "event_ms": 1796081400000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 안산 다세대주택서 방화로 주민 6명 연기 흡입 (뉴시스)\n\n· 자기 집에 불을 지른 50대가 경찰에 긴급 체포됐습니다 (YTN·KBS·SBS·경기일보·뉴시스)\n\n출처: YTN·KBS·SBS·경기일보·뉴시스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "폭발화재",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18208043002327657",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgY3rTuGtkb",
+        "kind": "carousel",
+        "at": 1796090867
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1796092432
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796094385
+      },
+      "tiktok": {
+        "id": "7714179065372052756",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714179065372052756",
+        "kind": "video",
+        "at": 1796097397
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 1
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796097407
+  },
+  {
+    "slug": "2026-12-01-news-anthropic-quantum-encryption-weakness-2026",
+    "event_ms": 1796084040000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 앤스로픽, 양자 암호화 표준의 취약점 발견\n\n· 인공지능 기업 앤스로픽이 차세대 데이터 보호 암호화에서 균열을 발견했다고 밝혔습니다 (가디언·폴리티코)\n· 이번 발표는 양자 내성 암호화의 안전성에 잠재적 경고를 보낸 것으로 전해졌습니다 (WSJ·비즈니스 인사이더)\n\n여러분은 인공지능이 발견한 보안 취약점 소식, 어떻게 보십니까?\n\n출처: WSJ·가디언·폴리티코 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18080406542570642",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgY6Mb4FFAg",
+        "kind": "carousel",
+        "at": 1796092186
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1796092432
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796097234
+      },
+      "tiktok": {
+        "id": "7714179651307900161",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714179651307900161",
+        "kind": "video",
+        "at": 1796097528
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 1
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796097538
   }
 ]
