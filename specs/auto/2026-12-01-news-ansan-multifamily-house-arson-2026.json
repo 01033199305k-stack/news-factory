@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-01-news-ansan-multifamily-house-arson-2026",
+  "topic": "안산 다세대주택서 방화 주민 6명 연기 흡입",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 08:30 KST",
+  "source": "KBS 뉴스·SBS 뉴스·YTN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMidkFVX3lxTE1ObzFTNm5aQ0YyUnNXMlUwcVNRRFRHVzJUeXlIaE5tMHRITGpQbkJxYWo1Q09DUVdOYnRzMklpYnBiTnVpbWF1Nksxd2FVSm1NcDg3SHJxR0JvM0pGTUdfQVJqVlhxUGxiSUtrT1JwMjl6NUthanc",
+    "related": [
+      [
+        "단독 안산서 '자택 방화' 50대 긴급체포...\"이웃 6명 연기흡입\"",
+        "YTN"
+      ],
+      [
+        "안산 다세대주택서 자기 방에 불 지른 50대 긴급체포",
+        "KBS 뉴스"
+      ],
+      [
+        "모두 잠든 새벽에 '화륵'…자기 방에 불 지른 50대 체포",
+        "SBS 뉴스"
+      ],
+      [
+        "안산 다세대주택서 자기 집에 불 지른 50대 체포",
+        "경기일보"
+      ],
+      [
+        "안산 다세대 방화 50대 긴급체포…주민 6명 경상",
+        "뉴시스"
+      ]
+    ],
+    "event_key": "ansan_multifamily_house_arson_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "안산 다세대주택서 방화\n주민 [[6명]] 연기 흡입",
+      "sub": "자기 집에 불 지른 50대 긴급 체포",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "6명 (뉴시스)"
+        },
+        {
+          "k": "용의자",
+          "v": "50대 남성"
+        }
+      ],
+      "alt": "안산 다세대주택서 방화 주민 6명 연기 흡입",
+      "map": {
+        "lat": 37.3217152,
+        "lon": 126.8308604,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n안산",
+      "video_only": true,
+      "map": {
+        "lat": 37.3217152,
+        "lon": 126.8308604,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "안산"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "긴급 체포",
+          "d": "자기 방에 불을 지른 50대가 경찰에 긴급 체포됐습니다 (YTN·KBS·SBS·경기일보·뉴시스)."
+        },
+        {
+          "t": "주민 피해",
+          "d": "이웃 주민 6명이 연기를 흡입했습니다 (YTN·뉴시스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "안산 다세대주택 방화",
+        "50대 남성 긴급 체포",
+        "주민 6명 경상 (뉴시스)"
+      ],
+      "unconfirmed": [
+        "정확한 재산 피해 규모",
+        "방화 구체적 동기"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "SBS 뉴스",
+        "YTN",
+        "경기일보",
+        "뉴시스",
+        "2026.12.01 11:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 안산 다세대주택서 방화로 주민 6명 연기 흡입 (뉴시스)\n\n· 자기 집에 불을 지른 50대가 경찰에 긴급 체포됐습니다 (YTN·KBS·SBS·경기일보·뉴시스)\n\n출처: YTN·KBS·SBS·경기일보·뉴시스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "안산의 한 다세대주택에서 방화가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴시스는 주민 6명이 연기를 흡입했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "자기 집에 불을 지른 50대 남성은 경찰에 긴급 체포됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 방화 동기는 아직 조사 중입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "안산 다세대주택서\n[[방화]] 발생",
+  "broll": [
+    "apartment building night",
+    "fire engine lights"
+  ],
+  "place_en": "Ansan, South Korea"
+}

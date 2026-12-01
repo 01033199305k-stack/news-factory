@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "china_trade_surplus_1trillion_2026",
-    "topic": "중국 무역수지 흑자 1조 달러 돌파",
-    "slug": "2026-11-10-news-china-trade-surplus-1trillion-2026",
-    "cluster": "CBMigwFBVV95cUxOR3p6ZVB0VVFMcEYtamViZXlQRERkRW8yb3lmSkdLcXhab18xaE9fd0NDdUlVNkQ0ZDNLUFF0WXZSOERaTEhTRzNOYkV3T284X1VhdXktNjF1Ml9YNDFjWGJvSXE3OG90VWdUaW1YX2J1VkxySDdxRHAyNlFNdU85RlRvYw",
-    "badge": "brief",
-    "at": 1794305826.190328,
-    "country": "중국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "california_billionaire_tax_defeat_2026",
     "topic": "캘리포니아주 억만장자세 부결",
     "slug": "2026-11-10-news-california-billionaire-tax-defeat-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796083594.4175255,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "ansan_multifamily_house_arson_2026",
+    "topic": "안산 다세대주택서 방화 주민 6명 연기 흡입",
+    "slug": "2026-12-01-news-ansan-multifamily-house-arson-2026",
+    "cluster": "CBMidkFVX3lxTE1ObzFTNm5aQ0YyUnNXMlUwcVNRRFRHVzJUeXlIaE5tMHRITGpQbkJxYWo1Q09DUVdOYnRzMklpYnBiTnVpbWF1Nksxd2FVSm1NcDg3SHJxR0JvM0pGTUdfQVJqVlhxUGxiSUtrT1JwMjl6NUthanc",
+    "badge": "breaking",
+    "at": 1796090815.421404,
+    "country": "대한민국",
+    "category": "폭발·화재"
   }
 ]
