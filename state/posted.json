@@ -55170,5 +55170,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796127237
+  },
+  {
+    "slug": "2026-12-01-news-un-israel-war-crimes-lebanon-2026",
+    "event_ms": 1796121834000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 유엔 조사위, 레바논 충돌서 이스라엘 전쟁범죄 판단\n\n· 유엔 인권 보고서는 헤즈볼라와의 충돌 과정에서 범죄가 있었다고 밝혔습니다 (Al Jazeera·The Times of India)\n· 조사 결과에는 구조대원을 겨냥한 드론 공격 등이 포함됐습니다 (The Times of India)\n\n이번 유엔 보고서 발표에 대해 여러분은 어떻게 보십니까?\n\n출처: Al Jazeera·The Times of India·The Hindu 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "레바논"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18031599662699757",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgZ1xe8ING2",
+        "kind": "carousel",
+        "at": 1796123422
+      },
+      "youtube": {
+        "id": "wAKOOHQ1mkY",
+        "permalink": "https://youtube.com/shorts/wAKOOHQ1mkY",
+        "kind": "shorts",
+        "at": 1796123613
+      },
+      "tiktok": {
+        "id": "7714292243221253396",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714292243221253396",
+        "kind": "video",
+        "at": 1796123744
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796130575
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796130575
   }
 ]
