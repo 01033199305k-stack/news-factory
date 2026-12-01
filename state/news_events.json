@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "iran_underground_missile_city_unveiled_2026",
-    "topic": "이란 혁명수비대, 지하 미사일 기지 공개 사거리 2000km 제한 해제 발표",
-    "slug": "2026-11-11-news-iran-underground-missile-city-unveiled-2026",
-    "cluster": "CBMihwFBVV95cUxQV2lsaWZybGFXRnBSbGJWekg0YlUwaGpCMjVEVk1faTluay1kSkdvbTZ6Zy1Db1JGeV9wMk9MQVY0OWRIWHpmWVVtYl9DRUFaTllubkZtdmxnSjNWUk9paTQxbFBOYjlMOTBYcW5SODQtcUc2SloxNlY5MGxuYm9SOThkX1BYTDA",
-    "badge": "breaking",
-    "at": 1794342992.2731898,
-    "country": "이란",
-    "category": "국제"
-  },
-  {
-    "event_key": "california_dead_seabirds_2026",
-    "topic": "미국 캘리포니아 해안가서 바닷새 2,000마리 폐사",
-    "slug": "2026-11-11-news-california-dead-seabirds-2026",
-    "cluster": "CBMiggFBVV95cUxPZElFOENLNndlbm9ZaWRJdVNYVmdNLUZ0R2w4dkFldF81cXUxOE1lZjluTFNsRldtNkxBTk81b0xiQ1phdm5adVVKVDU1NWdFNUF1aV82cUtGZVQ5cF9Kb0xxQVhCMGlTNnNaWWRqbzY0WENEbkhqYmxkS3I2WDY2ZVVn",
-    "badge": "breaking",
-    "at": 1794344784.139261,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "russia_arkhangelsk_railway_bridge_collapse",
     "topic": "러시아 아르한겔스크주 철도교 붕괴 화물열차 탈선 및 여객 운행 차질",
     "slug": "2026-11-11-news-russia-arkhangelsk-railway-bridge-collapse",
@@ -2998,5 +2978,25 @@
     "at": 1796123377.046644,
     "country": "레바논",
     "category": "국제"
+  },
+  {
+    "event_key": "russia_st_petersburg_ukraine_drone_attack_2026",
+    "topic": "러시아 전역에 대규모 드론 공습",
+    "slug": "2026-12-01-news-russia-st-petersburg-ukraine-drone-attack-2026",
+    "cluster": "CBMiS0FVX3lxTE5WNVZzdTA1c212ZmttbWg3Und1a05vb2d1em5tLUlSQWZBbllCSXR1X1BBeG1BdzhpZnZ3VlZfb2pFaWdiS1dEd28tOA",
+    "badge": "breaking",
+    "at": 1796126923.618215,
+    "country": "러시아",
+    "category": "국제"
+  },
+  {
+    "event_key": "west_bank_israeli_settlers_church_arson_2026",
+    "topic": "서안지구 교회에 방화 공격 발생",
+    "slug": "2026-12-01-news-west-bank-israeli-settlers-church-arson-2026",
+    "cluster": "CBMirAFBVV95cUxPTzdFTndTN3JRRUNidXFKUnJKX193dm9FMWgzNnFQUXBDNGZaamhvMW1DRDBrZDRPQVRyTWxVc0N0M212Z1NxSi1rLVhUUU1kc2hCM3lBV0J6M2NHUjlWaWlWU0IwVGRWNlRhdlA1MzlEeDJvTTBTNUdMWVJhVjRiVE9KVzl1T3c2NndVb1JOdE5pbDlaYi1GVHg1aDRFNEdRUllTRGduZ1hXTnpU0gGyAUFVX3lxTFBJbjVMMUx4UjVzWjhHTzdHTjVGbGRuZ1c1TE1uOFB3a2Q0OE9XcmhaVHN5ZzNrcnR6NENuYVFGWm9PeE9QQXJhQ1QtRXowVUljZ01tQS1rYjV2UnRkc3owelcwOWFMMWNYMnhWcHJpdTlhV2FxZ29tbkhVUVIyRWcyQTFpbUhhRHJsWHR3UGo3RWl3T19sNmxfT3ptNTZTZVJpaGpPblAyaTMxdkhpVVhOVkE",
+    "badge": "breaking",
+    "at": 1796126949.9104753,
+    "country": "팔레스타인",
+    "category": "폭발·화재"
   }
 ]

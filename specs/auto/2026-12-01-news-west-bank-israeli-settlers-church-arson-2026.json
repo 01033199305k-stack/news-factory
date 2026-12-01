@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-01-news-west-bank-israeli-settlers-church-arson-2026",
+  "topic": "서안지구 교회에 방화 공격 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 18:54 KST",
+  "source": "Al Jazeera·BBC·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMirAFBVV95cUxPTzdFTndTN3JRRUNidXFKUnJKX193dm9FMWgzNnFQUXBDNGZaamhvMW1DRDBrZDRPQVRyTWxVc0N0M212Z1NxSi1rLVhUUU1kc2hCM3lBV0J6M2NHUjlWaWlWU0IwVGRWNlRhdlA1MzlEeDJvTTBTNUdMWVJhVjRiVE9KVzl1T3c2NndVb1JOdE5pbDlaYi1GVHg1aDRFNEdRUllTRGduZ1hXTnpU0gGyAUFVX3lxTFBJbjVMMUx4UjVzWjhHTzdHTjVGbGRuZ1c1TE1uOFB3a2Q0OE9XcmhaVHN5ZzNrcnR6NENuYVFGWm9PeE9QQXJhQ1QtRXowVUljZ01tQS1rYjV2UnRkc3owelcwOWFMMWNYMnhWcHJpdTlhV2FxZ29tbkhVUVIyRWcyQTFpbUhhRHJsWHR3UGo3RWl3T19sNmxfT3ptNTZTZVJpaGpPblAyaTMxdkhpVVhOVkE",
+    "related": [
+      [
+        "Israeli settlers target churches in attacks on Palestinian villages",
+        "Al Jazeera"
+      ],
+      [
+        "Israeli extremists set fire to churches in West Bank, drawing outrage",
+        "BBC"
+      ],
+      [
+        "UN says Israel may have committed war crimes in Lebanon since March, Hezbollah may have, too",
+        "The Times of Israel"
+      ],
+      [
+        "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank",
+        "Reuters"
+      ],
+      [
+        "Israeli settlers set fire to church in West Bank village",
+        "RTE.ie"
+      ]
+    ],
+    "event_key": "west_bank_israeli_settlers_church_arson_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "서안지구 교회에\n[[방화 공격]] 발생",
+      "sub": "이스라엘 극단주의 정착민들이 가톨릭 교회에 불을 질렀습니다",
+      "chips": [],
+      "alt": "서안지구 교회에 방화 공격 발생",
+      "map": {
+        "lat": 44.9719278,
+        "lon": -93.2463486,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "팔레스타인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "팔레스타인\n요르단강 서안지구",
+      "video_only": true,
+      "map": {
+        "lat": 44.9719278,
+        "lon": -93.2463486,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "요르단강 서안지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "가톨릭 교회 방화",
+          "d": "이스라엘 정착민들이 서안지구 마을의 가톨릭 교회에 불을 질렀습니다 (BBC·로이터)."
+        },
+        {
+          "t": "수도원 시설 공격",
+          "d": "정교회 수도원 건물도 극단주의 정착민들의 공격 대상이 됐습니다 (로이터)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이스라엘 정착민의 서안지구 교회 방화",
+        "가톨릭 교회 및 정교회 수도원 피해"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "RTE.ie",
+        "Reuters",
+        "The Times of Israel",
+        "2026.12.01 21:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘 극단주의 정착민들이 요르단강 서안지구의 교회들에 불을 질렀습니다.\n\n· 요르단강 서안지구 마을에서 가톨릭 교회에 방화 사건이 발생했습니다 (BBC·로이터)\n· 정교회 수도원 건물도 정착민들의 공격을 받았습니다 (로이터)\n· 극단주의자들의 방화 공격에 대해 큰 반발이 일고 있습니다 (BBC)\n\n출처: BBC·로이터·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "요르단강 서안지구에서 이스라엘 극단주의 정착민들이 교회에 불을 질렀습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 서안지구 마을 교회 건물에 방화 공격이 가해졌다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 정교회 수도원 시설도 함께 공격을 받았다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "인명 피해 여부와 정확한 파손 규모는 아직 확인되지 않고 있습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "서안지구 교회에\n[[불을 지른]] 이유",
+  "broll": [
+    "church exterior building",
+    "smoke rising night"
+  ],
+  "place_en": "West Bank"
+}

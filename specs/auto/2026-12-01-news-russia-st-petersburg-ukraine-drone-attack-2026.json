@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-01-news-russia-st-petersburg-ukraine-drone-attack-2026",
+  "topic": "러시아 전역에 대규모 드론 공습",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 18:27 KST",
+  "source": "Interesting Engineering·Kyiv Post·The Moscow Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiS0FVX3lxTE5WNVZzdTA1c212ZmttbWg3Und1a05vb2d1em5tLUlSQWZBbllCSXR1X1BBeG1BdzhpZnZ3VlZfb2pFaWdiS1dEd28tOA",
+    "related": [
+      [
+        "Explosions Rock St. Petersburg as Russia Claims 408 Drones Downed and MiG-31 Loss Is Reported",
+        "Kyiv Post"
+      ],
+      [
+        "Russia says drones shot down near Finland",
+        "Yle"
+      ],
+      [
+        "Russia's Leningrad Oblast comes under large-scale drone attack – videos",
+        "Українська правда"
+      ],
+      [
+        "Kaluga Region Man Killed as Ukraine Launches Strikes Across Russia",
+        "The Moscow Times"
+      ],
+      [
+        "US ally’s 45 drones targeted Russia as NATO ‘flying radar’ orbits nearby",
+        "Interesting Engineering"
+      ]
+    ],
+    "event_key": "russia_st_petersburg_ukraine_drone_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러시아 전역에\n[[대규모 드론]] 공습",
+      "sub": "상트페테르부르크 등 러시아 여러 지역에 폭발과 공습이 잇따랐습니다",
+      "chips": [],
+      "alt": "러시아 전역에 대규모 드론 공습",
+      "map": {
+        "lat": 59.9606739,
+        "lon": 30.1586551,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n상트페테르부르크",
+      "video_only": true,
+      "map": {
+        "lat": 59.9606739,
+        "lon": 30.1586551,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "상트페테르부르크"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "상트페테르부르크 폭발",
+          "d": "상트페테르부르크와 레닌그라드주 일대에 드론 공격으로 폭발이 일어났습니다 (키이우포스트·우크라인스카프라우다)."
+        },
+        {
+          "t": "주민 1명 사망",
+          "d": "칼루가주에서 드론 공격으로 주민 1명이 숨졌습니다 (모스크바타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아 여러 지역에 우크라이나 드론 공습",
+        "상트페테르부르크 일대 폭발 발생"
+      ],
+      "unconfirmed": [
+        "정확한 격추 수 및 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Interesting Engineering",
+        "Kyiv Post",
+        "The Moscow Times",
+        "Yle",
+        "Українська правда",
+        "2026.12.01 21:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아 상트페테르부르크 등 전역에 대규모 드론 공습이 발생했습니다.\n\n· 상트페테르부르크와 레닌그라드주 일대에서 드론 공격으로 폭발이 잇따랐습니다 (키이우포스트·우크라인스카프라우다)\n· 칼루가주에서는 드론 공격으로 1명이 숨진 것으로 전해졌습니다 (모스크바타임스)\n· 러시아 측은 전역에서 드론 수백 대를 격추했다고 주장했습니다 (키이우포스트)\n\n러시아 전역으로 확대되는 이번 공습 상황, 어떻게 보십니까?\n\n출처: 키이우포스트·모스크바타임스·우크라인스카프라우다 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아 상트페테르부르크와 여러 지역에 대규모 드론 공습이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "상트페테르부르크와 레닌그라드주 일대에서 드론 공격으로 폭발이 잇따랐습니다.",
+      "card": "map"
+    },
+    {
+      "text": "모스크바타임스는 칼루가주에서 드론 공격으로 1명이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "러시아 당국은 드론 수백 대를 격추했다고 주장했지만 정확한 피해 규모는 확인되지 않고 있습니다.",
+      "card": "check"
+    },
+    {
+      "text": "러시아 전역으로 퍼지는 공습 상황, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "러시아 전역에\n[[드론 공습]]",
+  "broll": [
+    "explosion night city",
+    "smoke rising cityscape"
+  ],
+  "place_en": "St. Petersburg, Russia"
+}
