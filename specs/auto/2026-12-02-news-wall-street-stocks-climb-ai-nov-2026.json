@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-02-news-wall-street-stocks-climb-ai-nov-2026",
+  "topic": "미국 증시, AI 반등세 힘입어 상승 마감",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 03:50 KST",
+  "source": "Bloomberg·Reuters·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz",
+    "related": [
+      [
+        "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap",
+        "Bloomberg"
+      ],
+      [
+        "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+        "Reuters"
+      ],
+      [
+        "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites",
+        "Yahoo Finance"
+      ],
+      [
+        "Stock Market Today: Nasdaq Ticks Higher at Open as Markets Continue to Stabilize",
+        "WSJ"
+      ],
+      [
+        "Stocks wrap up negative November on a positive note",
+        "Fox Business"
+      ]
+    ],
+    "event_key": "wall_street_stocks_climb_ai_nov_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 증시, [[AI]] 반등세 힘입어\n상승 마감",
+      "sub": "월스트리트 주요 지수 일제히 반등 기록",
+      "chips": [
+        {
+          "k": "주요 지수",
+          "v": "다우·S&P·나스닥"
+        },
+        {
+          "k": "상승 원동력",
+          "v": "AI 관련주 반등"
+        }
+      ],
+      "alt": "미국 증시, AI 반등세 힘입어 상승 마감",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "알파벳 등 반등",
+          "d": "알파벳을 비롯한 주요 AI 관련주가 상승세를 주도했습니다 (로이터)."
+        },
+        {
+          "t": "지수 동향",
+          "d": "다우존스와 S&P 500, 나스닥 지수가 모두 오름세를 보였습니다 (야후파이낸스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 증시 상승 마감 (블룸버그·로이터)",
+        "알파벳 등 AI 관련주 주가 반등 (로이터)"
+      ],
+      "unconfirmed": [
+        "향후 증시 추세 지속 여부",
+        "채권 시장에 미칠 최종 영향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg",
+        "Fox Business",
+        "Reuters",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.02 05:03 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 증시가 인공지능 관련주 반등에 힘입어 상승세로 거래를 마쳤습니다\n\n· 알파벳을 비롯한 주요 AI 관련주가 지수 상승을 주도했습니다 (로이터)\n· 다우존스와 S&P 500, 나스닥 지수가 모두 오름세를 기록했습니다 (야후파이낸스)\n\n여러분은 최근 인공지능 관련 주가의 흐름을 어떻게 보십니까?\n출처: 블룸버그·로이터·야후파이낸스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 증시가 인공지능 관련주 반등에 힘입어 상승세로 거래를 마쳤습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알파벳을 비롯한 주요 AI 관련주가 지수 상승을 주도했다고 로이터통신이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "다우존스와 S&P 500, 나스닥 지수가 모두 오름세를 기록했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 증시의 상승세가 이어질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 최근 인공지능 관련 주가의 흐름을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국 [[증시]]가\n반등한 이유는?",
+  "broll": [
+    "stock exchange screen",
+    "financial chart graph"
+  ],
+  "place_en": "New York, USA"
+}

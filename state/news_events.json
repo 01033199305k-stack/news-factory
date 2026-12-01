@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "korea_bundang_bus_pile_up_2026",
-    "topic": "분당서 버스 10여 대 연쇄 추돌 사고",
-    "slug": "2026-11-11-news-korea-bundang-bus-pile-up-2026",
-    "cluster": "CBMid0FVX3lxTE03RlNKS2p5ekJWN1FlS1hVam9EdGhjOW9HSlhQNGIyREdPN3ZCbFRGNkdELWp0MDVaOEkxZGNpQmN5aUJUY0E0ekZEeWgtVXNnWFk5Z1RSbnk3cktfVlNhcDdlVDVyV3RFWlJVV2xaLW9Hal9fUks40gF3QVVfeXFMTXdQQ1c1VXU0bjcwWTNyZm9hRlRvNUpBS0taeUdTc2RySkU3X1hRUUdJWWZzeWxKUkFqODdGZXgydFlranJOZDRvX0xNOV96Sm8zZElaQWdxQ29RRWRZM0RrNUVkMnZ4dWxHSWM5VEhpOHNXOURxeEU",
-    "badge": "breaking",
-    "at": 1794355756.6625438,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
-    "event_key": "latvia_lithuania_belarus_border_air_threat_alert_2026",
-    "topic": "라트비아·리투아니아 공중 위협 경보",
-    "slug": "2026-11-11-news-latvia-lithuania-belarus-border-air-threat-alert-2026",
-    "cluster": "CBMilwFBVV95cUxNQWx6TkpxdU5NeldhTTlsMTA2RklPdlVIZnYwWkZJcXVvUTkxM081UnROWUZ0Vzd0TUFwZFRQbWxLalNZUUszM3FldUlmSEpaemJLdV82NnB4Uk5mcjhMQ2h6dGVvWnpUY1d3SEc1UE9Zck1DVkVWbURmMG13VmM1R1RnNFYzT3lIOEt1TmtOdjA0bzB4MWtr",
-    "badge": "breaking",
-    "at": 1794359524.3271852,
-    "country": "라트비아",
-    "category": "국제"
-  },
-  {
     "event_key": "korea_army_self_propelled_artillery_collision_2026",
     "topic": "국도 달리던 자주포에 민간 차 추돌로 2명 사상",
     "slug": "2026-11-11-news-korea-army-self-propelled-artillery-collision-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796153669.7614717,
     "country": "모리타니",
     "category": "사고"
+  },
+  {
+    "event_key": "wall_street_stocks_climb_ai_nov_2026",
+    "topic": "미국 증시, AI 반등세 힘입어 상승 마감",
+    "slug": "2026-12-02-news-wall-street-stocks-climb-ai-nov-2026",
+    "cluster": "CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz",
+    "badge": "breaking",
+    "at": 1796155421.5144253,
+    "country": "미국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "michael_caine_death_2026",
+    "topic": "영화 '배트맨' 출연한 원로 배우 마이클 케인 별세",
+    "slug": "2026-12-02-news-michael-caine-death-2026",
+    "cluster": "CBMiVkFVX3lxTE1URmRiT2RQUkxJZ01leGJlRDBQX0ZoRUpZYXRNb1BZN0VkMDNqQmxsYUc4T3VhZVFWbjFaYUdKR3NnYm1qVWxmcW1LZ2d2N18waXFvRmZB",
+    "badge": "breaking",
+    "at": 1796155435.467278,
+    "country": "영국",
+    "category": "기타 사건"
   }
 ]
