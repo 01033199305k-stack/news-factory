@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "drc_mutiny_soldiers_death_penalty_2026",
-    "topic": "콩고민주공화국 군인 66명 사형",
-    "slug": "2026-11-10-news-drc-mutiny-soldiers-death-penalty-2026",
-    "cluster": "CBMiiwFBVV95cUxPSjVOS0xsWkJOSG44NjhUVnlmVjBuTXRUb05wOEtGZ2w5Tnh4VXhaV3MtYURnVnlHaFpQSVZIeVB4ZDdPcllnTW52VXFabkRFaVFveF9YbkhhT1huUi13SUtCV0VNcVQzd0gyWmtqa0x1N1RaWENoOUpFZUlHRm1ZTjgzZklNbV9hYjk0",
-    "badge": "breaking",
-    "at": 1794323904.1272235,
-    "country": "콩고민주공화국",
-    "category": "국제"
-  },
-  {
     "event_key": "us_army_soldier_arrested_uk_russia_espionage_2026",
     "topic": "영국서 체포된 미군 병사 러시아 연루 혐의 조사",
     "slug": "2026-11-11-news-us-army-soldier-arrested-uk-russia-espionage-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796097809.4026163,
     "country": "콜롬비아",
     "category": "사고"
+  },
+  {
+    "event_key": "saudi_gas_facility_houthi_drone_attack_2026",
+    "topic": "사우디 가스 시설 후티 드론 공격받아",
+    "slug": "2026-12-01-news-saudi-gas-facility-houthi-drone-attack-2026",
+    "cluster": "CBMinAFBVV95cUxQRGc0UHEwSjZfVEVTa1N1Y3J5NG1LcmZJOXkyWmo3XzlfRjZFUmxHdm9EQS1vd1paUjhTcU9LQ2xSMWpwMlFXUHJ1TmhoTVh0ZnRVSE1hS1FENjBydmNSOEZmcXFQNFowa1NDMXZCTkdjRWZlRTVXeENxQ0FGbUNqZTJNZnFZWUtYM3F0OFExdDRsUGtVRzZidlpzakU",
+    "badge": "breaking",
+    "at": 1796101630.3467767,
+    "country": "사우디아라비아",
+    "category": "국제"
   }
 ]

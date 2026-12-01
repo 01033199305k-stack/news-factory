@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-01-news-saudi-gas-facility-houthi-drone-attack-2026",
+  "topic": "사우디 가스 시설 후티 드론 공격받아",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 13:27 KST",
+  "source": "Al Jazeera·BBC·NDTV 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinAFBVV95cUxQRGc0UHEwSjZfVEVTa1N1Y3J5NG1LcmZJOXkyWmo3XzlfRjZFUmxHdm9EQS1vd1paUjhTcU9LQ2xSMWpwMlFXUHJ1TmhoTVh0ZnRVSE1hS1FENjBydmNSOEZmcXFQNFowa1NDMXZCTkdjRWZlRTVXeENxQ0FGbUNqZTJNZnFZWUtYM3F0OFExdDRsUGtVRzZidlpzakU",
+    "related": [
+      [
+        "Houthi drone attack sparks fire at Saudi gas plant",
+        "Arab News"
+      ],
+      [
+        "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+        "Al Jazeera"
+      ],
+      [
+        "Saudi coalition, Houthis trade strikes after evacuation warnings",
+        "The Hindu"
+      ],
+      [
+        "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+        "BBC"
+      ],
+      [
+        "Saudi Coalition's Yemen Port Evacuation Warning Prompts Houthi Attack Threats",
+        "NDTV"
+      ]
+    ],
+    "event_key": "saudi_gas_facility_houthi_drone_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[사우디]] 가스 시설\n후티 드론 공격받아",
+      "sub": "제다 항구도 타격 표적…연합군과 공격 주고받아",
+      "chips": [],
+      "alt": "사우디 가스 시설 후티 드론 공격받아",
+      "map": {
+        "lat": 21.5504432,
+        "lon": 39.1742363,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n제다",
+      "video_only": true,
+      "map": {
+        "lat": 21.5504432,
+        "lon": 39.1742363,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "제다"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "가스 공장 화재 발생",
+          "d": "후티 반군의 드론 공격으로 사우디아라비아 가스 시설에서 화재가 일어났습니다 (아랍뉴스·BBC)."
+        },
+        {
+          "t": "제다 항구도 표적",
+          "d": "후티 반군은 사우디 가스 시설과 제다 항구를 겨냥해 공격을 감행했다고 밝혔습니다 (BBC·NDTV)."
+        },
+        {
+          "t": "사우디 연합군 맞대응",
+          "d": "사우디 연합군과 후티 반군이 대피 경고 후 타격을 주고받았습니다 (더힌두)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사우디 가스 시설 드론 공격",
+        "가스 공장 화재 발생",
+        "제다 항구 표적 공격"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 규모",
+        "가스 시설 피해 정도"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Arab News",
+        "BBC",
+        "NDTV",
+        "The Hindu",
+        "2026.12.01 14:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 후티 반군이 사우디아라비아 가스 시설을 드론으로 공격했습니다.\n\n· 후티 반군의 드론 공격으로 사우디 가스 공장에서 화재 발생 (아랍뉴스·BBC)\n· 후티 반군은 제다 항구와 가스 시설을 표적으로 삼았다고 밝힘 (BBC·NDTV)\n· 사우디 연합군과 후티 반군이 대피 경고 속 타격을 주고받음 (더힌두)\n\n중동 지역의 긴장, 어떻게 보십니까?\n\n출처: 아랍뉴스·BBC·NDTV·더힌두 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "사우디아라비아의 가스 시설이 후티 반군의 드론 공격을 받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "제다 항구와 가스 공장에서 화재가 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "사우디 연합군과 후티 반군은 대피 경고 속에 타격을 주고받았습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 인명 피해는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "중동 지역의 긴장, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[사우디]] 가스 공장\n드론 공격받아",
+  "broll": [
+    "natural gas plant",
+    "oil refinery night"
+  ],
+  "place_en": "Jeddah, Saudi Arabia"
+}
