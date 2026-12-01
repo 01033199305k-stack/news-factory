@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-02-news-southern-california-major-storm-flood-2026",
+  "topic": "미 캘리포니아 남부에 폭우와 홍수 직면",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 03:27 KST",
+  "source": "BBC·CNN·ABC7 Los Angeles 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihwFBVV95cUxQNmVlWFMzMTdzUG5HZ25IUF8teDRJbWpyaVphcFhNT1BIQ3VfTmhBM0RVNG1vV2Jaay1GMWc4WTBLWnhhUkk5Wks3U2ZkeFFDb1NpdnpLOXdxdWw5b2VlaFhobnl4cWxHdU95VmdRMXhPMGFMeWxJSm5mU04wOE5nM1NuX1hpOTA",
+    "related": [
+      [
+        "LA storms latest: Floodwater keeps rising in Southern California as heaviest rain moves into LA metro",
+        "CNN"
+      ],
+      [
+        "Widespread flooding, mudflows, rescues hit Ventura County as storm moves toward L.A.",
+        "Los Angeles Times"
+      ],
+      [
+        "Storm drenches Wrightwood amid concerns of debris flow",
+        "ABC7 Los Angeles"
+      ],
+      [
+        "Los Angeles braces for flash flooding as torrential rainstorm hits",
+        "BBC"
+      ],
+      [
+        "Southern California rain totals surge past 9 inches in some areas: Here are the latest numbers",
+        "KTLA"
+      ]
+    ],
+    "event_key": "southern_california_major_storm_flood_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 캘리포니아 남부에\n[[폭우와 홍수]] 직면",
+      "sub": "벤추라 카운티 등에서 침수와 구조 작업 이어져",
+      "chips": [
+        {
+          "k": "강수량",
+          "v": "9인치 이상"
+        }
+      ],
+      "alt": "미 캘리포니아 남부에 폭우와 홍수 직면",
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n로스앤젤레스",
+      "video_only": true,
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "로스앤젤레스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "홍수 피해",
+          "d": "일부 지역 누적 강수량이 9인치를 넘었습니다 (KTLA)."
+        },
+        {
+          "t": "구조 활동",
+          "d": "벤추라 카운티 등에서 침수와 구조 작업이 진행 중입니다 (LA 타임스·CNN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "폭우 및 홍수 발생 (CNN·BBC)",
+        "일부 지역 강수량 9인치 초과 (KTLA)"
+      ],
+      "unconfirmed": [
+        "정확한 총 피해 규모 및 인명 피해 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC7 Los Angeles",
+        "BBC",
+        "CNN",
+        "KTLA",
+        "Los Angeles Times",
+        "2026.12.02 06:26 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 캘리포니아 남부에 폭우와 홍수 직면 (CNN·BBC)\n\n· 일부 지역 누적 강수량이 9인치를 넘어섰습니다 (KTLA)\n· 벤추라 카운티 등에서 침수와 구조 작업이 진행 중입니다 (LA 타임스·CNN)\n\n출처: CNN·LA 타임스·BBC·KTLA 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 캘리포니아 남부에 폭우와 홍수가 덮쳤습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "일부 지역은 누적 강수량이 9인치를 넘었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "벤추라 카운티 등에서 침수와 구조 작업이 이어지고 있습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "미 캘리포니아 남부에서\n[[폭우]]로 일어난 일은?",
+  "broll": [
+    "flood water street",
+    "heavy rain highway"
+  ],
+  "place_en": "Los Angeles, California, USA"
+}

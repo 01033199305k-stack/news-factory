@@ -1,20 +1,20 @@
 [
   {
-    "slug": "2026-12-02-news-el-nino-la-nina-shift-study-2026",
-    "event_ms": 1796154000000,
-    "category": "경제·과학",
+    "slug": "2026-12-02-news-southern-california-major-storm-flood-2026",
+    "event_ms": 1796149620000,
+    "category": "재난",
     "images": [
       "01_cover.png",
       "02_points.png",
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 지구 온난화로 엘니뇨 발생 확률이 6배 높아졌습니다\n\n· 현재 엘니뇨 현상이 더욱 강력해졌습니다 (가디언·인디펜던트)\n· 2027년에 엘니뇨가 붕괴하고 라니냐로 전환될 수 있다는 전망이 나왔습니다 (인디펜던트·Severe Weather Europe)\n\n여러분은 최근의 이상 기후 현상을 어떻게 보십니까?\n\n출처: 가디언·인디펜던트 보도 종합",
+    "text": "[속보] 미 캘리포니아 남부에 폭우와 홍수 직면 (CNN·BBC)\n\n· 일부 지역 누적 강수량이 9인치를 넘어섰습니다 (KTLA)\n· 벤추라 카운티 등에서 침수와 구조 작업이 진행 중입니다 (LA 타임스·CNN)\n\n출처: CNN·LA 타임스·BBC·KTLA 보도 종합",
     "topic_tag": "해외사건사고",
     "hashtags": [
       "해외사건사고",
-      "경제과학",
-      "세계"
+      "재난",
+      "미국"
     ],
     "uploaded": [
       "01_cover.jpg",
@@ -25,23 +25,19 @@
     ],
     "done": {
       "threads": {
-        "id": "18488960473112321",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/Dga3m6eH3F1",
+        "id": "18363025144220115",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dga8aqsm0gM",
         "kind": "carousel",
-        "at": 1796157942
+        "at": 1796160459
       },
       "youtube": {
-        "skipped": "유튜브는 한국·주요국 관련 소식만",
-        "at": 1796158079
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796159281
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1796160539
       }
     },
     "attempts": {
-      "instagram": 3,
-      "tiktok": 2
+      "instagram": 1,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }
