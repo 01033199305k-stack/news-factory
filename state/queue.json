@@ -81,11 +81,52 @@
         "permalink": "https://youtube.com/shorts/xxvMXyHlD4s",
         "kind": "shorts",
         "at": 1796097265
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796097949
       }
     },
     "attempts": {
-      "instagram": 2,
+      "instagram": 3,
       "tiktok": 1
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-01-news-colombia-cargo-ship-explosion-2026",
+    "event_ms": 1796087040000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 콜롬비아 화물선서 가스통 폭발…부상 15명·실종 6명\n\n· 가스 실린더를 싣고 이동하던 화물선에서 폭발 사고가 일어났습니다 (The Times of India·The Hindu)\n· 이 사고로 15명이 다쳤고 6명이 실종되었습니다 (Euronews·News On AIR)\n\n출처: The Times of India·The Hindu·Euronews 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "콜롬비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18155466136553969",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgZFAVijX7f",
+        "kind": "carousel",
+        "at": 1796097851
+      }
+    },
+    "attempts": {
+      "instagram": 1
     },
     "video": "video.mp4"
   }

@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-01-news-colombia-cargo-ship-explosion-2026",
+  "topic": "콜롬비아 화물선서 가스통 폭발 15명 부상·6명 실종",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 10:04 KST",
+  "source": "The Hindu·The Times of India·Euronews.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi-AFBVV95cUxPWEhqWTVKajE3NFZYV1ljaGZWQ3REdDBmUElPVnJ6YkJfcTFQOEVqanhkc0ZmTG5zWjJGZ3pyVVhSc3dwcTF3MDFYQjVfRDJrcUVRZzN6aTlfTFVqalRnYzcxSW5DMmFBdFQ5anZWckszY3ZQVmhxRzdLM1hyLXNTQUpHS1hId0M0T0tFNDF3M21rd1BTZWxxcXpWV0x3RG14bU9WN2diMW5EeV8xcXBGdmFHSGtDd0RXd1VaTHpQZHV4bG1Lc2c4UWlCTGJTTGhRY1NibjJyQWJIU3FGSVAzanhXTnZnZ3l2Nk56R0MtNnhXclgxVExpbQ",
+    "related": [
+      [
+        "Watch: Cargo ship carrying gas cylinders explodes in Colombia, 15 injured, six missing",
+        "The Times of India"
+      ],
+      [
+        "Six missing, 15 injured in explosion on Colombian cargo ship",
+        "The Hindu"
+      ],
+      [
+        "Colombia cargo ship explosion injures 15, six remain missing",
+        "News On AIR"
+      ],
+      [
+        "Six missing, 15 injured after ship explodes in Colombia",
+        "Bangladesh Sangbad Sangstha (BSS)"
+      ],
+      [
+        "Six missing and 15 injured after explosion on ship in Colombia",
+        "Euronews.com"
+      ]
+    ],
+    "event_key": "colombia_cargo_ship_explosion_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "콜롬비아 화물선서 가스통 폭발\n[[15명 부상·6명 실종]]",
+      "sub": "가스 실린더 적재 선박에서 사고 발생",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "15명"
+        },
+        {
+          "k": "실종",
+          "v": "6명"
+        }
+      ],
+      "alt": "콜롬비아 화물선서 가스통 폭발 15명 부상·6명 실종",
+      "map": {
+        "lat": 4.099917,
+        "lon": -72.9088133,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "콜롬비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "콜롬비아",
+      "video_only": true,
+      "map": {
+        "lat": 4.099917,
+        "lon": -72.9088133,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "콜롬비아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 선박",
+          "d": "가스 실린더를 운반하던 화물선에서 폭발이 발생했습니다 (The Times of India·The Hindu 보도 종합)."
+        },
+        {
+          "t": "인명 피해",
+          "d": "15명이 다쳤으며 6명이 실종된 상태입니다 (Euronews)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "콜롬비아 화물선 가스통 폭발",
+        "부상 15명, 실종 6명"
+      ],
+      "unconfirmed": [
+        "폭발 정확한 원인",
+        "실종자 수색 결과"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bangladesh Sangbad Sangstha (BSS)",
+        "Euronews.com",
+        "News On AIR",
+        "The Hindu",
+        "The Times of India",
+        "2026.12.01 13:03 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 콜롬비아 화물선서 가스통 폭발…부상 15명·실종 6명\n\n· 가스 실린더를 싣고 이동하던 화물선에서 폭발 사고가 일어났습니다 (The Times of India·The Hindu)\n· 이 사고로 15명이 다쳤고 6명이 실종되었습니다 (Euronews·News On AIR)\n\n출처: The Times of India·The Hindu·Euronews 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "콜롬비아에서 가스 실린더를 실은 화물선이 폭발했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "The Times of India 등은 이 사고로 15명이 다치고 6명이 실종됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 폭발 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "콜롬비아 화물선서\n벌어진 [[폭발]]",
+  "broll": [
+    "cargo ship port explosion",
+    "coast guard rescue boat"
+  ],
+  "place_en": "Colombia"
+}

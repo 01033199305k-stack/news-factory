@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_russia_refinery_attacks_2026",
-    "topic": "우크라 공습에 러시아 휘발유 판매 제한",
-    "slug": "2026-11-10-news-ukraine-russia-refinery-attacks-2026",
-    "cluster": "CBMixgFBVV95cUxPTXJUZnFVTVJmR25VaW9YQkhwMTJEM0FzTWVHLXRZOFpXV09zN18zd1RIOThGTHdiVUVmbVFnbnJqRUhfQzdSQzBDTHFLUUxtSEI3YkZyNFQ0RzdlQ3oxMVRHb1d2YUNBa3hIbWQ3VWxmYTBNaWpiVmdjOXB4ZDlzMFhQQk10a1FZWkhWem81TGNaS0JFc25FNUV6eFVhd2RIYldEQTlCU051VUFlalpnSlBoYzdOVFFFNVN4cjNjRjVuX05jNGc",
-    "badge": "breaking",
-    "at": 1794322939.2257314,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "drc_mutiny_soldiers_death_penalty_2026",
     "topic": "콩고민주공화국 군인 66명 사형",
     "slug": "2026-11-10-news-drc-mutiny-soldiers-death-penalty-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796097082.360772,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "colombia_cargo_ship_explosion_2026",
+    "topic": "콜롬비아 화물선서 가스통 폭발 15명 부상·6명 실종",
+    "slug": "2026-12-01-news-colombia-cargo-ship-explosion-2026",
+    "cluster": "CBMi-AFBVV95cUxPWEhqWTVKajE3NFZYV1ljaGZWQ3REdDBmUElPVnJ6YkJfcTFQOEVqanhkc0ZmTG5zWjJGZ3pyVVhSc3dwcTF3MDFYQjVfRDJrcUVRZzN6aTlfTFVqalRnYzcxSW5DMmFBdFQ5anZWckszY3ZQVmhxRzdLM1hyLXNTQUpHS1hId0M0T0tFNDF3M21rd1BTZWxxcXpWV0x3RG14bU9WN2diMW5EeV8xcXBGdmFHSGtDd0RXd1VaTHpQZHV4bG1Lc2c4UWlCTGJTTGhRY1NibjJyQWJIU3FGSVAzanhXTnZnZ3l2Nk56R0MtNnhXclgxVExpbQ",
+    "badge": "breaking",
+    "at": 1796097809.4026163,
+    "country": "콜롬비아",
+    "category": "사고"
   }
 ]
