@@ -55756,5 +55756,59 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796162879
+  },
+  {
+    "slug": "2026-12-02-news-pakistan-troops-saudi-arabia-deployment",
+    "event_ms": 1796157934000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 파키스탄, 사우디아라비아에 군대 파견 공식 확인\n\n· 후티 반군의 지속된 공격에 대응하기 위한 방어 강화 조치입니다 (NPR·Al Jazeera)\n\n여러분은 이번 파키스탄의 사우디 군대 파견 결정, 어떻게 보십니까?\n\n출처: Fox News·NPR·Al Jazeera·DW.com·Breaking Defense 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "사우디아라비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18103749986534875",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgbBOFNo_rD",
+        "kind": "carousel",
+        "at": 1796162981
+      },
+      "youtube": {
+        "id": "O5pgxh1bwZg",
+        "permalink": "https://youtube.com/shorts/O5pgxh1bwZg",
+        "kind": "shorts",
+        "at": 1796163104
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796163480
+      },
+      "tiktok": {
+        "failed": "틱톡 게시 실패 (Buffer 6b0f4a2e5cc14d2c86a0f9b4): TikTok has detected a large number of posts published through the API for this channel. Wait 24 hours before trying to publish again.",
+        "at": 1796164255
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796164255
   }
 ]
