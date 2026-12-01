@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-01-news-fort-hood-shooter-execution-pause-2026",
+  "topic": "포트 후드 총격범 처형 법원 명령으로 연기",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 07:26 KST",
+  "source": "AP News·BBC·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE8xY1ZDV2FWWG93VHR4U3VfSEZHQ2w2djRXUlJjc2REY1hUMDAwQ1diLU02bkF6dFliLXhhWUh6UGF5SlI0OF9MTFYxRHJUT0VZREVvdUNJSlBpRVk",
+    "related": [
+      [
+        "Judge pauses Fort Hood attacker Nidal Hasan's planned execution",
+        "BBC"
+      ],
+      [
+        "Judge pauses firing squad execution for Fort Hood shooter Nidal Hasan",
+        "CNN"
+      ],
+      [
+        "Judge Delays Execution of Fort Hood Shooter",
+        "The New York Times"
+      ],
+      [
+        "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
+        "AP News"
+      ],
+      [
+        "MICHAEL RUIZ: Fort Hood gunman revives rejected Taliban defense with days left before scheduled execution",
+        "Fox News"
+      ]
+    ],
+    "event_key": "fort_hood_shooter_execution_pause_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "포트 후드 총격범 [[처형]]\n법원 명령으로 연기",
+      "sub": "2009년 13명을 살해한 사건입니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "13명"
+        }
+      ],
+      "alt": "포트 후드 총격범 처형 법원 명령으로 연기",
+      "map": {
+        "lat": 31.2012636,
+        "lon": -97.708425,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n포트 후드",
+      "video_only": true,
+      "map": {
+        "lat": 31.2012636,
+        "lon": -97.708425,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "포트 후드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "처형 연기",
+          "d": "연방 판사가 예정됐던 사형 집행을 일시 중단시켰습니다 (BBC·CNN·AP)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "처형 일시 중단 (BBC·CNN·AP)",
+        "2009년 포트 후드 총기 난동 사건 (AP)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "향후 재판 및 사형 집행 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "BBC",
+        "CNN",
+        "Fox News",
+        "The New York Times",
+        "2026.12.01 09:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 포트 후드 총격범 처형이 법원 명령으로 연기됐습니다\n\n· 연방 판사가 예정됐던 사형 집행을 일시 중단시켰습니다 (BBC·CNN·AP)\n· 2009년 총기 난동으로 13명이 숨진 사건입니다 (AP)\n\n출처: BBC·CNN·AP·NYT 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "포트 후드 총격범의 사형 집행이 법원 명령으로 연기됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "연방 판사는 예정됐던 처형을 일시 중단시켰다고 AP 통신이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "2009년 총기 난동으로 13명이 숨진 사건입니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 재판 및 사형 집행 일정은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "포트 후드 총격범\n[[사형 집행]] 연기",
+  "broll": [
+    "courtroom judge gavel",
+    "prison exterior fence"
+  ],
+  "place_en": "Fort Hood, Texas, USA"
+}
