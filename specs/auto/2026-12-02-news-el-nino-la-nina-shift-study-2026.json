@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-02-news-el-nino-la-nina-shift-study-2026",
+  "topic": "지구 온난화로 엘니뇨 현상 더 강력해졌습니다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 04:40 KST",
+  "source": "The Guardian·The Independent·IFLScience 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi1gFBVV95cUxQcmdoNkVmbnVZNmFYY2pIdUMyR2lvbTJCdTIxZWVJV0tORzlfZUJyYmpTTFlQWmNIRnNLbU90MDR4a0V3LU1wLVdPbThDQVpNaDdZZHotUVRscFRjSGtJZ0stZlBRejl6T1pCX29Fa2ZrQVpzU3dNWF9oSGpVekxOTkZVTUl0NkRFNkQwMTJfaUxLQ3l2QWY1S2xVWUlkZExOMGlsSVJVZ3NzcVU2QVI5bk55R3hoQ2xKR3FjUzUzUE9XTVlIalFrR3B6aTE0QjlTM0tLVjJ3",
+    "related": [
+      [
+        "Global heating makes current El Niño six times more likely and more intense, study finds",
+        "The Guardian"
+      ],
+      [
+        "‘Super’ El Nino could be about to take a dramatic turn, forecaster warns",
+        "The Independent"
+      ],
+      [
+        "Early Signs Point to a Super El Niño Collapse and a Shift to La Niña in 2027",
+        "Severe Weather Europe"
+      ],
+      [
+        "El Niño Is Strengthening. Here’s Where Its Effects Are Already Showing Up",
+        "Time Magazine"
+      ],
+      [
+        "El Niño Is Reaching Its Peak, So Exactly How Record-Breaking Will It Be? That's A Complicated Question",
+        "IFLScience"
+      ]
+    ],
+    "event_key": "el_nino_la_nina_shift_study_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "지구 온난화로 [[엘니뇨]] 현상\n더 강력해졌습니다",
+      "sub": "2027년 라니냐 전환 가능성 제기",
+      "chips": [
+        {
+          "k": "발생 확률",
+          "v": "6배 증가"
+        }
+      ],
+      "alt": "지구 온난화로 엘니뇨 현상 더 강력해졌습니다",
+      "map": {
+        "lat": 55.702215,
+        "lon": 12.5592485,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "세계"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "세계",
+      "video_only": true,
+      "map": {
+        "lat": 55.702215,
+        "lon": 12.5592485,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "세계"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "연구 결과",
+          "d": "가디언은 지구 온난화로 현재 엘니뇨 발생 확률이 6배 높아졌다고 보도했습니다."
+        },
+        {
+          "t": "향후 전망",
+          "d": "매체들은 2027년에 엘니뇨가 붕괴하고 라니냐로 전환될 수 있다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "엘니뇨 발생 확률 6배 증가",
+        "2027년 라니냐 전환 가능성"
+      ],
+      "unconfirmed": [
+        "정확한 기상 변화의 영향 범위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "IFLScience",
+        "Severe Weather Europe",
+        "The Guardian",
+        "The Independent",
+        "Time Magazine",
+        "2026.12.02 05:44 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 지구 온난화로 엘니뇨 발생 확률이 6배 높아졌습니다\n\n· 현재 엘니뇨 현상이 더욱 강력해졌습니다 (가디언·인디펜던트)\n· 2027년에 엘니뇨가 붕괴하고 라니냐로 전환될 수 있다는 전망이 나왔습니다 (인디펜던트·Severe Weather Europe)\n\n여러분은 최근의 이상 기후 현상을 어떻게 보십니까?\n\n출처: 가디언·인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "지구 온난화로 엘니뇨 발생 확률이 6배 높아졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언은 현재 엘니뇨 현상이 더욱 강력해졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "2027년에 엘니뇨가 붕괴하고 라니냐로 전환될 수 있다는 전망이 제기됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 기상 변화의 영향 범위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 최근의 이상 기후 현상을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "기후 변화 어떻게 보십니까?"
+    }
+  ],
+  "hook": "지구 온난화로\n[[엘니뇨]]에 생긴 일",
+  "broll": [
+    "earth atmosphere space",
+    "ocean waves storm"
+  ],
+  "place_en": "Global"
+}

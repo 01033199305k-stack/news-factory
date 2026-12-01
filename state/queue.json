@@ -1,7 +1,7 @@
 [
   {
-    "slug": "2026-12-02-news-wall-street-stocks-climb-ai-nov-2026",
-    "event_ms": 1796151041000,
+    "slug": "2026-12-02-news-el-nino-la-nina-shift-study-2026",
+    "event_ms": 1796154000000,
     "category": "경제·과학",
     "images": [
       "01_cover.png",
@@ -9,12 +9,12 @@
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 미국 증시가 인공지능 관련주 반등에 힘입어 상승세로 거래를 마쳤습니다\n\n· 알파벳을 비롯한 주요 AI 관련주가 지수 상승을 주도했습니다 (로이터)\n· 다우존스와 S&P 500, 나스닥 지수가 모두 오름세를 기록했습니다 (야후파이낸스)\n\n여러분은 최근 인공지능 관련 주가의 흐름을 어떻게 보십니까?\n출처: 블룸버그·로이터·야후파이낸스 보도 종합",
+    "text": "[속보] 지구 온난화로 엘니뇨 발생 확률이 6배 높아졌습니다\n\n· 현재 엘니뇨 현상이 더욱 강력해졌습니다 (가디언·인디펜던트)\n· 2027년에 엘니뇨가 붕괴하고 라니냐로 전환될 수 있다는 전망이 나왔습니다 (인디펜던트·Severe Weather Europe)\n\n여러분은 최근의 이상 기후 현상을 어떻게 보십니까?\n\n출처: 가디언·인디펜던트 보도 종합",
     "topic_tag": "해외사건사고",
     "hashtags": [
       "해외사건사고",
       "경제과학",
-      "미국"
+      "세계"
     ],
     "uploaded": [
       "01_cover.jpg",
@@ -25,71 +25,19 @@
     ],
     "done": {
       "threads": {
-        "id": "18136721245766755",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgay9QEj5CO",
+        "id": "18488960473112321",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dga3m6eH3F1",
         "kind": "carousel",
-        "at": 1796155502
+        "at": 1796157942
       },
       "youtube": {
-        "id": "CAviGQKxIGY",
-        "permalink": "https://youtube.com/shorts/CAviGQKxIGY",
-        "kind": "shorts",
-        "at": 1796156671
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796157276
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1796158079
       }
     },
     "attempts": {
-      "instagram": 3,
-      "tiktok": 2
-    },
-    "video": "video.mp4"
-  },
-  {
-    "slug": "2026-12-02-news-michael-caine-death-2026",
-    "event_ms": 1796154149000,
-    "category": "기타 사건",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 배트맨 시리즈 등에 출연한 원로 영화배우 마이클 케인이 별세했습니다\n\n· 고인은 향년 93세의 나이로 세상을 떠났습니다 (BBC)\n· 아카데미상을 수상하며 영화계의 거장으로 사랑받았습니다 (워싱턴 포스트)\n\n출처: BBC·뉴욕타임스·워싱턴 포스트 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "기타 사건",
-      "영국"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "17970747141238139",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DgazCSxj2UI",
-        "kind": "carousel",
-        "at": 1796155544
-      },
-      "youtube": {
-        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
-        "at": 1796156681
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796157276
-      }
-    },
-    "attempts": {
-      "instagram": 3,
-      "tiktok": 2
+      "instagram": 1,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }
