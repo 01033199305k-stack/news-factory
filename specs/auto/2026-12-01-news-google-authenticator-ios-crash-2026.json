@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-01-news-google-authenticator-ios-crash-2026",
+  "topic": "구글 인증기 앱 업데이트 후 iOS 27 이용자 접속 오류 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.01 11:06 KST",
+  "source": "9to5Mac·BleepingComputer·MacRumors 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMif0FVX3lxTE9vTHBpcHlMN1B2ZzlIYmxWdE5lNXgxeDNXdjM4OGdYak9iU1FSb3dwOUY4Zlp2Y2xDZEFKTTlYc0ZpcWhqbHZrbEF5RWo3cVdsNHp5NzhER2pMTnktaEh2aFlrdnBWTnhkS3E0WXN1M1V3MGRPaDRLZUZORS1BZkE",
+    "related": [
+      [
+        "PSA: Don't Update Google Authenticator on iOS 27 Right Now",
+        "MacRumors"
+      ],
+      [
+        "New Google Authenticator update locks iOS 27 users out of accounts",
+        "BleepingComputer"
+      ],
+      [
+        "If you use Google Authenticator on iPhone or iPad, skip the latest update",
+        "9to5Mac"
+      ],
+      [
+        "Google Authenticator update crashes on some iPhones, cutting off 2FA codes",
+        "RuntimeWire"
+      ],
+      [
+        "Google Authenticator 5.2.2 crashes on iOS 27 and blocks 2FA codes",
+        "ShiftDelete.Net"
+      ]
+    ],
+    "event_key": "google_authenticator_ios_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "구글 인증기 앱 업데이트 후\niOS 27 이용자 접속 오류 발생",
+      "sub": "일부 아이폰에서 앱이 종료되며 2FA 코드가 차단됐습니다",
+      "chips": [
+        {
+          "k": "버전",
+          "v": "5.2.2"
+        }
+      ],
+      "alt": "구글 인증기 앱 업데이트 후 iOS 27 이용자 접속 오류 발생",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "계정 잠김 현상",
+          "d": "최신 업데이트 이후 아이폰과 아이패드 등 일부 기기에서 계정 잠김 현상이 발생했습니다 (BleepingComputer·9to5Mac)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "구글 인증기 5.2.2 버전 업데이트",
+        "iOS 27 이용자 접속 차단"
+      ],
+      "unconfirmed": [
+        "정확한 오류 원인과 수정 패치 배포 시기"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "9to5Mac",
+        "BleepingComputer",
+        "MacRumors",
+        "RuntimeWire",
+        "ShiftDelete.Net",
+        "2026.12.01 12:51 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 구글 인증기 앱 업데이트 후 iOS 27 이용자 접속 오류 발생\n\n· 최신 업데이트 이후 아이폰과 아이패드 등 일부 기기에서 계정 잠김 현상이 발생했습니다 (BleepingComputer·9to5Mac)\n\n출처: MacRumors·BleepingComputer·9to5Mac 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "구글 인증기 최신 업데이트 이후 iOS 27 이용자들의 접속 오류가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "일부 아이폰에서 앱이 종료되며 2차 인증 코드가 차단됐다고 매체들이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 오류 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 소프트웨어 오류 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "구글 인증기 앱\n업데이트 후 무슨 일이?",
+  "broll": [
+    "smartphone screen app",
+    "digital security lock"
+  ],
+  "place_en": "United States"
+}
