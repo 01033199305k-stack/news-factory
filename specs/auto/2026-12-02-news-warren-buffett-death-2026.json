@@ -1,0 +1,127 @@
+{
+  "slug": "2026-12-02-news-warren-buffett-death-2026",
+  "topic": "투자 거장 워런 버핏 별세 향년 96세로 영면",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 08:01 KST",
+  "source": "Bloomberg.com·CBS News·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMidEFVX3lxTE9SQ0l5S3lRSnY4T1MtRUpkcG9sNnh2V0FTcmE5UG1EUlh6bndGWHItZHFlTnUtOEtYeW4yaGszMXBiZ0ZSeG9RN3Y1Sy14d2RnbTRPNGlvTUZybHBHa1NQV2t2TWNPQmZ6MUpoR1pROS1mWjcy0gF6QVVfeXFMUEQwWDQ4RnByWHQycE1rT3RoeTFvNzV1R1VrZTBpTVB2Q1dPdWtSUENQNjFlVTRaMGJzZ1ZQQ2dscDMtN3EwSVBZdkhZRWhmRmpua3NFdWhwR1ZJNjViaDY3LW1uS2lmTFd0OFRpRzlpZ3BaNjMzdXNrVFE",
+    "related": [
+      [
+        "Warren Buffett, the billionaire sage of investing, dies at age 96",
+        "CNBC"
+      ],
+      [
+        "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
+        "NBC News"
+      ],
+      [
+        "Warren Buffett, legendary investor who made billions running Berkshire Hathaway, dies at age 96",
+        "CBS News"
+      ],
+      [
+        "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96",
+        "Bloomberg.com"
+      ],
+      [
+        "How Warren Buffett has lived to 96 only eating junk food: longevity gurus",
+        "Business Insider"
+      ]
+    ],
+    "event_key": "warren_buffett_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "투자 거장 [[워런 버핏]] 별세\n향년 [[96세]]로 영면",
+      "sub": "버크셔 해서웨이를 이끌며 세계적 투자자로 명성",
+      "chips": [
+        {
+          "k": "나이",
+          "v": "96세"
+        }
+      ],
+      "alt": "투자 거장 워런 버핏 별세 향년 96세로 영면",
+      "map": {
+        "lat": 41.2587459,
+        "lon": -95.9383758,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n오마하",
+      "video_only": true,
+      "map": {
+        "lat": 41.2587459,
+        "lon": -95.9383758,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "오마하"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "투자자의 현인",
+          "d": "버크셔 해서웨이를 이끌며 투자자로 활동했습니다 (CBS News·Bloomberg.com)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "워런 버핏 사망 (CNBC·NBC News)",
+        "향년 96세 (CBS News·Bloomberg.com)"
+      ],
+      "unconfirmed": [
+        "추가 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "Business Insider",
+        "CBS News",
+        "CNBC",
+        "NBC News",
+        "2026.12.02 08:24 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 투자 거장 워런 버핏 별세, 향년 96세로 영면 (CNBC·NBC News)\n\n· 버크셔 해서웨이를 이끌며 투자자로 활동 (CBS News·Bloomberg.com)\n\n출처: CNBC·NBC News·CBS News·Bloomberg.com 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "투자 거장 워런 버핏이 향년 96세로 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC 등 외신은 그가 버크셔 해서웨이를 이끌며 투자자로 활동했다고 전했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "투자 거장 [[워런 버핏]]\n별세",
+  "broll": [
+    "stock exchange screen",
+    "financial district street"
+  ],
+  "place_en": "Omaha, Nebraska, USA"
+}
