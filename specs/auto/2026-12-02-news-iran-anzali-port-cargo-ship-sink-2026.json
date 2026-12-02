@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-02-news-iran-anzali-port-cargo-ship-sink-2026",
+  "topic": "이란 해상서 화물선 침몰 15명 실종 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 23:00 KST",
+  "source": "Caspian Post·Mehr News Agency·Tasnim 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiakFVX3lxTE5TbHhicFBjRHlRRnJaVDg0WmRHS2wwd2VBcjBwSjAtR3BDZzRBUzVIaDFCbDlzYnJGNUFsWVhMTUxWWUphSHJVR29UVm9nQ2xxSEwtVDcyZjQtdkVYZWRtcFJOT0loZUVZdHc",
+    "related": [
+      [
+        "Fifteen missing as cargo ship sinks in port, two oil tankers explode after striking mine in Hormuz",
+        "The Jerusalem Post"
+      ],
+      [
+        "Ship Carrying Russian Corn Sinks Off Iran’s Northern Coast",
+        "The Moscow Times"
+      ],
+      [
+        "Cargo Ship Carrying Russian Corn Sinks off Iran’s Anzali Port",
+        "Tasnim"
+      ],
+      [
+        "Iranian bulk carrier sinks in north, 15 missing",
+        "Mehr News Agency"
+      ],
+      [
+        "Two Crew Members Found Alive After Shipwreck in Iran",
+        "Caspian Post"
+      ]
+    ],
+    "event_key": "iran_anzali_port_cargo_ship_sink_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이란 해상서 화물선 침몰\n[[15명 실종]] 발생",
+      "sub": "러시아산 옥수수를 운반하던 선박이 침몰했습니다",
+      "chips": [
+        {
+          "k": "실종",
+          "v": "15명"
+        }
+      ],
+      "alt": "이란 해상서 화물선 침몰 15명 실종 발생",
+      "map": {
+        "lat": 37.5565957,
+        "lon": 49.447968,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n안잘리",
+      "video_only": true,
+      "map": {
+        "lat": 37.5565957,
+        "lon": 49.447968,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "안잘리"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "선원 2명 생존 확인",
+          "d": "선원 2명이 생존한 채 발견된 것으로 확인됐습니다 (캐스피안 포스트)."
+        },
+        {
+          "t": "러시아산 화물 운송",
+          "d": "해당 화물선은 러시아산 옥수수를 싣고 이동 중이었습니다 (모스크바 타임스·타스님 통신)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "화물선 침몰 (모스크바 타임스)",
+        "15명 실종 (예루살렘 포스트·메흐르 통신)"
+      ],
+      "unconfirmed": [
+        "침몰 정확한 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Caspian Post",
+        "Mehr News Agency",
+        "Tasnim",
+        "The Jerusalem Post",
+        "The Moscow Times",
+        "2026.12.03 00:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이란 해상서 화물선 침몰해 15명 실종\n\n· 이란 안잘리 항구 인근 해상에서 러시아산 옥수수를 실은 화물선이 침몰했습니다 (모스크바 타임스·타스님 통신)\n· 탑승자 중 15명이 실종됐으며 선원 2명이 생존한 채 발견됐습니다 (예루살렘 포스트·캐스피안 포스트)\n\n출처: 예루살렘 포스트·모스크바 타임스·타스님 통신·메흐르 통신·캐스피안 포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란 해상에서 화물선이 침몰해 15명이 실종됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사고는 이란 안잘리 항구 인근 해역에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "예루살렘 포스트는 15명이 실종됐다고 전했으며, 캐스피안 포스트는 선원 2명이 생존한 채 발견됐다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "해당 선박은 러시아산 옥수수를 운반 중이었던 것으로 파악됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 침몰 원인은 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "이란 해상서 [[화물선]]\n침몰",
+  "broll": [
+    "cargo ship sea",
+    "rescue boat sea"
+  ],
+  "place_en": "Anzali, Iran"
+}

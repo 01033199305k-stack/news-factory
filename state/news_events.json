@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "gaza_nasser_hospital_israeli_strike_2026",
-    "topic": "가자지구 병원 공습 최소 6명 사망",
-    "slug": "2026-11-12-news-gaza-nasser-hospital-israeli-strike-2026",
-    "cluster": "CBMiW0FVX3lxTE0wMjBISTdTSzZGQzZGVHJWUE1aQUIxaXlyRkhWei1yVi02UmJoNEJSdjRIQWxjYlo4MldUV19vOG9OanNWVWNIelY1cFlhOUJDQUJLTl9GVjNaT2s",
-    "badge": "breaking",
-    "at": 1794460176.7175298,
-    "country": "팔레스타인",
-    "category": "국제"
-  },
-  {
-    "event_key": "russia_strikes_kyiv_ballistic_missiles_2026",
-    "topic": "러시아 키이우 공습 탄도미사일 타격",
-    "slug": "2026-11-12-news-russia-strikes-kyiv-ballistic-missiles-2026",
-    "cluster": "CBMiXkFVX3lxTFBOeVhIeWNLSlpnX2lnY3R2WTlKV1lwTFpxRUZZVTZPbXdiT21uLWxwdFZtMDd2ckZlYkNDdHdVUktCaU1xQVVDclRpQkpESDNUbmRxRGhNbkgxODZuTUE",
-    "badge": "breaking",
-    "at": 1794471093.909172,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "russia_st_petersburg_colonel_car_bomb_2026",
     "topic": "상트페테르부르크서 차 폭발 러시아 대령 사망",
     "slug": "2026-11-12-news-russia-st-petersburg-colonel-car-bomb-2026",
@@ -2997,6 +2977,26 @@
     "badge": "breaking",
     "at": 1796220621.895804,
     "country": "폴란드",
+    "category": "국제"
+  },
+  {
+    "event_key": "iran_anzali_port_cargo_ship_sink_2026",
+    "topic": "이란 해상서 화물선 침몰 15명 실종 발생",
+    "slug": "2026-12-02-news-iran-anzali-port-cargo-ship-sink-2026",
+    "cluster": "CBMiakFVX3lxTE5TbHhicFBjRHlRRnJaVDg0WmRHS2wwd2VBcjBwSjAtR3BDZzRBUzVIaDFCbDlzYnJGNUFsWVhMTUxWWUphSHJVR29UVm9nQ2xxSEwtVDcyZjQtdkVYZWRtcFJOT0loZUVZdHc",
+    "badge": "breaking",
+    "at": 1796224095.9836013,
+    "country": "이란",
+    "category": "사고"
+  },
+  {
+    "event_key": "strait_of_hormuz_lng_tanker_attack_2026",
+    "topic": "호르무즈 해협서 LNG 운반선 피격",
+    "slug": "2026-12-02-news-strait-of-hormuz-lng-tanker-attack-2026",
+    "cluster": "CBMimAFBVV95cUxNU3BmTDZXRnhnRGJmNVpWa2R1YVNxcUJUcVhMRUpGeEJmZkZKVGVZekpPNnBCU092VHRzWjB3bXRfWVNGbXV5OHpPZmt5TEpFenFtSUVNeGp6VkRtQ3BfMEFJQlpqbGY5WnIyU0kxUlBaT2Z1MFdINEpFazdkVTVCN1JjTUVnWGUxd3pDZ1dnUWtHeDhhTlM5S9IBngFBVV95cUxOekZIQTM4eGxveGtLc3VZdk8zajU0OFJic0FoVm9xM3M5V1RZOXlSdFlOM2NHclRsdXotVjhYLWhRUjVocWNFTi0wNVgzZDJNOVhOd3pIMWJLbDlnclZRMUVMTGRCNnJZcjMzclp5NnlKLUpsNUdvbTJsS21Fc3dqcGdILTV2TWMxMjVONGIwWWxfT21yQWpacTJBNE1wUQ",
+    "badge": "breaking",
+    "at": 1796224109.601071,
+    "country": "오만",
     "category": "국제"
   }
 ]
