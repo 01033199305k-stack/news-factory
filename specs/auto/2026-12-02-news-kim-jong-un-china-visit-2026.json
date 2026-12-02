@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-02-news-kim-jong-un-china-visit-2026",
+  "topic": "김정은 북한 국무위원장, 중국 방문",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 14:04 KST",
+  "source": "BBC·CNN·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE90VUZzZUY3TGctc0ZLb2hJdWZweHJuazRJY2YxcjVyNEZkb3RtaVd5Y0I0VWRIa0Y1NGJpMGVmRnZieTB3Q0dUaW9EcmxVVjEyM1RyTHB2em9JWE0",
+    "related": [
+      [
+        "Kim Jong Un: Pyongyang wants 'most special' ties with Beijing",
+        "BBC"
+      ],
+      [
+        "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
+        "CNN"
+      ],
+      [
+        "Kim Jong Un Rolls Into Beijing With More Leverage Than Ever",
+        "WSJ"
+      ],
+      [
+        "North Korean Leaders Usually Travel Abroad by Train — and in Style",
+        "The New York Times"
+      ],
+      [
+        "Takeaways from North Korean leader Kim's first state visit in China",
+        "Reuters"
+      ]
+    ],
+    "event_key": "kim_jong_un_china_visit_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "김정은 북한 국무위원장,\n중국 [[방문]]",
+      "sub": "",
+      "chips": [],
+      "alt": "김정은 북한 국무위원장, 중국 방문",
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "중국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중국\n베이징",
+      "video_only": true,
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이징"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "방문 목적",
+          "d": "북한은 중국과 가장 특별한 관계를 원한다고 밝혔습니다 (BBC)."
+        },
+        {
+          "t": "이동 방식",
+          "d": "북한 지도부는 전통적으로 열차를 이용해 해외를 방문했습니다 (뉴욕타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "김정은 위원장 중국 방문",
+        "열차 이용 이동"
+      ],
+      "unconfirmed": [
+        "회담의 구체적인 합의 내용",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "Reuters",
+        "The New York Times",
+        "WSJ",
+        "2026.12.02 15:39 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 김정은 북한 국무위원장이 중국을 방문했습니다.\n\n· 북한은 중국과 가장 특별한 관계를 원한다고 밝혔습니다 (BBC)\n· 북한 지도부는 전통적으로 열차를 이용해 해외를 방문했습니다 (뉴욕타임스)\n\n출처: BBC·CNN·WSJ·뉴욕타임스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "김정은 북한 국무위원장이 중국을 방문했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 북한이 중국과 가장 특별한 관계를 원한다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "뉴욕타임스는 북한 지도부가 전통적으로 열차를 이용해 해외를 방문했다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 이번 방중에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "김정은 위원장이\n[[중국]]에 간 이유는?",
+  "broll": [
+    "train station platform",
+    "beijing street"
+  ],
+  "place_en": "Beijing, China"
+}

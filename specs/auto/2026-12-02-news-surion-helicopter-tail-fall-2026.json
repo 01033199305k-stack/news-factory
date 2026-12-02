@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-02-news-surion-helicopter-tail-fall-2026",
+  "topic": "육군 수리온 헬기 비행 중 수평안정판 떨어져",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 14:24 KST",
+  "source": "MBC 뉴스·경기일보·문화일보 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMieEFVX3lxTE9mVjZ3ZkdZWV9SNGV3a1UxMndzU3N1cEZDUnBmSXNVVms1ZTM4aXduOU5oRFpwM016bkdZU0dDTjVfVW9ETk5iWWszSnpJcWdqWTd3clJVMzBXd2Ztak1JM3pNVjBNNmJ3RDNYV3czSG9LZHFOaFZhY9IBeEFVX3lxTE5WQzBQWU92dmVfS3BoRFRUM05udGFieXBmX3hObzhMYW8yYU5UZWdsOXZ1QlFkSkxpNl9Iak9tbzRkSGFPTHRQdHBrVDJ4VWJPVW02WEhVMkM1WHJLQWp0NG5rTzIwNFVQRklXNGlpQlQwT3UxeFlURQ",
+    "related": [
+      [
+        "수리온 헬기 비행 중 수평안전판 또 떨어져‥\"전체 운항 중지·점검\"",
+        "MBC 뉴스"
+      ],
+      [
+        "4성장군 태운 수리온 또 사고... 잠수함·전투기에 헬기마저 고장",
+        "조선일보"
+      ],
+      [
+        "육군 수리온 헬기, 비행 중 수평안정판 떨어져…고속도로에 추락",
+        "연합뉴스"
+      ],
+      [
+        "성남 경부고속도로에 수리온 헬기 부품 추락…육군, 전 기체 비행 중지",
+        "경기일보"
+      ],
+      [
+        "[속보 ]수리온 헬기, 육군 대장 내려주고 복귀 중 꼬리날개 경부고속도로 떨어져 긴급 착륙",
+        "문화일보"
+      ]
+    ],
+    "event_key": "surion_helicopter_tail_fall_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "육군 수리온 헬기\n비행 중 [[수평안정판]] 떨어져",
+      "sub": "경부고속도로에 부품 추락, 전 기체 운항 중지",
+      "chips": [],
+      "alt": "육군 수리온 헬기 비행 중 수평안정판 떨어져",
+      "map": {
+        "lat": 37.2408734,
+        "lon": 127.1048056,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n경부고속도로",
+      "video_only": true,
+      "map": {
+        "lat": 37.2408734,
+        "lon": 127.1048056,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "경부고속도로"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 내용",
+          "d": "육군 대장을 내려주고 복귀하던 수리온 헬기에서 꼬리날개 부품이 떨어졌습니다 (문화일보)."
+        },
+        {
+          "t": "조치 사항",
+          "d": "육군은 전체 기종의 비행을 중지하고 점검에 나섰습니다 (MBC·경기일보)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "수리온 헬기 수평안정판 이탈",
+        "고속도로 부품 추락",
+        "육군 전 기체 비행 중지"
+      ],
+      "unconfirmed": [
+        "정확한 부품 이탈 원인",
+        "추가 인명 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "MBC 뉴스",
+        "경기일보",
+        "문화일보",
+        "연합뉴스",
+        "조선일보",
+        "2026.12.02 15:39 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 육군 수리온 헬기 비행 중 수평안정판이 떨어졌습니다.\n\n· 육군 대장을 내려주고 복귀하던 수리온 헬기에서 꼬리날개 부품이 떨어졌습니다 (문화일보)\n· 육군은 전체 기종의 비행을 중지하고 점검에 나섰습니다 (MBC·경기일보)\n\n출처: MBC·조선일보·연합뉴스·경기일보·문화일보 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "육군 수리온 헬기에서 비행 중 수평안정판이 떨어졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "문화일보는 육군 대장을 내려주고 복귀하던 헬기에서 꼬리날개 부품이 떨어졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "육군은 전 기체의 비행을 중지하고 점검에 나섰습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 부품 이탈 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "고속도로에 떨어진\n헬기 [[부품]], 무슨 일이?",
+  "broll": [
+    "helicopter flight",
+    "highway road"
+  ],
+  "place_en": "Gyeongbu Expressway, Korea"
+}
