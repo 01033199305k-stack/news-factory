@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-02-news-kharkiv-bus-station-russian-strike-2026",
+  "topic": "러시아군의 우크라이나 하르키우 공습으로 사망 6명 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 21:30 KST",
+  "source": "Al Jazeera·Sky News·Belfast Telegraph 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisAFBVV95cUxQUVdqZnRMaS03Wi01TmFwc2RqM0dhV0UzbzcyTEFiUFpYVVhzVG5EbWw5VG5Tb3c2SGs2c19nSU5zc1dWTGNsOEJ1V1FuZEx1RlJCVmRTVnM2dDBwN3NsOWxMdlpHV2RGNUd0cHVXanJHcWJoaFpCWWVfc3JhZHEzU1g5dU9jay15V193UGNDdFNmeURNWENDZ1RxbXFCcW1aSXE5ekNqMW90YTljS3ViadIBtgFBVV95cUxNOVpnckpMUGFxbEthandEejJneGJraU9RTHRzN2JZREhCdkRjTTBOeWtCY1VvY1hGR19ld2dPSHpQa28wcWlLY1drRjlodnI0eUlfR0dQMFFia3ZpSlE3X2dIV21JVGZiTnRxdlV5NnZmLThfc3RNSVRvR21nUkRYU2NwelhIUy1CUUU3SUtJV2tBRFZpbUJFdGV0UjJZMC03ZVkwRjhxUlQzMWoyMjVKRWF1OXNIUQ",
+    "related": [
+      [
+        "At least six killed in Russian strike on Ukraine’s Kharkiv",
+        "Al Jazeera"
+      ],
+      [
+        "Ukraine war latest: Six people killed in Kharkiv bus station attack - as 'Russia's Starlink' targeted by UK sanctions",
+        "Sky News"
+      ],
+      [
+        "'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13",
+        "The Kyiv Independent"
+      ],
+      [
+        "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+        "Belfast Telegraph"
+      ],
+      [
+        "Russian strike on Ukraine bus station kills 6, officials say",
+        "RTE.ie"
+      ]
+    ],
+    "event_key": "kharkiv_bus_station_russian_strike_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러시아군의 우크라이나 하르키우 공습으로\n[[사망 6명]] 발생",
+      "sub": "버스 정류장 등이 공격받아 13명이 다쳤습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "6명"
+        },
+        {
+          "k": "부상",
+          "v": "13명"
+        }
+      ],
+      "alt": "러시아군의 우크라이나 하르키우 공습으로 사망 6명 발생",
+      "map": {
+        "lat": 49.9923181,
+        "lon": 36.2310146,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n하르키우",
+      "video_only": true,
+      "map": {
+        "lat": 49.9923181,
+        "lon": 36.2310146,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "하르키우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "버스 정류장 타격",
+          "d": "러시아군의 미사일 공습이 우크라이나 하르키우의 버스 정류장을 강타했습니다 (Al Jazeera·스카이뉴스)."
+        },
+        {
+          "t": "영국 제재",
+          "d": "영국은 러시아의 '스타링크' 시스템을 겨냥한 신규 제재를 단행했습니다 (스카이뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 6명 (알자지라·스카이뉴스·키이우 인디펜던트)",
+        "부상 13명 (키이우 인디펜던트)"
+      ],
+      "unconfirmed": [
+        "정확한 시설 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Belfast Telegraph",
+        "RTE.ie",
+        "Sky News",
+        "The Kyiv Independent",
+        "2026.12.02 22:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아군의 우크라이나 하르키우 공습으로 사망 6명 발생\n\n· 버스 정류장을 향한 미사일 공격으로 13명이 다쳤습니다 (Al Jazeera·스카이뉴스)\n· 영국 정부는 러시아의 '스타링크' 시스템을 겨냥한 신규 제재를 단행했습니다 (스카이뉴스)\n\n출처: Al Jazeera·스카이뉴스·키이우 인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아군의 공습으로 우크라이나 하르키우에서 6명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라 통신은 버스 정류장이 타격받아 13명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "영국은 러시아의 스타링크 시스템을 겨냥해 제재를 단행했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 추가 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "우크라이나 [[하르키우]]에서\n일어난 일은?",
+  "broll": [
+    "bus station damage",
+    "city strike ruins"
+  ],
+  "place_en": "Kharkiv, Ukraine"
+}
