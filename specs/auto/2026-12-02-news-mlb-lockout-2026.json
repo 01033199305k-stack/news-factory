@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-02-news-mlb-lockout-2026",
+  "topic": "미국 프로야구 사무국 선수 직장폐쇄 단행",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 09:05 KST",
+  "source": "AP News·NBC News·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMikgJBVV95cUxOQVJ6Z0tRU1Away1oYjhHWDVSZXdLd0RRQVdOME9FQXhZTWhoaVh6VkR1QnFZdlRpVGgyY3FRSWhsanNyand0ZGRvQ2k5MjB2QWEtRzNRMGVBakd0cWw5X2VnN0huR0Y1MlV0YU82MklkS3k0OGxhZTIzV05SNzQtVVRjZWVyUWFJX1UtNGVuSXBUVW9ZVWMxdzEwTlFxZ0EtdWpnNG5oSkZMbTl4Q2R3LTV0SktVNmdfNGNteGh5QVYybjJYQ2dkWWJKVUxxY0kxNVlRR19YX005NlBEaFM1WWYtRW5tWTdycG1DN19TcXQwYmYtdTN4RXdmbEx4TEUtWXNoSWQ1eTJmOHNkRFppWGV3",
+    "related": [
+      [
+        "MLB lockout official: Rob Manfred announces lockout after league fails to reach new CBA deal with MLBPA before deadline",
+        "Yahoo Sports"
+      ],
+      [
+        "MLB to lock out players after reaching impasse over salary cap",
+        "ESPN"
+      ],
+      [
+        "MLB, players end bargaining session as clock ticks toward midnight work stoppage",
+        "AP News"
+      ],
+      [
+        "MLB’s players are refusing a salary cap. They’re missing the point",
+        "The New York Times"
+      ],
+      [
+        "MLB owners lock out players in move that could threaten 2027 season",
+        "NBC News"
+      ]
+    ],
+    "event_key": "mlb_lockout_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 프로야구 사무국\n선수 직장폐쇄 단행",
+      "sub": "단체협약 협상 결렬로 직장폐쇄에 돌입했습니다",
+      "chips": [
+        {
+          "k": "조치",
+          "v": "직장폐쇄"
+        }
+      ],
+      "alt": "미국 프로야구 사무국 선수 직장폐쇄 단행",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "협상 결렬",
+          "d": "새로운 단체협약 체결 시한을 넘기며 협상이 결렬됐습니다 (AP 통신)."
+        },
+        {
+          "t": "시즌 위협",
+          "d": "이번 조치로 인해 다음 시즌 일정이 위협받을 수 있습니다 (NBC 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "선수 직장폐쇄 단행",
+        "단체협약 협상 결렬"
+      ],
+      "unconfirmed": [
+        "한국인 선수 영향 여부",
+        "향후 협상 재개 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "ESPN",
+        "NBC News",
+        "The New York Times",
+        "Yahoo Sports",
+        "2026.12.02 09:55 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 프로야구 메이저리그 사무국이 선수들에 대한 직장폐쇄를 단행했습니다\n\n· 새로운 단체협약 체결 시한을 넘기며 협상이 결렬됐습니다 (AP 통신)\n· 이번 조치로 인해 다음 시즌 일정이 위협받을 수 있습니다 (NBC 뉴스)\n\n여러분은 이번 메이저리그 직장폐쇄 사태, 어떻게 보십니까?\n출처: AP 통신·NBC 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 프로야구 메이저리그 사무국이 선수들에 대한 직장폐쇄를 단행했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 새로운 단체협약 체결 시한을 넘기며 협상이 결렬됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "NBC 뉴스는 이번 조치로 인해 다음 시즌 일정이 위협받을 수 있다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 협상 재개 일정은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 메이저리그 직장폐쇄 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국 프로야구에서\n벌어진 [[일]]은?",
+  "broll": [
+    "baseball stadium empty",
+    "sport league office"
+  ],
+  "place_en": "New York, USA"
+}
