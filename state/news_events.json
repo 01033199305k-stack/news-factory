@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "indonesia_gibran_vp_resigns_2026",
-    "topic": "인도네시아 부통령 기브란 사임",
-    "slug": "2026-11-12-news-indonesia-gibran-vp-resigns-2026",
-    "cluster": "CBMiW0FVX3lxTE16cjZYejY1MUdIcF9KMTY5TndPRndrWFhvT29oVTk0dTgwQUE1bVRCNFlwWUNSQ0prS09FdUp2SXRBQWxFQU5yWXJtU0s2Q0Y5bHFZOG5udV9lNms",
-    "badge": "breaking",
-    "at": 1794424282.8798933,
-    "country": "인도네시아",
-    "category": "국제"
-  },
-  {
     "event_key": "ss_united_states_artificial_reef_2026",
     "topic": "세계 최고속 여객선 미국 플로리다 앞바다서 침몰",
     "slug": "2026-11-12-news-ss-united-states-artificial-reef-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796187431.0301998,
     "country": "영국",
     "category": "국제"
+  },
+  {
+    "event_key": "us_measles_outbreak_deaths_2026",
+    "topic": "미국서 홍역 대유행 감염자 6천 명 넘어",
+    "slug": "2026-12-02-news-us-measles-outbreak-deaths-2026",
+    "cluster": "CBMiXkFVX3lxTE5nS1kyRHJiNG5OR1hFUzdSSUxfSlgtc1VwZV8xZjJQemEwdWg2X1RrNGlmNFZ0U2Zfd1pIWDV0Uk84WGhpTVdsWjVxaWI5WldYUnhzZEFla2JOQ0R6MEE",
+    "badge": "breaking",
+    "at": 1796188175.6251078,
+    "country": "미국",
+    "category": "재난"
   }
 ]
