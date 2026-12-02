@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-02-news-daejeon-street-knife-attack-2026",
+  "topic": "대전 대로변서 30대 여성 흉기 피습 사망 용의자 검거",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 10:30 KST",
+  "source": "KBS 뉴스·경향신문·뉴스1 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiWkFVX3lxTE5Hc01vSVN2OEw3OUZqWkFZdzFqaDZQdzFKZy1qTmlHM3FJb25qbVVWU0ZCeFM1bnNpZTl6STlhZm5jUW5EN1hyazZEN09wMERnM0NyaFBXdTN2Z9IBX0FVX3lxTE9QNnNVTXV4T2RtaHFOY3dkNk1aN3JZQXF5ekhYNExFM2lVY0MyYzlIX3Ixd1BETXA3TmpFOURIbEptREZKRUlMSzRsQ19OZTctbEdHVlVhNVRHazh4bTk0",
+    "related": [
+      [
+        "금품 빼았으려 일면식 없는 여성 납치 시도했나···대전 강도살인 30대 구속영장 신청 예정",
+        "경향신문"
+      ],
+      [
+        "[속보]퇴근길 대로변서 30대 여성 목에 흉기 찔려…신원 알수 없는 남성 추적 중",
+        "문화일보"
+      ],
+      [
+        "“빚이 많아서”…대전서 여성 살해한 30대 검거",
+        "KBS 뉴스"
+      ],
+      [
+        "'대전 흉기피습 여성, 가해자 차에서 탈출' CCTV 영상에… 강도살인 무게",
+        "뉴스1"
+      ],
+      [
+        "세종 이어 대전 길거리서 30대 남성 흉기난동…피해 여성 숨져",
+        "한겨레"
+      ]
+    ],
+    "event_key": "daejeon_street_knife_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "대전 대로변서 [[30대 여성]] 흉기 피습 사망\n용의자 검거",
+      "sub": "일면식 없는 여성 상대로 납치 및 범행 시도",
+      "chips": [
+        {
+          "k": "피해자",
+          "v": "30대 여성"
+        }
+      ],
+      "alt": "대전 대로변서 30대 여성 흉기 피습 사망 용의자 검거",
+      "map": {
+        "lat": 36.3497007,
+        "lon": 127.3849016,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n대전",
+      "video_only": true,
+      "map": {
+        "lat": 36.3497007,
+        "lon": 127.3849016,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "대전"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "CCTV 포착",
+          "d": "피해 여성이 가해자 차량에서 탈출하는 모습이 CCTV 영상에 포착됐습니다 (뉴스1)."
+        },
+        {
+          "t": "구속영장 신청",
+          "d": "경찰은 금품을 빼앗으려 한 것으로 보고 30대 용의자에 대해 구속영장을 신청할 예정입니다 (경향신문)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "30대 여성 사망",
+        "30대 용의자 검거",
+        "강도살인 혐의 수사"
+      ],
+      "unconfirmed": [
+        "정확한 범행 동기",
+        "추가 공범 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "경향신문",
+        "뉴스1",
+        "문화일보",
+        "한겨레",
+        "2026.12.02 11:05 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 대전 대로변서 30대 여성이 흉기에 찔려 숨졌습니다\n\n· 신원 미상의 30대 남성이 금품을 빼앗으려 납치 및 범행을 시도한 것으로 조사됐습니다 (경향신문·KBS 뉴스)\n· 피해 여성이 가해자의 차량에서 탈출하는 모습이 CCTV에 포착됐습니다 (뉴스1)\n· 경찰은 용의자를 검거하고 구속영장을 신청할 예정입니다 (경향신문)\n\n출처: 경향신문·문화일보·KBS 뉴스·뉴스1·한겨레 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "대전의 한 대로변에서 30대 여성이 흉기에 찔려 숨지는 사건이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "경향신문은 일면식 없는 여성을 상대로 범행을 저지른 30대 남성이 검거됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "뉴스1은 피해 여성이 가해자의 차량에서 탈출하는 모습이 CCTV에 포착됐다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "경찰은 금품을 노린 범행으로 보고 구속영장을 신청할 예정입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "대전 대로변서\n[[무슨 일이]]?",
+  "broll": [
+    "street night police",
+    "police car lights"
+  ],
+  "place_en": "Daejeon, South Korea"
+}
