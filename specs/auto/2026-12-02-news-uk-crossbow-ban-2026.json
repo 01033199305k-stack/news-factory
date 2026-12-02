@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-02-news-uk-crossbow-ban-2026",
+  "topic": "영국 정부, 석궁 구매 금지 규제 강화 조치 시행",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 12:58 KST",
+  "source": "The Washington Post·GOV.UK·NewsNation 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqwFBVV95cUxQajR4QWVqRnBhZzdJcmlSWFhiUlZVNlZNd0xwa2RSZGNvdkh4cXNLS1FHRVNmcFMzbnBON0JxY1BOM21fVGVwYUVIMnlYUHRSRDhoeVdfS0l3OGhTM3NTWVQxU0FOcXdzdnZOczlrcGxEOXNNTnV6ZXFGNEFNS2Rfd0xyb29SVkpDc2o3YXRnajR4ZjJxS1lwb1ZZdk05aXhDNEc5dUFSeUN4dE0",
+    "related": [
+      [
+        "Britain is banning a weapon older than the United Kingdom itself",
+        "The Washington Post"
+      ],
+      [
+        "Insane: UK wants to ban crossbows despite few deaths",
+        "The Hill"
+      ],
+      [
+        "British government to ban crossbows, hunting arrows",
+        "Washington Times"
+      ],
+      [
+        "Tougher crossbow controls to protect lives",
+        "GOV.UK"
+      ],
+      [
+        "UK ban on crossbow purchases takes effect — along with other restrictions",
+        "NewsNation"
+      ]
+    ],
+    "event_key": "uk_crossbow_ban_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영국 정부, 석궁 구매 금지\n규제 강화 조치 시행",
+      "sub": "안전 보호를 위한 새로운 규제 도입",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "석궁"
+        }
+      ],
+      "alt": "영국 정부, 석궁 구매 금지 규제 강화 조치 시행",
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n런던",
+      "video_only": true,
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "런던"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "규제 시행",
+          "d": "영국 정부가 인명 보호를 위해 석궁 구매를 금지하는 규제를 시행했습니다 (GOV.UK·워싱턴 포스트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국 정부의 석궁 구매 금지",
+        "안전 보호 목적의 규제 강화"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "향후 추가 규제 범위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "GOV.UK",
+        "NewsNation",
+        "The Hill",
+        "The Washington Post",
+        "Washington Times",
+        "2026.12.02 13:56 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영국 정부, 석궁 구매 금지\n규제 강화 조치 시행\n\n· 영국 정부가 인명을 보호하기 위해 석궁 구매를 금지하는 규제를 시행했습니다 (GOV.UK·워싱턴 포스트)\n\n여러분은 이번 규제 조치에 대해 어떻게 보십니까?\n\n출처: GOV.UK·워싱턴 포스트·더 히어로 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국 정부가 인명을 보호하기 위해 석궁 구매를 금지하는 규제를 시행했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "워싱턴 포스트 등 외신은 이번 조치로 석궁 구매와 관련 제한이 적용된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 추가적인 규제 범위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 규제 조치, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "영국이 석궁 구매를\n금지한 이유는?",
+  "broll": [
+    "uk parliament london",
+    "shopping street london"
+  ],
+  "place_en": "London, United Kingdom"
+}
