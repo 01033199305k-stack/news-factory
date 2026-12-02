@@ -41,7 +41,7 @@
     },
     "attempts": {
       "instagram": 3,
-      "tiktok": 1
+      "tiktok": 2
     },
     "video": "video.mp4"
   },
@@ -75,10 +75,17 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgbzcJsESW6",
         "kind": "carousel",
         "at": 1796189308
+      },
+      "youtube": {
+        "id": "zAqTEQhIN94",
+        "permalink": "https://youtube.com/shorts/zAqTEQhIN94",
+        "kind": "shorts",
+        "at": 1796189484
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }
