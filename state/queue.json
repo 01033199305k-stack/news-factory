@@ -1,1 +1,49 @@
-[]
+[
+  {
+    "slug": "2026-12-02-news-uk-raf-base-suspicious-package-2026",
+    "event_ms": 1796164123000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 영국 미 공군 기지서 수상한 소포 발견\n\n· 화학물질 검사에서 양성 반응이 나와 (폭스뉴스·WSJ)\n· 미 공군은 기지 내 상황이 통제됐다고 밝혔습니다 (CNN·NBC)\n· 비상 대응 서비스가 출동해 조사를 벌였습니다 (스카이뉴스)\n\n출처: 폭스뉴스·CNN·NBC·WSJ·스카이뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "영국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18138964213676809",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgbPcVdgM7x",
+        "kind": "carousel",
+        "at": 1796170436
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796170540
+      },
+      "tiktok": {
+        "id": "7714493704060357894",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714493704060357894",
+        "kind": "video",
+        "at": 1796170662
+      }
+    },
+    "attempts": {
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  }
+]

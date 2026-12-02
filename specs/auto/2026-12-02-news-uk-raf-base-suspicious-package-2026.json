@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-02-news-uk-raf-base-suspicious-package-2026",
+  "topic": "영국 미 공군 기지서 수상한 소포 발견",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 07:28 KST",
+  "source": "CNN·Fox News·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiowFBVV95cUxNSExfMDJBRTlVR1hQOThzbHVleEZYLTFHbnBLbGttbW9FYk5hZDczX1pxYVFXcnRrZ3paOHNrZzFVNXlVeXlYZW56WS1wbzU5LXlNckU5LW5qdXJKcnJCOGtWdHY1MjZaRnUxN2Utek1wcUZreVZrNVRKSGJwdUJOcHFlR0ZEWU85MmRxNGM2MEN0TE9DRnVMbUQ3NVBSVnIzSkpJ0gGoAUFVX3lxTE9TckxFbkQtQ09BVDRzZElEMEJSNno2QktyX0xkOWJYd0RLM3FTbmNEaEtDcE5ZeElDdWg4U0lSZnJGWHBCdkhyWHJOZFYyWEhNVnQtb2xfMFQ1UTU4WU5JWGpLd1FXSGt1Tm56UW1vQ3d2bWtNNUlZa0VIeDBQUXZMVGFCYTlaeDZKS2lHR2NDWHJUdmZkRlZwcVU4MS10d2dXSFV4SVcybQ",
+    "related": [
+      [
+        "US, NATO intel base in UK on alert as suspicious package tests positive for chemicals",
+        "Fox News"
+      ],
+      [
+        "Incident involving suspicious package at UK air base ‘has been contained,’ US Air Force says",
+        "CNN"
+      ],
+      [
+        "Suspicious package investigated at British air base that includes U.S. personnel",
+        "NBC News"
+      ],
+      [
+        "Exclusive | Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
+        "WSJ"
+      ],
+      [
+        "Emergency services respond to reports of suspicious package at RAF base used by US forces",
+        "Sky News"
+      ]
+    ],
+    "event_key": "uk_raf_base_suspicious_package_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영국 미 공군 기지서\n[[수상한 소포]] 발견",
+      "sub": "화학물질 양성 반응으로 비상 대응 돌입",
+      "chips": [
+        {
+          "k": "대응",
+          "v": "비상 조치"
+        },
+        {
+          "k": "장소",
+          "v": "영국 미 공군기지"
+        }
+      ],
+      "alt": "영국 미 공군 기지서 수상한 소포 발견",
+      "map": {
+        "lat": 52.2410014,
+        "lon": 1.0465716,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n서퍽",
+      "video_only": true,
+      "map": {
+        "lat": 52.2410014,
+        "lon": 1.0465716,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "서퍽"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "화학물질 반응",
+          "d": "수상한 소포에 대한 화학물질 검사에서 양성 반응이 나왔다고 폭스뉴스 등이 보도했습니다."
+        },
+        {
+          "t": "상황 통제",
+          "d": "미 공군은 기지 내 사건이 통제된 상태라고 밝혔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국 미 공군기지 내 수상한 소포 발견",
+        "화학물질 검사 양성 반응",
+        "현재 상황 통제 완료"
+      ],
+      "unconfirmed": [
+        "수상한 소포의 출처 및 성분",
+        "인명 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "Fox News",
+        "NBC News",
+        "Sky News",
+        "WSJ",
+        "2026.12.02 09:13 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영국 미 공군 기지서 수상한 소포 발견\n\n· 화학물질 검사에서 양성 반응이 나와 (폭스뉴스·WSJ)\n· 미 공군은 기지 내 상황이 통제됐다고 밝혔습니다 (CNN·NBC)\n· 비상 대응 서비스가 출동해 조사를 벌였습니다 (스카이뉴스)\n\n출처: 폭스뉴스·CNN·NBC·WSJ·스카이뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국에 있는 미 공군 기지에서 수상한 소포가 발견돼 비상 대응이 내려졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "폭스뉴스는 화학물질 검사에서 양성 반응이 나왔다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미 공군은 기지 내 사건이 통제된 상태라고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "소포의 정확한 출처와 피해 상황은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "영국 미 공군기지서\n[[수상한 소포]] 발견",
+  "broll": [
+    "military base gate",
+    "police tape street"
+  ],
+  "place_en": "Suffolk, United Kingdom"
+}

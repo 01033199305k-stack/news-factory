@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "korea_hoengseong_car_crashes_hair_salon_2026",
-    "topic": "강원 횡성서 미용실로 승용차 돌진",
-    "slug": "2026-11-11-news-korea-hoengseong-car-crashes-hair-salon-2026",
-    "cluster": "CBMiW0FVX3lxTFBEV2VWRTl0emRWekpyaE9tMzFSanVIeEtsOW9Ic20tQjVUd053UzdwMlVTWWpWZEdZUkQ0bS0zeUFydzZ6Uk0zcDVXcjJKeFUxT2piZUZhQjg2VWs",
-    "badge": "breaking",
-    "at": 1794384557.7835321,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "us_south_carolina_missing_baby_found_buried_alive_2026",
     "topic": "실종 11개월 아기 생매장된 채 구조",
     "slug": "2026-11-11-news-us-south-carolina-missing-baby-found-buried-alive-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796167475.3613946,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "uk_raf_base_suspicious_package_2026",
+    "topic": "영국 미 공군 기지서 수상한 소포 발견",
+    "slug": "2026-12-02-news-uk-raf-base-suspicious-package-2026",
+    "cluster": "CBMiowFBVV95cUxNSExfMDJBRTlVR1hQOThzbHVleEZYLTFHbnBLbGttbW9FYk5hZDczX1pxYVFXcnRrZ3paOHNrZzFVNXlVeXlYZW56WS1wbzU5LXlNckU5LW5qdXJKcnJCOGtWdHY1MjZaRnUxN2Utek1wcUZreVZrNVRKSGJwdUJOcHFlR0ZEWU85MmRxNGM2MEN0TE9DRnVMbUQ3NVBSVnIzSkpJ0gGoAUFVX3lxTE9TckxFbkQtQ09BVDRzZElEMEJSNno2QktyX0xkOWJYd0RLM3FTbmNEaEtDcE5ZeElDdWg4U0lSZnJGWHBCdkhyWHJOZFYyWEhNVnQtb2xfMFQ1UTU4WU5JWGpLd1FXSGt1Tm56UW1vQ3d2bWtNNUlZa0VIeDBQUXZMVGFCYTlaeDZKS2lHR2NDWHJUdmZkRlZwcVU4MS10d2dXSFV4SVcybQ",
+    "badge": "breaking",
+    "at": 1796170389.9787188,
+    "country": "영국",
+    "category": "사고"
   }
 ]
