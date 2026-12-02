@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-02-news-lutnick-nvidia-testimony-reschedule-2026",
+  "topic": "백악관, 하워드 루트닉 의회 증언 일정 재조정 확정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 12:45 KST",
+  "source": "CNN·The New York Times·The Times of India 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilAFBVV95cUxQM1hsZjZYME9CZURzVUxCdm9JMU9HTWF1SFdlMENjd0p2eDFjODcydmU0Zm9WeVZXeTFfdS1KNkZtamY4UVJLV1E0YUZFRDhZQ05Nc0gxbDU5T1RobFRDdlBCeTVmajBIdW0yeHI2YVhRQlZyU0t4NjFGLTFRUnN2Tm92STlSMDIyV0dlQ1NmYTJmSXc4",
+    "related": [
+      [
+        "Commerce Secretary Howard Lutnick to Delay Nvidia Testimony",
+        "Gizmodo"
+      ],
+      [
+        "White House Confirms Lutnick Will Testify, Reversing Earlier Refusal",
+        "The New York Times"
+      ],
+      [
+        "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+        "CNBC"
+      ],
+      [
+        "White House official says Lutnick will reschedule congressional testimony after GOP chairman blasts him for withdrawing",
+        "CNN"
+      ],
+      [
+        "Nvidia controversy: White House reverses course as Howard Lutnick agrees to testify in Senate",
+        "The Times of India"
+      ]
+    ],
+    "event_key": "lutnick_nvidia_testimony_reschedule_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "백악관, 하워드 루트닉\n[[의회 증언]] 일정 재조정 확정",
+      "sub": "엔비디아 관련 증언 거부 입장을 철회했습니다",
+      "chips": [
+        {
+          "k": "인물",
+          "v": "하워드 루트닉"
+        }
+      ],
+      "alt": "백악관, 하워드 루트닉 의회 증언 일정 재조정 확정",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "증언 철회",
+          "d": "상원 은행위원장의 압박 속에 증언을 거부했던 백악관이 입장을 바꿨습니다 (CNBC·New York Times)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "하워드 루트닉의 의회 증언 예정 (New York Times·CNBC)"
+      ],
+      "unconfirmed": [
+        "정확한 증언 일정 날짜"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "CNN",
+        "Gizmodo",
+        "The New York Times",
+        "The Times of India",
+        "2026.12.02 15:05 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 백악관, 하워드 루트닉 의회 증언 일정 재조정 확정\n\n· 상원 은행위원회의 압박 속에 증언 거부 입장을 철회했습니다 (CNBC·New York Times)\n· 엔비디아 관련 현안을 두고 의회 출석이 다시 추진됩니다 (CNN·Times of India)\n\n출처: The New York Times·CNBC·CNN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "백악관이 하워드 루트닉의 의회 증언 일정을 다시 조정하기로 확정했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC 등 외신은 상원 은행위원장의 압박 끝에 백악관이 입장을 바꿨다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "엔비디아 관련 질의를 앞두고 정확한 출석 날짜는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 의회 증언 일정을 두고 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "백악관이 철회했던\n[[의회 증언]]을 수용한 이유",
+  "broll": [
+    "stock exchange screen",
+    "government building washington"
+  ],
+  "place_en": "Washington, D.C., USA"
+}

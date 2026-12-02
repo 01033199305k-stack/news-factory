@@ -1,19 +1,19 @@
 [
   {
-    "slug": "2026-12-02-news-china-space-weapon-test-pentagon-2026",
-    "event_ms": 1796185033000,
-    "category": "경제·과학",
+    "slug": "2026-12-02-news-lutnick-nvidia-testimony-reschedule-2026",
+    "event_ms": 1796183159000,
+    "category": "국제",
     "images": [
       "01_cover.png",
       "02_points.png",
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 미국 국방부 \"중국이 최근 지구 궤도서 우주 무기 시험\"\n\n· 미국 국방부는 중국이 최근 지구 궤도에서 새로운 우주 무기를 시험했다고 밝혔습니다 (BBC·가디언)\n· 외신은 인공위성을 파괴할 수 있는 궤도 레이저가 곧 배치될 수 있다고 전했습니다 (워싱턴 타임스)\n\n이번 우주 무기 시험이 향후 국제 안보에 미칠 영향, 어떻게 보십니까?\n\n출처: BBC·가디언·워싱턴 타임스 보도 종합",
+    "text": "[속보] 백악관, 하워드 루트닉 의회 증언 일정 재조정 확정\n\n· 상원 은행위원회의 압박 속에 증언 거부 입장을 철회했습니다 (CNBC·New York Times)\n· 엔비디아 관련 현안을 두고 의회 출석이 다시 추진됩니다 (CNN·Times of India)\n\n출처: The New York Times·CNBC·CNN 보도 종합",
     "topic_tag": "해외사건사고",
     "hashtags": [
       "해외사건사고",
-      "경제과학",
+      "국제",
       "미국"
     ],
     "uploaded": [
@@ -25,25 +25,21 @@
     ],
     "done": {
       "threads": {
-        "id": "17914564056309052",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DgbzcJsESW6",
+        "id": "17994141057073253",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgb317IoO_r",
         "kind": "carousel",
-        "at": 1796189308
+        "at": 1796191616
       },
       "youtube": {
-        "id": "zAqTEQhIN94",
-        "permalink": "https://youtube.com/shorts/zAqTEQhIN94",
+        "id": "1qE6sdd8R0g",
+        "permalink": "https://youtube.com/shorts/1qE6sdd8R0g",
         "kind": "shorts",
-        "at": 1796189484
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796190836
+        "at": 1796191733
       }
     },
     "attempts": {
-      "instagram": 3,
-      "tiktok": 2
+      "instagram": 1,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }
