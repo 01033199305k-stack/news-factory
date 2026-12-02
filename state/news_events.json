@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russia_st_petersburg_colonel_car_bomb_2026",
-    "topic": "상트페테르부르크서 차 폭발 러시아 대령 사망",
-    "slug": "2026-11-12-news-russia-st-petersburg-colonel-car-bomb-2026",
-    "cluster": "CBMieEFVX3lxTE9icWN6b3NDRWJOa2k2aWdlSmpnX1d1aklsZzBLTFZGUmFhaEhtOVZOdjM2SXkySG81WGNETTltQTl6MVhnb2p6N1d1elh4Q3dlNnVMc3NlNVVTSmwzV28xMWFZNXNiRmQ1UXI4bkxTN3ZMVVNTN3ZqTw",
-    "badge": "breaking",
-    "at": 1794474815.507791,
-    "country": "러시아",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "nepal_passenger_vehicle_plunge_2026",
     "topic": "네팔서 소형버스 추락 최소 10명 사망",
     "slug": "2026-11-12-news-nepal-passenger-vehicle-plunge-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796224109.601071,
     "country": "오만",
     "category": "국제"
+  },
+  {
+    "event_key": "new_jersey_shooting_children_officer_2026",
+    "topic": "미국 뉴저지서 총격 사건 발생 어린이 2명 포함 4명 사망",
+    "slug": "2026-12-03-news-new-jersey-shooting-children-officer-2026",
+    "cluster": "CBMisgFBVV95cUxOd05abTQ4Z2lERlFYUmRnRWp5bG4tcDdad05PZzJHUWU5Z0UwUlpNb3lqMVdwQXpIWlNVeHBLaW1WTGduVk1BQV9ibXVzOXRzZjZMZzlVQmFaYnZQdEFsWDdBRWp6OFkyTS1EaFZ2OE5kaXAxQTRKTlhzM2NlWTlmZ1dKRFhrYmZZSGpIUGJnOE5qVkdSZU1JQVhIQmcwWTAyMVdWa0VlX1QxdTVaWmxWNm13",
+    "badge": "breaking",
+    "at": 1796227631.7953746,
+    "country": "미국",
+    "category": "총격·테러"
   }
 ]

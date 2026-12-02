@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-03-news-new-jersey-shooting-children-officer-2026",
+  "topic": "미국 뉴저지서 총격 사건 발생 어린이 2명 포함 4명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.03 00:50 KST",
+  "source": "BBC·Sky News·ABC7 New York 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisgFBVV95cUxOd05abTQ4Z2lERlFYUmRnRWp5bG4tcDdad05PZzJHUWU5Z0UwUlpNb3lqMVdwQXpIWlNVeHBLaW1WTGduVk1BQV9ibXVzOXRzZjZMZzlVQmFaYnZQdEFsWDdBRWp6OFkyTS1EaFZ2OE5kaXAxQTRKTlhzM2NlWTlmZ1dKRFhrYmZZSGpIUGJnOE5qVkdSZU1JQVhIQmcwWTAyMVdWa0VlX1QxdTVaWmxWNm13",
+    "related": [
+      [
+        "Two children and police officer shot dead in New Jersey - before gunman killed",
+        "Sky News"
+      ],
+      [
+        "Two children and police officer killed by man in New Jersey",
+        "BBC"
+      ],
+      [
+        "Officer killed after domestic shooting leaves 2 children dead in Ocean County, New Jersey",
+        "ABC7 New York"
+      ],
+      [
+        "4 dead, including officer and 2 kids, after man's shooting rampage through NJ",
+        "NBC New York"
+      ],
+      [
+        "Suspect in shooting deaths of 2 children kills officer in Barnegat Twp.",
+        "NBC10 Philadelphia"
+      ]
+    ],
+    "event_key": "new_jersey_shooting_children_officer_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 [[뉴저지]]서 총격 사건 발생\n어린이 2명 포함 [[4명]] 사망",
+      "sub": "총격으로 경찰관도 숨져",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "4명"
+        },
+        {
+          "k": "장소",
+          "v": "미국 뉴저지"
+        }
+      ],
+      "alt": "미국 뉴저지서 총격 사건 발생 어린이 2명 포함 4명 사망",
+      "map": {
+        "lat": 40.0757384,
+        "lon": -74.4041622,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴저지",
+      "video_only": true,
+      "map": {
+        "lat": 40.0757384,
+        "lon": -74.4041622,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴저지"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 구성",
+          "d": "어린이 2명과 경찰관이 숨졌습니다."
+        },
+        {
+          "t": "용의자 사망",
+          "d": "총격을 벌인 남성은 사망했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 4명 (NBC 뉴욕·스카이 뉴스)",
+        "어린이 2명 및 경찰관 사망 (BBC·ABC7 뉴욕)",
+        "용의자 사망 (스카이 뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 범행 동기",
+        "사건의 구체적인 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC7 New York",
+        "BBC",
+        "NBC New York",
+        "NBC10 Philadelphia",
+        "Sky News",
+        "2026.12.03 01:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 뉴저지서 총격 사건 발생해 어린이 2명 포함 4명 사망\n\n· 총격으로 경찰관도 숨졌습니다\n· 총격을 벌인 남성은 사망했습니다\n\n출처: 스카이 뉴스·BBC·NBC 뉴욕 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴저지에서 총격 사건이 발생해 어린이 2명을 포함해 4명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "총격으로 경찰관도 목숨을 잃었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "총격을 벌인 남성은 사망했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 [[뉴저지]]서\n벌어진 총격",
+  "broll": [
+    "police car night",
+    "residential street night"
+  ],
+  "place_en": "New Jersey, USA"
+}
