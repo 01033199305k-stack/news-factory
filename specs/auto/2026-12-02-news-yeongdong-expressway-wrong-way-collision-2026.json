@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-02-news-yeongdong-expressway-wrong-way-collision-2026",
+  "topic": "영동고속도로서 역주행 차량 버스 정면충돌로 2명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 08:23 KST",
+  "source": "KBS 뉴스·강원일보·동아일보 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihgFBVV95cUxOV240REoyOUNQZzROMmRnbmJ0TjgyOWNjam9FQkZDOUxYSFZLcnNJek5SZjdUMmRXS09ZTXBVUW00X1gyLUE4TE41dXp5dXB1VTcyc2pBeGE3Y0kxTXBYQU1yNEpyZ09YNkJ5anVQU2lGYmZfTW1Qb0lvLXV0S1RRTTZzOGJmQQ",
+    "related": [
+      [
+        "영동고속도로서 역주행 쏘나타, 버스 등과 충돌… 80대 부부 숨져",
+        "조선일보"
+      ],
+      [
+        "영동고속도로 역주행 승용차, 버스와 정면충돌…80대 운전자 부부 숨져",
+        "한겨레"
+      ],
+      [
+        "고속도로 잘못 진입한 승용차 역주행…버스 충돌해 80대 부부 사망",
+        "동아일보"
+      ],
+      [
+        "영동고속도로에서 승용차·버스 충돌해 3명 사상",
+        "KBS 뉴스"
+      ],
+      [
+        "[속보] 영동고속도로서 역주행하던 승용차, 버스와 정면충돌…승용차 운전자·동승자 2명 숨져",
+        "강원일보"
+      ]
+    ],
+    "event_key": "yeongdong_expressway_wrong_way_collision_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영동고속도로서 역주행 차량\n버스 정면충돌로 [[2명 사망]]",
+      "sub": "승용차 탑승 80대 부부 숨지고 사상자 발생",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        },
+        {
+          "k": "사상",
+          "v": "3명"
+        }
+      ],
+      "alt": "영동고속도로서 역주행 차량 버스 정면충돌로 2명 사망",
+      "map": {
+        "lat": 37.7725252,
+        "lon": 128.3820739,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n강원도",
+      "video_only": true,
+      "map": {
+        "lat": 37.7725252,
+        "lon": 128.3820739,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "강원도"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사상자 발생",
+          "d": "이번 충돌 사고로 승용차 운전자와 동승자 등 3명의 사상자가 발생했다고 KBS가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영동고속도로 역주행 차량과 버스 정면충돌",
+        "80대 부부 2명 사망, 총 3명 사상 (조선일보·한겨레·동아일보·KBS·강원일보)"
+      ],
+      "unconfirmed": [
+        "승용차의 고속도로 진입 경위",
+        "정확한 사고 원인 조사 중"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "강원일보",
+        "동아일보",
+        "조선일보",
+        "한겨레",
+        "2026.12.02 11:20 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영동고속도로서 역주행 차량 버스 정면충돌로 2명 사망\n\n· 승용차 탑승 80대 부부 숨지고 사상자 발생 (조선일보·한겨레·동아일보·KBS·강원일보)\n· 이번 충돌 사고로 승용차 운전자와 동승자 등 3명의 사상자가 발생함 (KBS)\n\n출처: 조선일보·한겨레·동아일보·KBS·강원일보 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영동고속도로에서 역주행하던 차량이 버스와 정면충돌했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "조선일보 등은 승용차에 타 있던 80대 부부가 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 사고로 총 3명의 사상자가 발생했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "역주행 경위와 정확한 사고 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "영동고속도로에서\n[[역주행 사고]] 발생",
+  "broll": [
+    "highway road night",
+    "police lights ambulance"
+  ],
+  "place_en": "Gangwon-do, South Korea"
+}
