@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "korea_siheung_family_death_2026",
-    "topic": "경기 시흥 아파트서 일가족 숨진 채 발견",
-    "slug": "2026-11-12-news-korea-siheung-family-death-2026",
-    "cluster": "CBMiY0FVX3lxTE8yc2tJZ0czcld1ZDBzenV1ZktLZkJxRE42eDJURk9sdDdGVTRVd0h6M3JBM0JEMjNXb012dXFCS1RHMlhMM25OOEx3NU9TQTJKeXByRzNuc25jOXNHTDBFU0NuQQ",
-    "badge": "breaking",
-    "at": 1794456646.1178908,
-    "country": "대한민국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "gaza_nasser_hospital_israeli_strike_2026",
     "topic": "가자지구 병원 공습 최소 6명 사망",
     "slug": "2026-11-12-news-gaza-nasser-hospital-israeli-strike-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1796216968.5022688,
     "country": "우크라이나",
+    "category": "국제"
+  },
+  {
+    "event_key": "poland_nato_shoot_down_russian_missiles_2026",
+    "topic": "폴란드, 나토에 러시아 미사일 격추 촉구",
+    "slug": "2026-12-02-news-poland-nato-shoot-down-russian-missiles-2026",
+    "cluster": "CBMisgFBVV95cUxQanhBNnBlWVpnbDd0UkxmY2d4LUZuTlFWQ3NNMWNoU0JjbEdMR0p2YWJYbEQtbDluZFJTVkNDdzRMSnpUSEFaQzZMNTY5WE9ETGMxVWZLZXgyS3dVMlZEQ1FSV1YxYWtEQjJSM2JGemg5QUVXQjNfUkgwSUhEc090Q056anFOQk42YnozRTI1TVpqYVBRdk9hd2lNMVRab1AxTWo0UkJKNXl1MmhyYWFBX053",
+    "badge": "breaking",
+    "at": 1796220621.895804,
+    "country": "폴란드",
     "category": "국제"
   }
 ]
