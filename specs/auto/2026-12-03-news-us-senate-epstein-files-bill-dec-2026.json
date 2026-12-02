@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-03-news-us-senate-epstein-files-bill-dec-2026",
+  "topic": "미 상원, 엡스타인 파일 공개 법안 전원 만장일치 통과",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.03 02:13 KST",
+  "source": "The New York Times·CNBC·DW.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxNTHdleElUZEFOU2pTaENCNDZFN0l1U3htckpnbkVPYVZIUnkwbDA4NDRPaTdtVkdCYWlQWm10cXRSdF9Va1NjY055MlRHSl91Y0VrTFFMZUV0T0lMSmlqZHlPOVFxWmtlNmlPS2QxSXlhUTBDQlFHdG16bDAxWFMyanVaOA",
+    "related": [
+      [
+        "Congress Clears Another Epstein Files Bill With Unanimous Senate Vote",
+        "The New York Times"
+      ],
+      [
+        "Senate passes bill allowing states and victims to sue for Epstein files, sending to Trump",
+        "KSL"
+      ],
+      [
+        "Exclusive / Republicans refuse to block Epstein files bill after White House asks",
+        "Semafor"
+      ],
+      [
+        "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+        "CNBC"
+      ],
+      [
+        "US Senate and House seek release of more 'Epstein files,' unclear if Trump will sign bill",
+        "DW.com"
+      ]
+    ],
+    "event_key": "us_senate_epstein_files_bill_dec_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 상원, 엡스타인 파일 공개 법안\n전원 [[만장일치]] 통과",
+      "sub": "주 정부와 피해자들의 관련 파일 소송 허용 내용 담겨",
+      "chips": [
+        {
+          "k": "의회 투표",
+          "v": "만장일치"
+        }
+      ],
+      "alt": "미 상원, 엡스타인 파일 공개 법안 전원 만장일치 통과",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "법안 내용",
+          "d": "주 정부와 피해자들이 엡스타인 관련 파일에 대해 소송을 제기할 수 있도록 허용하는 법안이라고 KSL이 보도했습니다."
+        },
+        {
+          "t": "입법 절차",
+          "d": "상원을 만장일치로 통과한 법안은 트럼프 대통령에게 이송됐다고 CNBC 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미 상원 엡스타인 파일 관련 법안 만장일치 통과 (뉴욕타임스·CNBC)",
+        "트럼프 대통령에게 법안 송부 (KSL·CNBC)"
+      ],
+      "unconfirmed": [
+        "트럼프 대통령의 서명 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "DW.com",
+        "KSL",
+        "Semafor",
+        "The New York Times",
+        "2026.12.03 04:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 상원이 엡스타인 파일 공개 관련 법안을 만장일치로 통과시켰습니다\n\n· 주 정부와 피해자들의 관련 파일 소송을 허용하는 내용 포함 (KSL)\n· 상원을 거친 법안은 트럼프 대통령에게 이송됨 (CNBC)\n\n여러분은 이번 엡스타인 파일 공개 추진에 대해 어떻게 보십니까?\n출처: 뉴욕타임스·KSL·CNBC·DW 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 상원이 엡스타인 파일 공개 관련 법안을 만장일치로 통과시켰습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "KSL은 주 정부와 피해자들이 관련 파일에 대해 소송을 제기할 수 있도록 허용하는 내용이라고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "의회를 통과한 법안은 트럼프 대통령에게 이송됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "트럼프 대통령이 최종 서명할지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 법안 처리에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미 상원이 통과시킨\n[[엡스타인]] 파일 법안",
+  "broll": [
+    "us capitol building",
+    "senate courtroom interior"
+  ],
+  "place_en": "Washington, D.C., United States"
+}
