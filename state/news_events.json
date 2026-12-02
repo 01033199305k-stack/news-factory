@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "washington_dc_shooting_2026",
-    "topic": "미 워싱턴 DC서 총격 사건 발생",
-    "slug": "2026-11-12-news-washington-dc-shooting-2026",
-    "cluster": "CBMiVkFVX3lxTE55S0VQcHZPbmtQc1F1LUxQaVhUS2F0aVRrLTlCbHdxc0dQWUlYcW55d0VGZnNEMjlqTUxBdHF3bnFFZTk4Z0JhbWFhZXRwUDdvRGJWQlJR",
-    "badge": "breaking",
-    "at": 1794496410.72675,
-    "country": "미국",
-    "category": "총격·테러"
-  },
-  {
-    "event_key": "spain_housing_crisis_general_strike_2026",
-    "topic": "스페인 14년 만 총파업 주거비 폭등에 수백만 시위",
-    "slug": "2026-11-12-news-spain-housing-crisis-general-strike-2026",
-    "cluster": "CBMiogFBVV95cUxPMHh4aG9MdmZ1bUU3cGp1ZnRMVExTMkl2NmZZTk1fOVBuYmdBWS1uNUdUTFFtVUFZSlk1YUxURDE2bGlmdW1OZDEyei0tRnNvZ3VPX0xlODlMSHFqX0FYbnlnZnh0YnJzelI2cmdnZnZNUGZSMTVIamsteFp4WUc3UmlOTHNEUW9LX3FMN3R0OTJiVXVEbGdPTkhCMS1NNDREMGfSAaIBQVVfeXFMT0ZTT2Q0bS1peXI1bGstaVNyYzRhSjBfR19zWlp0WHZ3ZmdmSk5YZkZvRWtNRXRzMlNmdnRtckpJNTlyeV9KWHhOcm1ycS1yS0xCczdiUnZwRXVQVWhZN3NxOFpYbE9nTGJUN3ctWl9jYUVRaEozZVE3M1Q2ZVp0MVJiNEVuaXczYzdvcGJBUGtadEJHUkVwY0h3dzY2aXViQW5B",
-    "badge": "breaking",
-    "at": 1794503586.8401904,
-    "country": "스페인",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "gaza_winter_storms_flooding_tents_2026",
     "topic": "가자 텐트촌 폭우 침수 피란민 천막지대 피해",
     "slug": "2026-11-13-news-gaza-winter-storms-flooding-tents-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796242037.058654,
     "country": "노르웨이",
     "category": "국제"
+  },
+  {
+    "event_key": "botswana_elephants_death_dec_2026",
+    "topic": "보츠와나 보호구역서 코끼리 41마리 집단 폐사 채로 발견",
+    "slug": "2026-12-03-news-botswana-elephants-death-dec-2026",
+    "cluster": "CBMic0FVX3lxTE5WVThsLUItS3V3V01hMGxHZTJocmtBX1FnUWRQS3ZxcVRrUmZtN3Q0TGtvbHZpREs5dU1mVG4wQ01SZjRSNkUwWUdsQmVBTkdzbHNITXhSa1NudUlOTDZzOXNocWdhODM0TzRWa3JuQXRlTGs",
+    "badge": "breaking",
+    "at": 1796249227.7781463,
+    "country": "보츠와나",
+    "category": "재난"
+  },
+  {
+    "event_key": "maceo_parker_death_2026",
+    "topic": "전설적인 색소폰 연주자 마세오 파커 별세",
+    "slug": "2026-12-03-news-maceo-parker-death-2026",
+    "cluster": "CBMixgFBVV95cUxQX2F5blhDTUxTT0Jad2hiUlVKVVd1bW53WUZFbjFkMk55RDlUVDc5am9UbFF4Wk5ma0lMczEyQm1QZkw2QWlnWnJVZzhreUIyRmlJWk4yQ1NIQlVieWlJc18zc1dyc0l3NHBLenFoelpGdDVNRFFBMEQzLUk3SkJwVC1XdU9ZNHZhUmRZeTVjcXJrVjBBTUtRTVRhbGdXRkNtd2lMdGhtZ2VzV0pTd25WNGx2WkV3bEVfMFlnNk04TmhkQzQ2OGc",
+    "badge": "breaking",
+    "at": 1796249239.177702,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]

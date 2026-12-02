@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-03-news-maceo-parker-death-2026",
+  "topic": "전설적인 색소폰 연주자 마세오 파커 별세",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.03 06:05 KST",
+  "source": "CNN·The Guardian·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixgFBVV95cUxQX2F5blhDTUxTT0Jad2hiUlVKVVd1bW53WUZFbjFkMk55RDlUVDc5am9UbFF4Wk5ma0lMczEyQm1QZkw2QWlnWnJVZzhreUIyRmlJWk4yQ1NIQlVieWlJc18zc1dyc0l3NHBLenFoelpGdDVNRFFBMEQzLUk3SkJwVC1XdU9ZNHZhUmRZeTVjcXJrVjBBTUtRTVRhbGdXRkNtd2lMdGhtZ2VzV0pTd25WNGx2WkV3bEVfMFlnNk04TmhkQzQ2OGc",
+    "related": [
+      [
+        "Maceo Parker, legendary saxophonist with James Brown, P-Funk and Prince, dies at 83",
+        "The Washington Post"
+      ],
+      [
+        "Maceo Parker, whose saxophone helped define James Brown’s funk, dies at 83",
+        "CNN"
+      ],
+      [
+        "Maceo Parker, Innovative Saxophonist for James Brown and Prince, Has Died",
+        "The New York Times"
+      ],
+      [
+        "Maceo Parker, funk saxophonist for James Brown, Prince, Funkadelic and more, dies aged 83",
+        "The Guardian"
+      ],
+      [
+        "Music legend, Kinston native Maceo Parker dies at age 83",
+        "WITN"
+      ]
+    ],
+    "event_key": "maceo_parker_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "전설적인 색소폰 연주자\n[[마세오 파커]] 별세",
+      "sub": "제임스 브라운과 프린스 등과 협업한 거장 향년 83세로 영면",
+      "chips": [
+        {
+          "k": "향년",
+          "v": "83세"
+        }
+      ],
+      "alt": "전설적인 색소폰 연주자 마세오 파커 별세",
+      "map": {
+        "lat": 35.2626635,
+        "lon": -77.5816353,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n킨스턴",
+      "video_only": true,
+      "map": {
+        "lat": 35.2626635,
+        "lon": -77.5816353,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "킨스턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "주요 협업",
+          "d": "제임스 브라운의 펑크 음악을 정의하는 데 기여한 색소폰 연주자라고 CNN이 보도했습니다."
+        },
+        {
+          "t": "활동 이력",
+          "d": "프린스, 펑카델릭 등과 협업했다고 가디언 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "색소폰 연주자 마세오 파커 별세",
+        "향년 83세"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 사망 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "The Guardian",
+        "The New York Times",
+        "The Washington Post",
+        "WITN",
+        "2026.12.03 07:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 제임스 브라운과 협업했던 전설적인 색소폰 연주자 마세오 파커가 별세했습니다\n\n· 향년 83세의 나이로 세상을 떠났다고 워싱턴포스트 등이 보도했습니다\n· 제임스 브라운의 펑크 음악과 프린스 등의 곡에서 색소폰 연주를 선보였습니다\n\n출처: 워싱턴포스트·CNN·뉴욕타임스·가디언 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "전설적인 색소폰 연주자 마세오 파커가 83세를 일기로 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "워싱턴포스트는 고인이 제임스 브라운과 프린스 등과 협업했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사망 원인은 아직 알려지지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "전설적인 색소폰 연주자\n[[마세오 파커]] 별세",
+  "broll": [
+    "saxophone jazz club lights",
+    "vintage brass instrument"
+  ],
+  "place_en": "Kinston, North Carolina, USA"
+}

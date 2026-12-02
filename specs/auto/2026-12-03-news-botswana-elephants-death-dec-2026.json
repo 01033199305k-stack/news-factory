@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-03-news-botswana-elephants-death-dec-2026",
+  "topic": "보츠와나 보호구역서 코끼리 41마리 집단 폐사 채로 발견",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.03 05:00 KST",
+  "source": "CBS News·France 24·A News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMic0FVX3lxTE5WVThsLUItS3V3V01hMGxHZTJocmtBX1FnUWRQS3ZxcVRrUmZtN3Q0TGtvbHZpREs5dU1mVG4wQ01SZjRSNkUwWUdsQmVBTkdzbHNITXhSa1NudUlOTDZzOXNocWdhODM0TzRWa3JuQXRlTGs",
+    "related": [
+      [
+        "41 elephants found dead in Botswana, apparently from lack of water",
+        "CBS News"
+      ],
+      [
+        "Forty-one elephants die of suspected thirst in Botswana",
+        "France 24"
+      ],
+      [
+        "41 elephants die in Botswana’s Kalahari reserve, water deprivation suspected",
+        "A News"
+      ],
+      [
+        "Water System Failure Kills 41 Elephants in Botswana Reserve",
+        "cwibc.co.id"
+      ],
+      [
+        "At least 41 elephants die of suspected thirst in Botswana’s Central Kalahari",
+        "https://novanews.co.za/"
+      ]
+    ],
+    "event_key": "botswana_elephants_death_dec_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "보츠와나 보호구역서 코끼리 [[41마리]]\n집단 폐사 채로 발견",
+      "sub": "물 부족과 수자원 시스템 고장이 원인으로 추정",
+      "chips": [
+        {
+          "k": "폐사",
+          "v": "41마리"
+        }
+      ],
+      "alt": "보츠와나 보호구역서 코끼리 41마리 집단 폐사 채로 발견",
+      "map": {
+        "lat": -22.1921285,
+        "lon": 23.8159347,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "보츠와나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "보츠와나\n칼라하리",
+      "video_only": true,
+      "map": {
+        "lat": -22.1921285,
+        "lon": 23.8159347,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "칼라하리"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "발견 장소",
+          "d": "보츠와나 중앙 칼라하리 보호구역에서 코끼리들이 숨진 채 발견됐다고 CBS뉴스가 보도했습니다."
+        },
+        {
+          "t": "추정 원인",
+          "d": "현지 수자원 시스템 고장으로 인한 심각한 갈증이 원인으로 보인다고 프랑스24가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "보츠와나 코끼리 41마리 폐사",
+        "물 부족으로 인한 갈증 추정"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 수자원 고장 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "A News",
+        "CBS News",
+        "France 24",
+        "cwibc.co.id",
+        "https://novanews.co.za/",
+        "2026.12.03 07:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 보츠와나 보호구역에서 코끼리 41마리가 집단으로 폐사한 채 발견됐습니다\n\n· 보츠와나 중앙 칼라하리 보호구역에서 코끼리들이 숨진 채 발견됐다고 CBS뉴스가 보도했습니다\n· 현지 수자원 시스템에 문제가 생겨 물을 공급받지 못한 것이 원인으로 추정된다고 프랑스24가 전했습니다\n\n출처: CBS뉴스·프랑스24·A뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "보츠와나 보호구역에서 코끼리 41마리가 집단으로 폐사했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS뉴스는 중앙 칼라하리 보호구역에서 코끼리들이 숨진 채 발견됐다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "현지 수자원 시스템 고장으로 인한 갈증이 원인으로 추정됩니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 시스템 고장 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "보츠와나 보호구역서\n[[코끼리]]들에게 무슨 일이?",
+  "broll": [
+    "african elephants dry land",
+    "wildlife reserve landscape"
+  ],
+  "place_en": "Central Kalahari Game Reserve, Botswana"
+}

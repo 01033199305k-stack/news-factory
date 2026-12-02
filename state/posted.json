@@ -56828,5 +56828,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796242638
+  },
+  {
+    "slug": "2026-12-03-news-norway-nobel-committee-chair-ousted-dec-2026",
+    "event_ms": 1796234280000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 노르웨이 노벨위원회 위원장 전격 경질 (뉴욕타임스·로이터)\n\n· 노벨 평화상 시상식을 앞두고 집권 노동당이 위원장 교체 결정 (로이터통신)\n· 위원장 교체는 노르웨이에서 드문 일로 전해짐 (인디펜던트)\n\n출처: 뉴욕타임스·로이터·인디펜던트·NDTV 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "노르웨이"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18118613425844921",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgdYJT3IwlY",
+        "kind": "carousel",
+        "at": 1796242105
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1796242501
+      },
+      "tiktok": {
+        "id": "7714803423194942738",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714803423194942738",
+        "kind": "video",
+        "at": 1796242761
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796249631
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796249631
   }
 ]
