@@ -56881,5 +56881,54 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796249631
+  },
+  {
+    "slug": "2026-12-03-news-us-senate-epstein-files-bill-dec-2026",
+    "event_ms": 1796231584000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미 상원이 엡스타인 파일 공개 관련 법안을 만장일치로 통과시켰습니다\n\n· 주 정부와 피해자들의 관련 파일 소송을 허용하는 내용 포함 (KSL)\n· 상원을 거친 법안은 트럼프 대통령에게 이송됨 (CNBC)\n\n여러분은 이번 엡스타인 파일 공개 추진에 대해 어떻게 보십니까?\n출처: 뉴욕타임스·KSL·CNBC·DW 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg"
+    ],
+    "done": {
+      "threads": {
+        "id": "18475031917141072",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgdRaSAnyGy",
+        "kind": "carousel",
+        "at": 1796238577
+      },
+      "youtube": {
+        "id": "Ccu337aN_1E",
+        "permalink": "https://youtube.com/shorts/Ccu337aN_1E",
+        "kind": "shorts",
+        "at": 1796238803
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796245815
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 2
+    },
+    "video": "video.mp4",
+    "status": "expired",
+    "at": 1796253369
   }
 ]

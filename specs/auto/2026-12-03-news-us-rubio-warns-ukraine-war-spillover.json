@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-03-news-us-rubio-warns-ukraine-war-spillover",
+  "topic": "미국 정부, 우크라이나전 확전 경고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.03 06:56 KST",
+  "source": "CNN·Reuters·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ",
+    "related": [
+      [
+        "Russia’s war against Ukraine could spread across the globe, US warns",
+        "The Guardian"
+      ],
+      [
+        "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
+        "Reuters"
+      ],
+      [
+        "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+        "PBS"
+      ],
+      [
+        "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+        "CNBC"
+      ],
+      [
+        "Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading",
+        "CNN"
+      ]
+    ],
+    "event_key": "us_rubio_warns_ukraine_war_spillover"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 정부,\n우크라이나전 [[확전 경고]]",
+      "sub": "전쟁이 유럽 전역으로 번질 수 있다고 밝혔습니다",
+      "chips": [],
+      "alt": "미국 정부, 우크라이나전 확전 경고",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미국 입장",
+          "d": "우크라이나 전쟁이 유럽 전역으로 확산할 위험이 있다고 밝혔습니다 (가디언)"
+        },
+        {
+          "t": "주변국 동향",
+          "d": "러시아 인접국들이 국경 통제를 강화하고 있습니다 (CNBC)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 측의 확전 위험 경고 (로이터·CNN)",
+        "유럽 인접국들의 국경 통제 강화 (CNBC)"
+      ],
+      "unconfirmed": [
+        "구체적인 군사적 후속 조치 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "CNN",
+        "PBS",
+        "Reuters",
+        "The Guardian",
+        "2026.12.03 08:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 정부가 우크라이나 전쟁의 확전 위험을 경고했습니다\n\n· 미국 측은 우크라이나 전쟁이 유럽 전역으로 번질 수 있다고 밝혔습니다 (가디언)\n· 러시아 인접국들은 국경 통제를 강화하고 있습니다 (CNBC)\n\n여러분은 우크라이나 전쟁 확전 가능성에 대해 어떻게 보십니까?\n출처: 가디언·로이터·CNN·CNBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 정부가 우크라이나 전쟁의 확전 위험을 경고했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언은 전쟁이 유럽 전역으로 번질 수 있다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "러시아 인접국들은 국경 통제를 강화하고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 군사적 후속 조치는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 확전 경고, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "어떻게 보십니까?"
+    }
+  ],
+  "hook": "미국이 경고한\n우크라이나전 [[확전 위험]]",
+  "broll": [
+    "map international borders",
+    "government press conference"
+  ],
+  "place_en": "Washington, DC, United States"
+}

@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "gaza_winter_storms_flooding_tents_2026",
-    "topic": "가자 텐트촌 폭우 침수 피란민 천막지대 피해",
-    "slug": "2026-11-13-news-gaza-winter-storms-flooding-tents-2026",
-    "cluster": "CBMiXEFVX3lxTE50VWt0UU41blRPX2VDaW9ZM01NWnBxWUZpLUZTcE45YVJhM1RBQ1kwUVAtQVNoZUx3UllKSG9DbjEyWWpWWFFQS0Q4RE4zMnVfbDA2NDIzSEp0RGpl",
-    "badge": "breaking",
-    "at": 1794507078.9392962,
-    "country": "팔레스타인",
-    "category": "재난"
-  },
-  {
-    "event_key": "uae_fujairah_bus_truck_crash_2026",
-    "topic": "UAE서 23중 추돌 사고 최소 14명 사망",
-    "slug": "2026-11-13-news-uae-fujairah-bus-truck-crash-2026",
-    "cluster": "CBMi8AFBVV95cUxPSC1vVVQzbERPQzBpMkRJeWM2SVNvZGFPZFE1RTdPVU5WcnJYV1psaFVsVHRiaVE3dmRMRWh0RHFtTXltdkdZdU83QlJjaExDYXRacWlydnI1cUUwY1BsdHdpaDdIa1JBVWdBVWF0aWdzaGkySGhHSmk3dFJYUG5Wd0xraFdrYUc1TUYtQ0Q3b1RwSkxqdmM3Z0VXSFpnSmFWY3hhOWxkY29SanJCR1JlRnZpcE83cTFwYXVqOE5tY3FZSFM5ZkZ5dFQ2SWw1YlVuaU93MmZtQ2h3OVBLa2xnV1VOeldTSW5RTFVtZ2gzV1E",
-    "badge": "breaking",
-    "at": 1794514372.2267644,
-    "country": "아랍에미리트",
-    "category": "사고"
-  },
-  {
     "event_key": "trump_orders_vance_stop_iran_talks_2026",
     "topic": "트럼프, 밴스에게 이란 협상 중단 지시",
     "slug": "2026-11-13-news-trump-orders-vance-stop-iran-talks-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796249239.177702,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "us_rubio_warns_ukraine_war_spillover",
+    "topic": "미국 정부, 우크라이나전 확전 경고",
+    "slug": "2026-12-03-news-us-rubio-warns-ukraine-war-spillover",
+    "cluster": "CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ",
+    "badge": "breaking",
+    "at": 1796252835.6632292,
+    "country": "미국",
+    "category": "국제"
+  },
+  {
+    "event_key": "glp1_ozempic_breast_cancer_recurrence_study_2026",
+    "topic": "비만 치료제 GLP-1, 유방암 재발 위험 낮춰",
+    "slug": "2026-12-03-news-glp1-ozempic-breast-cancer-recurrence-study-2026",
+    "cluster": "CBMiogFBVV95cUxPY3g2X3dsQkc4S3E4V2RocWFyNjh1OEFnV3JpVklmMXJwVkJubW9QS09KdjFYUmFqVS1nWFJDMGdseUd5cWNUenFYMHpXeHAxelZNbjlTSjA5VS15VllfbXFkcnVQLVRuV1BXTEVtbEQtcXNDSl9TbXN1SEFjZnNkTl9uWVM0UHRrZjRWQmNTTjNCNkVWcWxFb0hoVjBXeFV2TkHSAacBQVVfeXFMTXBVTVVmTkF5SDJ6VVpPQlZlQV9XaEJaZlNMb21sWHhpdnoybFpRYnd4VWFTYnVzYW8taUtpZ3VwTWI5ekEwWVlseWFPVlk2WG95ZTBBYlBIU0VxLUR1c2tNOG1GdWRkdHZabzI1aVItVHlnZlUxQWhUSzlxYUVURm5VcXc3VmJMdVd0Z0pfcWlndEk2ZkdocjUwakx3YXhOeDN4RzEyVWs",
+    "badge": "breaking",
+    "at": 1796252858.3816109,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
