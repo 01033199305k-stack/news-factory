@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "mississippi_senate_election_colom_2026",
-    "topic": "미국 미시시피 상원의원 선거서 민주당 스콧 콜롬 승리",
-    "slug": "2026-11-12-news-mississippi-senate-election-colom-2026",
-    "cluster": "CBMi_wFBVV95cUxORTRJVklDeGxDT3drLU5BTkNrelBSMERQZkFqejFNVVNRQ2RiRC1rZWlsR05WeEpKZmpScnc2RlRRTzI1S1Y3Q3NxamhVeFpIQzU0aVo0M3NaV0FTbkh0ZHpjejNud3BfN01OVGFDZlFiZTh0dlV5YXU2WkMzQm9sNE0tRlRqb1lqd2NwSnROaGY0RGJhQ1JaVDBBaHB0TC1tUHdWSHV5TW01Uml0aFh4dEhzTzVkZUdfeHczYVBaYXprZUZFdVZZSmxxSXhlVDRZRmMwamo3bFRkSTZtbnhIR053M2FIRV9udkU3elVwNlNXZUVBaXQ3aHFnX1p5MzQ",
-    "badge": "breaking",
-    "at": 1794445909.0875897,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "nvidia_jensen_huang_board_meeting_2026",
     "topic": "엔비디아 이사회, 젠슨 황 CEO 거취 논의",
     "slug": "2026-11-12-news-nvidia-jensen-huang-board-meeting-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796199358.3699548,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "uae_withdraws_sudan_quad",
+    "topic": "아랍에미리트, 수단 내전 종식 위한 4개국 중재 그룹에서 탈퇴",
+    "slug": "2026-12-02-news-uae-withdraws-sudan-quad",
+    "cluster": "CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ",
+    "badge": "breaking",
+    "at": 1796213357.0107212,
+    "country": "수단",
+    "category": "국제"
   }
 ]

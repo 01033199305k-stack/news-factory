@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-02-news-uae-withdraws-sudan-quad",
+  "topic": "아랍에미리트, 수단 내전 종식 위한 4개국 중재 그룹에서 탈퇴",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 20:42 KST",
+  "source": "Al Jazeera·Bloomberg.com·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ",
+    "related": [
+      [
+        "UAE withdraws from four-country group seeking to end Sudan's civil war",
+        "Reuters"
+      ],
+      [
+        "UAE withdraws from Quad group set up to end war in Sudan",
+        "Al Jazeera"
+      ],
+      [
+        "UAE withdraws from Sudan Quad mediation group, blaming inability to find consensus",
+        "The National"
+      ],
+      [
+        "UAE Pulls Out of Sudan Peace Group Over Difference in Approach",
+        "Bloomberg.com"
+      ],
+      [
+        "US seeks 60-90-day humanitarian ceasefire in Sudan as UAE exits Quartet: Rubio",
+        "Anadolu Ajansı"
+      ]
+    ],
+    "event_key": "uae_withdraws_sudan_quad"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아랍에미리트, 수단 내전 종식 위한\n4개국 중재 그룹에서 [[탈퇴]]",
+      "sub": "합의 도출의 어려움을 이유로 들었습니다",
+      "chips": [
+        {
+          "k": "참여국",
+          "v": "4개국"
+        }
+      ],
+      "alt": "아랍에미리트, 수단 내전 종식 위한 4개국 중재 그룹에서 탈퇴",
+      "map": {
+        "lat": 14.5844444,
+        "lon": 29.4917691,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "수단"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "수단",
+      "video_only": true,
+      "map": {
+        "lat": 14.5844444,
+        "lon": 29.4917691,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "수단"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미국은 휴전 촉구",
+          "d": "미국은 수단에 60일에서 90일 사이의 인도주의적 휴전을 촉구했습니다 (Anadolu Ajansı)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "아랍에미리트 중재 그룹 탈퇴",
+        "합의 도출 실패 원인 지목"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "향후 평화 협상 재개 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Anadolu Ajansı",
+        "Bloomberg.com",
+        "Reuters",
+        "The National",
+        "2026.12.02 21:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아랍에미리트, 수단 내전 종식 중재 그룹에서 탈퇴했습니다\n\n· 합의 도출의 어려움을 탈퇴 이유로 밝혔습니다 (Reuters·Al Jazeera)\n· 미국은 수단에 60일에서 90일 사이의 인도주의적 휴전을 촉구했습니다 (Anadolu Ajansı)\n\n여러분은 이번 외교적 변화가 수단 내전에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: Reuters·Al Jazeera·The National·Bloomberg.com·Anadolu Ajansı 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아랍에미리트가 수단 내전 종식을 위한 4개국 중재 그룹에서 탈퇴했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 합의를 찾지 못했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미국은 수단에 인도주의적 휴전을 촉구했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 평화 협상 재개 일정은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "수단 내전 중재\n[[UAE]]의 탈퇴",
+  "broll": [
+    "flag sudan",
+    "map middle east"
+  ],
+  "place_en": "Sudan"
+}

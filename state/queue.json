@@ -1,47 +1,44 @@
 [
   {
-    "slug": "2026-12-02-news-taean-haegwangho-fire-traces-found-2026",
-    "event_ms": 1796194260000,
-    "category": "사고",
+    "slug": "2026-12-02-news-uae-withdraws-sudan-quad",
+    "event_ms": 1796211771000,
+    "category": "국제",
     "images": [
       "01_cover.png",
       "02_points.png",
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 태안 서격렬비열도 해상에서 침몰한 어선 선체에서 화재 흔적이 발견됐습니다.\n\n· 해양경찰 조사 결과 침몰한 해광호 선체에서 불에 탄 흔적이 확인됐습니다 (KBS·경향신문)\n· 해경과 지자체는 사고 해역에서 실종자 수색 작업을 지속하고 있습니다 (경향신문·연합뉴스)\n\n출처: KBS·경향신문·연합뉴스·뉴스1·뉴시스 보도 종합",
-    "topic_tag": "사건사고",
+    "text": "[속보] 아랍에미리트, 수단 내전 종식 중재 그룹에서 탈퇴했습니다\n\n· 합의 도출의 어려움을 탈퇴 이유로 밝혔습니다 (Reuters·Al Jazeera)\n· 미국은 수단에 60일에서 90일 사이의 인도주의적 휴전을 촉구했습니다 (Anadolu Ajansı)\n\n여러분은 이번 외교적 변화가 수단 내전에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: Reuters·Al Jazeera·The National·Bloomberg.com·Anadolu Ajansı 보도 종합",
+    "topic_tag": "해외사건사고",
     "hashtags": [
-      "사건사고",
-      "사고",
-      "대한민국"
+      "해외사건사고",
+      "국제",
+      "수단"
     ],
     "uploaded": [
       "01_cover.jpg",
       "02_points.jpg",
       "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
+      "04_outro.jpg"
     ],
     "done": {
       "threads": {
-        "id": "18126683116958614",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DgcGs7nm688",
+        "id": "18105648335421160",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgchZI3lugK",
         "kind": "carousel",
-        "at": 1796199406
+        "at": 1796213401
       },
       "youtube": {
-        "skipped": "유튜브는 국제·경제 소식만 (사고)",
-        "at": 1796202768
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796206166
+        "id": "ZZsCxqiZcFk",
+        "permalink": "https://youtube.com/shorts/ZZsCxqiZcFk",
+        "kind": "shorts",
+        "at": 1796213524
       }
     },
     "attempts": {
-      "instagram": 3,
-      "tiktok": 2
+      "instagram": 1,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }
