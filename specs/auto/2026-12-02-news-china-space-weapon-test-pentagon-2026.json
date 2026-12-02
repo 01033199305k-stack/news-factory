@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-02-news-china-space-weapon-test-pentagon-2026",
+  "topic": "미国 국방부 \"중국이 최근 지구 궤도서 우주 무기 시험 발사\"",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.02 13:17 KST",
+  "source": "BBC·The Guardian·The Hindu 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE1pNEpFdmtlVWFEX2czak4tSmFJMFpBajk3WjRWNlRCOFk4UkhwV2Z4ZktEOEZDMUxOTzFKOFJ5NGpmTXAzWW5oOGJqSUFzenhmVHhpQl9ZRW1Hd3M",
+    "related": [
+      [
+        "China tested a new space-based weapon, Pentagon says",
+        "BBC"
+      ],
+      [
+        "Pentagon says China recently tested space weapon in Earth’s orbit",
+        "The Guardian"
+      ],
+      [
+        "China tested new space weapon in orbit in October: report",
+        "The Hindu"
+      ],
+      [
+        "China to deploy orbiting laser capable of killing satellites soon",
+        "Washington Times"
+      ],
+      [
+        "Not Just About Space: China Is Prepping for Future Wars; India Must Gear Up",
+        "India Narrative"
+      ]
+    ],
+    "event_key": "china_space_weapon_test_pentagon_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미国 국방부 \"중국이 최근 지구 궤도서\n[[우주 무기]] 시험 발사\"",
+      "sub": "인공위성 파괴가 가능한 궤도 레이저 배치 관측",
+      "chips": [
+        {
+          "k": "발사 시험",
+          "v": "지구 궤도"
+        }
+      ],
+      "alt": "미国 국방부 \"중국이 최근 지구 궤도서 우주 무기 시험 발사\"",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "우주 무기",
+          "d": "미국 국방부는 중국이 최근 지구 궤도에서 새로운 우주 무기를 시험했다고 밝혔습니다 (BBC·가디언)."
+        },
+        {
+          "t": "궤도 레이저",
+          "d": "외신은 인공위성을 파괴할 수 있는 궤도 레이저가 곧 배치될 수 있다고 전했습니다 (워싱턴 타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "중국의 지구 궤도 우주 무기 시험",
+        "미국 국방부 공식 발표"
+      ],
+      "unconfirmed": [
+        "중국 당국의 공식 입장",
+        "구체적인 무기 성능과 실전 배치 시기"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "India Narrative",
+        "The Guardian",
+        "The Hindu",
+        "Washington Times",
+        "2026.12.02 14:26 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 국방부 \"중국이 최근 지구 궤도서 우주 무기 시험\"\n\n· 미국 국방부는 중국이 최근 지구 궤도에서 새로운 우주 무기를 시험했다고 밝혔습니다 (BBC·가디언)\n· 외신은 인공위성을 파괴할 수 있는 궤도 레이저가 곧 배치될 수 있다고 전했습니다 (워싱턴 타임스)\n\n이번 우주 무기 시험이 향후 국제 안보에 미칠 영향, 어떻게 보십니까?\n\n출처: BBC·가디언·워싱턴 타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 국방부는 중국이 최근 지구 궤도에서 새로운 우주 무기를 시험했다고 밝혔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 인공위성을 파괴할 수 있는 궤도 레이저가 곧 배치될 수 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 무기 시험의 구체적인 성능과 중국 당국의 입장은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 우주 무기 시험을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "우주 무기 시험"
+    }
+  ],
+  "hook": "중국이 지구 궤도에서\n[[무기]]를 시험한 이유",
+  "broll": [
+    "space satellite orbit",
+    "control room screen"
+  ],
+  "place_en": "Washington, D.C."
+}
