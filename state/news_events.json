@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "trump_orders_vance_stop_iran_talks_2026",
-    "topic": "트럼프, 밴스에게 이란 협상 중단 지시",
-    "slug": "2026-11-13-news-trump-orders-vance-stop-iran-talks-2026",
-    "cluster": "CBMinAFBVV95cUxQQl9QU1FjM1ZwTnZZVV9DRl9uSUNnWmV3V25STEt6QnRyZ0VzdEs5a21sWmZHaHRlNjNvTE1BNGVPLWlKZ3d5STQzV2l2OUE3MVgtN2FOV3drSm8wdnNSNV9uTWpqNHJackRHeXdIZlM3a0VDY2dYU1FqUTJpWkpNUE5YcXFsa05GVFpiSnhaRmg4YUNqZndmQXZXRG0",
-    "badge": "breaking",
-    "at": 1794517050.712883,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "microsoft_global_outage_outlook_teams_2026",
     "topic": "마이크로소프트 장애 아웃룩·팀즈 접속 장애",
     "slug": "2026-11-13-news-microsoft-global-outage-outlook-teams-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796252858.3816109,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "iranian_drone_strike_kuwait_casualties_2026",
+    "topic": "쿠웨이트서 미군 6명 숨지게 한 이란 드론 방어 실패",
+    "slug": "2026-12-03-news-iranian-drone-strike-kuwait-casualties-2026",
+    "cluster": "CBMimAFBVV95cUxQYUpESkJmNEVrOFRtaWFVTkVsZkNnZmRtbmUtRzdqVEhPNTR5d1hVQ19PTFNkQmdOWDIydzlhZGZidzk3QmxaTVM2VndKZTRiMnpDb2Q0MURiWl81RHJ3UWhyYVVMSnQtcFhaamhsSmt5ZFg5cnE4X0dBYnVsYzZrN2gwTGlLeWhTTmthUjJwQWZ4YW1UcEJGeg",
+    "badge": "breaking",
+    "at": 1796256415.1677275,
+    "country": "쿠웨이트",
+    "category": "사고"
   }
 ]

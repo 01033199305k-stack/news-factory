@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-03-news-iranian-drone-strike-kuwait-casualties-2026",
+  "topic": "쿠웨이트서 미군 6명 숨지게 한 이란 드론 방어 실패",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.03 07:28 KST",
+  "source": "AP News·CBS News·The Telegraph 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimAFBVV95cUxQYUpESkJmNEVrOFRtaWFVTkVsZkNnZmRtbmUtRzdqVEhPNTR5d1hVQ19PTFNkQmdOWDIydzlhZGZidzk3QmxaTVM2VndKZTRiMnpDb2Q0MURiWl81RHJ3UWhyYVVMSnQtcFhaamhsSmt5ZFg5cnE4X0dBYnVsYzZrN2gwTGlLeWhTTmthUjJwQWZ4YW1UcEJGeg",
+    "related": [
+      [
+        "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families",
+        "CBS News"
+      ],
+      [
+        "Army Says It Made 'Every Effort' to Prevent Casualties in Strike",
+        "Newser"
+      ],
+      [
+        "U.S. defenses failed to detect Iranian drone that killed 6 troops, military finds",
+        "The Washington Post"
+      ],
+      [
+        "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+        "AP News"
+      ],
+      [
+        "Russian-style drone killed six US soldiers in early Iran war strike",
+        "The Telegraph"
+      ]
+    ],
+    "event_key": "iranian_drone_strike_kuwait_casualties_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "쿠웨이트서 미군 6명 숨지게 한\n[[이란 드론]] 방어 실패",
+      "sub": "미 군 당국, 방어망 탐지 실패 공식 인정",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "미군 6명"
+        },
+        {
+          "k": "무기",
+          "v": "이란 드론"
+        }
+      ],
+      "alt": "쿠웨이트서 미군 6명 숨지게 한 이란 드론 방어 실패",
+      "map": {
+        "lat": 29.2733964,
+        "lon": 47.4979476,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "쿠웨이트"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "쿠웨이트",
+      "video_only": true,
+      "map": {
+        "lat": 29.2733964,
+        "lon": 47.4979476,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "쿠웨이트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "방어망 탐지 실패",
+          "d": "방공망이 이란산 드론을 탐지하지 못했다고 워싱턴포스트 등이 보도했습니다."
+        },
+        {
+          "t": "미군 피해",
+          "d": "초기 이란전 공습 당시 러시아식 드론 공격으로 미군 6명이 사망했다고 텔레그래프가 전했습니다."
+        },
+        {
+          "t": "군 당국 입장",
+          "d": "미 육군은 사상자 방지를 위해 모든 노력을 다했다고 밝혔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 미군 6명 (AP·워싱턴포스트)",
+        "이란산 드론 공격 (텔레그래프)",
+        "방어망 탐지 실패 (워싱턴포스트)"
+      ],
+      "unconfirmed": [
+        "정확한 방공망 오류 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CBS News",
+        "Newser",
+        "The Telegraph",
+        "The Washington Post",
+        "2026.12.03 09:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 쿠웨이트서 미군 6명 숨지게 한 이란 드론 방어 실패\n\n· 미 군 당국, 방어망이 이란산 드론 탐지하지 못했다고 인정 (워싱턴포스트)\n· 초기 이란전 공습 당시 러시아식 드론 공격으로 미군 피해 발생 (텔레그래프)\n· 육군, 사상자 방지 위해 모든 노력을 기울였다고 해명 (CBS뉴스)\n\n출처: AP·워싱턴포스트·텔레그래프 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "쿠웨이트에서 이란산 드론의 공격으로 미군 6명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "워싱턴포스트 등은 미 방공망이 이 드론을 탐지하지 못했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미 육군은 사상자를 막기 위해 최선을 다했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "방공망이 뚫린 정확한 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "쿠웨이트서 발생한\n[[드론 공습]] 무슨 일이?",
+  "broll": [
+    "military radar screen",
+    "desert military base"
+  ],
+  "place_en": "Kuwait"
+}

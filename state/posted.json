@@ -56930,5 +56930,111 @@
     "video": "video.mp4",
     "status": "expired",
     "at": 1796253369
+  },
+  {
+    "slug": "2026-12-03-news-botswana-elephants-death-dec-2026",
+    "event_ms": 1796241658000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 보츠와나 보호구역에서 코끼리 41마리가 집단으로 폐사한 채 발견됐습니다\n\n· 보츠와나 중앙 칼라하리 보호구역에서 코끼리들이 숨진 채 발견됐다고 CBS뉴스가 보도했습니다\n· 현지 수자원 시스템에 문제가 생겨 물을 공급받지 못한 것이 원인으로 추정된다고 프랑스24가 전했습니다\n\n출처: CBS뉴스·프랑스24·A뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "보츠와나"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18196777225419466",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgdl3MCo35b",
+        "kind": "carousel",
+        "at": 1796249296
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1796253244
+      },
+      "tiktok": {
+        "id": "7714849466750078215",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714849466750078215",
+        "kind": "video",
+        "at": 1796253491
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796256577
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796256577
+  },
+  {
+    "slug": "2026-12-03-news-maceo-parker-death-2026",
+    "event_ms": 1796245541000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 제임스 브라운과 협업했던 전설적인 색소폰 연주자 마세오 파커가 별세했습니다\n\n· 향년 83세의 나이로 세상을 떠났다고 워싱턴포스트 등이 보도했습니다\n· 제임스 브라운의 펑크 음악과 프린스 등의 곡에서 색소폰 연주를 선보였습니다\n\n출처: 워싱턴포스트·CNN·뉴욕타임스·가디언 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18121251962112516",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgdl7hGo-Sv",
+        "kind": "carousel",
+        "at": 1796249334
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1796253244
+      },
+      "tiktok": {
+        "id": "7714850056997834004",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714850056997834004",
+        "kind": "video",
+        "at": 1796253623
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796256577
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796256577
   }
 ]
