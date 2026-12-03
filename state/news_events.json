@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "cheonan_child_abuse_death_2026",
-    "topic": "천안서 10대 장애 아동 학대 사망 발생",
-    "slug": "2026-11-13-news-cheonan-child-abuse-death-2026",
-    "cluster": "CBMiW0FVX3lxTE5GYWtUc25rOU9Xb3lRV0VYQTRIaVRhZXNWaTh1enVBSVNlSTRRbDMtTHBtUU52Y09VNUcwNlVwYlJnd0NDcGxwNFJSTFFvNUU5Q2xrTXdrSUN0dnc",
-    "badge": "breaking",
-    "at": 1794582526.404629,
-    "country": "대한민국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "iaea_iran_nuclear_material_concern_2026",
     "topic": "IAEA \"이란 핵물질 전용 우려\" 사찰 재개 촉구",
     "slug": "2026-11-14-news-iaea-iran-nuclear-material-concern-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1796328463.1913776,
     "country": "미국",
+    "category": "기타 사건"
+  },
+  {
+    "event_key": "vatican_abuse_report_2026",
+    "topic": "바티칸 아동보호위원회 보고서 가톨릭교회는 가스라이팅 중",
+    "slug": "2026-12-04-news-vatican-abuse-report-2026",
+    "cluster": "CBMiqAFBVV95cUxPQzJCT3oyZXI0QUdndE1NakpoUEJ2M2lqMlJTbTlSRzZhdEhNc3JweF9aSURyaHpuc05MbDlEZVJ5TTlmOUNISkNES3ZpSHFyazNNY3ZhS1FUbjc5Yjd4aTVQLXQ4eUtHcDIzZEtnV1NPUnJOeXdkTFZocko5ZTBfZUgzOVlPczFzLU1rY0kwbTUzazloek94VjgxcUR6bUJtNGlGOXNQdjLSAa4BQVVfeXFMTWI5QUZmNVZJR3RrZ1E3MzAxRVRlMWRHbnpiWlE0REJmcFBaVGxsZ3diendIWlUtZVJwTUxnNFhCSHBzVGVMWVpRNWFlZ1pPZHI0VFRFdzJ4ckxYdTRHN1FHSG01TVZfSFVRSTlCd1BwQ19ZWXM5bEExWkNHV2JJcE5RTjJmNjRrRmgwTUdRem95eFNZWl9lT0dXOFRQbi05NmxaSUtrVHJCZEtPSU13",
+    "badge": "breaking",
+    "at": 1796339243.2203434,
+    "country": "바티칸",
     "category": "기타 사건"
   }
 ]
