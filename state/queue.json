@@ -33,10 +33,16 @@
       "youtube": {
         "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
         "at": 1796328648
+      },
+      "tiktok": {
+        "id": "7715187839217962248",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7715187839217962248",
+        "kind": "video",
+        "at": 1796332280
       }
     },
     "attempts": {
-      "instagram": 1,
+      "instagram": 2,
       "tiktok": 1
     },
     "video": "video.mp4"
