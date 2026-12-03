@@ -1,0 +1,118 @@
+{
+  "slug": "2026-12-03-news-mauritania-migrant-boat-capsise-100-deaths-2026",
+  "topic": "모리타니 해상서 이주민 보트 전복 사망 100명 이상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.03 16:16 KST",
+  "source": "BBC·The New York Times·The Telegraph 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFA4QzZrU1NqVUFWQVVwaS1oZFQ1N1ZHYTh3T3dWdTZUQm1CSk5OSGhiV3lxcFdBZk4xY0lDcVVONjMwdFlfTjhhYTZ0ZHNsQXZKUzZsM3ZMWWdaUEE",
+    "related": [
+      [
+        "'My seven siblings secretly left for Canary Islands, they all died'",
+        "BBC"
+      ],
+      [
+        "Hundred migrants dead after boat heading for Europe sinks",
+        "The Telegraph"
+      ],
+      [
+        "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+        "The New York Times"
+      ],
+      [
+        "More than 100 Feared Dead off the Coast of Mauritania, IOM Urges Stronger Cooperation",
+        "International Organization for Migration"
+      ],
+      [
+        "More than 100 dead after migrant boat capsizes off Mauritania",
+        "The Times"
+      ]
+    ],
+    "event_key": "mauritania_migrant_boat_capsise_100_deaths_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "모리타니 해상서 이주민 보트 전복\n사망 [[100명]] 이상",
+      "sub": "유럽을 향해 가던 세네갈 출발 보트 사고",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "100명 이상"
+        }
+      ],
+      "alt": "모리타니 해상서 이주민 보트 전복 사망 100명 이상"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 지역",
+          "d": "모리타니 해상에서 발생했습니다 (뉴욕타임스·타임스·국제이주기구)"
+        },
+        {
+          "t": "이주민 출발지",
+          "d": "유럽을 향해 세네갈에서 출발한 보트였습니다 (뉴욕타임스·텔레그래프)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 100명 이상 (뉴욕타임스·텔레그래프·타임스·국제이주기구)",
+        "세네갈 출발 이주민 보트 (뉴욕타임스)"
+      ],
+      "unconfirmed": [
+        "정확한 탑승객 총원",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "International Organization for Migration",
+        "The New York Times",
+        "The Telegraph",
+        "The Times",
+        "2026.12.03 17:18 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 모리타니 해상서 이주민 보트 전복… 사망 100명 이상\n\n· 유럽을 향해 세네갈에서 출발한 이주민 보트가 침몰했습니다 (뉴욕타임스·텔레그래프)\n· 국제이주기구는 강한 협력을 촉구했습니다 (국제이주기구)\n\n출처: 뉴욕타임스·텔레그래프·BBC·국제이주기구·타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "모리타니 해상에서 이주민 보트가 전복돼 100명 이상이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴욕타임스와 텔레그래프 등은 유럽을 향해 세네갈에서 출발한 배였다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "국제이주기구는 더 강력한 협력을 촉구했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 탑승객 총원과 사고 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "모리타니 해상서\n[[이주민 보트]] 전복",
+  "broll": [
+    "ocean waves drone",
+    "coastline aerial"
+  ],
+  "place_en": "Mauritania coast"
+}
