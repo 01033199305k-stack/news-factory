@@ -32,10 +32,14 @@
       "youtube": {
         "skipped": "유튜브는 [속보]만 ([정리]는 스레드·인스타·틱톡)",
         "at": 1796296404
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796299817
       }
     },
     "attempts": {
-      "instagram": 2,
+      "instagram": 3,
       "tiktok": 2
     },
     "video": "video.mp4"
@@ -86,7 +90,7 @@
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
