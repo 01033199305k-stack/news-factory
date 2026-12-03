@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-03-news-russia-ukraine-massive-airstrike-embassy-damage-2026",
+  "topic": "러시아군의 우크라이나 전역 공습으로 최소 17명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.03 07:23 KST",
+  "source": "Al Jazeera·BBC·The Guardian 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg",
+    "related": [
+      [
+        "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+        "BBC"
+      ],
+      [
+        "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+        "The Guardian"
+      ],
+      [
+        "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
+        "BBC"
+      ],
+      [
+        "Russian drone strikes Kyiv metres from German embassy",
+        "The Telegraph"
+      ],
+      [
+        "Russian attacks across Ukraine kill at least 17, including eight in Kyiv",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "russia_ukraine_massive_airstrike_embassy_damage_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러시아군의 우크라이나 전역 공습으로\n[[최소 17명]] 사망",
+      "sub": "키이우 독일 대사관과 영국 대사관저도 파손됐습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "17명 이상"
+        }
+      ],
+      "alt": "러시아군의 우크라이나 전역 공습으로 최소 17명 사망",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "외교관저 피해",
+          "d": "키이우에서는 독일 대사관과 영국 대사관저가 파손됐다고 BBC 등이 보도했습니다."
+        },
+        {
+          "t": "사상자 발생",
+          "d": "우크라이나 전역의 공습으로 키이우 8명을 포함해 최소 17명이 숨졌다고 알자지라 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 17명 이상 (알자지라)",
+        "키이우 독일 대사관·영국 대사관저 파손 (BBC·가디언)"
+      ],
+      "unconfirmed": [
+        "정확한 총사상자 및 재산 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "The Guardian",
+        "The Telegraph",
+        "2026.12.03 09:22 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아군의 우크라이나 전역 공습으로 최소 17명이 숨졌습니다\n\n· 우크라이나 전역 공습으로 키이우 8명을 포함해 최소 17명 사망 (알자지라)\n· 키이우에서는 독일 대사관과 영국 대사관저가 파손 피해 (BBC·가디언)\n\n출처: BBC·가디언·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아군의 우크라이나 전역 공습으로 최소 17명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라는 키이우 8명을 포함해 사망자가 다수 발생했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "키이우에서는 독일 대사관과 영국 대사관저가 파손되었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 공격에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "러시아군의 [[우크라이나]] 공습,\n어떤 피해가?",
+  "broll": [
+    "damaged building smoke",
+    "city street ruins"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}
