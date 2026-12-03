@@ -57197,5 +57197,53 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796267595
+  },
+  {
+    "slug": "2026-12-03-news-russia-ukraine-massive-airstrike-embassy-damage-2026",
+    "event_ms": 1796250212000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 러시아군의 우크라이나 전역 공습으로 최소 17명이 숨졌습니다\n\n· 우크라이나 전역 공습으로 키이우 8명을 포함해 최소 17명 사망 (알자지라)\n· 키이우에서는 독일 대사관과 영국 대사관저가 파손 피해 (BBC·가디언)\n\n출처: BBC·가디언·알자지라 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "우크라이나"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18361755784170845",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgd1WDXDss_",
+        "kind": "carousel",
+        "at": 1796257427
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796263612
+      },
+      "youtube": {
+        "skipped": "하루 업로드 한도 초과",
+        "at": 1796267200
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 2
+    },
+    "video": "video.mp4",
+    "status": "expired",
+    "at": 1796274710
   }
 ]

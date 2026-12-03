@@ -1,51 +1,5 @@
 [
   {
-    "slug": "2026-12-03-news-russia-ukraine-massive-airstrike-embassy-damage-2026",
-    "event_ms": 1796250212000,
-    "category": "국제",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 러시아군의 우크라이나 전역 공습으로 최소 17명이 숨졌습니다\n\n· 우크라이나 전역 공습으로 키이우 8명을 포함해 최소 17명 사망 (알자지라)\n· 키이우에서는 독일 대사관과 영국 대사관저가 파손 피해 (BBC·가디언)\n\n출처: BBC·가디언·알자지라 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "국제",
-      "우크라이나"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18361755784170845",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgd1WDXDss_",
-        "kind": "carousel",
-        "at": 1796257427
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796263612
-      },
-      "youtube": {
-        "skipped": "하루 업로드 한도 초과",
-        "at": 1796267200
-      }
-    },
-    "attempts": {
-      "instagram": 3,
-      "tiktok": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-12-03-news-trump-putin-diesel-deal-collapse-2026",
     "event_ms": 1796267220000,
     "category": "경제·과학",
@@ -83,8 +37,55 @@
       }
     },
     "attempts": {
-      "instagram": 1,
-      "tiktok": 1
+      "instagram": 2,
+      "tiktok": 2
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-03-news-uae-bus-crash-indian-expat-2026",
+    "event_ms": 1796269756000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 아랍에미리트 버스 사고 발생으로 인도인 승객 1명 사망 (NDTV·텔랑가나 투데이)\n\n· 결혼한 지 얼마 되지 않아 아랍에미리트로 건너간 남성이 사고로 숨졌다고 보도됨 (NDTV)\n· 현지 기업인들이 사고 피해자와 유가족을 위한 지원을 발표함 (더 뉴스 미닛·더 힌두)\n\n출처: NDTV·더 힌두·칼리지 타임스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "아랍에미리트"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18092807768703129",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgeV85FDkDg",
+        "kind": "carousel",
+        "at": 1796274507
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796274709
+      },
+      "tiktok": {
+        "id": "7714941126817385736",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7714941126817385736",
+        "kind": "video",
+        "at": 1796274831
+      }
+    },
+    "attempts": {
+      "instagram": 1
     },
     "video": "video.mp4"
   }
