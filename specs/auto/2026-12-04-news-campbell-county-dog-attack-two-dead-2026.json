@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-04-news-campbell-county-dog-attack-two-dead-2026",
+  "topic": "미 캠벨군서 기르던 개 공격으로 2명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.04 02:32 KST",
+  "source": "Hoodline·Richmond Times-Dispatch·WRIC ABC 8News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi2AFBVV95cUxONy1objhfbTYyaktoUTlfaG9RSEk1UmVzVU9oMEpvSWUyczFmNm1jWGxkdmVOaXlTMFB6bmd4ZEQ5Y1g3VEg1N2hVcWhsenVndGZxT2FuN2hIMXBYUVN3MHM3UndBU0VoU2NpNUxNc1J2ZDh6Q01zYlBEekxhQlJESk5wbTNNTFBFSnUwUDU4VGJOTEVBdHJvWC1VMWpkemVFUkZ6M2RPNm1obTR6UXBtc2h0ZXhkVk5UbnlWdVVFS1dUMEp1clVhMXdhV251T0lTcy1oV0xpUGI",
+    "related": [
+      [
+        "Investigators identify two killed in attack by their own dogs in Campbell County",
+        "WSET"
+      ],
+      [
+        "Campbell County Sheriff’s Office names victims in deadly dog attack",
+        "WSLS"
+      ],
+      [
+        "Two dead after apparent dog attack in Campbell",
+        "WRIC ABC 8News"
+      ],
+      [
+        "Large dogs appear to have killed their owners in Campbell County",
+        "Richmond Times-Dispatch"
+      ],
+      [
+        "Campbell County Dog Attack Kills Two Owners Near Altavista",
+        "Hoodline"
+      ]
+    ],
+    "event_key": "campbell_county_dog_attack_two_dead_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 [[캠벨군]]서\n기르던 [[개 공격]]으로 2명 사망",
+      "sub": "셰리프국, 개 공격으로 견주 2명 숨진 사건 수사",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        }
+      ],
+      "alt": "미 캠벨군서 기르던 개 공격으로 2명 사망",
+      "map": {
+        "lat": 37.2158191,
+        "lon": -79.1165953,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n캠벨군",
+      "video_only": true,
+      "map": {
+        "lat": 37.2158191,
+        "lon": -79.1165953,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "캠벨군"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사건 장소",
+          "d": "미국 캠벨군 알타비스타 인근에서 발생했다고 후드라인 등이 보도했습니다."
+        },
+        {
+          "t": "피해자",
+          "d": "기르던 큰 개들의 공격으로 견주 2명이 숨졌다고 셰리프국이 밝혔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "기르던 개들의 공격으로 2명 사망 (WSET·WSLS)",
+        "미국 캠벨군에서 발생 (후드라인)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "개들이 공격을 벌인 정확한 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Hoodline",
+        "Richmond Times-Dispatch",
+        "WRIC ABC 8News",
+        "WSET",
+        "WSLS",
+        "2026.12.04 05:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 캠벨군서 기르던 개 공격으로 2명 사망\n\n· 기르던 큰 개들의 공격으로 견주 2명이 숨졌습니다 (WSET·WSLS)\n· 미국 캠벨군 알타비스타 인근에서 발생했습니다 (후드라인)\n\n출처: WSET·WSLS·후드라인 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국에서 기르던 개들의 공격으로 2명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "WSET 등 외신은 캠벨군에서 견주들이 반려견의 습격을 받았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "한국인 피해 확인 안 됨"
+    }
+  ],
+  "hook": "미국서\n[[반려견]]의 습격?",
+  "broll": [
+    "police tape street",
+    "suburban house yard"
+  ],
+  "place_en": "Campbell County, Virginia, USA"
+}
