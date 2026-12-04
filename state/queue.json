@@ -1,1 +1,49 @@
-[]
+[
+  {
+    "slug": "2026-12-05-news-us-f16-crashes-strait-of-hormuz-2026",
+    "event_ms": 1796424960000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 호르무즈 해협 인근서 F-16 전투기 추락…조종사 구조\n\n· 이란 인근 해협서 미군 전투기 추락 (WSJ·CNN)\n· 미군 드론 보트가 조종사 구조 (WSJ·NBC)\n\n출처: WSJ·CNN·NBC·CBS 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18165933436501680",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgi6e7Yjip9",
+        "kind": "carousel",
+        "at": 1796427891
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796427994
+      },
+      "tiktok": {
+        "id": "7715599487296818433",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7715599487296818433",
+        "kind": "video",
+        "at": 1796428116
+      }
+    },
+    "attempts": {
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  }
+]

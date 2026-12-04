@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-05-news-us-f16-crashes-strait-of-hormuz-2026",
+  "topic": "호르무즈 해협 인근서 F-16 전투기 추락 조종사는 무사히 구조",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 07:56 KST",
+  "source": "CBS News·CNN·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMikAFBVV95cUxOQ3huOG1haHdqYXE0cXh3cnllWjRzdVEtaVBRUmVaaWJHYWlfMkt2MThuY3VSV0F2T1I0YjlBYmp2endTYVpGUGh3T1ZWa1hhV09YX2dmQjB2cGpsZG1YaG95UmdrZjM5QVBhaWdteDFTQm4xUWhsVHNSRGdjLWx3QjNMYTh3R09qYTFiQWFMVzI",
+    "related": [
+      [
+        "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+        "WSJ"
+      ],
+      [
+        "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+        "CNN"
+      ],
+      [
+        "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
+        "NBC News"
+      ],
+      [
+        "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+        "CBS News"
+      ],
+      [
+        "Report: US F-16 goes down near Strait of Hormuz; cause of crash not immediately clear",
+        "The Times of Israel"
+      ]
+    ],
+    "event_key": "us_f16_crashes_strait_of_hormuz_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "호르무즈 해협 인근서 F-16 전투기 추락\n조종사는 무사히 구조",
+      "sub": "미군 드론 보트가 조종사 구조",
+      "chips": [
+        {
+          "k": "기종",
+          "v": "F-16"
+        },
+        {
+          "k": "조종사",
+          "v": "구조"
+        }
+      ],
+      "alt": "호르무즈 해협 인근서 F-16 전투기 추락 조종사는 무사히 구조",
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n호르무즈 해협",
+      "video_only": true,
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "호르무즈 해협"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "추락 위치",
+          "d": "이란 인근 호르무즈 해협 상공에서 추락했다고 WSJ 등이 보도했습니다."
+        },
+        {
+          "t": "구조 방식",
+          "d": "미군 드론 보트가 조종사를 구조했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "F-16 전투기 추락",
+        "조종사 구조 완료"
+      ],
+      "unconfirmed": [
+        "정확한 추락 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "CNN",
+        "NBC News",
+        "The Times of Israel",
+        "WSJ",
+        "2026.12.05 08:43 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 호르무즈 해협 인근서 F-16 전투기 추락…조종사 구조\n\n· 이란 인근 해협서 미군 전투기 추락 (WSJ·CNN)\n· 미군 드론 보트가 조종사 구조 (WSJ·NBC)\n\n출처: WSJ·CNN·NBC·CBS 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "호르무즈 해협 인근에서 미군 F-16 전투기가 추락했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "월스트리트저널 등 외신은 조종사가 구조됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미군 드론 보트가 조종사를 구조했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "호르무즈 해협서\n[[F-16]] 추락?",
+  "broll": [
+    "fighter jet sea",
+    "ocean water aerial"
+  ],
+  "place_en": "Strait of Hormuz"
+}

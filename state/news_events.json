@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "canada_cfb_wainwright_fire_fifth_soldier_death_2026",
-    "topic": "캐나다 군 훈련장 화재 부상 군인 결국 숨져",
-    "slug": "2026-11-15-news-canada-cfb-wainwright-fire-fifth-soldier-death-2026",
-    "cluster": "CBMiggFBVV95cUxOa1BNa1NzQnNVNEtxYzlac2NSYjlwRVdfMWc1VGdfUEt0UlFvQVBza1o4LXo5SHFGWWRsREtkUjdCb3BQdnctTEFoaXZLVVBaODU4TjFvWWVnWXNzenZvSVIxTlFlX3lQSEtGX2lOcXpDSmZQc2JYdWtQUlA4em5jV193",
-    "badge": "breaking",
-    "at": 1794708582.2590728,
-    "country": "캐나다",
-    "category": "사고"
-  },
-  {
     "event_key": "israel_airstrike_hamas_commander_killed_gaza_2026",
     "topic": "하마스 사령관 사망 이스라엘 가자 공습",
     "slug": "2026-11-15-news-israel-airstrike-hamas-commander-killed-gaza-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796421479.5124104,
     "country": "영국",
     "category": "국제"
+  },
+  {
+    "event_key": "us_f16_crashes_strait_of_hormuz_2026",
+    "topic": "호르무즈 해협 인근서 F-16 전투기 추락 조종사는 무사히 구조",
+    "slug": "2026-12-05-news-us-f16-crashes-strait-of-hormuz-2026",
+    "cluster": "CBMikAFBVV95cUxOQ3huOG1haHdqYXE0cXh3cnllWjRzdVEtaVBRUmVaaWJHYWlfMkt2MThuY3VSV0F2T1I0YjlBYmp2endTYVpGUGh3T1ZWa1hhV09YX2dmQjB2cGpsZG1YaG95UmdrZjM5QVBhaWdteDFTQm4xUWhsVHNSRGdjLWx3QjNMYTh3R09qYTFiQWFMVzI",
+    "badge": "breaking",
+    "at": 1796427834.7722988,
+    "country": "이란",
+    "category": "사고"
   }
 ]
