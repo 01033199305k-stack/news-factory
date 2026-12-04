@@ -1,20 +1,20 @@
 [
   {
-    "slug": "2026-12-05-news-us-f16-crashes-strait-of-hormuz-2026",
-    "event_ms": 1796424960000,
-    "category": "사고",
+    "slug": "2026-12-05-news-nvidia-sec-filing-delay-investigation-2026",
+    "event_ms": 1796424900000,
+    "category": "경제·과학",
     "images": [
       "01_cover.png",
       "02_points.png",
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 호르무즈 해협 인근서 F-16 전투기 추락…조종사 구조\n\n· 이란 인근 해협서 미군 전투기 추락 (WSJ·CNN)\n· 미군 드론 보트가 조종사 구조 (WSJ·NBC)\n\n출처: WSJ·CNN·NBC·CBS 보도 종합",
+    "text": "[속보] 엔비디아, 실적 보고서 제출 연기하고 이해충돌 조사 착수\n\n· 엔비디아는 10-Q 보고서 제출을 연기했습니다 (CNBC·배런스)\n· 공시 지연과 관련 보도 여파로 엔비디아 주가가 급락했습니다 (배런스·CNBC)\n\n여러분은 이번 엔비디아 사태를 어떻게 보십니까?\n\n출처: CNBC·배런스·뉴욕타임스 보도 종합",
     "topic_tag": "해외사건사고",
     "hashtags": [
       "해외사건사고",
-      "사고",
-      "이란"
+      "경제과학",
+      "미국"
     ],
     "uploaded": [
       "01_cover.jpg",
@@ -25,24 +25,14 @@
     ],
     "done": {
       "threads": {
-        "id": "18165933436501680",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgi6e7Yjip9",
+        "id": "18131434342928257",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgi7zcGFjLj",
         "kind": "carousel",
-        "at": 1796427891
-      },
-      "youtube": {
-        "skipped": "유튜브는 국제·경제 소식만 (사고)",
-        "at": 1796427994
-      },
-      "tiktok": {
-        "id": "7715599487296818433",
-        "permalink": "https://tiktok.com/@jigeum.segye/video/7715599487296818433",
-        "kind": "video",
-        "at": 1796428116
+        "at": 1796428575
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 1
     },
     "video": "video.mp4"
   }

@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-05-news-nvidia-sec-filing-delay-investigation-2026",
+  "topic": "엔비디아, 실적 보고서 제출 연기하고 이해충돌 조사 착수",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 07:55 KST",
+  "source": "CNN·The New York Times·Barron's 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ",
+    "related": [
+      [
+        "Nvidia Stock Plummets on Report of 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic.",
+        "Barron's"
+      ],
+      [
+        "Live Updates: Trump Defends Nvidia CEO Jensen Huang as Congress Seeks More Hearings",
+        "The New York Times"
+      ],
+      [
+        "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+        "CNBC"
+      ],
+      [
+        "Nvidia is investigating Jensen Huang over conflicts of interest | CNN Business",
+        "CNN"
+      ],
+      [
+        "‘If that’s not a red flag, I don’t know what is’: Ruhle slams Nvidia’s SEC filing holdup",
+        "MS NOW"
+      ]
+    ],
+    "event_key": "nvidia_sec_filing_delay_investigation_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "엔비디아, 실적 보고서 제출 연기하고\n[[이해충돌 조사]] 착수",
+      "sub": "전직 영업 총괄과의 관계 조사 및 SEC 공시 지연",
+      "chips": [
+        {
+          "k": "조사 대상",
+          "v": "전직 영업 총괄"
+        }
+      ],
+      "alt": "엔비디아, 실적 보고서 제출 연기하고 이해충돌 조사 착수",
+      "map": {
+        "lat": 37.2333253,
+        "lon": -121.6846349,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n샌타클래라",
+      "video_only": true,
+      "map": {
+        "lat": 37.2333253,
+        "lon": -121.6846349,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "샌타클래라"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "실적 보고서 연기",
+          "d": "엔비디아는 10-Q 보고서 제출을 연기했습니다 (CNBC·배런스)."
+        },
+        {
+          "t": "주가 급락",
+          "d": "공시 지연과 관련 보도 여파로 엔비디아 주가가 급락했습니다 (배런스·CNBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "10-Q 보고서 제출 연기",
+        "전직 영업 총괄 관계 조사"
+      ],
+      "unconfirmed": [
+        "정확한 조사 결과 및 주가 회복 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Barron's",
+        "CNBC",
+        "CNN",
+        "MS NOW",
+        "The New York Times",
+        "2026.12.05 08:55 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 엔비디아, 실적 보고서 제출 연기하고 이해충돌 조사 착수\n\n· 엔비디아는 10-Q 보고서 제출을 연기했습니다 (CNBC·배런스)\n· 공시 지연과 관련 보도 여파로 엔비디아 주가가 급락했습니다 (배런스·CNBC)\n\n여러분은 이번 엔비디아 사태를 어떻게 보십니까?\n\n출처: CNBC·배런스·뉴욕타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "엔비디아가 실적 보고서 제출을 연기하고 이해충돌 조사에 착수했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC는 엔비디아가 10-Q 보고서 제출을 미루고 전직 영업 총괄을 조사하고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이 여파로 주가가 급락했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 조사 결과는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "엔비디아가\n[[보고서 연기]]한 이유는?",
+  "broll": [
+    "stock exchange screen",
+    "financial chart decline"
+  ],
+  "place_en": "Santa Clara, California"
+}
