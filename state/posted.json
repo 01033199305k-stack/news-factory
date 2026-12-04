@@ -58047,5 +58047,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796374873
+  },
+  {
+    "slug": "2026-12-04-news-russia-nuclear-facility-deadly-emergency-2026",
+    "event_ms": 1796369412000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 러시아의 한 핵연구센터에서 중대 사고가 발생해 최소 5명이 숨졌습니다.\n\n· 현지 당국은 대형 비상사태를 선포했으나 방사성 물질은 안전하다고 밝혔습니다 (인디펜던트·유나이티드24)\n· 대중에 대한 위험은 없다고 밝혔습니다 (로이터)\n\n출처: 로이터·인디펜던트·유나이티드24·TodayPress.tv 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "러시아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg"
+    ],
+    "done": {
+      "threads": {
+        "id": "18121380293049600",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DghUYQtlnOK",
+        "kind": "carousel",
+        "at": 1796374347
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796374455
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796375067
+      },
+      "tiktok": {
+        "failed": "createPost: Invalid post: Video could not be read from its URL.",
+        "at": 1796375591
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796375591
   }
 ]
