@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-04-news-ukraine-drone-strike-russia-azov-port-2026",
+  "topic": "우크라이나 드론 공습으로 러시아 아조프 항 피격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.04 13:57 KST",
+  "source": "Kyiv Post·Splash247·The Kyiv Independent 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiS0FVX3lxTE9NN0h1OG5PbWhzTnUtRXY0elBySVp1VVRacHMxckx1UFpMR01yNjBRODVqTlZjUlZtMXBxS19ETVBiMGl2elRUbVlVOA",
+    "related": [
+      [
+        "Drones Reportedly Target Major Russian Explosives Plant in Nizhny Novgorod Region",
+        "Kyiv Post"
+      ],
+      [
+        "Explosions reported at Temryuk port amid Ukrainian drone attack",
+        "The Kyiv Independent"
+      ],
+      [
+        "Russia and Ukraine trade fresh blows at sea",
+        "Splash247"
+      ],
+      [
+        "Drone Attack Hits Two Merchant Ships at Russia’s Azov Port, Which Handles Oil and Grain Exports",
+        "UNITED24 Media"
+      ],
+      [
+        "Over 70 drones intercepted in Rostov overnight",
+        "Breakingthenews.net"
+      ]
+    ],
+    "event_key": "ukraine_drone_strike_russia_azov_port_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라이나 드론 공습으로\n러시아 [[아조프 항]] 피격",
+      "sub": "러시아 폭발물 공장과 상선 2척 타격",
+      "chips": [],
+      "alt": "우크라이나 드론 공습으로 러시아 아조프 항 피격",
+      "map": {
+        "lat": 47.1139219,
+        "lon": 39.4259657,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n아조프",
+      "video_only": true,
+      "map": {
+        "lat": 47.1139219,
+        "lon": 39.4259657,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "아조프"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "상선 2척 타격",
+          "d": "러시아 아조프 항에서 드론 공격으로 상선 2척이 타격을 입었다고 UNITED24 미디어가 보도했습니다."
+        },
+        {
+          "t": "로스토프 방공망",
+          "d": "로스토프 상공에서 야간에 70대 이상의 드론이 요격됐습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아 아조프 항 상선 2척 피격 (UNITED24 Media)",
+        "로스토프 지역 드론 70여 대 요격 (Breakingthenews.net)"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Breakingthenews.net",
+        "Kyiv Post",
+        "Splash247",
+        "The Kyiv Independent",
+        "UNITED24 Media",
+        "2026.12.04 16:34 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라이나 드론 공습으로 러시아 아조프 항 피격 (UNITED24 Media)\n\n· 아조프 항의 상선 2척이 드론 공격으로 타격 (UNITED24 Media)\n· 로스토프 상공에서 야간에 드론 70여 대 요격 (Breakingthenews.net)\n\n이번 우크라이나의 러시아 항구 공격에 대해 어떻게 생각하십니까?\n출처: UNITED24 Media·Breakingthenews.net 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나의 드론 공습으로 러시아 아조프 항이 피격됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "아조프 항에서 드론 공격으로 상선 2척이 타격을 입었다고 UNITED24 미디어가 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "로스토프 상공에서는 야간에 70대 이상의 드론이 요격됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 인명 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 우크라이나의 러시아 항구 공격에 대해 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "우크라이나 드론에\n[[러시아 항구]] 피격",
+  "broll": [
+    "port cargo ships",
+    "explosion smoke night"
+  ],
+  "place_en": "Azov, Russia"
+}

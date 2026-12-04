@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_new_orleans_mississippi_river_ship_collision_2026",
-    "topic": "뉴올리언스서 선박 충돌 150명 탑승 배 침수",
-    "slug": "2026-11-14-news-us-new-orleans-mississippi-river-ship-collision-2026",
-    "cluster": "CBMi0gFBVV95cUxQTGtERmVmbTlFd2NRQTZxRFRoMEZhamdYNnFtaVVheHQ2cHNEZGVOM3cwNklPNnZZY3dvSDNGc00xbWZFSUhsREhUczBrN0xYWmtkcVVEOEdpemxCakU0VkRWNmZCUGVlbTlkd2hFMW14SUxoYnRJdlpMaVYwWmJyYUNMcWE5cmpKY3FIMWNuT1lIdEJZRHZLNnpVNU9ILWVaRDNSNGM3ZFBfQ1YtWko1Tzl4MkNCX2xmbUhydmpRM1RIelRMRmFoamtFV0VFYkRmQ3c",
-    "badge": "breaking",
-    "at": 1794604392.9337022,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "trump_putin_xi_china_trilateral_summit_2026",
     "topic": "미·중·러 정상 첫 3자 회담 계획",
     "slug": "2026-11-14-news-trump-putin-xi-china-trilateral-summit-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796368008.7118382,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "ukraine_drone_strike_russia_azov_port_2026",
+    "topic": "우크라이나 드론 공습으로 러시아 아조프 항 피격",
+    "slug": "2026-12-04-news-ukraine-drone-strike-russia-azov-port-2026",
+    "cluster": "CBMiS0FVX3lxTE9NN0h1OG5PbWhzTnUtRXY0elBySVp1VVRacHMxckx1UFpMR01yNjBRODVqTlZjUlZtMXBxS19ETVBiMGl2elRUbVlVOA",
+    "badge": "breaking",
+    "at": 1796369663.00284,
+    "country": "러시아",
+    "category": "국제"
   }
 ]
