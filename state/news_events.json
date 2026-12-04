@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "trump_putin_xi_china_trilateral_summit_2026",
-    "topic": "미·중·러 정상 첫 3자 회담 계획",
-    "slug": "2026-11-14-news-trump-putin-xi-china-trilateral-summit-2026",
-    "cluster": "CBMiXkFVX3lxTFBwcWhNYWJ4VUFhU01RNGpYNVZIYzhtcGlIZWZxSC1JdjBIWVY2Z0ZudEU0ZzkwWjRsc25IdzZ4bWwxLXFQZjlOdWxRZEppNEVRQUlGdFMwMERSOU9uanc",
-    "badge": "brief",
-    "at": 1794633118.1740854,
-    "country": "중국",
-    "category": "국제"
-  },
-  {
     "event_key": "spacex_starship_flight_15_test_2026",
     "topic": "스페이스X 스타십 15차 발사 로켓 회수 시험은 중단",
     "slug": "2026-11-14-news-spacex-starship-flight-15-test-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796369663.00284,
     "country": "러시아",
     "category": "국제"
+  },
+  {
+    "event_key": "indonesia_papua_riots_death_toll_2026",
+    "topic": "인도네시아 파푸아 소요 최소 62명 사망 보도",
+    "slug": "2026-12-04-news-indonesia-papua-riots-death-toll-2026",
+    "cluster": "CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI",
+    "badge": "breaking",
+    "at": 1796373474.505002,
+    "country": "인도네시아",
+    "category": "기타 사건"
   }
 ]

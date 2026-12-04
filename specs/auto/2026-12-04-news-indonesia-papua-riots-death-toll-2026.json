@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-04-news-indonesia-papua-riots-death-toll-2026",
+  "topic": "인도네시아 파푸아 소요 최소 62명 사망 보도",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.04 15:02 KST",
+  "source": "Reuters·The Guardian·Avi-Go 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI",
+    "related": [
+      [
+        "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
+        "Reuters"
+      ],
+      [
+        "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+        "The Guardian"
+      ],
+      [
+        "Indonesia’s Prabowo seeks to contain deadly unrest in Papua",
+        "The Japan Times"
+      ],
+      [
+        "Death toll from Papua riots rises to 10, officials say",
+        "ThePrint"
+      ],
+      [
+        "US Embassy Jakarta Issues Dec. 3 Demonstration Alert as Papua Unrest Affects Sorong, Jayapura, Timika Travel",
+        "Avi-Go"
+      ]
+    ],
+    "event_key": "indonesia_papua_riots_death_toll_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "인도네시아 [[파푸아]] 소요\n최소 62명 사망 보도",
+      "sub": "독립운동 연계 시위서 인명 피해 발생",
+      "chips": [
+        {
+          "k": "사망자",
+          "v": "최소 62명"
+        }
+      ],
+      "alt": "인도네시아 파푸아 소요 최소 62명 사망 보도",
+      "map": {
+        "lat": -2.4749149,
+        "lon": 138.08485,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "인도네시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "인도네시아\n파푸아",
+      "video_only": true,
+      "map": {
+        "lat": -2.4749149,
+        "lon": 138.08485,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "파푸아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "독립 운동 연계",
+          "d": "파푸아 독립운동과 연계된 소요 사태로 최소 62명이 사망했습니다 (가디언)."
+        },
+        {
+          "t": "정부 대응 총력",
+          "d": "프라보워 인도네시아 대통령이 파푸아 지역 소요 사태 대응에 나섰습니다 (재팬 타임스)."
+        },
+        {
+          "t": "시위 경보 발령",
+          "d": "미국 대사관은 소롱, 자야푸라, 티미카 지역 시위 경보를 발령했습니다 (아비고)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "인도네시아 파푸아 소요 사태 발생",
+        "독립운동 관련 시위 발생"
+      ],
+      "unconfirmed": [
+        "정확한 사망자 수 (10~62명 매체별 집계 차이 있음)",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Avi-Go",
+        "Reuters",
+        "The Guardian",
+        "The Japan Times",
+        "ThePrint",
+        "2026.12.04 17:37 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 인도네시아 파푸아 소요 사태로 최소 62명이 숨졌습니다.\n\n· 파푸아 독립운동과 연계된 시위로 사망자가 발생했습니다 (로이터·가디언).\n· 당국 발표 인용 보도에서는 사망자가 10명으로 집계되는 등 매체별 수치에 차이가 있습니다 (프린트).\n· 미 대사관은 자야푸라, 소롱, 티미카 등의 지역에 시위 경보를 내렸습니다 (아비고).\n\n출처: 로이터·가디언·재팬타임스·프린트·아비고 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "인도네시아 파푸아 지역 소요 사태로 최소 62명이 숨진 것으로 알려졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "파푸아 독립운동과 연계된 시위로 인명 피해가 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 최소 62명이 숨졌다고 전했으나 10명이라는 보도도 있어 매체별 수치에 차이가 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[인도네시아]] 파푸아서\n무슨 일이?",
+  "broll": [
+    "police street patrol",
+    "city smoke street"
+  ],
+  "place_en": "Papua, Indonesia"
+}
