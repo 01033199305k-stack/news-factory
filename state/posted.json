@@ -58149,5 +58149,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796393602
+  },
+  {
+    "slug": "2026-12-04-news-strait-of-hormuz-oil-tankers-mines-attack-2026",
+    "event_ms": 1796390724000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 호르무즈 해협서 유조선 3척이 폭발 공격을 받았습니다.\n\n· 이란 측은 호르무즈 해협에서 유조선 3척이 해뢰에 부딪혀 폭발했다고 밝혔습니다 (인디언 익스프레스)\n· 호르무즈 해협 일대에서 선박 피격이 잇따르고 있습니다 (로이터·알자지라)\n\n출처: 인디언 익스프레스·로이터·알자지라 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18114098834620142",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgiGSCSm8D-",
+        "kind": "carousel",
+        "at": 1796400513
+      },
+      "youtube": {
+        "id": "OM-sNAMb2rA",
+        "permalink": "https://youtube.com/shorts/OM-sNAMb2rA",
+        "kind": "shorts",
+        "at": 1796400662
+      },
+      "tiktok": {
+        "id": "6b12e621545495889727583e",
+        "permalink": "",
+        "kind": "video",
+        "at": 1796400874
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796407639
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796407639
   }
 ]
