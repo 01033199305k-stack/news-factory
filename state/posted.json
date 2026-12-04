@@ -57938,5 +57938,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796371770
+  },
+  {
+    "slug": "2026-12-04-news-ukraine-drone-strike-russia-azov-port-2026",
+    "event_ms": 1796360232000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 우크라이나 드론 공습으로 러시아 아조프 항 피격 (UNITED24 Media)\n\n· 아조프 항의 상선 2척이 드론 공격으로 타격 (UNITED24 Media)\n· 로스토프 상공에서 야간에 드론 70여 대 요격 (Breakingthenews.net)\n\n이번 우크라이나의 러시아 항구 공격에 대해 어떻게 생각하십니까?\n출처: UNITED24 Media·Breakingthenews.net 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "러시아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "youtube": {
+        "id": "qx2XvhJLLzk",
+        "permalink": "https://youtube.com/shorts/qx2XvhJLLzk",
+        "kind": "shorts",
+        "at": 1796369843
+      },
+      "tiktok": {
+        "id": "7715349802241903892",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7715349802241903892",
+        "kind": "video",
+        "at": 1796369975
+      },
+      "threads": {
+        "id": "17998935575843432",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DghPcKYFqQZ",
+        "kind": "carousel",
+        "at": 1796371760
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796372043
+      }
+    },
+    "attempts": {
+      "threads": 1,
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796372043
   }
 ]
