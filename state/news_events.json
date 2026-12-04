@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "spacex_starlink_speed_restrictions_ukraine_2026",
-    "topic": "우크라 스타링크 속도 제한 논란",
-    "slug": "2026-11-15-news-spacex-starlink-speed-restrictions-ukraine-2026",
-    "cluster": "CBMisgFBVV95cUxQMXlzLUQtSFlMUmxtemZJTk13emUzT2stSmpjb1M1UC1oUS0wRFhtOVVSOUJ2TE5NNTVzVmQtc2VIN25GZ3k5dTJNTmJidDRoUnFaVHZtdFljXzB5aFY4R2pvbk1kN05Kb2hrYjdNM2w0bG1lOFdPUjUtbzU2MHdEemI1aFFYTWtNd3k3RzFscThLREFGenJvR3BBdngySWczdlZuc19KR1JSaGk3RG15ZEJB",
-    "badge": "brief",
-    "at": 1794701408.1444752,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "yeongwol_firewood_stove_explosion_2026",
     "topic": "강원 영월 주택서 화목난로 폭발",
     "slug": "2026-11-15-news-yeongwol-firewood-stove-explosion-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796416918.092694,
     "country": "중국",
     "category": "국제"
+  },
+  {
+    "event_key": "minneapolis_police_chief_shot_dead",
+    "topic": "미국 미니애폴리스서 경찰서장 총격 사망",
+    "slug": "2026-12-05-news-minneapolis-police-chief-shot-dead",
+    "cluster": "CBMilAFBVV95cUxPSVFmSDJid0N6TlMydXY1LVA2RGtmYWJOQTFxaHVNeGxweFBRc0RvTDFsTlY5R2kzVGF1SUlZWWxXWHQ2bXRYMVdHQ3RtcDFhbTdmS2xjTUZZYlRUUWdBNmJyaUFLYk1FcDkzQ0RPZW9tQUxkN2hQYmZZdjVzLTdtaUE4ZFIteUI1Q1ZkN1B3c2tSUUw1",
+    "badge": "breaking",
+    "at": 1796421128.3224983,
+    "country": "미국",
+    "category": "사고"
   }
 ]

@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-05-news-minneapolis-police-chief-shot-dead",
+  "topic": "미국 미니애폴리스서 경찰서장 총격 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 06:35 KST",
+  "source": "CBS News·5 EYEWITNESS NEWS·Bring Me The News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilAFBVV95cUxPSVFmSDJid0N6TlMydXY1LVA2RGtmYWJOQTFxaHVNeGxweFBRc0RvTDFsTlY5R2kzVGF1SUlZWWxXWHQ2bXRYMVdHQ3RtcDFhbTdmS2xjTUZZYlRUUWdBNmJyaUFLYk1FcDkzQ0RPZW9tQUxkN2hQYmZZdjVzLTdtaUE4ZFIteUI1Q1ZkN1B3c2tSUUw1",
+    "related": [
+      [
+        "Elko New Market police chief Craig Bell shot, killed confronting \"prowler\" in south Minneapolis, sources say",
+        "CBS News"
+      ],
+      [
+        "Off-duty Elko New Market police chief dead after Minneapolis shooting; shelter-in-place lifted",
+        "5 EYEWITNESS NEWS"
+      ],
+      [
+        "Slain Minnesota police chief remembered as 'the soul of the department'",
+        "MPR News"
+      ],
+      [
+        "Elko New Market Police Chief Shot to Death in Minneapolis",
+        "KNSI"
+      ],
+      [
+        "'He wanted to make a difference': What we know about Elko New Market Police Chief Craig Bell",
+        "Bring Me The News"
+      ]
+    ],
+    "event_key": "minneapolis_police_chief_shot_dead"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 미니애폴리스서\n경찰서장 [[총격]] 사망",
+      "sub": "수상한 인물 대치 중 피격",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "경찰서장"
+        },
+        {
+          "k": "지역",
+          "v": "미니애폴리스"
+        }
+      ],
+      "alt": "미국 미니애폴리스서 경찰서장 총격 사망",
+      "map": {
+        "lat": 44.9772995,
+        "lon": -93.2654692,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n미니애폴리스",
+      "video_only": true,
+      "map": {
+        "lat": 44.9772995,
+        "lon": -93.2654692,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미니애폴리스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "비번 중 사건",
+          "d": "비번 상태였던 엘코 뉴마켓의 크레이그 벨 경찰서장이 변을 당했다고 5 아이위트니스 뉴스가 전했습니다."
+        },
+        {
+          "t": "용의자 대치",
+          "d": "수상한 인물을 대치하는 과정에서 총격을 입었다고 CBS 뉴스가 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "경찰서장 사망 (CBS 뉴스)",
+        "미니애폴리스 발생"
+      ],
+      "unconfirmed": [
+        "정확한 사건 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "5 EYEWITNESS NEWS",
+        "Bring Me The News",
+        "CBS News",
+        "KNSI",
+        "MPR News",
+        "2026.12.05 06:51 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 미니애폴리스서 경찰서장 총격 사망\n\n· 비번 상태였던 엘코 뉴마켓 경찰서장이 변을 당함 (5 아이위트니스 뉴스)\n· 수상한 인물을 대치하는 과정에서 총격을 입음 (CBS 뉴스)\n\n출처: CBS 뉴스·5 아이위트니스 뉴스·MPR 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 미니애폴리스에서 현직 경찰서장이 총격으로 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS 뉴스는 비번 상태였던 엘코 뉴마켓의 크레이그 벨 경찰서장이 변을 당했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "수상한 인물을 대치하는 과정에서 총격을 입은 것으로 보도됐습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "미국 미니애폴리스서\n[[경찰서장]] 피격?",
+  "broll": [
+    "police car night",
+    "ambulance street"
+  ],
+  "place_en": "Minneapolis, United States"
+}
