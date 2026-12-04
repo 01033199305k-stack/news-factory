@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-04-news-openai-revenue-targets-stocks-slump-2026",
+  "topic": "오픈에이아이, 매출 목표 달성 실패 엔비디아 등 기술주 급락",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.04 14:56 KST",
+  "source": "Bloomberg.com·Reuters·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z",
+    "related": [
+      [
+        "Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap",
+        "Bloomberg.com"
+      ],
+      [
+        "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+        "WSJ"
+      ],
+      [
+        "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+        "Yahoo Finance"
+      ],
+      [
+        "OpenAI Is Hitting Serious Financial Trouble",
+        "Futurism"
+      ],
+      [
+        "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+        "Reuters"
+      ]
+    ],
+    "event_key": "openai_revenue_targets_stocks_slump_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "오픈에이아이, 매출 목표 달성 [[실패]]\n엔비디아 등 기술주 [[급락]]",
+      "sub": "월스트리트저널은 내부 매출 목표 미달 소식을 보도했습니다",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "오픈에이아이"
+        },
+        {
+          "k": "시장",
+          "v": "기술주"
+        }
+      ],
+      "alt": "오픈에이아이, 매출 목표 달성 실패 엔비디아 등 기술주 급락",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "매출 목표 미달",
+          "d": "오픈에이아이가 연말 매출 증가 내부 목표에 미치지 못하고 있다고 월스트리트저널이 보도했습니다 (WSJ·로이터)."
+        },
+        {
+          "t": "증시 영향",
+          "d": "인공지능 수익 우려로 엔비디아와 오라클 등 관련 주가가 급락했습니다 (블룸버그·야후파이낸스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "오픈에이아이 내부 매출 목표 미달",
+        "관련 기술주 주가 하락"
+      ],
+      "unconfirmed": [
+        "정확한 재정 적자 규모",
+        "향후 실적 회복 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "Futurism",
+        "Reuters",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.04 16:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 오픈에이아이, 매출 목표 달성 실패 및 관련 기술주 급락\n\n· 오픈에이아이가 연말 매출 증가 내부 목표에 미치지 못하고 있다고 보도됐습니다 (WSJ·로이터)\n· 인공지능 수익성에 대한 우려로 엔비디아 등 관련 기업 주가가 급락했습니다 (블룸버그·야후파이낸스)\n\n여러분은 인공지능 산업의 성장에 대해 어떻게 보십니까?\n출처: 블룸버그·WSJ·야후파이낸스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "오픈에이아이가 연말 매출 증가 내부 목표에 미치지 못하고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "월스트리트저널은 관련 실적이 기대에 못 미친다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "인공지능 수익성 우려로 엔비디아 등 관련 주가가 급락했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 재정 상태와 향후 실적 회복 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 인공지능 산업의 성장에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "인공지능 산업 전망은?"
+    }
+  ],
+  "hook": "오픈에이아이 [[매출]] 목표\n달성 실패 소식",
+  "broll": [
+    "stock exchange screen",
+    "computer code screen"
+  ],
+  "place_en": "New York, USA"
+}

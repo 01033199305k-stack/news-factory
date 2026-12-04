@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "slug": "2026-12-04-news-openai-revenue-targets-stocks-slump-2026",
+    "event_ms": 1796363760000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 오픈에이아이, 매출 목표 달성 실패 및 관련 기술주 급락\n\n· 오픈에이아이가 연말 매출 증가 내부 목표에 미치지 못하고 있다고 보도됐습니다 (WSJ·로이터)\n· 인공지능 수익성에 대한 우려로 엔비디아 등 관련 기업 주가가 급락했습니다 (블룸버그·야후파이낸스)\n\n여러분은 인공지능 산업의 성장에 대해 어떻게 보십니까?\n출처: 블룸버그·WSJ·야후파이낸스·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17988288684065559",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DghIXz5G2Fu",
+        "kind": "carousel",
+        "at": 1796368054
+      },
+      "youtube": {
+        "id": "_axoiRO4Bj4",
+        "permalink": "https://youtube.com/shorts/_axoiRO4Bj4",
+        "kind": "shorts",
+        "at": 1796368201
+      },
+      "tiktok": {
+        "id": "7715342728774585620",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7715342728774585620",
+        "kind": "video",
+        "at": 1796368333
+      }
+    },
+    "attempts": {
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  }
+]

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_treasury_bessent_military_base_relocation_2026",
-    "topic": "미 재무장관 스콧 베센트, 이란 위협에 군사기지 대피",
-    "slug": "2026-11-13-news-us-treasury-bessent-military-base-relocation-2026",
-    "cluster": "CBMi7gFBVV95cUxPVnZ2dGM4RWxBVF80X2M1dHh2d3o4cUdqbktsanpCcG1aVnpHYUNneFBOTWpYTURXSWEyd1piSFRCaGZtRnlGeWpLZUtPRDhOeUw0bXhmaHZBXzBwakFlQ1VUZnJxYm9KdUdGMGd5ZXFVRkQ5RDVHY2V2Q0p5dlRaY1JHN2RKTWI0eW9qSnBWU2ZiSmh5a0haek1GWkQxV3Z4ZkdUbnpHZlBGNmw1Yk5kWWU1dDFudWNNOUVJY0RDNmJsWFY2VUMwWnl2RGFsNXhwNWdlaDNrZTJRWHRFZGdfaW53dklXRHRMcGliSjdn",
-    "badge": "breaking",
-    "at": 1794592261.9889724,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "us_new_orleans_mississippi_river_ship_collision_2026",
     "topic": "뉴올리언스서 선박 충돌 150명 탑승 배 침수",
     "slug": "2026-11-14-news-us-new-orleans-mississippi-river-ship-collision-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796356966.674324,
     "country": "러시아",
     "category": "국제"
+  },
+  {
+    "event_key": "openai_revenue_targets_stocks_slump_2026",
+    "topic": "오픈에이아이, 매출 목표 달성 실패 엔비디아 등 기술주 급락",
+    "slug": "2026-12-04-news-openai-revenue-targets-stocks-slump-2026",
+    "cluster": "CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z",
+    "badge": "breaking",
+    "at": 1796368008.7118382,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
