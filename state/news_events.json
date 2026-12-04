@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "hormuz_strait_supertankers_mines_2026",
-    "topic": "호르무즈해협서 유조선 3척 기뢰 피격 4백만 배럴 운반선 무력화",
-    "slug": "2026-11-14-news-hormuz-strait-supertankers-mines-2026",
-    "cluster": "CBMihwFBVV95cUxQeU5UZDJHMEc4OWsycksxeTkxZEs1R2s4clJCbG5wR2tMS3lyLWpsZU8zY1pFajlxSWtoeW42YzNxR0RZbTgyenlZYUFfQ3pBdzFiUDgwSEFWR1JZaGwta2hsZy1TMm15eHdrZm1OMmdpcXhBdzl3RDdPUnFiOFNsYXRjX2VVTHc",
-    "badge": "breaking",
-    "at": 1794673712.428987,
-    "country": "이란",
-    "category": "국제"
-  },
-  {
     "event_key": "us_faa_ground_stop_router_failure_2026",
     "topic": "미 연방항공청 전미 항공편 정지",
     "slug": "2026-11-15-news-us-faa-ground-stop-router-failure-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796414618.2918727,
     "country": "스위스",
     "category": "국제"
+  },
+  {
+    "event_key": "missouri_alpha_gal_syndrome_death_2026",
+    "topic": "미국 미주리주서 알파갈 증후군으로 두 번째 사망 사례 보고",
+    "slug": "2026-12-05-news-missouri-alpha-gal-syndrome-death-2026",
+    "cluster": "CBMirAFBVV95cUxPYlN6UWRPdm1MN2taa0tDaUJCUHFoaDlFSWIyMXV0YnVGbmgzUXFUbmYyTThBSC0ycEVleXZqdjZqUVJQS0FaN3VhZWVPX0ZTNG9vODhBSVdwbzRxaEJpWklDYjktZ2lFV01CUV9nU1Y4QWFRRHlFTG9kUHhxWHRFaGhBZ29wYUdzZ0lBNEVDWkl1NnFiYWszdVJhX3o4NzJZQ0YyZHFfTEhhZVFp0gGyAUFVX3lxTE1ZbmRkNjNVMnhBNVN1Y1M2WkJPS2NwV1htTU10M0pKTThVbWpzTVp3UUxzQVY1LXNkRXBrajRDWmQ2dU5OdkNQNUFkNV9LTG9ROEhLbkRwUTBWUzBrcDRJbi0zblA0bVFDRWR0ZkxQVDZ3WHdjeGEzenhvUHRVM0JVazlZa3dNS1NScHRWTzV2SWZOUUhONTdYUzZiaDRMUU9BZkZaWUY2ZDFXWHYtQzhKUlE",
+    "badge": "breaking",
+    "at": 1796415714.7230573,
+    "country": "미국",
+    "category": "사고"
   }
 ]
