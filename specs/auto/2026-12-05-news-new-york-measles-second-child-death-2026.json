@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-05-news-new-york-measles-second-child-death-2026",
+  "topic": "뉴욕주서 홍역으로 어린이 추가 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 02:31 KST",
+  "source": "NBC News·The New York Times·KVNU News Talk 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c",
+    "related": [
+      [
+        "Second child in New York State dies from measles outbreak",
+        "WSTM"
+      ],
+      [
+        "A Second Child in New York Dies After Contracting Measles",
+        "The New York Times"
+      ],
+      [
+        "New York records 2nd measles death in unvaccinated child: Officials",
+        "KVNU News Talk"
+      ],
+      [
+        "Seneca County child with measles dies",
+        "WXXI News"
+      ],
+      [
+        "Second child dies of measles in New York, bringing nationwide death toll to 16",
+        "NBC News"
+      ]
+    ],
+    "event_key": "new_york_measles_second_child_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "뉴욕주서 홍역으로\n어린이 [[추가 사망]]",
+      "sub": "백신 미접종 아동 확산 속 전국 사망자 16명 기록",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        },
+        {
+          "k": "전국 누적",
+          "v": "16명"
+        }
+      ],
+      "alt": "뉴욕주서 홍역으로 어린이 추가 사망",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "두 번째 사망",
+          "d": "뉴욕주 보건 당국은 홍역 확산 속에서 백신을 접종하지 않은 어린이가 두 번째로 숨졌다고 밝혔습니다 (NBC 뉴스·뉴욕 타임스)."
+        },
+        {
+          "t": "전국 사망 규모",
+          "d": "이번 사망으로 미국의 홍역 관련 누적 사망자는 16명으로 늘었습니다 (NBC 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "뉴욕주 어린이 2명 사망",
+        "미국 전국 누적 사망 16명",
+        "백신 미접종 아동"
+      ],
+      "unconfirmed": [
+        "추가 확진자 규모",
+        "정확한 감염 경로"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KVNU News Talk",
+        "NBC News",
+        "The New York Times",
+        "WSTM",
+        "WXXI News",
+        "2026.12.05 04:49 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 뉴욕주서 홍역으로 백신 미접종 어린이 추가 사망 (NBC 뉴스)\n\n· 뉴욕주 보건 당국은 홍역에 걸린 아동의 사망이 두 번째로 확인됐다고 밝혔습니다 (NBC 뉴스·뉴욕 타임스)\n· 이번 사망으로 미국 전국의 홍역 누적 사망자는 16명으로 늘어났습니다 (NBC 뉴스)\n\n출처: NBC 뉴스·뉴욕 타임스·WSTM 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴욕주에서 홍역으로 백신을 접종하지 않은 어린이가 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NBC 뉴스는 이번 사망으로 미국의 홍역 누적 사망자가 16명으로 늘어났다고 전했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "미국 뉴욕주에서\n무슨 일이?",
+  "broll": [
+    "hospital building exterior",
+    "medical center sign"
+  ],
+  "place_en": "New York, USA"
+}
