@@ -1,0 +1,147 @@
+{
+  "slug": "2026-12-05-news-china-satellite-weapon-space-test-2026",
+  "topic": "중국, 위성 기반 무기로 미사일 타격 시험",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 02:46 KST",
+  "source": "Al Jazeera·BBC·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi6gFBVV95cUxPUTdMQ2h3ZTQzRlBCelNHOUlXckhnd0tOX0dyYXZjQnpma3N5MzBndk5uT3Vabk1DeGF0bnU4NVl6RHRwOVlVTFhzOWhuUjlTU2p2ZEZfLWZmREdjNE4tclgtNTBVNE5vRC1QUnFJR196RXNRdXRSd18tVXhZSGpsQW9NSTg5OXpWd0RzSmFQSHdaUU5ERDdnWkhvVTJERjhwREFONGIwbzVnNi04WWs1cXVtckNfeHZ0ZkF3amlrdWpCcWNlblJucUdXX3lNeDJDZml2aGhEVGQxX1p6SFhpb3psWTFEZC1ac2fSAe8BQVVfeXFMTzFZQ2hGbDFkOEQ1RnBCMXB0QW9UTmJzOS1ySFBXM0xVbGxKNnJTNkRWY25pZGlxZVF4eGhZZFplREd5WTVBWXZDQlF1NU1US2ZOUGNvenMxNW5GbURzdVhlYTg5N2FHRXU4Rkt6RDRFcFZKY2trLWNwY1kzM0o5RzZQTDg0ZzZkYVFFY0h1TmFpUHZVUmlJUkxXaktpQWdoSk1WcktpY3htUGVORlA0aUVscjNOZGRCVkNVYk1td01Bc0R0UmtMa1YyZWJ5b0RnTU81ZjdnUWswc0FKYnFfOVZVcC15elJidTdCTWlPZk0",
+    "related": [
+      [
+        "China fires satellite-based weapon at missile in unprecedented space test: Report",
+        "The Times of India"
+      ],
+      [
+        "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+        "Reuters"
+      ],
+      [
+        "As US, China deploy weapons into orbit, is a space war on the horizon?",
+        "Al Jazeera"
+      ],
+      [
+        "China tested a new space-based weapon, Pentagon says",
+        "BBC"
+      ],
+      [
+        "Beijing Takes The Battle To Space: Pentagon Warns Of Threat To US Security | Vantage on Firstpost",
+        "Firstpost"
+      ]
+    ],
+    "event_key": "china_satellite_weapon_space_test_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "중국, [[위성 기반 무기]]로\n미사일 타격 시험",
+      "sub": "펜타곤이 안보 위협으로 경고하고 나섰습니다",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "미사일"
+        },
+        {
+          "k": "위치",
+          "v": "우주"
+        }
+      ],
+      "alt": "중국, 위성 기반 무기로 미사일 타격 시험",
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "중국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중국\n베이징",
+      "video_only": true,
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이징"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사상 유례없는 시험",
+          "d": "중국이 우주에서 위성 기반 무기를 사용해 미사일을 타격하는 전례 없는 시험을 진행했다고 보도됐습니다 (로이터·타임스오브인디아)"
+        },
+        {
+          "t": "미국 국방부 경고",
+          "d": "미국 펜타곤은 이번 시험이 미국 안보에 위협이 된다고 밝혔습니다 (BBC·퍼스트포스트)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "위성 기반 무기 활용",
+        "미사일 타격 시험 진행",
+        "미국 국방부의 안보 위협 경고"
+      ],
+      "unconfirmed": [
+        "시험의 정확한 시기와 장소",
+        "한국인 피해 여부",
+        "중국 당국의 공식 입장"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Firstpost",
+        "Reuters",
+        "The Times of India",
+        "2026.12.05 05:41 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 중국, 우주서 위성 기반 무기로 미사일 타격 시험 감행 (로이터·타임스오브인디아)\n\n· 미국 펜타곤은 이번 시험이 미국 안보에 위협이 된다고 경고했습니다 (BBC·퍼스트포스트)\n\n여러분은 우주로 확대되는 무기 경쟁, 어떻게 보십니까?\n출처: 로이터·타임스오브인디아·BBC·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "중국이 우주에서 위성 기반 무기로 미사일을 타격하는 전례 없는 시험을 감행했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미국 펜타곤은 이번 시험이 미국 안보에 위협이 된다고 경고했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "중국 측의 구체적인 시험 시기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 우주로 확대되는 경쟁, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "우주 경쟁"
+    }
+  ],
+  "hook": "중국이 [[우주]]에서\n벌인 일은?",
+  "broll": [
+    "satellite orbit space",
+    "stock exchange screen"
+  ],
+  "place_en": "Beijing, China"
+}

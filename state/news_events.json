@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_faa_ground_stop_router_failure_2026",
-    "topic": "미 연방항공청 전미 항공편 정지",
-    "slug": "2026-11-15-news-us-faa-ground-stop-router-failure-2026",
-    "cluster": "CBMijgFBVV95cUxQTUtiSFpPR1BkenVINWZVT2xVV1NzamxSNnUxel9kNUd2MExkU3VWV284bmh2ekNVSzlvNnNBWHotRmlVaF9obVFIWXRVZmNlTmM4dm9yTGZ1Z3BWNWMxZmIyN0ZJY3VraXBwbWJhYzZhb3RNZ1hCU3N5cFViU2xPaFMxSFQxZ3FwZk1oNmpR",
-    "badge": "breaking",
-    "at": 1794690657.9295545,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "spacex_starlink_speed_restrictions_ukraine_2026",
     "topic": "우크라 스타링크 속도 제한 논란",
     "slug": "2026-11-15-news-spacex-starlink-speed-restrictions-ukraine-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796415714.7230573,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "china_satellite_weapon_space_test_2026",
+    "topic": "중국, 위성 기반 무기로 미사일 타격 시험",
+    "slug": "2026-12-05-news-china-satellite-weapon-space-test-2026",
+    "cluster": "CBMi6gFBVV95cUxPUTdMQ2h3ZTQzRlBCelNHOUlXckhnd0tOX0dyYXZjQnpma3N5MzBndk5uT3Vabk1DeGF0bnU4NVl6RHRwOVlVTFhzOWhuUjlTU2p2ZEZfLWZmREdjNE4tclgtNTBVNE5vRC1QUnFJR196RXNRdXRSd18tVXhZSGpsQW9NSTg5OXpWd0RzSmFQSHdaUU5ERDdnWkhvVTJERjhwREFONGIwbzVnNi04WWs1cXVtckNfeHZ0ZkF3amlrdWpCcWNlblJucUdXX3lNeDJDZml2aGhEVGQxX1p6SFhpb3psWTFEZC1ac2fSAe8BQVVfeXFMTzFZQ2hGbDFkOEQ1RnBCMXB0QW9UTmJzOS1ySFBXM0xVbGxKNnJTNkRWY25pZGlxZVF4eGhZZFplREd5WTVBWXZDQlF1NU1US2ZOUGNvenMxNW5GbURzdVhlYTg5N2FHRXU4Rkt6RDRFcFZKY2trLWNwY1kzM0o5RzZQTDg0ZzZkYVFFY0h1TmFpUHZVUmlJUkxXaktpQWdoSk1WcktpY3htUGVORlA0aUVscjNOZGRCVkNVYk1td01Bc0R0UmtMa1YyZWJ5b0RnTU81ZjdnUWswc0FKYnFfOVZVcC15elJidTdCTWlPZk0",
+    "badge": "breaking",
+    "at": 1796416918.092694,
+    "country": "중국",
+    "category": "국제"
   }
 ]
