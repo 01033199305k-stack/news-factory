@@ -57722,5 +57722,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796335606
+  },
+  {
+    "slug": "2026-12-04-news-vatican-abuse-report-2026",
+    "event_ms": 1796332275000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 바티칸 위원회, 가톨릭교회가 학대 피해자 가스라이팅 지적\n\n· 교회 고위 성직자들에게 학대당한 수녀와 수도자들이 다수 발견됐습니다 (알자지라·뉴욕타임스)\n· 바티칸 아동보호위원회는 제3차 보호 보고서를 통해 진실에 기반한 정의를 촉구했습니다 (바티칸 뉴스)\n\n출처: 알자지라·뉴욕타임스·CNN·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "바티칸"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18029677463929352",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DggRgdnIFE9",
+        "kind": "carousel",
+        "at": 1796339291
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1796339433
+      },
+      "tiktok": {
+        "id": "7715219137009634581",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7715219137009634581",
+        "kind": "video",
+        "at": 1796339557
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796346441
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796346441
   }
 ]
