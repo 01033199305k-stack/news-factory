@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_peoria_ethanol_plant_bomb_threat_evacuation_2026",
-    "topic": "미 에탄올 공장서 폭탄 발견 대피령",
-    "slug": "2026-11-14-news-us-peoria-ethanol-plant-bomb-threat-evacuation-2026",
-    "cluster": "CBMigwFBVV95cUxPNWRJczJZNTNKUmlxbW1zTXpLMWoxampuRUd6aERIeXFqNUUtemwtbXVhd0FFSXF2VFBSWnhfa0tzLXMwZ3B6NF8tNnBHZ1pXbVhaZGdrTExremdJRzR0OUNBM1pYSlN2MU85a3FxUHYzY0Rnb2hoR3UwTlM3cXc0NDFWaw",
-    "badge": "breaking",
-    "at": 1794647941.935343,
-    "country": "미국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "turkey_qatar_mutual_defence_pact_2026",
     "topic": "튀르키예·카타르 상호방위협정 체결",
     "slug": "2026-11-14-news-turkey-qatar-mutual-defence-pact-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796374306.3038745,
     "country": "러시아",
     "category": "사고"
+  },
+  {
+    "event_key": "israel_eisenkot_coalition_netanyahu_oust_2026",
+    "topic": "이스라엘 연정 절차 합의 네타냐후 퇴출 추진",
+    "slug": "2026-12-04-news-israel-eisenkot-coalition-netanyahu-oust-2026",
+    "cluster": "CBMiqwFBVV95cUxPaFVoMU1PX0k4WHBpM0Z5VkJXU0c1dHladDIya0lEb0l3ZUc4V05YbGRrTjVyUWg2cm9Kd19ENmEzQ3lBcHNsTEF0OWhTVllwYld3SC11UHBnVTdoZUJqSUJBaExzVkdXYWRtTGl3ekRlNG5QMFBwaEVwaDZiQWJBeVplOUJ0UnBZVjZXS2htRVZhZ1VNd18wRUFVQWQ3VVc1NVNZeG15aTh2MlHSAbABQVVfeXFMTlV5My15T2xPV3FKRUlwRUYxZElHeVctNG5SVUF0YWRBOUt1Q1RYOFZHWFVpRmw4b2VuZVRYY0h4bEVtWmJBempFbldTejVNMlhidHQwTS1abzlDNm9tWi1mY0hCRVlxVmJSTnE1LUpsWE9STHVlZW5zNDNYRjZ2MGZrVVRLaUZaYlRqd3dpekRsbmhCNjBUdjh2Vm5TOWI4bnhxTGRNTFJZdVBCcmRWcWY",
+    "badge": "brief",
+    "at": 1796383057.2349992,
+    "country": "이스라엘",
+    "category": "국제"
   }
 ]
