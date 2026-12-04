@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-05-news-us-texas-deputies-injured-shooting-2026",
+  "topic": "미 텍사스 총격 보안관 4명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 04:11 KST",
+  "source": "Fox News·ABC13 Houston·FOX 26 Houston 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMingFBVV95cUxObG44ZURxVk8taUtOemJSX3gxRjg3TWZkY1JhQkV5ZzJiYjdNcGxDUF9yYS1RQUljRUdBOXdDcTFzVklaX3YzX1ZwQy12LTRXOGdpeFVoMkhiQXhJLWZQdDJPQ25seDFtNVZQbTBkMXJneXFMdnZ4bUxJXzU3cHp0cmg4SmVCYlFKQ2owX1pnZmZteWFaT2RlX3lsRTF5Zw",
+    "related": [
+      [
+        "Montgomery County, Texas shooting: 4 deputies, child injured in 'hostage' situation",
+        "FOX 26 Houston"
+      ],
+      [
+        "Multiple law enforcement officers injured in shooting in Montgomery County",
+        "KBTX News 3"
+      ],
+      [
+        "Artavia SWAT scene: Several deputies injured in shooting after responding to barricaded suspect, Montgomery County sheriff says",
+        "ABC13 Houston"
+      ],
+      [
+        "Multiple officers injured in Houston-area shooting",
+        "The Hill"
+      ],
+      [
+        "Four officers injured in Texas shooting in suburbs north of Houston",
+        "Fox News"
+      ]
+    ],
+    "event_key": "us_texas_deputies_injured_shooting_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 텍사스 총격\n[[보안관 4명]] 부상",
+      "sub": "대치 현장 출동 중 총격 받아 어린이도 다쳐",
+      "chips": [
+        {
+          "k": "보안관 부상",
+          "v": "4명"
+        }
+      ],
+      "alt": "미 텍사스 총격 보안관 4명 부상",
+      "map": {
+        "lat": 30.301949,
+        "lon": -95.5065944,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n텍사스주 몽고메리 카운티",
+      "video_only": true,
+      "map": {
+        "lat": 30.301949,
+        "lon": -95.5065944,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "텍사스주 몽고메리 카운티"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "어린이 1명 부상",
+          "d": "현장에 있던 어린이 1명도 총격으로 다친 것으로 전해졌습니다 (FOX 26)."
+        },
+        {
+          "t": "인질 대치 현장",
+          "d": "대치 중인 용의자에 대응하는 과정에서 총격이 발생했습니다 (ABC13)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "텍사스 총격으로 보안관 4명 부상 (FOX 26·Fox News)",
+        "현장 대치 상황 발생 (ABC13)"
+      ],
+      "unconfirmed": [
+        "용의자 신원 및 체포 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC13 Houston",
+        "FOX 26 Houston",
+        "Fox News",
+        "KBTX News 3",
+        "The Hill",
+        "2026.12.05 04:43 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 텍사스주서 총격으로 보안관 4명이 다쳤습니다.\n\n· 인질 대치 신고를 받고 출동한 현장에서 총격이 발생했습니다 (ABC13·FOX 26)\n· 현장에 있던 어린이 1명도 함께 다친 것으로 전해졌습니다 (FOX 26)\n\n출처: FOX 26·ABC13·Fox News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 텍사스서 총격으로 보안관 4명이 다쳤습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사건은 텍사스주 몽고메리 카운티에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "FOX 26은 현장의 어린이 1명도 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "용의자의 신원과 범행 동기는 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[인질극]] 출동 현장\n경찰 피격 이유",
+  "broll": [
+    "police car night",
+    "flashing lights night"
+  ],
+  "place_en": "Montgomery County, Texas"
+}
