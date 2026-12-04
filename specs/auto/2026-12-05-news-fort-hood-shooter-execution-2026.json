@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-05-news-fort-hood-shooter-execution-2026",
+  "topic": "포트후드 총격범 니달 하산 총살형 집행 앞둬",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 04:23 KST",
+  "source": "AP News·BBC·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimgFBVV95cUxOWHZEWlNIbW9NM0VnZ0pjNUkyRW00Vi16MkRrbWlUYWEzTFRLdnRtemJpT2NYTjNqdVY3a2lCMnZ6UnB5M3dSMkJ4ZW54TG5YMGVxSkxsZEZLZUI0SlQzYXpLZlBGOXctT0JBblpITWR5V1NFZUdDNC1tQmNBQnZDeV9abE9JcHl1Vnl4SXhIRk4tUUkzbVVEczZn",
+    "related": [
+      [
+        "US supreme court clears way for execution by firing squad of Fort Hood shooter",
+        "The Guardian"
+      ],
+      [
+        "Fort Hood shooter Nidal Hasan set to be executed by firing squad on Saturday",
+        "Sky News"
+      ],
+      [
+        "‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution",
+        "CNN"
+      ],
+      [
+        "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+        "AP News"
+      ],
+      [
+        "Fort Hood attacker set for execution on Saturday as Supreme Court asked to intervene",
+        "BBC"
+      ]
+    ],
+    "event_key": "fort_hood_shooter_execution_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "포트후드 총격범 [[니달 하산]]\n총살형 집행 앞둬",
+      "sub": "미 연방대법원, 사형 집행 보류 요청 기각",
+      "chips": [
+        {
+          "k": "사형 방식",
+          "v": "총살형"
+        }
+      ],
+      "alt": "포트후드 총격범 니달 하산 총살형 집행 앞둬",
+      "map": {
+        "lat": 31.2012636,
+        "lon": -97.708425,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n포트후드",
+      "video_only": true,
+      "map": {
+        "lat": 31.2012636,
+        "lon": -97.708425,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "포트후드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사형 방식",
+          "d": "미 연방대법원이 총살형 집행을 허가했다고 가디언 등이 보도했습니다."
+        },
+        {
+          "t": "생존자 입장",
+          "d": "총격 사건 생존자들이 사형 집행 참관을 준비하고 있다고 CNN 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "총격범 니달 하산",
+        "총살형 집행 예정"
+      ],
+      "unconfirmed": [
+        "정확한 집행 시간"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "BBC",
+        "CNN",
+        "Sky News",
+        "The Guardian",
+        "2026.12.05 04:55 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 포트후드 총격범 니달 하산 총살형 집행 앞둬\n\n· 미 연방대법원이 총살형 집행을 허가했습니다 (가디언·AP)\n· 총격 사건 생존자들이 사형 집행 참관을 준비하고 있습니다 (CNN)\n\n출처: 가디언·CNN·AP 통신 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "포트후드 총격범 니달 하산이 총살형 집행을 앞두고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언 등은 미 연방대법원이 총살형 집행을 허가했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "생존자들은 사형 집행 참관을 준비하고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 집행 시간은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "포트후드 총격범\n[[총살형]] 집행 앞둔 사연은?",
+  "broll": [
+    "courtroom building exterior",
+    "prison security fence"
+  ],
+  "place_en": "Fort Hood, Texas, USA"
+}
