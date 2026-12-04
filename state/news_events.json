@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "iaea_iran_nuclear_material_concern_2026",
-    "topic": "IAEA \"이란 핵물질 전용 우려\" 사찰 재개 촉구",
-    "slug": "2026-11-14-news-iaea-iran-nuclear-material-concern-2026",
-    "cluster": "CBMiswFBVV95cUxNUjJOOFZYSEVpcWtkRGplVVozUXpCc0E4VXB2bUQ1QVZBYzZHYWdsN295dVhNYkwxYlFTWnY0eDRzUm1qOGRyYkM2YnlsVjU2SHpUaUVTZWxSNEtEWXBLVVlBenp2bG90alF4ejBYZzc3NTZSNy1TNEUtc1VKVm9JOWVhcXRnMDVGNnNiZmVtVmtMVFRrWmxoLVhQSWxWcDlONE5tQlRHQjhTMWtxVS1TSE54NNIBuAFBVV95cUxPcElRT3Y1ZjBxVXhSMHVlTHhOd0k3M0VpZktrMllVa0VGRU52LTZXd2JuTFlINHFpYjJyOXU4QlQyRlFlSUpXM0RHT044NU1kWWNtZ2xuQXlTTWxmVDFVZERiTGNuX2xjWmtLMUl6cGl5TkxIZ2xMc1dSTk83UG1oaFJtSVRIU18wVFF5dzQ3T0tsaGtOZEoyUUJDWWVybXpLZG96dGZzdXdvNjJGSk4yYThfSG1BTkxk",
-    "badge": "breaking",
-    "at": 1794586070.608744,
-    "country": "이란",
-    "category": "국제"
-  },
-  {
-    "event_key": "pakistan_balochistan_mastung_suicide_bombing_2026",
-    "topic": "파키스탄 군 검문소 자살 폭탄 테러",
-    "slug": "2026-11-13-news-pakistan-balochistan-mastung-suicide-bombing-2026",
-    "cluster": "CBMi5AFBVV95cUxOdk9PZ2JtTVE2bzlSRDFzdWtJM0NvWU9pano1Sl9uM2tfYUtZRDdUbkxIMzZUWnFjVFRRRk0wWnBlXzR3RTZPZy1GRzB0YTlfQ1lmVm90ajhybEw4ajVaclNmc3pwVE5OeU02M1AwSGozQ3hfcVJ4RFIxRHdVUTBOaWJqdXRKQmxFLXBsdXZoWWpucUUzcGZSTXJpOHNzTFdsRFhJX1pZSWMxbF9nYU5kbE9kanN1NDdIbzZaejBvTnd1aTdCb19WTWpJS29xelNBS1BweldfZzBjUEtKMnlUM0tMVEk",
-    "badge": "breaking",
-    "at": 1794589733.343114,
-    "country": "파키스탄",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "us_treasury_bessent_military_base_relocation_2026",
     "topic": "미 재무장관 스콧 베센트, 이란 위협에 군사기지 대피",
     "slug": "2026-11-13-news-us-treasury-bessent-military-base-relocation-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796339243.2203434,
     "country": "바티칸",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "mexico_beach_crocodile_attack_2026",
+    "topic": "멕시코 해변 리조트서 악어 습격 사건 발생",
+    "slug": "2026-12-04-news-mexico-beach-crocodile-attack-2026",
+    "cluster": "CBMirAFBVV95cUxOOVF4Qzc5Xzg4VmxOOWpZdVRUbTc4cWtGUk9xNXJHY2pySjl3R2xRRVBOek5lZnpwcXdvaXM1NG9IUzIzZnBsbUxNS3NCNnp6dWdpQ3ZIaDFnd2dfYVZPWXVpSHJybzZyanJacjRHQ0l4UzFWcURQcHBLUmlGSVUxWWNldVFhZGtGbHFmd0RvX3dNZFdBemJFSEEyQzlpV3NMeVJqemlReDBPUml5",
+    "badge": "breaking",
+    "at": 1796356837.360938,
+    "country": "멕시코",
+    "category": "사고"
+  },
+  {
+    "event_key": "us_arrests_russian_journalist_moscow_warning_2026",
+    "topic": "미국 당국의 러시아 기자 체포에 모스크바 보복 경고",
+    "slug": "2026-12-04-news-us-arrests-russian-journalist-moscow-warning-2026",
+    "cluster": "CBMijgFBVV95cUxObnlDWXZLbGNPWlFvTG9LUk5TZTVPbE1lRVNJbjc5SEM2TGVKQmJ5TUJySHhoNXI5MVR3czRhdzNRYmJMaDVLWjNnU1kwdVVPUmRqR0V4cG11bDlGWXk3T3V0cnFtZ1o2TjY5Qld0bDVQZFAzaEFPMnpuZWQybnlnaG1nSmNjaUhvdEJvY3B3",
+    "badge": "breaking",
+    "at": 1796356966.674324,
+    "country": "러시아",
+    "category": "국제"
   }
 ]

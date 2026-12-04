@@ -1,0 +1,150 @@
+{
+  "slug": "2026-12-04-news-us-arrests-russian-journalist-moscow-warning-2026",
+  "topic": "미국 당국의 러시아 기자 체포에 모스크바 보복 경고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.04 10:04 KST",
+  "source": "Al Jazeera·CBS News·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijgFBVV95cUxObnlDWXZLbGNPWlFvTG9LUk5TZTVPbE1lRVNJbjc5SEM2TGVKQmJ5TUJySHhoNXI5MVR3czRhdzNRYmJMaDVLWjNnU1kwdVVPUmRqR0V4cG11bDlGWXk3T3V0cnFtZ1o2TjY5Qld0bDVQZFAzaEFPMnpuZWQybnlnaG1nSmNjaUhvdEJvY3B3",
+    "related": [
+      [
+        "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+        "The New York Times"
+      ],
+      [
+        "Moscow demands journalist’s release from ICE custody. DHS says he shouldn’t have been admitted to U.S.",
+        "NBC News"
+      ],
+      [
+        "Moscow warns of reciprocal action unless US frees Russian reporter",
+        "Al Jazeera"
+      ],
+      [
+        "Reporter for state-run Channel One Russia arrested on alleged immigration violations and could be deported",
+        "CBS News"
+      ],
+      [
+        "Russian journalist detained by DHS over alleged sanctions violation",
+        "The Washington Post"
+      ]
+    ],
+    "event_key": "us_arrests_russian_journalist_moscow_warning_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 당국의 러시아 기자 체포에\n모스크바 [[보복]] 경고",
+      "sub": "이민법 위반 혐의 체포에 러시아 정부가 반발했습니다",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "러시아 기자"
+        },
+        {
+          "k": "조치",
+          "v": "체포 및 추방 가능성"
+        }
+      ],
+      "alt": "미국 당국의 러시아 기자 체포에 모스크바 보복 경고",
+      "map": {
+        "lat": 55.625578,
+        "lon": 37.6063916,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n모스크바",
+      "video_only": true,
+      "map": {
+        "lat": 55.625578,
+        "lon": 37.6063916,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "모스크바"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기자 체포",
+          "d": "러시아 국영 채널원 소속 기자가 이민법 위반 혐의로 미 당국에 체포되어 추방될 수 있다고 CBS 뉴스가 보도했습니다."
+        },
+        {
+          "t": "러시아 반발",
+          "d": "모스크바 측은 기자의 석방을 요구하며 미국이 석방하지 않을 경우 상응하는 보복 조치에 나서겠다고 경고했습니다 (알자지라·뉴욕 타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아 국영 방송 기자 체포",
+        "미국 이민법 위반 혐의",
+        "모스크바의 보복 경고"
+      ],
+      "unconfirmed": [
+        "구체적인 보복 조치의 내용",
+        "향후 추방 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "CBS News",
+        "NBC News",
+        "The New York Times",
+        "The Washington Post",
+        "2026.12.04 13:02 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 당국의 러시아 기자 체포에 모스크바가 보복을 경고했습니다\n\n· 러시아 국영 방송 소속 기자가 이민법 위반 혐의로 미 당국에 체포되어 추방될 수 있습니다 (CBS 뉴스)\n· 모스크바 측은 기자의 석방을 요구하며 상응하는 보복 조치에 나서겠다고 경고했습니다 (알자지라·뉴욕 타임스)\n\n질문: 언론인 체포를 둘러싼 미·러 갈등, 여러분은 어떻게 보십니까?\n\n출처: 뉴욕 타임스·NBC 뉴스·알자지라·CBS 뉴스·워싱턴 포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 당국이 러시아 국영 방송 소속 기자를 체포하자 모스크바가 보복을 경고했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS 뉴스는 해당 기자가 이민법 위반 혐의로 체포되어 추방될 수 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "알자지라는 모스크바 측이 석방을 요구하며 상응하는 조치에 나서겠다고 밝혔다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 보복 조치의 내용과 향후 추방 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "언론인 체포를 둘러싼 양국의 갈등, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "양국 갈등, 어떻게 보십니까?"
+    }
+  ],
+  "hook": "미국의 러시아 기자 체포,\n모스크바가 꺼낸 [[카드]]는?",
+  "broll": [
+    "moscow kremlin exterior",
+    "washington dccourt building"
+  ],
+  "place_en": "Moscow, Russia"
+}

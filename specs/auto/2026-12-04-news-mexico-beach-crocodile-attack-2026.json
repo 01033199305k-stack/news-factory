@@ -1,0 +1,124 @@
+{
+  "slug": "2026-12-04-news-mexico-beach-crocodile-attack-2026",
+  "topic": "멕시코 해변 리조트서 악어 습격 사건 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.04 11:58 KST",
+  "source": "ABC News·The Telegraph·Yahoo News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMirAFBVV95cUxOOVF4Qzc5Xzg4VmxOOWpZdVRUbTc4cWtGUk9xNXJHY2pySjl3R2xRRVBOek5lZnpwcXdvaXM1NG9IUzIzZnBsbUxNS3NCNnp6dWdpQ3ZIaDFnd2dfYVZPWXVpSHJybzZyanJacjRHQ0l4UzFWcURQcHBLUmlGSVUxWWNldVFhZGtGbHFmd0RvX3dNZFdBemJFSEEyQzlpV3NMeVJqemlReDBPUml5",
+    "related": [
+      [
+        "Canadian tourist attacked by crocodile at Mexican beach resort: wild video",
+        "New York Post"
+      ],
+      [
+        "Swimmer mauled by crocodile at Mexican tourist resort",
+        "The Telegraph"
+      ],
+      [
+        "Video shows tourist try to escape crocodile attack in Mexico",
+        "Yahoo"
+      ],
+      [
+        "Horror moment tourist is dragged underwater by crocodile at beach before holidaymakers free him from beast’s jaws",
+        "The Sun"
+      ],
+      [
+        "American tourist injured in crocodile attack on Mexico beach",
+        "ABC News - Breaking News, Latest News and Videos"
+      ]
+    ],
+    "event_key": "mexico_beach_crocodile_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "멕시코 해변 리조트서\n[[악어]] 습격 사건 발생",
+      "sub": "휴가객들이 물속으로 끌려간 관광객을 구조했습니다",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "관광객"
+        },
+        {
+          "k": "장소",
+          "v": "멕시코 해변"
+        }
+      ],
+      "alt": "멕시코 해변 리조트서 악어 습격 사건 발생"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "관광객 부상",
+          "d": "미국인 관광객이 악어의 공격을 받아 부상당했다고 ABC 뉴스가 보도했습니다."
+        },
+        {
+          "t": "현장 구조",
+          "d": "주변에 있던 휴가객들이 직접 나서서 악어의 입에서 관광객을 구출했다고 더 선이 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "멕시코 해변 리조트",
+        "관광객 악어 습격",
+        "휴가객들의 구조"
+      ],
+      "unconfirmed": [
+        "관광객의 정확한 부상 정도",
+        "악어 출몰 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "New York Post",
+        "The Sun",
+        "The Telegraph",
+        "Yahoo",
+        "2026.12.04 13:00 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 멕시코 해변 리조트서 관광객이 악어의 습격을 받는 사건이 발생했습니다\n\n· 미국인 관광객이 악어에게 물려 부상을 입었습니다 (ABC 뉴스)\n· 주변에 있던 휴가객들이 직접 나서서 악어의 입에서 관광객을 구출했습니다 (더 선)\n\n출처: 뉴욕 포스트·더 테레그래프·야후·더 선·ABC 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "멕시코의 한 해변 리조트에서 관광객이 악어에게 습격당하는 사건이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "ABC 뉴스는 미국인 관광객이 악어의 공격을 받아 부상을 입었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "더 선은 주변에 있던 휴가객들이 직접 나서서 악어의 입에서 관광객을 구출했다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "관광객의 정확한 부상 정도와 악어 출몰 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "멕시코 해변에서\n[[악어]]의 습격?",
+  "broll": [
+    "beach resort ocean",
+    "wild crocodile river"
+  ],
+  "place_en": "Mexican beach resort"
+}
