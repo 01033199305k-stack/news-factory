@@ -1,52 +1,5 @@
 [
   {
-    "slug": "2026-12-05-news-new-york-measles-second-child-death-2026",
-    "event_ms": 1796405475000,
-    "category": "사고",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 뉴욕주서 홍역으로 백신 미접종 어린이 추가 사망 (NBC 뉴스)\n\n· 뉴욕주 보건 당국은 홍역에 걸린 아동의 사망이 두 번째로 확인됐다고 밝혔습니다 (NBC 뉴스·뉴욕 타임스)\n· 이번 사망으로 미국 전국의 홍역 누적 사망자는 16명으로 늘어났습니다 (NBC 뉴스)\n\n출처: NBC 뉴스·뉴욕 타임스·WSTM 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "사고",
-      "미국"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18146896525614447",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgifpc_iV6I",
-        "kind": "carousel",
-        "at": 1796413815
-      },
-      "youtube": {
-        "skipped": "유튜브는 국제·경제 소식만 (사고)",
-        "at": 1796413912
-      },
-      "tiktok": {
-        "id": "7715539041776651540",
-        "permalink": "https://tiktok.com/@jigeum.segye/video/7715539041776651540",
-        "kind": "video",
-        "at": 1796414034
-      }
-    },
-    "attempts": {
-      "instagram": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-12-05-news-fort-hood-shooter-execution-2026",
     "event_ms": 1796412180000,
     "category": "기타 사건",
@@ -79,7 +32,7 @@
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   },
@@ -113,6 +66,43 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgigdClmSKv",
         "kind": "carousel",
         "at": 1796414231
+      }
+    },
+    "attempts": {
+      "instagram": 2
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-05-news-world-economic-forum-lagarde-2026",
+    "event_ms": 1796408280000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 크리스틴 라가르드가 세계경제포럼 수장에 선출됐습니다\n\n· 유럽중앙은행 수장 임기를 마친 뒤 다보스포럼을 이끌 예정입니다 (AP통신·로이터)\n\n여러분은 이번 인선에 대해 어떻게 보십니까?\n출처: AP통신·로이터·뉴욕타임스·블룸버그·야후 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "스위스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18001333179013230",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgihRzuIGcQ",
+        "kind": "carousel",
+        "at": 1796414668
       }
     },
     "attempts": {
