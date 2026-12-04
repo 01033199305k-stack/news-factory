@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "yeongwol_firewood_stove_explosion_2026",
-    "topic": "강원 영월 주택서 화목난로 폭발",
-    "slug": "2026-11-15-news-yeongwol-firewood-stove-explosion-2026",
-    "cluster": "CBMid0FVX3lxTE9jeDVvbHdWTGN6YXVjWVhFU19jTWs3blkzdTZublljN2hGS2dYM3cwRXlhSjRCVXNHejZBcklTLW03ZlEzUHBieXlDU2JnTVo3TnBpTkwyejBYam9jQjhMWlFPTnRFeWxmMnVUQWFkZ2U3TGx6clZN0gF3QVVfeXFMTUd1Qmt5Mmx0YmJ5UEJEb0Zka1pzZGFPamliN2FMU2RRblpTa0hkeVZDS0NHelJYem1JN0JCeEZUV1c1RzBmOHRvT2NMYlRUZlNDNFZVbE1RRkVtYlpGSElDU2w0RWlPVGlacUE1T2lRbm5hWkVMSkk",
-    "badge": "breaking",
-    "at": 1794704101.5064871,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "canada_cfb_wainwright_fire_fifth_soldier_death_2026",
     "topic": "캐나다 군 훈련장 화재 부상 군인 결국 숨져",
     "slug": "2026-11-15-news-canada-cfb-wainwright-fire-fifth-soldier-death-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796421128.3224983,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "iran_britain_us_mediation_request",
+    "topic": "이란, 영국에 미국과의 회담 중재 요청",
+    "slug": "2026-12-05-news-iran-britain-us-mediation-request",
+    "cluster": "CBMilwFBVV95cUxPY2Z3M2dMZkUtakFjQjFrcUtjTTFjeVdLV3pRVVo5ajNZWlpibUNtUFg2NU4wT2FpQjV2b2R2Q0lLR3dvOVdJVmtySEY2WE9ZaVFjWVhEZ3N0NTljelphell3ZjNndXVDeDBBYzg1YkZ3aXdna1ZPT2gtaVotU3RGR0VmbENsbllvOG5nOVRJWkRvR1JGMWdv",
+    "badge": "breaking",
+    "at": 1796421479.5124104,
+    "country": "영국",
+    "category": "국제"
   }
 ]
