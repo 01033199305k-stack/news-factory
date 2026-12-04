@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-04-news-russia-nuclear-facility-deadly-emergency-2026",
+  "topic": "러시아 핵연구센터서 비상사태 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.04 16:30 KST",
+  "source": "Reuters·The Independent·The Sun 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw",
+    "related": [
+      [
+        "Russian nuclear research centre reports serious incident, but says there is no risk to the public",
+        "Reuters"
+      ],
+      [
+        "Major emergency declared at Russian nuclear facility with ‘severe consequences’",
+        "The Independent"
+      ],
+      [
+        "Putin’s secret nuclear weapons site facing emergency with ‘serious consequences’",
+        "The Sun"
+      ],
+      [
+        "Nuclear incident in Russia: Five people killed – Urgent",
+        "TodayPress.tv"
+      ],
+      [
+        "Deadly Emergency Hits Russia’s Nuclear Weapons Center—Officials Insist Nuclear Materials Are Safe",
+        "UNITED24 Media"
+      ]
+    ],
+    "event_key": "russia_nuclear_facility_deadly_emergency_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러시아 [[핵연구센터]]서\n비상사태 발생",
+      "sub": "시설 내 중대 사고로 최소 5명 사망 보도",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "5명"
+        }
+      ],
+      "alt": "러시아 핵연구센터서 비상사태 발생",
+      "map": {
+        "lat": 64.6863136,
+        "lon": 97.7453061,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아",
+      "video_only": true,
+      "map": {
+        "lat": 64.6863136,
+        "lon": 97.7453061,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "러시아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대형 비상사태 선포",
+          "d": "현지 당국이 대형 비상사태를 선포했습니다 (인디펜던트)."
+        },
+        {
+          "t": "방사성 물질 안전",
+          "d": "당국은 방사성 물질은 안전한 상태라고 밝혔습니다 (유나이티드24)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아 핵연구센터 사고 발생",
+        "대형 비상사태 선포"
+      ],
+      "unconfirmed": [
+        "정확한 사고 원인",
+        "방사능 유출 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Reuters",
+        "The Independent",
+        "The Sun",
+        "TodayPress.tv",
+        "UNITED24 Media",
+        "2026.12.04 17:51 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아의 한 핵연구센터에서 중대 사고가 발생해 최소 5명이 숨졌습니다.\n\n· 현지 당국은 대형 비상사태를 선포했으나 방사성 물질은 안전하다고 밝혔습니다 (인디펜던트·유나이티드24)\n· 대중에 대한 위험은 없다고 밝혔습니다 (로이터)\n\n출처: 로이터·인디펜던트·유나이티드24·TodayPress.tv 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아의 핵연구센터에서 중대 사고가 발생해 5명이 숨졌다고 보도됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "현지 당국은 대형 비상사태를 선포했지만 방사성 물질은 안전한 상태라고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 원인과 자세한 피해 상황은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "러시아 [[핵 시설]]에서\n무슨 일이?",
+  "broll": [
+    "nuclear power plant exterior",
+    "emergency lights flashing"
+  ],
+  "place_en": "Russia"
+}

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "spacex_starship_flight_15_test_2026",
-    "topic": "스페이스X 스타십 15차 발사 로켓 회수 시험은 중단",
-    "slug": "2026-11-14-news-spacex-starship-flight-15-test-2026",
-    "cluster": "CBMijgFBVV95cUxNcGhfR3lVM2ZfMmw3dHhUdms0VlU4d2JVTGpBTzdiV2FpVTAxLUFtSW5JNXZSMEFkS0pXM1gtNEdvVzY0TDdzUlVNaWNpTk5qdHFkR0R5WHlBOE53ZGZMRW9hdkUtSHBFa3ZmcU16VFVnNElhV24wRHdCYk9DbWtMMEV0SVlYSjRHcjVrLVJ3",
-    "badge": "breaking",
-    "at": 1794636585.6664832,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "us_peoria_ethanol_plant_bomb_threat_evacuation_2026",
     "topic": "미 에탄올 공장서 폭탄 발견 대피령",
     "slug": "2026-11-14-news-us-peoria-ethanol-plant-bomb-threat-evacuation-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796373474.505002,
     "country": "인도네시아",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "russia_nuclear_facility_deadly_emergency_2026",
+    "topic": "러시아 핵연구센터서 비상사태 발생",
+    "slug": "2026-12-04-news-russia-nuclear-facility-deadly-emergency-2026",
+    "cluster": "CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw",
+    "badge": "breaking",
+    "at": 1796374306.3038745,
+    "country": "러시아",
+    "category": "사고"
   }
 ]
