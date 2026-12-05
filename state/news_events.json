@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "iran_strikes_us_base_radar_bahrain_2026",
-    "topic": "이란, 바레인 미군기지 레이더 시설 공습",
-    "slug": "2026-11-15-news-iran-strikes-us-base-radar-bahrain-2026",
-    "cluster": "CBMinwFBVV95cUxObWFKWVZvcERnSnp2TzhOUm9QdjdkR3NmUjNoWnBlTGNIUHlZeDRGOURlNmtSSlY0SmhLU0VGSDdVcjN4X0xFa05kd21mNXRmSXBNbUY5eGZrUXlUVVhXc3U3V29haHFCY29HX1N3Q3pxaW02RnM5QzdxejBzal9Sb09Tc3ZOZ3FCYkQ5dmZIQlowZENaT1BLcmFFYjc5d2vSAaQBQVVfeXFMT1NTRm83ZVNzd1h0RWhmaE02WTRmZ29sSXdTSkZTZGVSUGJkdkdiaGZqb1JDZk1uSXRpVzFfQ3NqR1duRWdjQVRISWVlazBqeF92VFZjMGc3YW4taXhLUnhwaWhlMDlTa2hJZWRDMHVSaVgxOGVmOXRzc0dVUkwzY25sbzluYmhiT2JnNW5EVHktZmk5aEwtaXRxeTltRUl3N0ZUWkc",
-    "badge": "breaking",
-    "at": 1794740998.931996,
-    "country": "바레인",
-    "category": "국제"
-  },
-  {
     "event_key": "us_miami_airport_planes_collision_2026",
     "topic": "마이애미 공항서 여객기·화물기 충돌",
     "slug": "2026-11-15-news-us-miami-airport-planes-collision-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796442574.7089448,
     "country": "중국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "geoje_campsite_suv_accident",
+    "topic": "거제 캠핑장서 SUV 차량 돌진 어린이 사상자 발생",
+    "slug": "2026-12-05-news-geoje-campsite-suv-accident",
+    "cluster": "CBMiW0FVX3lxTE9UMzBJRGtOMHVGMXRjOUhFMkh1dTlYeVI2Qlg3MHFud1JNWFNQbUkwb29CbWtVOVRPOXI1VEY1R0t3UXozSF9fd25yXzFGdVRhVWxjd0tfYXYxTGM",
+    "badge": "breaking",
+    "at": 1796444020.0353346,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]
