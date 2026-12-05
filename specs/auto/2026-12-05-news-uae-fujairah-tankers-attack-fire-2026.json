@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-05-news-uae-fujairah-tankers-attack-fire-2026",
+  "topic": "UAE 인근 해상서 유조선 피격 화재",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 19:00 KST",
+  "source": "The Times of India·Arab News·Rediff.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMickFVX3lxTE9Gb2h6LXhNV1EyQ3I5YmtjMXdrTjFtZWxVSjhCajlmRGoxN2VmVW9DQXo5dWJaQzVIVGFhTU5XcjZ0Z2ZsRXBmMXpGTi1MQjh3ZDNFRGRsRGxnNE9fQ3k0bnMzME1VZS05bWpJbnJZSjE0QQ",
+    "related": [
+      [
+        "LIVE! Salman Khan Goes To Supreme Court For Alcohol Song",
+        "Rediff.com"
+      ],
+      [
+        "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe",
+        "The Times of India"
+      ],
+      [
+        "Two tankers catch fire off UAE after attacks: maritime agencies",
+        "Arab News"
+      ],
+      [
+        "A satellite image shows smoke billowing from NAVIG8 tanker after a reported attack off the coast of Oman",
+        "The Lufkin Daily News"
+      ],
+      [
+        "Several crew members injured in tanker fire off UAE coast",
+        "The Siasat Daily"
+      ]
+    ],
+    "event_key": "uae_fujairah_tankers_attack_fire_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "UAE 인근 해상서\n[[유조선]] 피격 화재",
+      "sub": "발사체 공격 등을 받은 뒤 화재가 발생했습니다.",
+      "chips": [],
+      "alt": "UAE 인근 해상서 유조선 피격 화재",
+      "map": {
+        "lat": 25.4147357,
+        "lon": 56.2313667,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "아랍에미리트"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아랍에미리트\n푸자이라 해상",
+      "video_only": true,
+      "map": {
+        "lat": 25.4147357,
+        "lon": 56.2313667,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "푸자이라 해상"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "인도 선적 등 피격",
+          "d": "인도 선적 유조선과 나비그8 유조선 등이 공격 대상이 된 것으로 전해졌습니다 (타임스오브인디아·러프킨데일리뉴스)."
+        },
+        {
+          "t": "선원 피해 보도 차이",
+          "d": "선원 33명 전원 무사 보도와 일부 선원 부상 보도 등 매체별 보도 내용에 차이가 있습니다 (타임스오브인디아·시아삿데일리)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "UAE 푸자이라 해상 유조선 피격",
+        "선박 화재 발생"
+      ],
+      "unconfirmed": [
+        "공격 주체 및 발사체 종류",
+        "정확한 인명 피해 여부",
+        "한국인 탑승 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Arab News",
+        "Rediff.com",
+        "The Lufkin Daily News",
+        "The Siasat Daily",
+        "The Times of India",
+        "2026.12.05 19:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] UAE 푸자이라 인근 해상서 유조선 공격받아 화재 발생\n\n· 인도 선적 유조선 등이 발사체 공격을 받았다고 외신들이 전했습니다 (타임스오브인디아·아랍뉴스).\n· 선원 33명 전원 무사 보도와 일부 부상 보도 등 매체별 보도 내용에 차이가 있습니다 (타임스오브인디아·시아삿데일리).\n· 공격 배후와 구체적인 피해 상황은 아직 확인되지 않았습니다.\n\n해상 선박 피격 사태, 어떻게 보십니까?\n\n출처: 타임스오브인디아·아랍뉴스·러프킨데일리뉴스·시아삿데일리 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아랍에미리트 인근 해상에서 유조선들이 공격을 받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사고는 푸자이라 해역에서 일어났으며 선박에 화재가 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "타임스오브인디아 등 외신은 발사체 공격이 유조선을 겨냥했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "공격을 감행한 주체와 정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "해역 내 선박 피격 사건, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[푸자이라]] 해상서\n무슨 일이?",
+  "broll": [
+    "oil tanker sea",
+    "coast guard patrol"
+  ],
+  "place_en": "Fujairah, United Arab Emirates"
+}
