@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "yemen_forces_withdraw_bab_el_mandeb_2026",
-    "topic": "예멘 정부군 철수 바브알만데브 해협",
-    "slug": "2026-11-15-news-yemen-forces-withdraw-bab-el-mandeb-2026",
-    "cluster": "CBMizgFBVV95cUxQVW9oR0pfVGQ2U3NYTWdTRktiZ1Z4TUFnb0UyUHJ0MTJ0ejVtQU12anZRTDg1ZmQ1cGlaS3VaUWYtM3MzdlBEcVRnVVZ1T2RONmtzMVg2SFRHeWRGQXVHb01WR1NCd1pwNXo3R0c3dWRwTHlaSXFYWlctYjhSWlVWb3BXSGNqdEdlMERpYVNQaEVfRUpmRFhWSURlcVFhNmNMekNlMy1XbDNEZVphNDJEQlA4T0pkYmFQZjlHdlBFaEtfYnpBRTE3X0E1elZXQQ",
-    "badge": "brief",
-    "at": 1794738075.9392164,
-    "country": "예멘",
-    "category": "국제"
-  },
-  {
     "event_key": "iran_strikes_us_base_radar_bahrain_2026",
     "topic": "이란, 바레인 미군기지 레이더 시설 공습",
     "slug": "2026-11-15-news-iran-strikes-us-base-radar-bahrain-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796436446.0838726,
     "country": "미국",
     "category": "국제"
+  },
+  {
+    "event_key": "china_highway_tunnel_fire_2026",
+    "topic": "중국 푸젠성 터널서 화물차 화재 사망 22명 발생",
+    "slug": "2026-12-05-news-china-highway-tunnel-fire-2026",
+    "cluster": "CBMi4AFBVV95cUxQNXl0MEU2ZVdIYy13MHJNZGtvWXRlLVRmd1RYTXRPQWRvNGVzdzB0Ti13MFpfQ2xOaGJhRGJoVURHaEZuTlM3SUI4QU5qS210a3BORkowUzFUYVFkbnNTcmhISUFmdXpsVEFXam52cU5VTlk3MHc2OU1IUTlDQWRqb0IybmxMQjhGQXdhSEF6S29ISHpDNmh1Z255MnZ5QjlzeTJpVTliNENOQnhieU5LTTl0YkFKNzlRUXFVcEtJUmR6RUlZazEzWlgzdXl1cUxOTkN6elF6VmNHeVk5ZE1hTw",
+    "badge": "breaking",
+    "at": 1796442574.7089448,
+    "country": "중국",
+    "category": "폭발·화재"
   }
 ]

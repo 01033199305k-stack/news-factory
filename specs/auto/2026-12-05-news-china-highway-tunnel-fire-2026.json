@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-05-news-china-highway-tunnel-fire-2026",
+  "topic": "중국 푸젠성 터널서 화물차 화재 사망 22명 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 11:02 KST",
+  "source": "Bloomberg.com·NDTV·The Hindu 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi4AFBVV95cUxQNXl0MEU2ZVdIYy13MHJNZGtvWXRlLVRmd1RYTXRPQWRvNGVzdzB0Ti13MFpfQ2xOaGJhRGJoVURHaEZuTlM3SUI4QU5qS210a3BORkowUzFUYVFkbnNTcmhISUFmdXpsVEFXam52cU5VTlk3MHc2OU1IUTlDQWRqb0IybmxMQjhGQXdhSEF6S29ISHpDNmh1Z255MnZ5QjlzeTJpVTliNENOQnhieU5LTTl0YkFKNzlRUXFVcEtJUmR6RUlZazEzWlgzdXl1cUxOTkN6elF6VmNHeVk5ZE1hTw",
+    "related": [
+      [
+        "22 Dead After Truck Catches Fire In Tunnel In China, Trapping Many People",
+        "NDTV"
+      ],
+      [
+        "Fire breaks out in Chinese traffic tunnel, killing 22",
+        "The Hindu"
+      ],
+      [
+        "LIVE! 26 killed as fire breaks out in tunnel in China",
+        "Rediff.com"
+      ],
+      [
+        "Truck fire in China tunnel traps vehicles; 22 dead",
+        "The Times of India"
+      ],
+      [
+        "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says",
+        "Bloomberg.com"
+      ]
+    ],
+    "event_key": "china_highway_tunnel_fire_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "중국 푸젠성 터널서 화물차 화재\n[[사망 22명]] 발생",
+      "sub": "터널 내 차량들이 갇히며 인명 피해로 이어졌습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "22명"
+        }
+      ],
+      "alt": "중국 푸젠성 터널서 화물차 화재 사망 22명 발생",
+      "map": {
+        "lat": 26.193218,
+        "lon": 118.2208721,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "중국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중국\n푸젠성",
+      "video_only": true,
+      "map": {
+        "lat": 26.193218,
+        "lon": 118.2208721,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "푸젠성"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "화물차 화재",
+          "d": "중국 푸젠성의 터널 안에서 화물차에 불이 났습니다 (블룸버그·NDTV)"
+        },
+        {
+          "t": "차량 고립",
+          "d": "화재 발생으로 터널 안에 차량들이 갇혔습니다 (NDTV·타임스오브인디아)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 22명 (블룸버그·NDTV)",
+        "푸젠성 터널 화물차 화재 (블룸버그)"
+      ],
+      "unconfirmed": [
+        "정확한 화재 원인",
+        "부상자 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "NDTV",
+        "Rediff.com",
+        "The Hindu",
+        "The Times of India",
+        "2026.12.05 12:49 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 중국 푸젠성 터널서 화물차 화재 발생해 사망 22명 (블룸버그·NDTV)\n\n· 터널 안에서 화물차에 불이 나며 차량들이 갇혔습니다 (NDTV·타임스오브인디아)\n· 중국 CCTV 보도를 인용해 인명 피해가 확인됐습니다 (블룸버그)\n\n출처: 블룸버그·NDTV·타임스오브인디아 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "중국 푸젠성 터널에서 화물차 화재가 발생해 22명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신들은 터널 안에 차량들이 갇히면서 피해가 발생했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 원인과 부상자 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "중국 푸젠성 터널서\n[[화물차 화재]] 발생",
+  "broll": [
+    "tunnel fire smoke",
+    "highway tunnel night"
+  ],
+  "place_en": "Fujian Province, China"
+}
