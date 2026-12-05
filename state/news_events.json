@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_new_orleans_tanker_cruise_ship_crash_2026",
-    "topic": "미국 뉴올리언스서 유조선·크루즈선 충돌",
-    "slug": "2026-11-16-news-us-new-orleans-tanker-cruise-ship-crash-2026",
-    "cluster": "CBMiXkFVX3lxTE5neHluWUNOemlfMi02aF9UVHdycTFzbWVJNmdEMktYcEpCTDJxT0ZGclp6aDFGTkN6Sll5ODhjZkl0YlhYUzVQU1B1S1BpMmpmRGJXZ3N4S21TVlJ3Umc",
-    "badge": "breaking",
-    "at": 1794787846.1016471,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "gyeongbuk_apartment_fires_injuries_evacuation_2026",
     "topic": "경북 아파트 화재 8명 부상·150명 대피",
     "slug": "2026-11-16-news-gyeongbuk-apartment-fires-injuries-evacuation-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1796494271.0249019,
     "country": "우크라이나",
+    "category": "국제"
+  },
+  {
+    "event_key": "saudi_coalition_strikes_yemen_houthis_2026",
+    "topic": "사우디 연합군, 예멘 공습 후티 항구 공격에 반격",
+    "slug": "2026-12-06-news-saudi-coalition-strikes-yemen-houthis-2026",
+    "cluster": "CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI",
+    "badge": "breaking",
+    "at": 1796497778.845522,
+    "country": "예멘",
     "category": "국제"
   }
 ]
