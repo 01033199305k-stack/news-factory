@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-05-news-china-ai-hack-us-agencies-2026",
+  "topic": "중국 연계 해커 미 정부 기관 해킹",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 20:17 KST",
+  "source": "Reuters·The New York Times·Yahoo News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR",
+    "related": [
+      [
+        "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+        "Reuters"
+      ],
+      [
+        "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+        "The New York Times"
+      ],
+      [
+        "China-linked hackers reportedly breached CIA, FBI using AI. Here’s what we know",
+        "Cleveland.com"
+      ],
+      [
+        "CISA responding to ‘numerous’ AI-driven cyber incidents",
+        "Federal News Network"
+      ],
+      [
+        "China Is Likely Behind Recent Cyber Attacks On CIA, FBI, USDA: Report",
+        "Yahoo"
+      ]
+    ],
+    "event_key": "china_ai_hack_us_agencies_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "중국 연계 해커\n미 [[정부 기관]] 해킹",
+      "sub": "AI 활용해 CIA·FBI 등 주요 기관 침투",
+      "chips": [],
+      "alt": "중국 연계 해커 미 정부 기관 해킹",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "AI 기반 사이버 공격",
+          "d": "해커들이 인공지능 기술을 활용해 미국 정부 기관을 해킹했다고 뉴욕타임스 등이 보도했습니다."
+        },
+        {
+          "t": "CIA·FBI 등 포함",
+          "d": "피해 대상에는 미 중앙정보국과 연방수사국 등이 포함된 것으로 전해졌습니다."
+        },
+        {
+          "t": "사이버 당국 대응",
+          "d": "미국 사이버안보·인프라보안청은 다수의 사이버 침해 사건에 대응 조치를 취하고 있습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "중국 연계 해커 미 정부 기관 해킹",
+        "AI 기술 침해 공격에 활용"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 및 정보 유출 정도",
+        "중국 정부의 직접 개입 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Cleveland.com",
+        "Federal News Network",
+        "Reuters",
+        "The New York Times",
+        "Yahoo",
+        "2026.12.05 23:16 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 중국 연계 해커들이 AI를 활용해 미 정부 기관을 해킹했습니다.\n\n· 중국 연계 해커들이 AI를 활용해 미 정부 기관 및 CIA·FBI 등을 침해한 것으로 전해졌습니다 (NYT·로이터·Cleveland.com)\n· 미 사이버안보청은 다수의 사이버 침해 사건에 대응 조치를 진행 중이라고 밝혔습니다 (Federal News Network)\n\n미국 정부 기관을 겨냥한 이번 사이버 공격 파장을 어떻게 보십니까?\n\n출처: 뉴욕타임스·로이터·Cleveland.com·Federal News Network 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "중국 연계 해커들이 미 정부 기관을 해킹했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "해커들은 AI 기술로 CIA와 FBI 등 미 정부 기관에 침투한 것으로 전해졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미 사이버안보청은 다수의 침해 사건 대응에 나섰습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 사이버 공격 파장, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미 [[정부 기관]],\nAI 공격에 뚫렸나",
+  "broll": [
+    "cyber security server",
+    "computer code screen"
+  ],
+  "place_en": "Washington, D.C., USA"
+}
