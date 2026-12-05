@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-05-news-sancheong-house-fire-death-2026",
+  "topic": "경남 산청 주택서 화재 발생 60대 거주자 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 13:41 KST",
+  "source": "MBC 뉴스·뉴스핌·뉴시스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMid0FVX3lxTFBmTEQ5aVlKQVZVWEJHeVlOUV80ZmZSdGNpUFA0eGNBa3VvMHNicmJrTDV5azN4NkxGT21Bbk01dmRGNU43QzhpWUhHZVdfNWpxLXlxYTNkSERUSFNfSlhfYkxMSTlCcTZIS2ZjdlZYLVAxNjNYUWlj0gF3QVVfeXFMT1hZam9ZODlmN1RBVExoZ3FIUkFCcGFzM0NTS3k3Zl90eElIcF9EdTBRVmZ6Vm8xNkVNNDhiSE9nczVBeXVFSWlvdmlKTFZEU01OMVRMdWtkYVN0UjhMczNpTkItTzNfWGM0eEQ1WGJHbTZ1TzdkMmM",
+    "related": [
+      [
+        "경남 산청 주택에서 불‥60대 남성 숨져",
+        "MBC 뉴스"
+      ],
+      [
+        "경남 산청군 주택서 화재…60대 거주자 사망",
+        "연합뉴스"
+      ],
+      [
+        "산청군 시천면 주택서 불…60대 남성 사망",
+        "뉴스핌"
+      ],
+      [
+        "산청 단독주택서 화재, 60대 '사망'…목조 구조 1동 전소",
+        "뉴시스"
+      ],
+      [
+        "경남 산청서 주택 화재…60대 남성 숨져",
+        "연합뉴스TV"
+      ]
+    ],
+    "event_key": "sancheong_house_fire_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "경남 산청 주택서 화재 발생\n60대 거주자 [[사망]]",
+      "sub": "목조 주택 1동이 전소됐습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "경남 산청 주택서 화재 발생 60대 거주자 사망",
+      "map": {
+        "lat": 35.4154624,
+        "lon": 127.873663,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n산청",
+      "video_only": true,
+      "map": {
+        "lat": 35.4154624,
+        "lon": 127.873663,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "산청"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "주택 전소",
+          "d": "목조 구조 주택 1동이 완전히 소실됐습니다 (뉴시스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "경남 산청군 주택 화재",
+        "60대 거주자 사망",
+        "주택 1동 전소"
+      ],
+      "unconfirmed": [
+        "정확한 화재 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "MBC 뉴스",
+        "뉴스핌",
+        "뉴시스",
+        "연합뉴스",
+        "연합뉴스TV",
+        "2026.12.05 15:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 경남 산청 주택 화재 발생, 60대 거주자 1명 사망\n\n· 목조 구조 단독주택 1동이 완전히 전소됐습니다 (뉴시스)\n\n출처: MBC뉴스·연합뉴스·뉴스핌·뉴시스·연합뉴스TV 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "경남 산청군 단독주택에서 불이 나서 60대 거주자 1명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "목조 구조 주택 1동이 완전히 불에 탔다고 뉴시스가 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "경남 [[산청]] 주택서\n무슨 일이?",
+  "broll": [
+    "house fire smoke",
+    "burnt wooden house"
+  ],
+  "place_en": "Sancheong, South Korea"
+}

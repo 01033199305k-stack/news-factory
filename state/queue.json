@@ -1,7 +1,7 @@
 [
   {
-    "slug": "2026-12-05-news-busan-subway-arson-attempt-2026",
-    "event_ms": 1796447068000,
+    "slug": "2026-12-05-news-sancheong-house-fire-death-2026",
+    "event_ms": 1796445678000,
     "category": "폭발·화재",
     "images": [
       "01_cover.png",
@@ -9,7 +9,7 @@
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 달리는 부산 지하철 전동차 내부에 불을 지르려 한 20대 남성이 긴급체포됐습니다\n\n· 부산도시철도 전동차에 불을 붙이려 시도했습니다 (KBS 뉴스·조선일보)\n· 승객의 제지와 신고가 있었습니다 (SBS 뉴스)\n\n출처: KBS 뉴스·조선일보·SBS 뉴스 보도 종합",
+    "text": "[속보] 경남 산청 주택 화재 발생, 60대 거주자 1명 사망\n\n· 목조 구조 단독주택 1동이 완전히 전소됐습니다 (뉴시스)\n\n출처: MBC뉴스·연합뉴스·뉴스핌·뉴시스·연합뉴스TV 보도 종합",
     "topic_tag": "사건사고",
     "hashtags": [
       "사건사고",
@@ -20,27 +20,24 @@
       "01_cover.jpg",
       "02_points.jpg",
       "03_check.jpg",
-      "04_outro.jpg"
+      "04_outro.jpg",
+      "video.mp4"
     ],
     "done": {
       "threads": {
-        "id": "18054590324826783",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DgjiwpNgOEs",
+        "id": "18022887713978272",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgjmUbtmx2w",
         "kind": "carousel",
-        "at": 1796449009
+        "at": 1796450864
       },
       "youtube": {
         "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
-        "at": 1796449123
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796449542
+        "at": 1796451029
       }
     },
     "attempts": {
-      "instagram": 3,
-      "tiktok": 2
+      "instagram": 1,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }
