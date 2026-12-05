@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-05-news-ukraine-kyiv-missile-strike-2026",
+  "topic": "우크라이나 키이우 미사일 공습 최소 2명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 14:15 KST",
+  "source": "AP News·Reuters·The Economist 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn",
+    "related": [
+      [
+        "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+        "The Kyiv Independent"
+      ],
+      [
+        "Russia, failing on the front lines, hits Ukraine’s cities instead",
+        "The Economist"
+      ],
+      [
+        "Double Bassist Oleksandr Melnyk Killed in Attack on Ukraine National Opera",
+        "The Violin Channel"
+      ],
+      [
+        "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
+        "Reuters"
+      ],
+      [
+        "Kyiv opera house staff clear debris after Russian strike that killed longtime musician",
+        "AP News"
+      ]
+    ],
+    "event_key": "ukraine_kyiv_missile_strike_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라이나 키이우 미사일 공습\n[[최소 2명 사망]]",
+      "sub": "국립 오페라극장 직원 포함 사상자 발생",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        },
+        {
+          "k": "부상",
+          "v": "11~17명"
+        }
+      ],
+      "alt": "우크라이나 키이우 미사일 공습 최소 2명 사망",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "주택가 피격",
+          "d": "러시아 탄도미사일이 키이우 주택가를 타격했습니다 (키이우 인디펜던트)"
+        },
+        {
+          "t": "오페라극장 피해",
+          "d": "우크라이나 국립 오페라극장 소속 음악가가 숨졌습니다 (바이올린 채널)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 2명 (로이터·키이우 인디펜던트)",
+        "부상 11~17명 (로이터·키이우 인디펜던트)"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 추가 조사 중"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Reuters",
+        "The Economist",
+        "The Kyiv Independent",
+        "The Violin Channel",
+        "2026.12.05 16:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라이나 키이우 미사일 공습으로 최소 2명이 숨졌습니다\n\n· 러시아 탄도미사일이 키이우 주택가와 오페라극장을 타격했습니다 (로이터·키이우 인디펜던트)\n· 이번 공격으로 음악가 1명이 숨지고 최소 11명에서 17명이 다쳤습니다 (로이터·AP 통신)\n\n여러분은 이번 우크라이나 공습 사태, 어떻게 보십니까?\n\n출처: AP·로이터·키이우 인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나 키이우 주택가가 미사일 공습을 받아 최소 2명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 이번 공격으로 11명이 넘는 부상자가 발생했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "국립 오페라극장 소속 음악가도 사망자에 포함된 것으로 확인됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 시설 파괴 상황은 아직 조사 중입니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 우크라이나 공습 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "어떻게 보십니까?"
+    }
+  ],
+  "hook": "우크라이나 키이우에서\n무슨 일이?",
+  "broll": [
+    "city street smoke",
+    "damaged building ruins"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}

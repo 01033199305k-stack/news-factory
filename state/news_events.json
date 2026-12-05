@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "black_sea_ships_drone_strike_romania_2026",
-    "topic": "흑해 상선 3척 드론 피격 선원 6명 사망 확인",
-    "slug": "2026-11-15-news-black-sea-ships-drone-strike-romania-2026",
-    "cluster": "CBMinAFBVV95cUxOSVg2YVp5TTVyWHlNOVdqa2NmOUJMbnAtU3lDVnJucXo0dnZoNkZBM2ZpbksxS2FQcEdmMFF2NFFOclZublJjVmZKZHdCSkhlaVNFMXZ0eUR3SVpMeEhaNWdvZktnOFNYQlZJVV9JSS14QV9BR19MTXk2dk01TUE2LTliMk5RbjAtQmxrMVk2WlBQRVNXOFByQWEzVWI",
-    "badge": "breaking",
-    "at": 1794755422.9775052,
-    "country": "루마니아",
-    "category": "국제"
-  },
-  {
     "event_key": "estonia_closes_russia_border_arson_2026",
     "topic": "에스토니아 러시아 국경 폐쇄 드론 공장 방화 시도 여파",
     "slug": "2026-11-16-news-estonia-closes-russia-border-arson-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796450812.614447,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "ukraine_kyiv_missile_strike_2026",
+    "topic": "우크라이나 키이우 미사일 공습 최소 2명 사망",
+    "slug": "2026-12-05-news-ukraine-kyiv-missile-strike-2026",
+    "cluster": "CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn",
+    "badge": "breaking",
+    "at": 1796454434.1453543,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]
