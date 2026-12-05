@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-05-news-busan-subway-arson-attempt-2026",
+  "topic": "달리는 부산 지하철서 방화 시도 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.05 14:04 KST",
+  "source": "KBS 뉴스·SBS 뉴스·경기일보 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE9kUFRXdy0wV1BROS1xZEl6OVY3NVlPRmN3SzhackFYODEtTXo2RE5yWjYwdUtmMnBBWFFGcE9tMUcxOFBrV2NSTXZwTHF2dF9VbXRWa2NOTHV4cXc",
+    "related": [
+      [
+        "부산도시철도 전동차 방화 시도…20대 남성 긴급체포 [지금뉴스]",
+        "KBS 뉴스"
+      ],
+      [
+        "부산 지하철 4호선 전동차 내부 방화 시도 20대 검거",
+        "조선일보"
+      ],
+      [
+        "달리는 부산도시철도 객실에 불 지르려 한 20대 남성 체포",
+        "경기일보"
+      ],
+      [
+        "라이터를 전동차 의자에 '슥'…시민이 제지하자",
+        "SBS 뉴스"
+      ],
+      [
+        "부산도시철도 전동차에 불 붙이려다 미수…20대 남성 긴급체포",
+        "KBS 뉴스"
+      ]
+    ],
+    "event_key": "busan_subway_arson_attempt_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "달리는 부산 지하철서\n[[방화 시도]] 발생",
+      "sub": "시민의 제지와 신고로 20대 남성이 긴급체포됐습니다",
+      "chips": [
+        {
+          "k": "용의자",
+          "v": "20대 남성"
+        },
+        {
+          "k": "장소",
+          "v": "부산도시철도"
+        }
+      ],
+      "alt": "달리는 부산 지하철서 방화 시도 발생",
+      "map": {
+        "lat": 35.1799528,
+        "lon": 129.0752365,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n부산",
+      "video_only": true,
+      "map": {
+        "lat": 35.1799528,
+        "lon": 129.0752365,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "부산"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "방화 시도",
+          "d": "부산도시철도 전동차 내부에서 불을 붙이려 했습니다 (KBS 뉴스·조선일보)."
+        },
+        {
+          "t": "시민 제지",
+          "d": "승객의 제지로 이어졌습니다 (SBS 뉴스)."
+        },
+        {
+          "t": "검거",
+          "d": "20대 남성이 긴급체포됐습니다 (KBS 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "20대 남성 긴급체포 (KBS 뉴스)",
+        "부산도시철도 전동차 내부 (조선일보)",
+        "방화 미수 사건 (KBS 뉴스)"
+      ],
+      "unconfirmed": [
+        "범행 동기",
+        "정확한 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "SBS 뉴스",
+        "경기일보",
+        "조선일보",
+        "2026.12.05 14:35 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 달리는 부산 지하철 전동차 내부에 불을 지르려 한 20대 남성이 긴급체포됐습니다\n\n· 부산도시철도 전동차에 불을 붙이려 시도했습니다 (KBS 뉴스·조선일보)\n· 승객의 제지와 신고가 있었습니다 (SBS 뉴스)\n\n출처: KBS 뉴스·조선일보·SBS 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "달리는 부산 지하철 전동차 안에서 방화 시도가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "20대 남성이 객실에 불을 붙이려 했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "승객의 제지가 있었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "달리는 부산 지하철\n[[방화 시도]]?",
+  "broll": [
+    "subway train interior",
+    "train station platform"
+  ],
+  "place_en": "Busan, South Korea"
+}
