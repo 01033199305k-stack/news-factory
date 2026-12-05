@@ -29,10 +29,59 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/Dgi7zcGFjLj",
         "kind": "carousel",
         "at": 1796428575
+      },
+      "youtube": {
+        "id": "cZe_htw968U",
+        "permalink": "https://youtube.com/shorts/cZe_htw968U",
+        "kind": "shorts",
+        "at": 1796428975
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2,
+      "tiktok": 1
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-05-news-pakistan-reko-diq-mining-hostage-2026",
+    "event_ms": 1796423940000,
+    "category": "총격·테러",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 파키스탄 광산서 무장 세력 공격으로 외국인 인질 발생\n\n· 발루치스탄주 레코 디크 프로젝트 채굴 현장이 습격당했습니다 (TRT World·CNN)\n· 지방 정부는 인질 구출 작전이 진행 중이라고 밝혔습니다 (CNN·블로치와르나 뉴스)\n\n출처: The Times of India·The Hindu·TRT World·Balochwarna News·CNN 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "총격테러",
+      "파키스탄"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18100686728658226",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgi8P9ZjiLx",
+        "kind": "carousel",
+        "at": 1796428808
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1796428985
+      }
+    },
+    "attempts": {
+      "instagram": 1,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }

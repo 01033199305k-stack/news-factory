@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "bahrain_activates_air_attack_alert_sirens_2026",
-    "topic": "바레인 공습 경보 주민 대피령 발령",
-    "slug": "2026-11-15-news-bahrain-activates-air-attack-alert-sirens-2026",
-    "cluster": "CBMivAFBVV95cUxPUE1QQ0JNZGJtRVk4b3FPRlZHUmx1bDdyaXFsMVdZLWpxcW5XcXZNM0VGZ1A5Mm1ob0RycVFTem1wV2x4TzREOFRqekxUMURMMEtiMlhLbGtIejBoVm0xZmxxVURZaGtEY3JITDkxM1h6VmVaQXlSMlZHRDZPSDNMX1R5MlNaR29IRWk0UkppY3RjS1BkRkVScUVkTTc5UW41dEFScktKS0FuZnFQUER2ZjF5NTFXRGhSclJBR9IB0gFBVV95cUxPenNZeEtHMTdHT2EtX0xQQWZ0TWR0MG5Nak9YaUZKSzRIc2JodXpCTmlxbzdUd25ZcExobVpLb3B4Z0xKdHh2WlBzRWhHWDhaLXd4TF9MVFFKSjF6RU9oZWtxN1FSTGxYX0hpamE4emF4ZlE2amRCN2lIWTNZb0FmTEpxVHdfWWs3N20yQjVXT1AtZ0dGazdScWhMZjVzeVdCdUtFZHpQMDEzVVFORGlLUGNiQ2VSb1ZFVy0zUkRJeTFGbmZMNG5YVEZMWkxOME9kc0E",
-    "badge": "breaking",
-    "at": 1794719535.94978,
-    "country": "바레인",
-    "category": "국제"
-  },
-  {
     "event_key": "saudi_intercepts_houthi_missiles_drones_riyadh_2026",
     "topic": "사우디 수도 향한 후티 미사일 요격",
     "slug": "2026-11-15-news-saudi-intercepts-houthi-missiles-drones-riyadh-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796428528.6406972,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "pakistan_reko_diq_mining_hostage_2026",
+    "topic": "파키스탄 광산서 무장 세력 공격…외국인 포함 인질 발생",
+    "slug": "2026-12-05-news-pakistan-reko-diq-mining-hostage-2026",
+    "cluster": "CBMijwJBVV95cUxPVVJJSDdnMmtKQlJXQnAwZzBwbWJIY1J5THM1RHJmaEVXUkgwdi1LZnYySmFROHFGQnhGUGZPYjNtamRKaGFPaEdaUTdZWFNxeGRqMmNGcDl4N016cUpVekNlckZjRWRrOW1obE9FVXktWGhkT0xWYmNQdUh2dE52WWVNRmo0OTBlSVZHNlVsVHJhUW5KODZRZ1llT01CZEQ2Q1drRFdzdHFwMW1XX1pSLXI5VC1OTl9ueVBvRUpFZWYyNmQ3TDIyTkt6N1FoWW50emt3aWYyOFJMbl9kSFQ2X1NtWW5jdFZMQnRMY0hqdmpieHN6UXZ5V185a3k2UWxYd2FVUU13MzRmdFk3dnpZ",
+    "badge": "breaking",
+    "at": 1796428762.2588913,
+    "country": "파키스탄",
+    "category": "총격·테러"
   }
 ]
