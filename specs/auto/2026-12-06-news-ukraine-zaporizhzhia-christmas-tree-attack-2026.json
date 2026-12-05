@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-06-news-ukraine-zaporizhzhia-christmas-tree-attack-2026",
+  "topic": "성탄 트리에 드론 공습 어린이 등 인명 피해",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.06 01:51 KST",
+  "source": "The Guardian·The Telegraph·UNITED24 Media 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMirAFBVV95cUxORnloN0J4RmZWY0ZvTmEwTmJLY2p3N2pDUXFBZXlGZGZqNXBrNVZoRHhBV0lnUzFsWHo5cEZydmRsallYX3VoMHNKNkF0ek5nZllXZzZMQU0zVDFNUlZaWHhYYmF5cGoxeXZ4TTZrT1dpcGI3MzNRME9Gdnk4OXplUVEtZ2xiMTQzUDFZbmN2ZGtjRWZjbmZ4NzY0UkZYRHZOYU5YZWljdU1BYllO",
+    "related": [
+      [
+        "Russian drone crashes on to Ukrainian children at Christmas gathering",
+        "The Telegraph"
+      ],
+      [
+        "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+        "The Guardian"
+      ],
+      [
+        "Russia Targets Christmas Tree Gathering in Ukraine, Injuring Two-Year-Old Girl and Her Baby Brother",
+        "UNITED24 Media"
+      ],
+      [
+        "RF dropped GABs on an underground school in Balabyne: two people killed • ANTIKOR portal",
+        "АНТИКОР"
+      ],
+      [
+        "Zelensky shows video of Russian strike on people near Christmas tree in Zaporizhzhia",
+        "Наша Ніва"
+      ]
+    ],
+    "event_key": "ukraine_zaporizhzhia_christmas_tree_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "성탄 트리에 [[드론 공습]]\n어린이 등 인명 피해",
+      "sub": "우크라이나 자포리자 성탄 트리 모임 중 피격",
+      "chips": [
+        {
+          "k": "피해",
+          "v": "어린이 부상 등"
+        }
+      ],
+      "alt": "성탄 트리에 드론 공습 어린이 등 인명 피해",
+      "map": {
+        "lat": 47.8507859,
+        "lon": 35.1182867,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n자포리자",
+      "video_only": true,
+      "map": {
+        "lat": 47.8507859,
+        "lon": 35.1182867,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "자포리자"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "성탄 트리 모임 피격",
+          "d": "우크라이나 자포리자에서 크리스마스 트리 주변에 모인 사람들을 향해 러시아 드론 공격이 가해졌습니다."
+        },
+        {
+          "t": "어린이 부상 발생",
+          "d": "공습으로 2세 여아와 남동생을 비롯한 어린이 피해가 발생했다고 보도됐습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "성탄 트리 주변 모임 러시아 드론 피격 (텔레그래프·가디언)",
+        "2세 여아 및 아기 부상 (유나이티드24)"
+      ],
+      "unconfirmed": [
+        "정확한 전체 부상자 수",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "The Guardian",
+        "The Telegraph",
+        "UNITED24 Media",
+        "АНТИКОР",
+        "Наша Ніва",
+        "2026.12.06 03:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 우크라이나 자포리자 성탄 트리 모임 러시아 드론 피격 (텔레그래프·가디언)\n\n· 우크라이나 자포리자의 크리스마스 트리 주변 모임 장소에 러시아 드론이 떨어졌습니다 (텔레그래프·가디언)\n· 이 공격으로 2세 여아와 남동생 등 어린이가 다쳤다고 보도됐습니다 (유나이티드24)\n\n출처: 더 텔레그래프·가디언·유나이티드24 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나 자포리자 성탄 트리 모임 장소에 러시아 드론 공격이 가해졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "유나이티드24는 현장에 있던 2세 여아와 남동생 등 어린이가 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 전체 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[성탄 트리]] 모여있다\n무슨 일이?",
+  "broll": [
+    "christmas tree square",
+    "damaged building winter"
+  ],
+  "place_en": "Zaporizhzhia, Ukraine"
+}
