@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "gyeongbuk_apartment_fires_injuries_evacuation_2026",
-    "topic": "경북 아파트 화재 8명 부상·150명 대피",
-    "slug": "2026-11-16-news-gyeongbuk-apartment-fires-injuries-evacuation-2026",
-    "cluster": "CBMihgFBVV95cUxNbTJrQWxhQ0YwanB2QldGNkxhN2VRUC1KaDZzUzVmNU5jdmNoT2tVNTFtNC1zdUU1YWZTTndpaFpqbWRHNno0dXd0NnM3UkZ5Snp3a000ZURsTDNJeUZGT1U4blpMWUg2NG51TDFNX1FfamVTS2xNYm5fZFVqeExTSkVtb1lHZw",
-    "badge": "breaking",
-    "at": 1794795086.0152636,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "thailand_phuket_building_fire_2026",
     "topic": "태국 푸켓 건물 화재 11명 사망·16명 부상",
     "slug": "2026-11-16-news-thailand-phuket-building-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796497778.845522,
     "country": "예멘",
     "category": "국제"
+  },
+  {
+    "event_key": "jeju_heavy_rain_gale_flights_cancelled_2026",
+    "topic": "전국 덮친 12월 폭우 제주서 항공편 결항",
+    "slug": "2026-12-06-news-jeju-heavy-rain-gale-flights-cancelled-2026",
+    "cluster": "CBMiZEFVX3lxTE9fT1FKUTdVMHladGhwUGdDY3U3RUxCbUZSSC1mNC1PMWVXS0Fub3ZqT1hVQU8tSFNwRlZNSkRvNVpRVXdHNW1BR3k4NDAycEhSdmFwYjFwaVY5Z2lqc0Q2OXBZcnbSAXhBVV95cUxOaUVmTW0xQTNqY0lkeW9hdkdiOEFCeVFpVW1oREE3SmtzdEtxeG0xLUJfNDRVSHN2aHFENmFfTFJmMzlBV25tTGprZDlQOGw5Z3IzUzhnSy02VzkyYXNzejF2OVVZaUhFVmo4MzlIWkd0QVc2STZQNzM",
+    "badge": "breaking",
+    "at": 1796503218.1521535,
+    "country": "대한민국",
+    "category": "재난"
   }
 ]
