@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-06-news-nigeria-plateau-state-village-attacks-2026",
+  "topic": "나이지리아 무장 습격 최소 30명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.06 21:06 KST",
+  "source": "Al Jazeera·NBC News·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMingFBVV95cUxORWVRZGJ6WGpJOGcxWE52NC14Rk1QOVFMODUtR3RzMXdJamhzUEpSOWQ5MnZqMXFBNWZnVUtzdXlDZlladmk5RE9PdXpOUTJxcVM2MUdRM0pUVDNmZkxadi1GVTBBTDRGTWdpUGRiTVVyZjhTRkN3Z0VVOTVYQWdNVGJhQldoWVZlRFdXdXdnSjI4Ti1HdlBWeTFFY3E0UQ",
+    "related": [
+      [
+        "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+        "NBC News"
+      ],
+      [
+        "Armed men kill at least 30 in village attacks in central Nigeria",
+        "Al Jazeera"
+      ],
+      [
+        "Plateau Massacre: How attackers killed 62+, including pregnant women; burnt over 1,000 houses — Eyewitness",
+        "Vanguard News"
+      ],
+      [
+        "Plateau Killings: Atiku Accuses Tinubu Govt Of Failing To Protect Residents Despite Repeated Assurances",
+        "Sahara Reporters"
+      ],
+      [
+        "Death toll from attacks in central Nigeria rises to 80, local official says",
+        "Reuters"
+      ]
+    ],
+    "event_key": "nigeria_plateau_state_village_attacks_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "나이지리아 [[무장 습격]]\n최소 30명 사망",
+      "sub": "마을 여러 곳 동시 공격받아 주택 1천여 채 타",
+      "chips": [
+        {
+          "k": "주택 피해",
+          "v": "1,000여 채"
+        }
+      ],
+      "alt": "나이지리아 무장 습격 최소 30명 사망",
+      "map": {
+        "lat": 9.0583446,
+        "lon": 9.6826289,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "나이지리아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "나이지리아\n플래토주",
+      "video_only": true,
+      "map": {
+        "lat": 9.0583446,
+        "lon": 9.6826289,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "플래토주"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "마을 동시 습격",
+          "d": "무장 세력이 나이지리아 중부 마을 여러 곳을 동시에 공격했습니다 (알자지라)."
+        },
+        {
+          "t": "대규모 주택 피해",
+          "d": "이번 공격으로 주택 1,000여 채가 불에 탔다고 현지 매체가 전했습니다 (방가드 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "무장 세력의 마을 동시 습격",
+        "주택 1,000여 채 화재 (Vanguard News)"
+      ],
+      "unconfirmed": [
+        "사망자 수 보도 엇갈림 (30~80명)",
+        "공격 주체 및 동기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "NBC News",
+        "Reuters",
+        "Sahara Reporters",
+        "Vanguard News",
+        "2026.12.06 23:17 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 나이지리아 중부에서 무장 세력의 습격으로 대규모 인명 피해가 발생했습니다.\n\n· 무장 세력이 마을 여러 곳을 동시에 공격했습니다 (알자지라)\n· 주택 1,000여 채가 불탔다는 현지 보도가 나왔습니다 (방가드 뉴스)\n· 사망자 수는 매체에 따라 30명에서 80명까지 엇갈리고 있습니다 (로이터·알자지라·NBC)\n\n출처: 로이터·알자지라·NBC 뉴스·방가드 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "나이지리아 중부에서 무장 세력이 마을 여러 곳을 습격했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 습격은 일대에서 동시에 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 사망자 수가 30명에서 80명까지 엇갈린다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지 매체는 주택 1,000여 채가 불에 탔다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "공격 주체와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[나이지리아]] 마을 습격\n무슨 일이?",
+  "broll": [
+    "village fire smoke",
+    "police sirens night"
+  ],
+  "place_en": "Plateau State, Nigeria"
+}
