@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "thailand_phuket_building_fire_2026",
-    "topic": "태국 푸켓 건물 화재 11명 사망·16명 부상",
-    "slug": "2026-11-16-news-thailand-phuket-building-fire-2026",
-    "cluster": "CBMiuwFBVV95cUxOWHN6dlZPdXpjaF9yR2h1dEg0eGU3S1VUQVlZYUx3N2tJMVZweXFyM29ocG8tdTEzTWFIYzNVYUxfZTJKeV9jWHNKYy05N3ZYQVN4bHFmNVQtbTl5TW1qeUpEblBmR3YwS3U4dVV5QUxwbEJWVnJFZDBYMVdEeVV6Wk1weFhMU3J2RGhXOVhYajBpVncyQ0VVWlFWeHNFdDlLWXo2VFpGSVBNNHItT3gyV0p0SHlRNXVGT2hN",
-    "badge": "breaking",
-    "at": 1794805903.0589333,
-    "country": "태국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "mexico_drug_lord_miguel_angel_felix_gallardo_death_2026",
     "topic": "멕시코 악명 높은 마약왕 펠릭스 가야르도 사망",
     "slug": "2026-11-16-news-mexico-drug-lord-miguel-angel-felix-gallardo-death-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796503218.1521535,
     "country": "대한민국",
     "category": "재난"
+  },
+  {
+    "event_key": "bitcoin_price_plunge_40k_2026",
+    "topic": "비트코인 4만 달러 선마저 위태롭다",
+    "slug": "2026-12-06-news-bitcoin-price-plunge-40k-2026",
+    "cluster": "CBMicEFVX3lxTE1WZG5sTkFBS2stdThybXlxRW1wdThyYnJIa3Y4TkJNZEpWSVZFUHN5d1dGZG9lcE1aTEFic0ttVE5renFUYjRtM2FHQmhCZ3ZVbURUN3VyUkhxTVJpMDk4Nzh3Qi1zSkhRUVlpSmZOVng",
+    "badge": "brief",
+    "at": 1796522906.7972894,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
