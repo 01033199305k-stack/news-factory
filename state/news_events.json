@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "china_confirms_xi_trump_putin_historic_summit_2026",
-    "topic": "중국, 미·중·러 3자 정상회담 확인",
-    "slug": "2026-11-16-news-china-confirms-xi-trump-putin-historic-summit-2026",
-    "cluster": "CBMirgFBVV95cUxOTWo0TlNQRVFiYU15cWR4OVU5OWdKdDVqV2FLbkRpNUQtWFdXMEdJOWlCRmVHSWVXQVRuNjdvMU9USzlNNmJHTk81RGRYMFlMQ003X0FiSlJQejJjX3JaVHRDRThCSFRJVWJfT2liVmxoc2psajFHVXI2eHdscmEtU0UwdjRER29zUE92NEpxanNCbk1LVUQ0alhINDMwQ1hnU3luZlpMNkxwRzBQTmc",
-    "badge": "brief",
-    "at": 1794829269.6654932,
-    "country": "중국",
-    "category": "국제"
-  },
-  {
-    "event_key": "south_africa_mass_shootings_17_dead_2026",
-    "topic": "남아공 총격 사건 17명 사망",
-    "slug": "2026-11-16-news-south-africa-mass-shootings-17-dead-2026",
-    "cluster": "CBMipgFBVV95cUxPS0EtSHJEdnhTcDRHTnBZdXJqb2s2TUU5S0k5U2xIQmhGbDhrbVZQcDVSWS1FNDFTVHJsZzBzdUp4em53TzYwcl9HQkRpSnRnRjZlWElvUHY2QmcwX09qakxMU19kNlpScFotanhLLVN5eFFPQzRwaVBLc2p3aTcyVXdsbXlvOG9RdkpBTnlsclc0UzdvMDhkVm1neHRDSkV5anFINGVR",
-    "badge": "breaking",
-    "at": 1794830843.287741,
-    "country": "남아프리카공화국",
-    "category": "총격·테러"
-  },
-  {
     "event_key": "eu_five_countries_migrants_rwanda_deportation_2026",
     "topic": "EU 5개국 불법이주민 르완다 송환 발표 예정",
     "slug": "2026-11-16-news-eu-five-countries-migrants-rwanda-deportation-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796548326.298569,
     "country": "팔레스타인",
     "category": "국제"
+  },
+  {
+    "event_key": "azores_floods_landslides_2026",
+    "topic": "아조레스 폭우 산사태·부상 발생",
+    "slug": "2026-12-06-news-azores-floods-landslides-2026",
+    "cluster": "CBMirwFBVV95cUxPYWMyVEJXQXZwaXg0V1BFbWhTMmZEeXZrclNoUGxQSlBqMFNJbXMtTXBSX3l5Ujl4V3pwRDk5S1NaemxmTHFqRE5nZUZMZnk2SHVxME51N3J4OXNibnZjbURfakVNaWY4VmZhUU4yZnQ4UzZ4bzkwT3RJUENaU19PV3h6YnU2UkZCUXN5MTd0c3lvWElzeVZ1UFdyemRFbmptdlg3Y2lxSUpiUzFXa1Jj0gG0AUFVX3lxTE5qcUVsMTJUZW0tX2p2YUplZVZVd3JMa29xRXdmNEhvVkZmeS1mUklhLUMzT2Z3eVhEMzRweG5LZEFxSjJfdUhuN1NST1NUdHR0WmQwRFYzTFVjZW5pdzNjbi04dGlUc3M4NWVnSy1KNkJ6QzRLcVhiSzFOc0dtaTBsQzZkMU9mcFRYTHZMbmlPdElsbUFmZXhKNTFGdDA4SnY0cUI3d1FtOVdaQjdtbTNLR1BjNQ",
+    "badge": "breaking",
+    "at": 1796555870.297641,
+    "country": "포르투갈",
+    "category": "재난"
+  },
+  {
+    "event_key": "hospital_bleach_injection_sabotage_2026",
+    "topic": "주사액에 락스 혼입 환자 7명 피해",
+    "slug": "2026-12-06-news-hospital-bleach-injection-sabotage-2026",
+    "cluster": "CBMiVEFVX3lxTE53bGdvMmhncVRQdGs2YXpNTUFmY1VtLWVDWElKRTVfSm5MSk1Uck95R0ZiSUVyVV9wY252MHhtLS00VjZNcjM1UUc5cTE4Zlo4Wmp2MA",
+    "badge": "breaking",
+    "at": 1796555904.8334482,
+    "country": "대한민국",
+    "category": "기타 사건"
   }
 ]

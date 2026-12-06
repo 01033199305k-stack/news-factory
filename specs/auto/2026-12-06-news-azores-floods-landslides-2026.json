@@ -1,0 +1,130 @@
+{
+  "slug": "2026-12-06-news-azores-floods-landslides-2026",
+  "topic": "아조레스 폭우 산사태·부상 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.06 18:51 KST",
+  "source": "Al Jazeera·Fall River Herald News·Portugal Resident 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMirwFBVV95cUxPYWMyVEJXQXZwaXg0V1BFbWhTMmZEeXZrclNoUGxQSlBqMFNJbXMtTXBSX3l5Ujl4V3pwRDk5S1NaemxmTHFqRE5nZUZMZnk2SHVxME51N3J4OXNibnZjbURfakVNaWY4VmZhUU4yZnQ4UzZ4bzkwT3RJUENaU19PV3h6YnU2UkZCUXN5MTd0c3lvWElzeVZ1UFdyemRFbmptdlg3Y2lxSUpiUzFXa1Jj0gG0AUFVX3lxTE5qcUVsMTJUZW0tX2p2YUplZVZVd3JMa29xRXdmNEhvVkZmeS1mUklhLUMzT2Z3eVhEMzRweG5LZEFxSjJfdUhuN1NST1NUdHR0WmQwRFYzTFVjZW5pdzNjbi04dGlUc3M4NWVnSy1KNkJ6QzRLcVhiSzFOc0dtaTBsQzZkMU9mcFRYTHZMbmlPdElsbUFmZXhKNTFGdDA4SnY0cUI3d1FtOVdaQjdtbTNLR1BjNQ",
+    "related": [
+      [
+        "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+        "Al Jazeera"
+      ],
+      [
+        "Azores hit by severe flooding, landslides and destruction",
+        "Fall River Herald News"
+      ],
+      [
+        "Horror storm batters Brit holiday island as 13 injured & cars swept away after floods - & locals urged to stay indoors",
+        "The Sun"
+      ],
+      [
+        "Heavy rain causes widespread flooding in Azores",
+        "Portugal Resident"
+      ]
+    ],
+    "event_key": "azores_floods_landslides_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[아조레스]] 폭우\n산사태·부상 발생",
+      "sub": "포르투갈 섬 지역에 거센 폭우와 산사태가 덮쳤습니다",
+      "chips": [],
+      "alt": "아조레스 폭우 산사태·부상 발생",
+      "map": {
+        "lat": 37.8085565,
+        "lon": -25.4731374,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "포르투갈"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "포르투갈\n아조레스",
+      "video_only": true,
+      "map": {
+        "lat": 37.8085565,
+        "lon": -25.4731374,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "아조레스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "폭우·산사태 피해",
+          "d": "포르투갈 아조레스 제도에서 폭우와 산사태로 피해가 발생했습니다 (알자지라·포르투갈레지던트)."
+        },
+        {
+          "t": "실내 대피 당부",
+          "d": "현지 당국은 주민들에게 실내에 머물라고 당부했습니다 (더선)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "산사태 및 침수 피해",
+        "건물·차량 피해 발생"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 수 (5~13명, 매체별 집계 차이 있음)",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Fall River Herald News",
+        "Portugal Resident",
+        "The Sun",
+        "2026.12.06 20:17 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 포르투갈 아조레스 제도에 폭우와 산사태가 발생했습니다.\n\n· 폭우로 차량이 쓸려 내려감 (더선)\n· 부상자 발생 보도 속 현지 당국 실내 대피 당부 (알자지라·더선)\n\n출처: 알자지라·더선·포르투갈레지던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "포르투갈 아조레스 제도에 폭우와 산사태가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 폭우로 차량이 쓸려 내려갔습니다.",
+      "card": "map"
+    },
+    {
+      "text": "알자지라와 더선은 부상자가 발생했으며 현지 당국이 실내에 머물 것을 당부했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모는 아직 집계되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[휴양지]] 덮친 폭우\n무슨 일이?",
+  "broll": [
+    "flooded street rain",
+    "landslide mud rock"
+  ],
+  "place_en": "Azores, Portugal"
+}

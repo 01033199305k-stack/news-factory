@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-06-news-hospital-bleach-injection-sabotage-2026",
+  "topic": "주사액에 락스 혼입 환자 7명 피해",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.06 17:06 KST",
+  "source": "JTBC·동아일보·매일경제 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiVEFVX3lxTE53bGdvMmhncVRQdGs2YXpNTUFmY1VtLWVDWElKRTVfSm5MSk1Uck95R0ZiSUVyVV9wY252MHhtLS00VjZNcjM1UUc5cTE4Zlo4Wmp2MA",
+    "related": [
+      [
+        "병원서 ‘락스 섞인 주사액’ 테러…“부축까지 해주더니 범행 저질러”",
+        "매일경제"
+      ],
+      [
+        "락스·세제 주사 맞은 피해자...\"가해자, 옆에서 반응 지켜봐\"",
+        "이데일리"
+      ],
+      [
+        "환자들 주사에 몰래…락스·주방세제 넣은 방사선사",
+        "JTBC"
+      ],
+      [
+        "주사액에 몰래 락스-세제 섞은 방사선사…환자 7명 피해",
+        "동아일보"
+      ],
+      [
+        "\"아프다고 소리 질러, 다 지켜봐\"…락스 주사 피해 환자, 그날 무슨일이",
+        "머니투데이"
+      ]
+    ],
+    "event_key": "hospital_bleach_injection_sabotage_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "주사액에 [[락스 혼입]]\n환자 7명 피해",
+      "sub": "병원 방사선사가 주사액에 락스와 세제를 넣었습니다",
+      "chips": [
+        {
+          "k": "피해 환자",
+          "v": "7명"
+        }
+      ],
+      "alt": "주사액에 락스 혼입 환자 7명 피해",
+      "map": {
+        "lat": 36.638392,
+        "lon": 127.6961188,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n국내",
+      "video_only": true,
+      "map": {
+        "lat": 36.638392,
+        "lon": 127.6961188,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "국내"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "주사액 유해물질 혼입",
+          "d": "방사선사가 환자 주사액에 락스와 주방세제를 투입했습니다 (JTBC·동아일보)."
+        },
+        {
+          "t": "환자 7명 피해",
+          "d": "이 범행으로 환자 7명이 피해를 입었습니다 (동아일보)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "환자 7명 피해 (동아일보)",
+        "주사액 락스·세제 혼입"
+      ],
+      "unconfirmed": [
+        "범행 동기 및 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "JTBC",
+        "동아일보",
+        "매일경제",
+        "머니투데이",
+        "이데일리",
+        "2026.12.06 20:18 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 병원에서 환자 7명의 주사액에 락스와 세제가 섞인 사건이 발생했습니다.\n\n· 방사선사가 주사액에 락스와 주방세제 몰래 혼입 (JTBC·동아일보)\n· 환자 7명이 피해를 입음 (동아일보)\n\n출처: JTBC·동아일보 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "병원 환자 7명의 주사액에 락스와 세제가 섞인 사건이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "동아일보는 방사선사가 주사액에 몰래 유해 물질을 넣었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "주사 맞은 [[환자들]]\n어쩌다가?",
+  "broll": [
+    "hospital syringe needle",
+    "hospital corridor night"
+  ],
+  "place_en": "South Korea"
+}
