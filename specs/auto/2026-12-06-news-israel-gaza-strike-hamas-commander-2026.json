@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-06-news-israel-gaza-strike-hamas-commander-2026",
+  "topic": "가자지구 야간 공습 하마스 지휘관 표적",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.06 16:26 KST",
+  "source": "Al Jazeera·BBC·The Independent 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiXkFVX3lxTFBqc1ZUb2dvaHp6OU9IckdSdzRQSnRIR05WY3RXa0UtVzRfNlZjUHBfYnRQcGJtaW1wTVY5Z2Y4Qndpdjlmb1JsVlFCTm1pQmY3SWg3ZHMyM1p1VWtmUkE",
+    "related": [
+      [
+        "Israel says it targeted Hamas military chief in overnight Gaza strike",
+        "BBC"
+      ],
+      [
+        "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+        "Al Jazeera"
+      ],
+      [
+        "IDF, Shin Bet announce strike on senior Hamas terrorist in Gaza",
+        "The Jerusalem Post"
+      ],
+      [
+        "4 killed in overnight Gaza strike targeting Hamas military head — Palestinian media reports",
+        "The Times of Israel"
+      ],
+      [
+        "Israel says it targeted top Hamas militant in Gaza strike",
+        "The Independent"
+      ]
+    ],
+    "event_key": "israel_gaza_strike_hamas_commander_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "가자지구 야간 공습\n[[하마스 지휘관]] 표적",
+      "sub": "이스라엘군이 하마스 고위 지휘관을 겨냥해 야간 공격을 감행했습니다",
+      "chips": [],
+      "alt": "가자지구 야간 공습 하마스 지휘관 표적",
+      "map": {
+        "lat": 31.5256543,
+        "lon": 34.43524,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "팔레스타인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "팔레스타인\n가자지구",
+      "video_only": true,
+      "map": {
+        "lat": 31.5256543,
+        "lon": 34.43524,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "가자지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "지휘관 표적 타격",
+          "d": "이스라엘은 하마스 지휘관 나페즈 사비흐를 사살했다고 밝혔으며, 군과 신베트는 고위 표적 공습을 발표했습니다 (알자지라·저루살렘 포스트)."
+        },
+        {
+          "t": "팔레스타인 측 피해 보도",
+          "d": "팔레스타인 매체는 이번 야간 공격으로 4명이 숨졌다고 보도했습니다 (타임스 오브 이스라엘)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이스라엘군 가자지구 야간 공습",
+        "하마스 고위 지휘관 표적 타격"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "The Independent",
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "2026.12.06 18:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘군이 가자지구를 공습해 하마스 고위 지휘관을 표적 공격했습니다.\n\n· 이스라엘은 하마스 지휘관 나페즈 사비흐를 사살했다고 밝혔습니다 (알자지라)\n· 팔레스타인 매체는 야간 공습으로 4명이 숨졌다고 전했습니다 (타임스 오브 이스라엘)\n\n출처: BBC·알자지라·저루살렘 포스트·타임스 오브 이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘군이 가자지구를 공습해 하마스 고위 지휘관을 표적 타격했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "공습은 팔레스타인 가자지구에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "이스라엘 측은 하마스 지휘관 나페즈 사비흐를 사살했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "팔레스타인 매체는 이번 야간 공격으로 4명이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "하마스 지휘관 사망 여부와 정확한 피해 규모는 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "가자지구 [[야간 공습]]\n표적은 누구?",
+  "broll": [
+    "gaza skyline night",
+    "military strike night"
+  ],
+  "place_en": "Gaza Strip, Palestine"
+}

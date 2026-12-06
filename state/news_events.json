@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_strikes_crimean_bridge_drone_attack_2026",
-    "topic": "우크라, 크림대교 타격 통행 전면 중단",
-    "slug": "2026-11-16-news-ukraine-strikes-crimean-bridge-drone-attack-2026",
-    "cluster": "CBMiS0FVX3lxTFAzMW5uVE5zVUw2RzB4S0N0TVVrSEhEeWJoTlA0M1hUV3dURDFiTTNQUlVORkpUQWZ5RERzVV9vQTFVTWU3ZEVxWlAzbw",
-    "badge": "breaking",
-    "at": 1794823871.503028,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "china_confirms_xi_trump_putin_historic_summit_2026",
     "topic": "중국, 미·중·러 3자 정상회담 확인",
     "slug": "2026-11-16-news-china-confirms-xi-trump-putin-historic-summit-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1796530142.2670934,
     "country": "영국",
+    "category": "국제"
+  },
+  {
+    "event_key": "israel_gaza_strike_hamas_commander_2026",
+    "topic": "가자지구 야간 공습 하마스 지휘관 표적",
+    "slug": "2026-12-06-news-israel-gaza-strike-hamas-commander-2026",
+    "cluster": "CBMiXkFVX3lxTFBqc1ZUb2dvaHp6OU9IckdSdzRQSnRIR05WY3RXa0UtVzRfNlZjUHBfYnRQcGJtaW1wTVY5Z2Y4Qndpdjlmb1JsVlFCTm1pQmY3SWg3ZHMyM1p1VWtmUkE",
+    "badge": "breaking",
+    "at": 1796548326.298569,
+    "country": "팔레스타인",
     "category": "국제"
   }
 ]
