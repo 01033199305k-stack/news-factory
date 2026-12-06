@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_massive_drone_strike_russia_2026",
-    "topic": "우크라이나, 1336대 드론 공습",
-    "slug": "2026-11-17-news-ukraine-massive-drone-strike-russia-2026",
-    "cluster": "CBMiqwFBVV95cUxNUXpCaVl5U1lEam5kVm5CWUVHUURUV19EcDVHMUZ3ckRXVTBBQUVodVJJeWMwNmxTbTlEZC10T0ZkMEZUZ1JaakFtY0szajhqSkh1UmRLRHFCWHFsdlJ6TFFMNk9pMGNaRzFlSzh5dU1iNXZzbUdJWERveEx6NGE3YVdSWndvWVo2eDNDMTRoZnFyb0l3eGQ5Y3dZQUlMbjN6VFBDZUZCQnFhSEU",
-    "badge": "breaking",
-    "at": 1794852779.2095857,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "us_ai_chip_remote_access_restrictions_2026",
     "topic": "미국 정부, 엔비디아 첨단 AI 칩 원격 접속 차단 추진",
     "slug": "2026-11-17-news-us-ai-chip-remote-access-restrictions-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796573437.5028765,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "saudi_riyadh_skyscraper_houthi_drone_strike_2026",
+    "topic": "사우디 수도 초고층 타워 예멘 후티 드론에 피격",
+    "slug": "2026-12-07-news-saudi-riyadh-skyscraper-houthi-drone-strike-2026",
+    "cluster": "CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E",
+    "badge": "breaking",
+    "at": 1796580459.0187087,
+    "country": "사우디아라비아",
+    "category": "국제"
   }
 ]
