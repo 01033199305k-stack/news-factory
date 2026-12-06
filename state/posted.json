@@ -59591,5 +59591,111 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796556146
+  },
+  {
+    "slug": "2026-12-06-news-azores-floods-landslides-2026",
+    "event_ms": 1796550700000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 포르투갈 아조레스 제도에 폭우와 산사태가 발생했습니다.\n\n· 폭우로 차량이 쓸려 내려감 (더선)\n· 부상자 발생 보도 속 현지 당국 실내 대피 당부 (알자지라·더선)\n\n출처: 알자지라·더선·포르투갈레지던트 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "포르투갈"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18160799743519544",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgmuwZSGwVS",
+        "kind": "carousel",
+        "at": 1796555952
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1796558957
+      },
+      "tiktok": {
+        "id": "7716161981736144149",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716161981736144149",
+        "kind": "video",
+        "at": 1796559078
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796559554
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796559554
+  },
+  {
+    "slug": "2026-12-06-news-hospital-bleach-injection-sabotage-2026",
+    "event_ms": 1796544407000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 병원에서 환자 7명의 주사액에 락스와 세제가 섞인 사건이 발생했습니다.\n\n· 방사선사가 주사액에 락스와 주방세제 몰래 혼입 (JTBC·동아일보)\n· 환자 7명이 피해를 입음 (동아일보)\n\n출처: JTBC·동아일보 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "기타 사건",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18033080678877119",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgmu0lIm_WS",
+        "kind": "carousel",
+        "at": 1796555985
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1796558957
+      },
+      "tiktok": {
+        "id": "7716162239887134004",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716162239887134004",
+        "kind": "video",
+        "at": 1796559209
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796559554
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796559554
   }
 ]
