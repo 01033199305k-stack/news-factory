@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-06-news-us-texas-oklahoma-tornadoes-storm-2026",
+  "topic": "미 텍사스·오클라호마 토네이도 연쇄 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.06 22:49 KST",
+  "source": "ABC News·NBC News·FOX Weather 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimgFBVV95cUxPbUg1ejZQdkhoc01JVVMxQ3FSNWlhZmxtcXFhTm5uUENmSFQ4S092SHp3RGpJM2dvTExRNGxEekF0aHRXNnAwREttWkU2ZzZVeU1PVEZuNGhkSnNucDM1a0FXQ2psbUpGUVlkWUZoWE5rRGxleXlEZGp2WjAxV2FGU0QwdDI0ZEpFNUl2b1dodmIyWWt1V2pJU3JR",
+    "related": [
+      [
+        "Dallas weather: Gusty winds and a second cold front move into North Texas",
+        "FOX 4 News Dallas-Fort Worth"
+      ],
+      [
+        "Cross-country storm fuels tornado outbreak, leaving destruction in the South as 20+ million face threats",
+        "FOX Weather"
+      ],
+      [
+        "Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "Tornadoes, damaging winds, hail in South this weekend",
+        "The Weather Channel"
+      ],
+      [
+        "Tornadoes reported in Texas and Oklahoma as storm threatens heavy snow in the Rockies",
+        "NBC News"
+      ]
+    ],
+    "event_key": "us_texas_oklahoma_tornadoes_storm_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 텍사스·오클라호마\n토네이도 [[연쇄 발생]]",
+      "sub": "미국 남부에 대형 폭풍우가 지나며 피해가 잇따랐습니다",
+      "chips": [],
+      "alt": "미 텍사스·오클라호마 토네이도 연쇄 발생",
+      "map": {
+        "lat": 31.2638905,
+        "lon": -98.5456116,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n텍사스주",
+      "video_only": true,
+      "map": {
+        "lat": 31.2638905,
+        "lon": -98.5456116,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "텍사스주"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대형 폭풍 동쪽 이동",
+          "d": "미국 대륙을 가로지르는 대형 폭풍우가 동쪽으로 이동하고 있습니다 (ABC 뉴스·폭스 웨더)."
+        },
+        {
+          "t": "록키산맥 대설 우려",
+          "d": "폭풍우 영향으로 록키산맥 일대에는 폭설이 예보됐습니다 (NBC 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "텍사스·오클라호마 토네이도 발생",
+        "미국 남부 대형 폭풍우 이동"
+      ],
+      "unconfirmed": [
+        "정확한 인명·재산 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "FOX 4 News Dallas-Fort Worth",
+        "FOX Weather",
+        "NBC News",
+        "The Weather Channel",
+        "2026.12.07 01:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 텍사스와 오클라호마주 일대에 토네이도가 잇따라 발생했습니다.\n\n· 대륙을 가로지르는 대형 폭풍우가 동쪽으로 이동하며 미국 남부에 피해가 이어졌습니다 (ABC 뉴스·폭스 웨더)\n· 폭풍우의 영향으로 록키산맥 일대에는 폭설이 예보됐습니다 (NBC 뉴스)\n\n출처: ABC 뉴스·NBC 뉴스·폭스 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 텍사스와 오클라호마주에 토네이도가 잇따라 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미국 남부를 가로지르는 대형 폭풍우가 동쪽으로 이동하고 있습니다.",
+      "card": "map"
+    },
+    {
+      "text": "NBC 뉴스는 이번 폭풍 영향으로 폭설 피해가 우려된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[미국 남부]] 덮친\n토네이도의 정체",
+  "broll": [
+    "tornado storm sky",
+    "storm cloud highway"
+  ],
+  "place_en": "Texas, USA"
+}

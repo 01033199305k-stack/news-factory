@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_third_aircraft_carrier_arrives_middle_east_2026",
-    "topic": "중동에 미 항공모함 3번째 전단 도착",
-    "slug": "2026-11-16-news-us-third-aircraft-carrier-arrives-middle-east-2026",
-    "cluster": "CBMiswFBVV95cUxQVkVhZGNTampMdFYyTGtDMEFUVDdxSnFIQ2d4Sk5jUFM5TEFNdEZtWC14aU1TOGMzcF9DN2ZYYnJpY3Fid2JuVHVudXZPOFczYUw5bE5zUy16Ny1ycVJWUVFqWUw5U1h0bWtZUlAwQ0g5VTB3b3lpSVphaUpBbzRsMlBBamloVXhsN0tIU0otVUwySWdUSDBxRDZ2bVFzcTJlMVJZX2VlTXRxS0Vta3UyWVdPY9IBuAFBVV95cUxNQVdIVEdjUzJRRndvMFdRT3ZKbWUyOEIyZDZVR09vN3F4dGplNkNoRGNRRlgyVHhpNkJHbVctR0xJS3EyQk9HSWgxaWwwMkpUb2lqSDYzSHNhRklGMjhjcEFRNmhqODNVZ3hkZUxiLWU2MzE1ZHdURlItbkNMb2dNRC1mel91ZDVQME9MSjdsb0hGcmI1R2VTMWhQWVREdzE2UmR6azl2ZWJ6dHdoNEVqandtM0U0alZO",
-    "badge": "breaking",
-    "at": 1794834712.626132,
-    "country": "중동",
-    "category": "국제"
-  },
-  {
     "event_key": "ukraine_massive_drone_strike_russia_2026",
     "topic": "우크라이나, 1336대 드론 공습",
     "slug": "2026-11-17-news-ukraine-massive-drone-strike-russia-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796566641.903104,
     "country": "나이지리아",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "us_texas_oklahoma_tornadoes_storm_2026",
+    "topic": "미 텍사스·오클라호마 토네이도 연쇄 발생",
+    "slug": "2026-12-06-news-us-texas-oklahoma-tornadoes-storm-2026",
+    "cluster": "CBMimgFBVV95cUxPbUg1ejZQdkhoc01JVVMxQ3FSNWlhZmxtcXFhTm5uUENmSFQ4S092SHp3RGpJM2dvTExRNGxEekF0aHRXNnAwREttWkU2ZzZVeU1PVEZuNGhkSnNucDM1a0FXQ2psbUpGUVlkWUZoWE5rRGxleXlEZGp2WjAxV2FGU0QwdDI0ZEpFNUl2b1dodmIyWWt1V2pJU3JR",
+    "badge": "breaking",
+    "at": 1796573437.5028765,
+    "country": "미국",
+    "category": "재난"
   }
 ]
