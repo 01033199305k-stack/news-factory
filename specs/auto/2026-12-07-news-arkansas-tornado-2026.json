@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-07-news-arkansas-tornado-2026",
+  "topic": "미 남부 아칸소주서 토네이도 발생 최소 25명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 02:45 KST",
+  "source": "AP News·CBS News·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB",
+    "related": [
+      [
+        "Tornado injures at least 25 people in Arkansas as dangerous storm system pushes across South",
+        "AP News"
+      ],
+      [
+        "Multiple tornadoes reported in Arkansas, Louisiana and Mississippi as dangerous storm system pushes across South",
+        "CBS News"
+      ],
+      [
+        "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
+        "The Guardian"
+      ],
+      [
+        "Tornado in Siloam Springs causes 'significant' damage | Live updates",
+        "5newsonline.com"
+      ],
+      [
+        "See it: State of emergency declared as tornado outbreak leaves Arkansas community in ruins",
+        "FOX Weather"
+      ]
+    ],
+    "event_key": "arkansas_tornado_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 남부 아칸소주서 토네이도 발생\n최소 [[25명]] 부상",
+      "sub": "미국 남부 지역에 비상사태가 선포됐습니다",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "25명 이상"
+        }
+      ],
+      "alt": "미 남부 아칸소주서 토네이도 발생 최소 25명 부상",
+      "map": {
+        "lat": 35.2048883,
+        "lon": -92.4479108,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n아칸소주",
+      "video_only": true,
+      "map": {
+        "lat": 35.2048883,
+        "lon": -92.4479108,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "아칸소주"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "비상사태 선포",
+          "d": "아칸소주 등 남부 지역에 비상사태가 선포됐습니다 (FOX Weather)."
+        },
+        {
+          "t": "주택가 피해",
+          "d": "토네이도로 인해 지역 사회가 폐허로 변했습니다 (FOX Weather)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "아칸소주 토네이도 발생",
+        "부상 25명 이상 (AP 통신)",
+        "루이지애나·미시시피 등 연쇄 발생"
+      ],
+      "unconfirmed": [
+        "정확한 총 피해 규모",
+        "추가 인명 피해 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "5newsonline.com",
+        "AP News",
+        "CBS News",
+        "FOX Weather",
+        "The Guardian",
+        "2026.12.07 05:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 남부 아칸소주서 토네이도 발생, 최소 25명 부상 (AP 통신)\n\n· 루이지애나와 미시시피 등 남부 지역에 토네이도가 연쇄적으로 발생했습니다 (CBS 뉴스)\n· 토네이도로 인해 아칸소주 지역 사회가 큰 피해를 입었습니다 (FOX 웨더)\n\n출처: AP 통신·CBS 뉴스·가디언·FOX 웨더 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 남부 아칸소주 등에서 토네이도가 연쇄적으로 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 이번 토네이도로 최소 25명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지에는 비상사태가 선포됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미 남부 [[아칸소주]]를\n덮친 토네이도",
+  "broll": [
+    "tornado destruction storm",
+    "severe weather damage"
+  ],
+  "place_en": "Arkansas, USA"
+}

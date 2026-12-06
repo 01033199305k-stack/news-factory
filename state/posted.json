@@ -59803,5 +59803,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796580671
+  },
+  {
+    "slug": "2026-12-07-news-saudi-riyadh-skyscraper-houthi-drone-strike-2026",
+    "event_ms": 1796575836000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 사우디아라비아 수도 리야드의 초고층 빌딩이 예멘 후티 반군의 드론 공격을 받았습니다.\n\n· 사우디 수도의 랜드마크인 알 파이사리아 타워가 드론에 타격당했습니다 (로이터·AP).\n· 이번 피격으로 인한 인명 피해는 보고되지 않았습니다 (CNBC).\n· 사우디 주도 연합군은 후티 반군을 겨냥한 군사 대응 작전을 개시했다고 발표했습니다 (DW).\n\n사우디 수도까지 번진 이번 군사적 충돌, 어떻게 보십니까?\n\n출처: 로이터·AP·CNBC·DW 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "사우디아라비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18103478468558231",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgndl7Im_ns",
+        "kind": "carousel",
+        "at": 1796580507
+      },
+      "youtube": {
+        "id": "zEMnRNWKhqg",
+        "permalink": "https://youtube.com/shorts/zEMnRNWKhqg",
+        "kind": "shorts",
+        "at": 1796584453
+      },
+      "tiktok": {
+        "id": "7716271061481852161",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716271061481852161",
+        "kind": "video",
+        "at": 1796584585
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796588044
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796588044
   }
 ]
