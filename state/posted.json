@@ -60129,5 +60129,111 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796611277
+  },
+  {
+    "slug": "2026-12-07-news-us-f16-friendly-fire-downed-hormuz-2026",
+    "event_ms": 1796604321000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미군 F-16 전투기, 아군 오인 사격으로 추락\n\n· 호르무즈 해협 인근 상공에서 다른 미군 항공기의 오인 표적 지정으로 격추 (NYT·CNBC·BBC)\n· 추락한 F-16 조종사는 무인정에 의해 구조 (WSJ)\n· 미 군 당국은 아군 간 오인 사격 사고로 공식 확인 (BBC·CNBC)\n\n출처: BBC·WSJ·NYT·CNBC 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18040062572899813",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgoUwACIOdo",
+        "kind": "carousel",
+        "at": 1796609425
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796612788
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796613392
+      },
+      "tiktok": {
+        "id": "7716395767652486420",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716395767652486420",
+        "kind": "video",
+        "at": 1796613514
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796613524
+  },
+  {
+    "slug": "2026-12-07-news-pakistan-gold-mine-militant-attack-2026",
+    "event_ms": 1796606891000,
+    "category": "총격·테러",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 파키스탄 금광서 차량 폭탄 테러로 8명이 숨졌습니다.\n\n· 무장단체의 공격으로 외국인 3명을 포함해 8명이 사망했습니다 (DW·NPR).\n· 캐나다 광산기업 배릭은 현지 광산 운용을 중단했습니다 (NPR).\n\n출처: 로이터·NPR·AP·DW 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "총격테러",
+      "파키스탄"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18032324441697117",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgoYGZVkQZ9",
+        "kind": "carousel",
+        "at": 1796611178
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796612966
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1796613392
+      },
+      "tiktok": {
+        "id": "7716396320973540626",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716396320973540626",
+        "kind": "video",
+        "at": 1796613646
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796613656
   }
 ]

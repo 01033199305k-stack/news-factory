@@ -1,0 +1,147 @@
+{
+  "slug": "2026-12-07-news-lg-energy-solution-cyber-attack-production-halt-2026",
+  "topic": "외부 사이버 공격으로 글로벌 생산 중단",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 11:05 KST",
+  "source": "Investing.com 한국어·JTBC·MBC 뉴스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMidEFVX3lxTFBIU1ZySTUzU1BGWk14ZGxCc0JjSS1Qa1lNekVJN0tkOXBLZG9wbGxuRXJzNUpOUTFhQlpId3ZGYUZSZWZDVXZycTNFd3pLN3QwTVFKblU4RHc1cms5eDh2NkVLR2NTRldWWmNMUk5HT0VOUElW0gF0QVVfeXFMTlVVTXVZcGt6am5iekxwTUpseHpnVHh2QzZFQkt0bGFONEt1UHBONVBWNDZsZk5jWEtxeWxCOG5DSXJiMHpwWm9wd0ZKem1pbUdoY1ljMHNVYmxpemtsa2ZqWnVaNUR0QWQzQVdTV3hua2FveWU",
+    "related": [
+      [
+        "LG에너지솔루션 \"외부 사이버 공격으로 글로벌 생산활동 중단\"",
+        "MBC 뉴스"
+      ],
+      [
+        "LG에너지솔루션 \"외부 사이버 공격으로 글로벌 생산 활동 중단\"",
+        "조선일보"
+      ],
+      [
+        "[속보] LG엔솔, 사이버 공격에 국내외 전 공장 가동 중단…LG전자도 전산 마비 By 알파경제 alphabiz",
+        "Investing.com 한국어"
+      ],
+      [
+        "LG엔솔, 사이버 공격에 전체 사업장 생산 중단…안전성 점검 중",
+        "JTBC"
+      ],
+      [
+        "전세계 공장 멈춘 LG엔솔…'초유의 사태' 24시간 비상 걸렸다",
+        "한국경제"
+      ]
+    ],
+    "event_key": "lg_energy_solution_cyber_attack_production_halt_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "외부 사이버 공격으로\n[[글로벌 생산]] 중단",
+      "sub": "LG에너지솔루션과 LG전자 전산망 타격",
+      "chips": [
+        {
+          "k": "피해",
+          "v": "전 공장 중단"
+        }
+      ],
+      "alt": "외부 사이버 공격으로 글로벌 생산 중단",
+      "map": {
+        "lat": 37.5666791,
+        "lon": 126.9782914,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n서울",
+      "video_only": true,
+      "map": {
+        "lat": 37.5666791,
+        "lon": 126.9782914,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "서울"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "생산 중단",
+          "d": "외부 사이버 공격으로 인해 글로벌 생산 활동이 중단됐습니다 (MBC·조선일보)."
+        },
+        {
+          "t": "안전성 점검",
+          "d": "현재 전체 사업장의 안전성을 점검하고 있습니다 (JTBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "외부 사이버 공격",
+        "글로벌 생산 활동 중단",
+        "안전성 점검 중"
+      ],
+      "unconfirmed": [
+        "사이버 공격의 주체",
+        "정확한 피해 복구 시점",
+        "추가 정보 유출 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Investing.com 한국어",
+        "JTBC",
+        "MBC 뉴스",
+        "조선일보",
+        "한국경제",
+        "2026.12.07 12:13 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 외부 사이버 공격으로 글로벌 생산 중단\n\n· 외부 사이버 공격으로 인해 글로벌 생산 활동이 중단됐습니다 (MBC·조선일보)\n· 현재 전체 사업장의 안전성을 점검하고 있습니다 (JTBC)\n\n어떻게 보십니까?\n\n출처: MBC·조선일보·JTBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "외부 사이버 공격으로 글로벌 생산 활동이 중단됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "MBC와 조선일보는 LG에너지솔루션의 글로벌 생산 활동이 중단됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현재 전체 사업장의 안전성을 점검하고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "공격의 주체와 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 사이버 공격 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "어떻게 보십니까?"
+    }
+  ],
+  "hook": "LG에너지솔루션에\n[[사이버 공격]]?",
+  "broll": [
+    "stock exchange screen",
+    "factory interior machinery"
+  ],
+  "place_en": "Seoul, South Korea"
+}
