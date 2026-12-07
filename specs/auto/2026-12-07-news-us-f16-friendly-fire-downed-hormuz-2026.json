@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-07-news-us-f16-friendly-fire-downed-hormuz-2026",
+  "topic": "미 F-16 전투기 오인 사격으로 추락",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 09:45 KST",
+  "source": "BBC·NDTV·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk",
+    "related": [
+      [
+        "US fighter jet downed near Hormuz was friendly fire incident",
+        "BBC"
+      ],
+      [
+        "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+        "WSJ"
+      ],
+      [
+        "US Downs Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident",
+        "NDTV"
+      ],
+      [
+        "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz",
+        "The New York Times"
+      ],
+      [
+        "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+        "CNBC"
+      ]
+    ],
+    "event_key": "us_f16_friendly_fire_downed_hormuz_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 [[F-16 전투기]]\n오인 사격으로 추락",
+      "sub": "호르무즈 인근서 다른 미군기에 격추… 조종사 구조",
+      "chips": [
+        {
+          "k": "원인",
+          "v": "오인 사격"
+        },
+        {
+          "k": "기종",
+          "v": "F-16"
+        }
+      ],
+      "alt": "미 F-16 전투기 오인 사격으로 추락",
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n호르무즈 해협",
+      "video_only": true,
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "호르무즈 해협"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미군기 오인 표적",
+          "d": "미 군 당국은 다른 미군 항공기의 잘못된 표적 지정으로 F-16이 추락했다고 밝혔습니다 (NYT·CNBC)."
+        },
+        {
+          "t": "조종사 구조",
+          "d": "추락한 전투기의 조종사는 무인정에 의해 구조되었습니다 (WSJ)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미군 F-16 전투기 1대 추락",
+        "다른 미군기의 오인 사격",
+        "조종사 무인정 구조"
+      ],
+      "unconfirmed": [
+        "오인 사격 발생 구체적 경위",
+        "한국인 관련 여부 없음"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNBC",
+        "NDTV",
+        "The New York Times",
+        "WSJ",
+        "2026.12.07 11:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미군 F-16 전투기, 아군 오인 사격으로 추락\n\n· 호르무즈 해협 인근 상공에서 다른 미군 항공기의 오인 표적 지정으로 격추 (NYT·CNBC·BBC)\n· 추락한 F-16 조종사는 무인정에 의해 구조 (WSJ)\n· 미 군 당국은 아군 간 오인 사격 사고로 공식 확인 (BBC·CNBC)\n\n출처: BBC·WSJ·NYT·CNBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미군 F-16 전투기 1대가 다른 미군기의 오인 사격으로 추락했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사고는 중동 호르무즈 해협 인근 상공에서 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "미 군 당국은 다른 미군기의 잘못된 표적 지정이 원인이라고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "월스트리트저널은 조종사가 무인정에 의해 구조됐다고 전했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "호르무즈 상공\n[[F-16]] 추락 이유",
+  "broll": [
+    "fighter jet flight",
+    "sea surface"
+  ],
+  "place_en": "Strait of Hormuz"
+}

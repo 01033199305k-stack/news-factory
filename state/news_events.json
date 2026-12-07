@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_loses_measles_elimination_status_2026",
-    "topic": "미국 홍역 청정국 지위 상실 26년 만에 처음 발생",
-    "slug": "2026-11-17-news-us-loses-measles-elimination-status-2026",
-    "cluster": "CBMic0FVX3lxTE85QzBFMU5BNEVzeFNQMVI4Vlo1QklGZmo2YmIzQmJFMVNla2NyU1lLUEtYSnBtSmJYSHpDQ3hmWmNCR2RZZW80VFpkdWZfN3JkN2pYbzg4YmtBQWxtMnF5czRmWF9KcUxNMWYwR09ILTR6clE",
-    "badge": "breaking",
-    "at": 1794907284.382952,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "us_trump_arrives_philippines_asia_tour_2026",
     "topic": "트럼프 마닐라 도착 아시아 순방 일정 시작",
     "slug": "2026-11-17-news-us-trump-arrives-philippines-asia-tour-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796605912.7015882,
     "country": "폴란드",
     "category": "국제"
+  },
+  {
+    "event_key": "us_f16_friendly_fire_downed_hormuz_2026",
+    "topic": "미 F-16 전투기 오인 사격으로 추락",
+    "slug": "2026-12-07-news-us-f16-friendly-fire-downed-hormuz-2026",
+    "cluster": "CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk",
+    "badge": "breaking",
+    "at": 1796609377.864001,
+    "country": "미국",
+    "category": "사고"
   }
 ]
