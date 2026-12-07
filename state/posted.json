@@ -60853,5 +60853,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796663468
+  },
+  {
+    "slug": "2026-12-07-news-ukraine-zelensky-uk-visit-missiles-2026",
+    "event_ms": 1796651580000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 영국을 방문한 젤렌스키 대통령이 추가 미사일 지원을 약속받았습니다\n\n· 영국은 우크라이나에 스톰섀도 미사일을 추가로 제공하기로 했습니다 (BBC)\n· 젤렌스키 대통령은 러시아가 유럽을 상대로 하이브리드 공격을 늘릴 계획이라고 밝혔습니다 (ABC News)\n\n출처: AP News·BBC·ABC News·The Telegraph·Reuters 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "영국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18132867379875367",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgp0-zHmkuL",
+        "kind": "carousel",
+        "at": 1796659879
+      },
+      "youtube": {
+        "id": "OyOIqSSc0zg",
+        "permalink": "https://youtube.com/shorts/OyOIqSSc0zg",
+        "kind": "shorts",
+        "at": 1796660203
+      },
+      "tiktok": {
+        "id": "6b16e8aed9995ed1b15c0182",
+        "permalink": "",
+        "kind": "video",
+        "at": 1796663672
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796666993
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 1
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796666993
   }
 ]
