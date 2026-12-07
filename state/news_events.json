@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "uk_sanctions_israeli_settlement_firms",
-    "topic": "영국 정부, 요르단강 서안 정착촌 건설 기업 제재",
-    "slug": "2026-11-17-news-uk-sanctions-israeli-settlement-firms",
-    "cluster": "CBMiW0FVX3lxTE9obnNFbkotNFRLSk8tb05PUTJwcnJjbVhOSDNuWVpmWmF1bDlBdTRtWjVpY2c4V3BjZnRDOEJqbFFzS3k2TzRYdjBzMHdxZ1kycDliSTBtZVA2U1U",
-    "badge": "breaking",
-    "at": 1794924652.891812,
-    "country": "영국",
-    "category": "국제"
-  },
-  {
     "event_key": "prague_trains_collision_injuries_2026",
     "topic": "체코 프라하서 열차 정면 충돌 부상자 최소 46명 발생",
     "slug": "2026-11-17-news-prague-trains-collision-injuries-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796613215.41294,
     "country": "대한민국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "yeosu_food_factory_fire_2026",
+    "topic": "여수 철거 공장서 화재 소방당국 대응 1단계 발령",
+    "slug": "2026-12-07-news-yeosu-food-factory-fire-2026",
+    "cluster": "CBMiW0FVX3lxTE1DeVFUYlVsRUswcDdmUWhZbWkyX1hOVUxyQTJ5elRvSW9UVWZWektkMExWSEIxdnV0dk9paXIyaU9JQXVuQWYteGN3d0dEUl93R3hpQWdER3UtWlE",
+    "badge": "breaking",
+    "at": 1796613830.912795,
+    "country": "대한민국",
+    "category": "폭발·화재"
   }
 ]
