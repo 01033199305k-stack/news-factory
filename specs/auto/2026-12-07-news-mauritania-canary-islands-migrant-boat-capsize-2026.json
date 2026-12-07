@@ -1,0 +1,134 @@
+{
+  "slug": "2026-12-07-news-mauritania-canary-islands-migrant-boat-capsize-2026",
+  "topic": "카나리아 제도 경로서 이주민선 참사 사망 224명 확인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 16:11 KST",
+  "source": "Al Jazeera·BBC·Africanews 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE1vbXYxY1N2dGEwTVZYdjFmcmtXZlZjV29VS2FLMHVZWXFzMV9zMDNneWZtUTU1Y3FaV1F2d2Q2NnNrNTJ4NTNPNFhjSVhoZVZYXzRXc1ZXUWFHZzA",
+    "related": [
+      [
+        "'Give us visas': Senegal protesters challenge EU travel restrictions",
+        "BBC"
+      ],
+      [
+        "Senegal president vows 'solutions' to migration after latest tragedy",
+        "Africanews"
+      ],
+      [
+        "More than 100 killed after boat carrying migrants capsizes off Mauritania",
+        "Al Jazeera"
+      ],
+      [
+        "Dakhla repatriation flights to start Monday, Senegal says",
+        "DNE Africa"
+      ],
+      [
+        "224 migrants dead after the deadliest shipwreck on the Canary Islands route",
+        "Olive Press News Spain"
+      ]
+    ],
+    "event_key": "mauritania_canary_islands_migrant_boat_capsize_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "카나리아 제도 경로서 [[이주민선]] 참사\n사망 [[224명]] 확인",
+      "sub": "카나리아 제도 경로에서 발생한 선박 사고",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "224명"
+        }
+      ],
+      "alt": "카나리아 제도 경로서 이주민선 참사 사망 224명 확인",
+      "map": {
+        "lat": 28.2935785,
+        "lon": -16.6214471,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "스페인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "스페인\n카나리아 제도",
+      "video_only": true,
+      "map": {
+        "lat": 28.2935785,
+        "lon": -16.6214471,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카나리아 제도"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "역대 최악",
+          "d": "카나리아 제도 경로에서 발생한 가장 치명적인 난파 사고입니다 (Olive Press News Spain)."
+        },
+        {
+          "t": "세네갈 반응",
+          "d": "세네갈 대통령은 최근 비극 이후 이주에 대한 해결책을 약속했습니다 (Africanews)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 224명 (Olive Press News Spain)"
+      ],
+      "unconfirmed": [
+        "실종자 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Africanews",
+        "Al Jazeera",
+        "BBC",
+        "DNE Africa",
+        "Olive Press News Spain",
+        "2026.12.07 19:14 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 카나리아 제도 경로서 이주민선 참사로 사망 224명 발생\n\n· 카나리아 제도 경로에서 발생한 가장 치명적인 난파 사고입니다 (Olive Press News Spain)\n· 세네갈 대통령은 이주에 대한 해결책을 약속했습니다 (Africanews)\n\n출처: BBC·Al Jazeera·Olive Press News Spain 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "카나리아 제도 경로에서 이주민 선박 사고로 224명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "Olive Press News Spain은 이번 사고가 카나리아 제도 경로에서 발생한 가장 치명적인 난파 사고라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "세네갈 대통령은 최근 비극 이후 이주에 대한 해결책을 약속했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "카나리아 제도 경로에서\n무슨 일이?",
+  "broll": [
+    "ocean waves water",
+    "rescue boat sea"
+  ],
+  "place_en": "Canary Islands, Spain"
+}
