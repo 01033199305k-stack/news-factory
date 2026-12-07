@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_drone_strike_russia_krasnodar_refineries_2026",
-    "topic": "우크라 석유 정제소 공습 러시아 2곳 타격",
-    "slug": "2026-11-18-news-ukraine-drone-strike-russia-krasnodar-refineries-2026",
-    "cluster": "CBMiqgFBVV95cUxOTmZJdEMxOWo1MFZpREE2bjdXa3ZmNHRDRkFEbmx3cFV4d1daZUY3TWxpaENibmlaRHV1cjRSWk9TencxS0ljbE16VDVhZ0RTS3doTk9ZZUxXR1hxakJQV2MtZVRGRE1UYzVmRFh6WGhveTI4aWcwMUx6OVVmUUZ2WkZBamk4eVVEZ0FNdHhDWFVOWXlvRzdNWXJLM00zRTMtcU5QUXBaZnllZw",
-    "badge": "breaking",
-    "at": 1794997657.9954736,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "trump_xi_putin_china_meeting_2026",
     "topic": "트럼프 방중 계기 시진핑·푸틴 보호주의 비판",
     "slug": "2026-11-18-news-trump-xi-putin-china-meeting-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796680205.0610094,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "germany_intelligence_ukraine_russia_targets_2026",
+    "topic": "독일 첩보기관, 우크라이나에 러시아 내 타겟 좌표 제공 방침",
+    "slug": "2026-12-08-news-germany-intelligence-ukraine-russia-targets-2026",
+    "cluster": "CBMirgFBVV95cUxPYnhFNTM5X2NaY25VaUk3Q19oMVh1bmdNMFRPM3FMYXRNR0t3clVBZDVUdzdIMTVsT0d6UHAtLXd2V1JueXFlS0dORmE4ZWNxTWItNWh1R2FabzF6dS10QVhZUzg1VmEyRHV2U05zV21XM0hZQUxWTmxzNEZRRXZuV0N5VjRFREtrUDNKdkhSUExsSWVtaWtBSVRabXlUZ3BIVFRJSFhxWUdfMFlxNWfSAbMBQVVfeXFMUFNsY0ZseVo0dHY2NEo0WWtkM1NpX01URXZZdVJvY0tiNk50Z2UtVnFHZkZnVjNkVkN2YnYwN2JrMGJacENxTzhwWjBtTHI3blFVbkxKNjdKZWxrRm5LajdCcktyblRwWXBoM092eFRlMDFtUzFOMUJwbFhRXzZSN0hyWHQzWDNidEZ2LU5LeFY0NXVjMkdZZkNfcEZ5b09HbFBodU1NU25RbmVPYVUwaGE3MEE",
+    "badge": "brief",
+    "at": 1796684820.6356342,
+    "country": "독일",
+    "category": "국제"
   }
 ]
