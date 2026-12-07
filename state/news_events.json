@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "bryson_dechambeau_dp_world_tour_2027",
-    "topic": "브라이슨 디섐보, DP 월드투어 합류",
-    "slug": "2026-11-18-news-bryson-dechambeau-dp-world-tour-2027",
-    "cluster": "CBMipwFBVV95cUxQRnQwamx4dlpTV1k2SlNTYnYycWlOc2QxZkJYTC1uTGN1WmN4S1I1TkNwa05XU0ctMTJ6MjJhTDRzRjhXRU1sRHoyUV9qZUIyekVvSml3LXNTWDFFcnFHUlRST2paUDlWTkhMSGhEbmVVbW1PNkVuMWFxeEdfc0UzQ05CMG9EU3RuUTRwSUZiYVNPM2tTME51d2ZuWGVvV3ZUSDlydC1mdw",
-    "badge": "brief",
-    "at": 1794956656.8859253,
-    "country": "영국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "los_angeles_landfill_methane_geyser_2026",
     "topic": "LA 쓰레기 매립지서 메탄 분출 공중보건 비상사태 선포",
     "slug": "2026-11-18-news-los-angeles-landfill-methane-geyser-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796645405.8150864,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "somalia_baidoa_clashes_2026",
+    "topic": "소말리아 바이도아 교전 격화 사망자 20~40명 보도",
+    "slug": "2026-12-07-news-somalia-baidoa-clashes-2026",
+    "cluster": "CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093",
+    "badge": "breaking",
+    "at": 1796648983.7583172,
+    "country": "소말리아",
+    "category": "총격·테러"
   }
 ]

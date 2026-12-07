@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-07-news-somalia-baidoa-clashes-2026",
+  "topic": "소말리아 바이도아 교전 격화 사망자 20~40명 보도",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 20:19 KST",
+  "source": "Al Jazeera·Reuters·Shabelle Media Network 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093",
+    "related": [
+      [
+        "At least 40 killed in renewed fighting in Somali city of Baidoa, residents say",
+        "Reuters"
+      ],
+      [
+        "One killed, 28 wounded in Somalia clashes",
+        "Al Jazeera"
+      ],
+      [
+        "Hospital hit during heavy fighting in southern Somali city of Baidoa",
+        "ThePrint"
+      ],
+      [
+        "Three military commanders reportedly killed as fighting enters second day in Baidoa",
+        "Shabelle Media Network"
+      ],
+      [
+        "Fighting kills at least 20 in southwestern Somalia: local elders",
+        "Bangladesh Sangbad Sangstha (BSS)"
+      ]
+    ],
+    "event_key": "somalia_baidoa_clashes_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "소말리아 [[바이도아]] 교전 격화\n사망자 20~40명 보도",
+      "sub": "병원까지 피격된 소말리아 남부 도시 상황",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "20~40명"
+        }
+      ],
+      "alt": "소말리아 바이도아 교전 격화 사망자 20~40명 보도",
+      "map": {
+        "lat": 3.119951,
+        "lon": 43.644462,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "소말리아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "소말리아\n바이도아",
+      "video_only": true,
+      "map": {
+        "lat": 3.119951,
+        "lon": 43.644462,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "바이도아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "병원 피격",
+          "d": "교전 중 남부 도시의 병원이 타격을 입었습니다 (ThePrint)"
+        },
+        {
+          "t": "군 지휘관",
+          "d": "군사령관 3명이 사망한 것으로 전해졌습니다 (Shabelle Media Network)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망자 수 보도 엇갈림 (20~40명) (Reuters·Bangladesh Sangbad Sangstha)",
+        "병원 피격 발생 (ThePrint)"
+      ],
+      "unconfirmed": [
+        "정확한 사상자 규모",
+        "교전 발생 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Bangladesh Sangbad Sangstha (BSS)",
+        "Reuters",
+        "Shabelle Media Network",
+        "ThePrint",
+        "2026.12.07 22:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 소말리아 바이도아 교전 격화로 사망자 20~40명 발생 (Reuters·Bangladesh Sangbad Sangstha)\n\n· 교전 중 남부 도시의 병원이 타격을 입었습니다 (ThePrint)\n· 군사령관 3명이 사망한 것으로 전해졌습니다 (Shabelle Media Network)\n\n출처: Reuters·Al Jazeera·ThePrint·Shabelle Media Network·Bangladesh Sangbad Sangstha 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "소말리아 바이도아에서 교전이 격화돼 최소 20명에서 40명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 교전 중 남부 도시의 병원까지 타격을 입었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "군사령관 3명도 사망한 것으로 알려졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사상자 규모와 교전 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "소말리아 [[바이도아]]에서\n무슨 일이?",
+  "broll": [
+    "city street smoke",
+    "hospital building exterior"
+  ],
+  "place_en": "Baidoa, Somalia"
+}
