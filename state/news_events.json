@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_strikes_iran_qeshm_island_2026",
-    "topic": "미국, 이란 게슘섬 공습 호르무즈 긴장 고조",
-    "slug": "2026-11-18-news-us-strikes-iran-qeshm-island-2026",
-    "cluster": "CBMi-gFBVV95cUxORTlaRi1KUzR5R1ZlamQ4ckxQTU9IZ01fS0QzdDZ2UmF0QUdyYXliOVBsUF92alhmZzJMSVFIRG9jN2JlbXlva2dmZDNoUmFIdG81bXpwNHY5ZTZtQjZ5MVB1Y0FsaHY1alRXbGlhOGF1czIyM1kxcV8wRm5WOGRuYkpZdlpmZVhRVzVtY25zcUx4bk5XZmVQa18tX3lHOXNHNVlmQ1JadEpzSlBtUW1Hak1fYmpqaHpkaDI2NFh2aU16bDZZYjE1V0NOMGM1UWhPSlQwMUFITWRhMGtJaDQtM2hvVUt2STFVTklrWjZhMVN2dGxRVnFRMTJR0gH_AUFVX3lxTE9Cc3hzcDM5RGFNLWQzaVJpMFlXOENScVd0WFRtc3FicnV0b2stalpaNDdvQ1MzcC1ET0ZoSkduSE5uOG8zSWxPaklWcFNkYjlIN2hMaGtwMkZsTWQ5RFlycHJRVmxzUzdXUVpveG9lc2VHaTAyOWZQUmNGLUc3THFSSmlGUEN6QWlnR1RkZ0J0NS1VS2V3Y3FtVk1iNW0yQTBjN3VhSGdYUF9XRHhFV3ZwRG1vYVlaZGtvamtWaWNIZVVqRFAyNE5xdDNjanUyRkNEWXhnZzYxYlNRMTVON3NGUXg5X1NDeVFwUjAyZzI5X2R3SmZtUFFPTk1UVEtpVQ",
-    "badge": "breaking",
-    "at": 1794943411.4594398,
-    "country": "이란",
-    "category": "국제"
-  },
-  {
     "event_key": "us_faa_ground_stop_flights_toll_2026",
     "topic": "미국 FAA 전국 항공기 운항 중단 2만 편 이상 차질 발생",
     "slug": "2026-11-18-news-us-faa-ground-stop-flights-toll-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796638471.961814,
     "country": "스페인",
     "category": "사고"
+  },
+  {
+    "event_key": "yeongdeok_reservoir_overflow_evacuation_2026",
+    "topic": "영덕 회동저수지 위기 주민 100여 명 대피",
+    "slug": "2026-12-07-news-yeongdeok-reservoir-overflow-evacuation-2026",
+    "cluster": "CBMiZkFVX3lxTFB0c0ttdHVzRTZ0S0hFVHdiT3k0QllxeThyeDl0VDFocXlJR2kyZmVWR2JuQmlHQ0h5aG56WG9idUtBY1JPcVBBcFhXV0tZa2RTSFNGRFN4N2FXTXRNekpTbjBDVzUzQQ",
+    "badge": "breaking",
+    "at": 1796641663.4889567,
+    "country": "대한민국",
+    "category": "재난"
   }
 ]
