@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-08-news-us-stock-market-tech-selloff-dow-drop-2026",
+  "topic": "미 증시 동반 하락 다우 300p 넘게 밀려",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 06:04 KST",
+  "source": "Barron's·Business Insider·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw",
+    "related": [
+      [
+        "Stock Market Today: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia, Tesla shares pressure tech sector",
+        "MarketWatch"
+      ],
+      [
+        "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates",
+        "CNBC"
+      ],
+      [
+        "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes",
+        "Yahoo Finance"
+      ],
+      [
+        "The tech sell-off is deepening as Tesla drops and traders brace for a rate hike",
+        "Business Insider"
+      ],
+      [
+        "U.S. Markets Declined Monday; Sandisk Fell Furthest",
+        "Barron's"
+      ]
+    ],
+    "event_key": "us_stock_market_tech_selloff_dow_drop_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 증시 동반 하락\n[[다우 300p]] 넘게 밀려",
+      "sub": "엔비디아와 테슬라 주가 하락에 기술주 전반이 약세를 보였습니다",
+      "chips": [
+        {
+          "k": "다우 지수",
+          "v": "-300p 이상"
+        }
+      ],
+      "alt": "미 증시 동반 하락 다우 300p 넘게 밀려",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "나스닥 지수 하락",
+          "d": "나스닥 지수가 1% 하락했다고 CNBC가 전했습니다."
+        },
+        {
+          "t": "샌디스크 급락",
+          "d": "샌디스크가 가장 큰 폭으로 하락했다고 배런스가 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "다우 지수 300포인트 이상 하락 (MarketWatch·CNBC)",
+        "엔비디아·테슬라 등 기술주 주가 하락 (MarketWatch·CNBC)"
+      ],
+      "unconfirmed": [
+        "향후 기준금리 결정 및 기술주 추가 조정 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Barron's",
+        "Business Insider",
+        "CNBC",
+        "MarketWatch",
+        "Yahoo Finance",
+        "2026.12.08 06:49 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 증시가 하락 마감하며 다우 지수가 300포인트 이상 떨어졌습니다.\n\n· 엔비디아와 테슬라 등 주요 기술주에 매도세가 쏠리며 약세를 이끌었습니다 (MarketWatch·CNBC).\n· 나스닥 지수는 1% 하락세를 기록했습니다 (CNBC).\n· 반도체 종목인 샌디스크가 가장 큰 하락 폭을 보였습니다 (배런스).\n\n기술주 중심의 증시 조정이 이어질 것으로 보십니까?\n\n출처: MarketWatch·CNBC·배런스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 증시가 하락 마감하며 다우 지수가 300포인트 넘게 떨어졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "증시에서는 기술주를 중심으로 매도세가 이어졌습니다.",
+      "card": "map"
+    },
+    {
+      "text": "엔비디아와 테슬라 주가가 내리며 약세를 이끌었다고 MarketWatch가 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "증시 조정이 계속될지는 아직 확실하지 않습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 미 증시 하락세, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국 [[증시]] 하락\n무슨 일 있었나",
+  "broll": [
+    "stock exchange screen"
+  ],
+  "place_en": "New York, USA"
+}
