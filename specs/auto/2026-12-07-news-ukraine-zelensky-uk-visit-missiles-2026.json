@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-07-news-ukraine-zelensky-uk-visit-missiles-2026",
+  "topic": "영국을 방문한 젤렌스키 대통령, 추가 미사일 지원 받아",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 22:53 KST",
+  "source": "ABC News·AP News·BBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg",
+    "related": [
+      [
+        "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit",
+        "AP News"
+      ],
+      [
+        "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+        "BBC"
+      ],
+      [
+        "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "Zelensky interview: Putin hates Britain",
+        "The Telegraph"
+      ],
+      [
+        "In London, Zelenskiy says Russia wants to destroy UK's financial centre",
+        "Reuters"
+      ]
+    ],
+    "event_key": "ukraine_zelensky_uk_visit_missiles_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영국을 방문한 [[젤렌스키]] 대통령,\n추가 [[미사일]] 지원 받아",
+      "sub": "스톰섀도 미사일 추가 공급과 러시아의 유럽 대상 하이브리드 공격 계획 언급",
+      "chips": [
+        {
+          "k": "방문",
+          "v": "런던"
+        },
+        {
+          "k": "지원",
+          "v": "미사일"
+        }
+      ],
+      "alt": "영국을 방문한 젤렌스키 대통령, 추가 미사일 지원 받아",
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n런던",
+      "video_only": true,
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "런던"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미사일 지원",
+          "d": "영국은 우크라이나에 스톰섀도 미사일을 추가로 제공하기로 했습니다 (BBC)."
+        },
+        {
+          "t": "러시아 위협",
+          "d": "젤렌스키 대통령은 영국 방문 중 러시아가 유럽을 상대로 하이브리드 공격을 늘릴 계획이라고 밝혔습니다 (ABC News)."
+        },
+        {
+          "t": "금융 중심지 언급",
+          "d": "젤렌스키 대통령은 러시아가 영국의 금융 중심지를 파괴하려 한다고 말했습니다 (Reuters)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국의 우크라이나 미사일 추가 공급",
+        "젤렌스키 대통령의 영국 방문",
+        "러시아의 유럽 공격 계획 언급"
+      ],
+      "unconfirmed": [
+        "추가 무기 지원의 구체적인 인도 시기",
+        "러시아 측의 공식 입장"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "AP News",
+        "BBC",
+        "Reuters",
+        "The Telegraph",
+        "2026.12.08 01:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영국을 방문한 젤렌스키 대통령이 추가 미사일 지원을 약속받았습니다\n\n· 영국은 우크라이나에 스톰섀도 미사일을 추가로 제공하기로 했습니다 (BBC)\n· 젤렌스키 대통령은 러시아가 유럽을 상대로 하이브리드 공격을 늘릴 계획이라고 밝혔습니다 (ABC News)\n\n출처: AP News·BBC·ABC News·The Telegraph·Reuters 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국을 방문한 젤렌스키 대통령이 추가 미사일 지원을 약속받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 영국이 우크라이나에 스톰섀도 미사일을 추가로 제공한다고 전했습니다.",
+      "card": "points",
+      "screen": "스톰섀도 추가"
+    },
+    {
+      "text": "젤렌스키 대통령은 러시아가 유럽을 향한 하이브리드 공격을 늘릴 것이라고 밝혔습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "영국 찾은 [[젤렌스키]],\n어떤 [[무기]] 받나",
+  "broll": [
+    "parliament london street",
+    "missile defense system"
+  ],
+  "place_en": "London, United Kingdom"
+}

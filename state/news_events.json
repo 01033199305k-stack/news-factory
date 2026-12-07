@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "cia_headquarters_hvac_fire_2026",
-    "topic": "미 CIA 본부에서 화재 공조 시스템서 연기 발생",
-    "slug": "2026-11-18-news-cia-headquarters-hvac-fire-2026",
-    "cluster": "CBMihwFBVV95cUxQZVZxOXRGYzkwc1V4U0haNlVqV0VBNVZHa2VtbGtfWDQ1TWpuaTc3S2JLZnl0c19mUEZCU0NjeGdUSEpqLWktZFBKQW5RamdlOE04ektnTVU3Wlp3VjlFWUVsbzJlZEhtVVdMaHllNHl0VWZ0UTlwZ3RLcTVrT05wUnh6c2NiYjTSAYwBQVVfeXFMTUNCdnFXQlVlcVM4WE5WT1NIcVVZQUNkUzVINDZXVGNXRXNmVjN5SWNHaGRXVjJ2Z29aTEtjWVB4OGtkQU1paWRiMEtabE5mSmpMM1JwQkVUT3dvSjNxYnZpNHh0bEN6dEd6clFkRlBoMU5NZFdYRk5hNS1PX0NOTVg1YktzOU9tVUpac3g",
-    "badge": "breaking",
-    "at": 1794976256.5908265,
-    "country": "미국",
-    "category": "폭발·화재"
-  },
-  {
-    "event_key": "minnesota_uber_driver_brutal_attack_2026",
-    "topic": "미 미네소타서 우버 운전자 목 졸리고 치여",
-    "slug": "2026-11-18-news-minnesota-uber-driver-brutal-attack-2026",
-    "cluster": "CBMi8gFBVV95cUxPU1NuSWJQWW5MMGtHdGk3RVc0bjZETzRxS1A1VmI0VURZWlByZy1lU0JkMV9BbjdZVzBQbmY1SlZIRGdrZUV1UXowQjNvN2MxbWQxalY3dEJFbUhabk53blhPb2JXNmlIcS1iTlJjby00dG81LUh1SUNaMVlBSGQteGJHcE9DUVB2ZDQ2cUtuUWxERkRGNmJPM09IZDBYN0o5bmlJdFJoamdET3JWVHN6WF84cmdyWTg3MG04QjNzX091eGVrMFkxeEp3bFdkVlNZaHhTX3FsRUJlZWdENHI3QU0wRUYwTTBmX080dnNVa25xQdIB9wFBVV95cUxOZ2ZwRHowZVVKZTI1THZWdFRJRkl5emU4WEprVFZscU9MNmVxTlo0MmVVLWpCdUROVC1SZ0JTaXFOSV9HTkotWkhHak5tVFhxNmlEeGNDa0tsT0Q1U19vbHNJSmlyejFrR25GZE0zZFR0NXZXTnhNS0dLUnZ6NC1GWkxuVVRXVU8tSTRrLWVyMzk5aEIxZVJiSE1hYTVfMDBlNllkYXlRNzlWRWw0ekFHV3kzMTd4V1pGclMwTzVRZUs0dzVkSGYwUGJIbGhidm4wbGxZYjVnSTBzWGtobkFSSVcxSkxlREZhTDluSjlMSVJmd3BoalJ3",
-    "badge": "breaking",
-    "at": 1794976269.2966352,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "israel_knesset_speaker_election_2026",
     "topic": "이스라엘 의회, 야권 지지 의장 선출",
     "slug": "2026-11-18-news-israel-knesset-speaker-election-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796651154.1606894,
     "country": "북한",
     "category": "국제"
+  },
+  {
+    "event_key": "ukraine_zelensky_uk_visit_missiles_2026",
+    "topic": "영국을 방문한 젤렌스키 대통령, 추가 미사일 지원 받아",
+    "slug": "2026-12-07-news-ukraine-zelensky-uk-visit-missiles-2026",
+    "cluster": "CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg",
+    "badge": "breaking",
+    "at": 1796659806.2919035,
+    "country": "영국",
+    "category": "국제"
+  },
+  {
+    "event_key": "uk_didcot_barracks_suspicious_package_2026",
+    "topic": "영국 군사 기지로 배달된 수상한 소포에 대피령",
+    "slug": "2026-12-08-news-uk-didcot-barracks-suspicious-package-2026",
+    "cluster": "CBMiuwFBVV95cUxPTVhyLWYyMFE2Mk95WGt3bFk4R3lQS1FIOFd4anFmWDVjMjJfUUJySm1SQlk3eGVuVDhuenVpOWtvTUlKcHNfVWtqejVNN0pQOFN6djFzSjNVRDdRaWprTWRSVkpGZ2Q0Y3ZNQTB0aEVFOFlPUDllcjZsWXd5STJrRUlYdXRabXJmQ19GVU9rMUpNNEZpNGt2RUd0VWpES0xnejFlRUR0VHBvRXJVZXU2ZzZ2Q0owNmlEQzVN",
+    "badge": "breaking",
+    "at": 1796659829.2599535,
+    "country": "영국",
+    "category": "폭발·화재"
   }
 ]

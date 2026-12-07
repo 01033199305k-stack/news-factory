@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-08-news-uk-didcot-barracks-suspicious-package-2026",
+  "topic": "영국 군사 기지로 배달된 수상한 소포에 대피령",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 00:40 KST",
+  "source": "ABC News·BBC·Sky News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiuwFBVV95cUxPTVhyLWYyMFE2Mk95WGt3bFk4R3lQS1FIOFd4anFmWDVjMjJfUUJySm1SQlk3eGVuVDhuenVpOWtvTUlKcHNfVWtqejVNN0pQOFN6djFzSjNVRDdRaWprTWRSVkpGZ2Q0Y3ZNQTB0aEVFOFlPUDllcjZsWXd5STJrRUlYdXRabXJmQ19GVU9rMUpNNEZpNGt2RUd0VWpES0xnejFlRUR0VHBvRXJVZXU2ZzZ2Q0owNmlEQzVN",
+    "related": [
+      [
+        "Residents evacuated after a suspicious package was sent to a UK military barracks",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "Counter-terror police probe package sent to Didcot barracks",
+        "BBC"
+      ],
+      [
+        "Counter terror probe launched after 'suspicious package' sent to Oxfordshire army barracks",
+        "Sky News"
+      ],
+      [
+        "Counter-terrorism police investigate posting of suspicious package to Oxfordshire barracks",
+        "The Guardian"
+      ],
+      [
+        "Army base evacuated over bomb threat linked to suspected dissident Irish republicans",
+        "The Telegraph"
+      ]
+    ],
+    "event_key": "uk_didcot_barracks_suspicious_package_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영국 군사 [[기지]]로 배달된\n수상한 [[소포]]에 대피령",
+      "sub": "대테러 경찰 수사 착수 및 아일랜드 공화국 반체제파 연계 가능성 제기",
+      "chips": [
+        {
+          "k": "장소",
+          "v": "군사 기지"
+        },
+        {
+          "k": "대응",
+          "v": "대피령"
+        }
+      ],
+      "alt": "영국 군사 기지로 배달된 수상한 소포에 대피령",
+      "map": {
+        "lat": 51.6063587,
+        "lon": -1.245999,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n디드콧",
+      "video_only": true,
+      "map": {
+        "lat": 51.6063587,
+        "lon": -1.245999,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "디드콧"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "주민 대피",
+          "d": "영국 군사 기지로 수상한 소포가 배달되면서 주민들이 대피했습니다 (ABC News)."
+        },
+        {
+          "t": "대테러 수사",
+          "d": "대테러 경찰이 해당 소포에 대한 본격적인 조사에 착수했습니다 (BBC)."
+        },
+        {
+          "t": "배후 추정",
+          "d": "영국 언론은 아일랜드 공화국 분리주의자들과 연계된 폭발물 위협으로 추정하고 있습니다 (The Telegraph)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국 군사 기지 수상한 소포 배달",
+        "주민 대피 및 대테러 경찰 수사"
+      ],
+      "unconfirmed": [
+        "소포의 실제 폭발물 여부",
+        "구체적인 배후 세력과 동기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "BBC",
+        "Sky News",
+        "The Guardian",
+        "The Telegraph",
+        "2026.12.08 01:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영국 군사 기지로 수상한 소포가 배달되어 대피령이 내려졌습니다\n\n· 영국 옥스퍼드셔의 군사 기지로 수상한 소포가 배달되면서 주민들이 대피했습니다 (ABC News)\n· 대테러 경찰이 해당 소포에 대한 본격적인 조사에 착수했습니다 (BBC)\n\n출처: ABC News·BBC·Sky News·The Guardian·The Telegraph 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국 군사 기지로 수상한 소포가 배달되어 대피령이 내려졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "대테러 경찰이 수사에 착수했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "소포의 정확한 성격과 테러 연계 여부는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "테러 연계성 확인 안 됨"
+    }
+  ],
+  "hook": "영국 군사 [[기지]]에\n배달된 [[소포]]의 정체",
+  "broll": [
+    "military barracks gate",
+    "police tape street"
+  ],
+  "place_en": "Didcot, United Kingdom"
+}
