@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "us_faa_ground_stop_flights_toll_2026",
-    "topic": "미국 FAA 전국 항공기 운항 중단 2만 편 이상 차질 발생",
-    "slug": "2026-11-18-news-us-faa-ground-stop-flights-toll-2026",
-    "cluster": "CBMibEFVX3lxTE5lOUR5Z2FVYl9wcUNQU1VzNkN4LVk0d3lCMzQ2X1hPaEdFdVl1VkZnVk83cndNcjZzNExYdHJ1cVE1M3JtUVVJUUVaQjNueC1UZk9WbHBpQUhMZG1EeG9iVUEwQTFVVXQ0c0YyYtIBckFVX3lxTFAxcllCeTNjOS1HNXRaU2VOaW90eXdiZjF4S0ZjY3ZCRURfOG00WjhaU192Skk4QjlVM0pMaTl2RkdydjRSZWJQOE9meVhMTzhBNWdBd0JOZHFIYWYxczFmMHV3LWh1cWlBYjN3S1JPcVhYZw",
-    "badge": "breaking",
-    "at": 1794944318.558051,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
-    "event_key": "russia_siberia_military_plane_crash_2026",
-    "topic": "러시아 군용 수송기 추락 시베리아서 전원 사망",
-    "slug": "2026-11-18-news-russia-siberia-military-plane-crash-2026",
-    "cluster": "CBMiXkFVX3lxTE1zWkdaV2ljQXB2UjhnMTNvYTJDRkE3cU1hOVJxWE9nd18tN3RrcXdjNnROMm9ZT3poV3h3czFHWHk5bnhFdUM3a2VZNlJCRUZmdHFBdDZGa3NGeXVCTUE",
-    "badge": "breaking",
-    "at": 1794949937.1700754,
-    "country": "러시아",
-    "category": "사고"
-  },
-  {
     "event_key": "bryson_dechambeau_dp_world_tour_2027",
     "topic": "브라이슨 디섐보, DP 월드투어 합류",
     "slug": "2026-11-18-news-bryson-dechambeau-dp-world-tour-2027",
@@ -2998,5 +2978,25 @@
     "at": 1796641663.4889567,
     "country": "대한민국",
     "category": "재난"
+  },
+  {
+    "event_key": "norway_budget_deal_arctic_drilling_limits_2026",
+    "topic": "노르웨이 예산안 타결 정부 붕괴 위기 넘겼다",
+    "slug": "2026-12-07-news-norway-budget-deal-arctic-drilling-limits-2026",
+    "cluster": "CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ",
+    "badge": "breaking",
+    "at": 1796645345.612614,
+    "country": "노르웨이",
+    "category": "국제"
+  },
+  {
+    "event_key": "new_york_subway_immigrant_chef_beating_death_2026",
+    "topic": "뉴욕 지하철 폭행 셰프 사망",
+    "slug": "2026-12-07-news-new-york-subway-immigrant-chef-beating-death-2026",
+    "cluster": "CBMiW0FVX3lxTE5QNDZWWWgxMXZ5N3NIaTkxVmhTeEk3S3VUa2ZqRkZNZGdQdjU0dDhMc25STUtHXzU3Qk5uNG1mTHI5RjNtX3J3VUs4VkFEczZrRXE0TWNZTDBLeUE",
+    "badge": "breaking",
+    "at": 1796645405.8150864,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]

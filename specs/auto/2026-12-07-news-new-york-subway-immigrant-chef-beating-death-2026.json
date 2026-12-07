@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-07-news-new-york-subway-immigrant-chef-beating-death-2026",
+  "topic": "뉴욕 지하철 폭행 셰프 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 18:27 KST",
+  "source": "BBC·CNN·Euronews 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5QNDZWWWgxMXZ5N3NIaTkxVmhTeEk3S3VUa2ZqRkZNZGdQdjU0dDhMc25STUtHXzU3Qk5uNG1mTHI5RjNtX3J3VUs4VkFEczZrRXE0TWNZTDBLeUE",
+    "related": [
+      [
+        "New Yorkers march to honour immigrant chef killed in subway attack",
+        "BBC"
+      ],
+      [
+        "A fatal New York subway beating sparks a protest from China",
+        "The Independent"
+      ],
+      [
+        "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know",
+        "CNN"
+      ],
+      [
+        "New York City chef dies after being beaten by youths in subway station",
+        "The Guardian"
+      ],
+      [
+        "Chinese consulate urges US to 'punish' killers of immigrant chef",
+        "Euronews"
+      ]
+    ],
+    "event_key": "new_york_subway_immigrant_chef_beating_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[뉴욕]] 지하철 폭행\n셰프 사망",
+      "sub": "집단 폭행 피해에 추모 및 처벌 촉구 시위",
+      "chips": [
+        {
+          "k": "사망자",
+          "v": "1명 (CNN)"
+        }
+      ],
+      "alt": "뉴욕 지하철 폭행 셰프 사망",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "지하철역 폭행",
+          "d": "뉴욕 지하철역에서 청소년들에게 폭행당한 이민자 셰프가 사망했습니다 (CNN·가디언)."
+        },
+        {
+          "t": "시민 추모 시위",
+          "d": "뉴욕 시민들이 거리에 나와 숨진 셰프를 추모하고 가해자 처벌을 요구했습니다 (BBC·인디펜던트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이민자 셰프 사망 1명 (CNN)",
+        "지하철역 폭행 사건"
+      ],
+      "unconfirmed": [
+        "범행 동기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "Euronews",
+        "The Guardian",
+        "The Independent",
+        "2026.12.07 21:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 뉴욕 지하철에서 폭행당한 이민자 셰프가 숨졌습니다.\n\n· 지하철역에서 청소년들에게 폭행을 당한 뒤 사망했습니다 (CNN·가디언)\n· 뉴욕 시민들이 거리로 나와 가해자 엄벌을 촉구하는 시위를 벌였습니다 (BBC·인디펜던트)\n· 주뉴욕 중국 총영사관도 가해자 처벌을 촉구했습니다 (유로뉴스)\n\n출처: BBC·CNN·가디언·유로뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴욕 지하철에서 청소년들에게 폭행당한 이민자 셰프가 사망했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴욕에서는 숨진 셰프를 추모하고 가해자 엄벌을 촉구하는 시위가 이어졌습니다.",
+      "card": "map"
+    },
+    {
+      "text": "CNN은 셰프가 지하철역에서 폭행을 당한 뒤 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "범행 동기는 아직 알려지지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[뉴욕]] 지하철 폭행\n셰프 사망",
+  "broll": [
+    "subway station platform",
+    "new york street night"
+  ],
+  "place_en": "New York City, USA"
+}
