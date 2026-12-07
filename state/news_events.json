@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "prague_trains_collision_injuries_2026",
-    "topic": "체코 프라하서 열차 정면 충돌 부상자 최소 46명 발생",
-    "slug": "2026-11-17-news-prague-trains-collision-injuries-2026",
-    "cluster": "CBMiXkFVX3lxTE9tS0xZc0hzdmhEbUNUZDF6ZXQ3ZTJTQ0FGdmx4bWNyNmhsMUd3c2lPd01vcldDTGp4ZnFBMlc5TXE1TGdGOTAxS3Z5SXJyOXMyVWJYQjN4Yk9hb1lNZHc",
-    "badge": "breaking",
-    "at": 1794926306.657983,
-    "country": "체코",
-    "category": "사고"
-  },
-  {
     "event_key": "iran_bahrain_attack_2026",
     "topic": "이란, 바레인 내 미군 기지 타격",
     "slug": "2026-11-17-news-iran-bahrain-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796613830.912795,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "russia_ukraine_children_north_korea_camp",
+    "topic": "러시아, 우크라 어린이를 북한 캠프로 이송",
+    "slug": "2026-12-07-news-russia-ukraine-children-north-korea-camp",
+    "cluster": "CBMiS0FVX3lxTE9RbzBPeEgySmdHdEhOVC1nU25jbFE2d0VzLXNHRHpkdG5zRTVuVzhyTmcwdUNzdTk5YzhaZEthZkYwempqNGNiRmJtQQ",
+    "badge": "breaking",
+    "at": 1796616422.1105807,
+    "country": "러시아·북한",
+    "category": "국제"
   }
 ]

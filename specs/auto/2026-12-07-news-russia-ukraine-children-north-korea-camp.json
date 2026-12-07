@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-07-news-russia-ukraine-children-north-korea-camp",
+  "topic": "러시아, 우크라 어린이를 북한 캠프로 이송",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 10:19 KST",
+  "source": "WSJ·Kyiv Post·Ukranews 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiS0FVX3lxTE9RbzBPeEgySmdHdEhOVC1nU25jbFE2d0VzLXNHRHpkdG5zRTVuVzhyTmcwdUNzdTk5YzhaZEthZkYwempqNGNiRmJtQQ",
+    "related": [
+      [
+        "Russia Sent Deported Ukrainian Children to North Korean Camp for Indoctrination",
+        "Kyiv Post"
+      ],
+      [
+        "The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children",
+        "WSJ"
+      ],
+      [
+        "Russia transported Ukrainian teenagers from TOT to camp in North Korea for \"ideological re-education\" - WSJ",
+        "Ukranews"
+      ],
+      [
+        "Ukrainian children from the occupied territories were taken to a camp in the DPRK: the reaction was swift",
+        "Українські Національні Новини (УНН)"
+      ],
+      [
+        "Russia sends children from occupied Ukraine to a North Korean camp. There they worship portraits of the Kims",
+        "Наша Ніва"
+      ]
+    ],
+    "event_key": "russia_ukraine_children_north_korea_camp"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러시아, 우크라 어린이를\n북한 캠프로 [[이송]]",
+      "sub": "사상 주입 목적의 수용 시설로 보내",
+      "chips": [
+        {
+          "k": "장소",
+          "v": "북한 캠프"
+        }
+      ],
+      "alt": "러시아, 우크라 어린이를 북한 캠프로 이송",
+      "map": {
+        "lat": 39.0196585,
+        "lon": 125.7526222,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "러시아·북한"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아·북한\n평양",
+      "video_only": true,
+      "map": {
+        "lat": 39.0196585,
+        "lon": 125.7526222,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "평양"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사상 교육",
+          "d": "우크라이나 점령지 아이들을 북한으로 보내 이념 교육을 진행하고 있습니다 (WSJ·Kyiv Post)."
+        },
+        {
+          "t": "김일성 초상화",
+          "d": "아이들이 북한 시설에서 김씨 일가 초상화를 참배하도록 강요받았다고 전했습니다 (나라니바)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "우크라이나 어린이 북한 이송 (WSJ·Kyiv Post)",
+        "사상 주입 목적 캠프 체류 (Ukranews)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 이송 인원 규모",
+        "향후 송환 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Kyiv Post",
+        "Ukranews",
+        "WSJ",
+        "Наша Ніва",
+        "Українські Національні Новини (УНН)",
+        "2026.12.07 13:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아가 우크라이나 어린이들을 북한 캠프로 이송했습니다\n\n· 러시아가 점령지 아이들을 북한 수용 시설로 보내 이념 교육을 진행하고 있습니다 (WSJ·Kyiv Post)\n· 아이들이 북한 시설에서 김씨 일가 초상화를 참배하도록 강요받았습니다 (나라니바)\n\n여러분은 아동을 대상으로 한 이러한 조치에 대해 어떻게 보십니까?\n\n출처: WSJ·Kyiv Post·Ukranews 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아가 우크라이나 어린이들을 북한 캠프로 이송했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "WSJ 등 외신은 점령지 아이들이 사상 주입을 위해 북한으로 보내졌다고 전했습니다.",
+      "card": "points",
+      "screen": "사상 주입 목적"
+    },
+    {
+      "text": "아이들은 북한 시설에서 김씨 일가의 초상화를 참배하도록 강요받았습니다.",
+      "card": "points",
+      "screen": "초상화 참배"
+    },
+    {
+      "text": "정확한 이송 인원 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 조치에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "우크라이나 아이들을\n북한으로 보낸 [[이유]]",
+  "broll": [
+    "north korea flag building",
+    "empty camp dormitory"
+  ],
+  "place_en": "Pyongyang, North Korea"
+}
