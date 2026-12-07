@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "korea_sangju_earthquake_2026",
-    "topic": "경북 상주서 규모 3.6 올해 최대 지진 발생",
-    "slug": "2026-11-17-news-korea-sangju-earthquake-2026",
-    "cluster": "CBMiWkFVX3lxTE45ckNoX1JDTkhJTU9wUkR5QzRvTHBwck80bXItM0JYTWFHY0dXdnlRV1FpeEU3Zm12LTFySjdNcFpETU1McWd2VkVxNnZtMFJ0N2xRS3Q4Q2ZvQdIBX0FVX3lxTE5sVllJRDdFbnJVUXZwdFp0bGEtQmdYNWo2NDVtRUNlckg2MXFIMG5wY3UzbHpLNmNwOVFKbDNfREFNQWYwQkdXTjZHLVpjSDdYbDFRdXhPazhSS1dnT2tF",
-    "badge": "breaking",
-    "at": 1794931852.8211763,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "china_gene_editing_trial_death_2026",
     "topic": "중국 유전자 편집 임상시험 중 6세 여아 사망",
     "slug": "2026-11-18-news-china-gene-editing-trial-death-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1796623612.105716,
     "country": "말레이시아",
+    "category": "기타 사건"
+  },
+  {
+    "event_key": "us_fort_hood_shooter_nidal_hasan_execution_2026",
+    "topic": "포트후드 총격범 65년 만에 사형 집행",
+    "slug": "2026-12-07-news-us-fort-hood-shooter-nidal-hasan-execution-2026",
+    "cluster": "CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA",
+    "badge": "breaking",
+    "at": 1796631239.2957456,
+    "country": "미국",
     "category": "기타 사건"
   }
 ]

@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-07-news-us-fort-hood-shooter-nidal-hasan-execution-2026",
+  "topic": "포트후드 총격범 65년 만에 사형 집행",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 14:08 KST",
+  "source": "CNN·NBC News·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA",
+    "related": [
+      [
+        "The execution of Nidal Hasan: a Reuters eyewitness account",
+        "Reuters"
+      ],
+      [
+        "Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years. A timeline of the case",
+        "CNN"
+      ],
+      [
+        "Fort Hood shooting survivors describe finding closure, justice after execution",
+        "The Washington Post"
+      ],
+      [
+        "Fort Hood shooter executed and Sen. Chuck Schumer to retire in 2028: Weekend Rundown",
+        "NBC News"
+      ],
+      [
+        "The Firing Squad Execution of the Fort Hood Killer",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "us_fort_hood_shooter_nidal_hasan_execution_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "포트후드 총격범\n65년 만에 [[사형 집행]]",
+      "sub": "포트후드 총기난사 사건 범인 사망",
+      "chips": [
+        {
+          "k": "집행 간격",
+          "v": "65년 만"
+        }
+      ],
+      "alt": "포트후드 총격범 65년 만에 사형 집행",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미군 65년 만의 집행",
+          "d": "미군에서 사형이 집행된 것은 65년 만이라고 CNN이 전했습니다."
+        },
+        {
+          "t": "총살형 방식으로 집행",
+          "d": "사형은 총살형 방식으로 집행됐다고 뉴욕타임스가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "포트후드 총격범 니달 하산 사형 집행",
+        "미 군사 사형 집행 65년 만"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "NBC News",
+        "Reuters",
+        "The New York Times",
+        "The Washington Post",
+        "2026.12.07 17:13 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 포트후드 총기난사범 니달 하산의 사형이 집행됐습니다.\n\n· 미군에서 사형이 집행된 것은 65년 만입니다 (CNN)\n· 사형은 총살형 방식으로 집행됐습니다 (뉴욕타임스)\n\n출처: 로이터·CNN·뉴욕타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미군에서 65년 만에 사형이 집행됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "포트후드 총기난사범 니달 하산이 사망했다고 CNN이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사형은 총살형 방식으로 진행됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[65년 만]]의 미군\n사형 집행 전말",
+  "broll": [
+    "military building exterior",
+    "courtroom gavel"
+  ],
+  "place_en": "USA"
+}
