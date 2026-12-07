@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-07-news-pakistan-gold-mine-militant-attack-2026",
+  "topic": "파키스탄 금광 피격 8명 사망 공식 확인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.07 10:28 KST",
+  "source": "AP News·NPR·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM",
+    "related": [
+      [
+        "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+        "Reuters"
+      ],
+      [
+        "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+        "NPR"
+      ],
+      [
+        "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+        "AP News"
+      ],
+      [
+        "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+        "The Guardian"
+      ],
+      [
+        "Pakistan: Militant attack on mine leaves 8 killed including 3 foreign nationals",
+        "DW.com"
+      ]
+    ],
+    "event_key": "pakistan_gold_mine_militant_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "파키스탄 금광 피격\n[[8명 사망]] 공식 확인",
+      "sub": "외국인 3명 포함… 캐나다 기업 운용 중단",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "8명 (DW·NPR)"
+        },
+        {
+          "k": "외국인 사망",
+          "v": "3명 (DW)"
+        }
+      ],
+      "alt": "파키스탄 금광 피격 8명 사망 공식 확인",
+      "map": {
+        "lat": 30.3308401,
+        "lon": 71.247499,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "파키스탄"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "파키스탄",
+      "video_only": true,
+      "map": {
+        "lat": 30.3308401,
+        "lon": 71.247499,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "파키스탄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "차량 폭탄 공격",
+          "d": "무장단체가 차량 폭탄을 동원해 금광을 공격했습니다 (로이터)."
+        },
+        {
+          "t": "광산 운용 중단",
+          "d": "캐나다 배릭 사는 현지 광산 운용을 중단했습니다 (NPR)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "파키스탄 금광 테러 발생",
+        "사망자 8명 발생 (DW·NPR)",
+        "외국인 사망자 3명 포함 (DW)"
+      ],
+      "unconfirmed": [
+        "테러 배후 단체",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "DW.com",
+        "NPR",
+        "Reuters",
+        "The Guardian",
+        "2026.12.07 11:38 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 파키스탄 금광서 차량 폭탄 테러로 8명이 숨졌습니다.\n\n· 무장단체의 공격으로 외국인 3명을 포함해 8명이 사망했습니다 (DW·NPR).\n· 캐나다 광산기업 배릭은 현지 광산 운용을 중단했습니다 (NPR).\n\n출처: 로이터·NPR·AP·DW 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "파키스탄 금광에서 차량 폭탄 테러가 발생해 8명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "DW 통신은 사망자 가운데 외국인 3명이 포함됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 피격으로 캐나다 배릭 사는 현지 광산 운용을 중단했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 테러 배후와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[파키스탄]] 금광서\n무슨 일이?",
+  "broll": [
+    "gold mine desert",
+    "police tape night"
+  ],
+  "place_en": "Pakistan"
+}
