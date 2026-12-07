@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-08-news-tesla-spacex-merger-talks-called-off-2026",
+  "topic": "테슬라와 스페이스X 합병 협상 최종 결렬",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 04:46 KST",
+  "source": "AP News·Ars Technica·Barron's 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn",
+    "related": [
+      [
+        "Tesla and SpaceX call off merger talks after failing to agree to terms",
+        "AP News"
+      ],
+      [
+        "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+        "CNBC"
+      ],
+      [
+        "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
+        "Yahoo Finance"
+      ],
+      [
+        "SpaceX and Tesla abandon merger, can’t agree on how much Tesla is worth",
+        "Ars Technica"
+      ],
+      [
+        "Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger",
+        "Barron's"
+      ]
+    ],
+    "event_key": "tesla_spacex_merger_talks_called_off_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "테슬라와 [[스페이스X]]\n합병 협상 최종 결렬",
+      "sub": "기업 가치 이견으로 합병 계획 백지화",
+      "chips": [
+        {
+          "k": "합병",
+          "v": "결렬"
+        }
+      ],
+      "alt": "테슬라와 스페이스X 합병 협상 최종 결렬",
+      "map": {
+        "lat": 30.2649261,
+        "lon": -97.7474086,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n오스틴",
+      "video_only": true,
+      "map": {
+        "lat": 30.2649261,
+        "lon": -97.7474086,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "오스틴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "합병 무산",
+          "d": "테슬라와 스페이스X가 조건에 합의하지 못해 합병 협상을 취소했다고 AP 통신 등이 보도했습니다."
+        },
+        {
+          "t": "가치 평가 이견",
+          "d": "양사는 테슬라의 가치를 얼마로 평가할지 의견을 좁히지 못해 합병을 포기했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "테슬라·스페이스X 합병 협상 취소 (AP·CNBC)",
+        "기업 가치 평가 이견 (아르스 테크니카)"
+      ],
+      "unconfirmed": [
+        "향후 재협상 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Ars Technica",
+        "Barron's",
+        "CNBC",
+        "Yahoo Finance",
+        "2026.12.08 05:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 테슬라와 스페이스X의 합병 협상이 최종 결렬됐습니다\n\n· 양사는 조건에 합의하지 못해 합병 계획을 철회했습니다 (AP)\n· 테슬라의 적정 가치를 산정하는 과정에서 의견이 엇갈렸습니다 (아르스 테크니카)\n\n의견이 갈리는 이번 합병 무산 소식, 여러분은 어떻게 보십니까?\n출처: AP·CNBC·아르스 테크니카 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "테슬라와 스페이스X의 합병 협상이 최종 결렬됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 양측이 조건에 합의하지 못해 합병을 취소했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "테슬라의 가치를 얼마로 볼 것인지에 대한 이견이 원인이었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 재협상 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 기업 합병 무산 소식, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "합병 무산 어떻게 보십니까?"
+    }
+  ],
+  "hook": "테슬라와\n[[스페이스X]] 합병이\n무산된 이유는?",
+  "broll": [
+    "stock exchange screen",
+    "electric car highway"
+  ],
+  "place_en": "Austin, Texas, USA"
+}
