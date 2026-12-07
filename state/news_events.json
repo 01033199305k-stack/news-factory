@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "los_angeles_landfill_methane_geyser_2026",
-    "topic": "LA 쓰레기 매립지서 메탄 분출 공중보건 비상사태 선포",
-    "slug": "2026-11-18-news-los-angeles-landfill-methane-geyser-2026",
-    "cluster": "CBMifkFVX3lxTE1YOHROMzhndWNZQXdRV0FvSDJVSFZYQTJqMTMtZ085TlhTbTVhLS02QVRGdlhDbTNJNWRoTkNaTmtMV2NLa2JrQUZQZ0J4ZUdUdXYyNG9Da0RKNzd6N3JSUjktUHVNTWZ3ZnU2VUN6a3JOM0RoYndHcldlM3Z2Zw",
-    "badge": "breaking",
-    "at": 1794971460.5571654,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
-    "event_key": "korea_taean_fishing_boat_missing_2026",
-    "topic": "충남 태안 해상서 어선 실종",
-    "slug": "2026-11-18-news-korea-taean-fishing-boat-missing-2026",
-    "cluster": "CBMid0FVX3lxTE1rOUlQMVFENVpRNGNNd0ljWGNOSVBuczhsSEdYRl9NaGk4cFRndHJwLUttUjRxdldaU2cyM0ZWMUJoRTdrZVd4QUd3QTFBZFhCRC1UZFRoWFJEeHNNMUoyMTdWYUViUjFMeGJMZ1RaWDJIM0xFMU1j0gF3QVVfeXFMTUVhcmMyZlEyeFYwMEI4WVJyREJsRThmZExZa3dQRWFuVmYyeDFOREY5NV9xaVdmTTdYZ09PbndjYjNuSG52Xy1LZEN0NVFEVXhvNEhtS3FtRVR3YloyWHdYMERBdkdNZDUtMnE3WFZqLXVWeVE3VDA",
-    "badge": "breaking",
-    "at": 1794974910.3674054,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "cia_headquarters_hvac_fire_2026",
     "topic": "미 CIA 본부에서 화재 공조 시스템서 연기 발생",
     "slug": "2026-11-18-news-cia-headquarters-hvac-fire-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796648983.7583172,
     "country": "소말리아",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "eli_lilly_retatrutide_zepbound_trial_2026",
+    "topic": "일라이릴리 차세대 비만약 제프바운드 제쳐",
+    "slug": "2026-12-07-news-eli-lilly-retatrutide-zepbound-trial-2026",
+    "cluster": "CBMifkFVX3lxTFBZQXBMSmpQaDg2c055YUdRTW9CUHpZSXp6XzQyNmdFbmlKcEFKR0VXaW9WQkplQXNFcGdwSC1HUl85RktHOE5KaHRWdklQM2tXNDZqbGg2M3FKYm1KTXZYcGhUTjQ3V3laRVpuX21abDVlRWNVNmlKTVRnMkM5UdIBgwFBVV95cUxQQTlwR095RFEyTWJUR2c0TkpGMm5haHo1a3B5ZTl5UWhTTmNWVnY1UGJwcmJfQjFhQWJOSmFUNHJvaXdab3JwZkRXX0FscTNuSEJSSkNWeURISFRvdWdMNGNaaGtVQUZZcmxiX3NBdUYzeWhFOUlhYWxBYUUzZlRUZFotaw",
+    "badge": "breaking",
+    "at": 1796651100.6083283,
+    "country": "미국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "north_korea_crowdfunding_warship_2026",
+    "topic": "북한, 군함 건조 위해 주민 모금 추진",
+    "slug": "2026-12-07-news-north-korea-crowdfunding-warship-2026",
+    "cluster": "CBMiqgFBVV95cUxPSFhSTUM5MlNLSUpUajdieDhWbDRHa2x1VGNXVS14dFhINTYyaGp5bFQ4S2RwcE9WTllWQVY2T3BFYWRBSkdfaXl2MmJFOGJwQ3RZeGswUDIyTFNKdmVVLXJTSWdobXpCWWp0NWpmT3JHR05VLVNnS09aczN6Qk9wVkdDX3kweE1JYzVRSVZaQVlScU9ZQVZmaHk2cUU2NW9XSmVYQW9lOExHQdIBrwFBVV95cUxOOGtnWVh0VTFMdVhyczNjdkxZYld1Sk5nZkdydzVhZnRKckZsbnMzYkNSNzdDQ1FRNEVndlRhekxoajBvLWM4YWpVRVBuZmdDWnlRRzR2RE8tcGI5ZHFyX19seXl5VmtkMTU5VkhpOTh1SldxRDhZdldJNGFqaWFXRjdNcWpBUWVXbm9fLTRIYmZlbVFPdVBEd3BVTHlEcUg4eHBHZzQ1bjJuS05CTWpR",
+    "badge": "breaking",
+    "at": 1796651154.1606894,
+    "country": "북한",
+    "category": "국제"
   }
 ]
