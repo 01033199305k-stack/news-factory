@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-08-news-germany-saxony-anhalt-afd-state-premier-election-2026",
+  "topic": "독일 극우 AfD 주총리 선거 승리",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 20:48 KST",
+  "source": "AP News·BBC·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitAFBVV95cUxQTmJUUEp2WG5VSl9PODFtR1piZnJabk13eHJwck0wRmE1S1lWUXJaVVZBalZrcDVCVktJZUZoZ2Fob1dkQWhCZ2lfOXFWX2JtQmQ4cnRjZGRlLWo4Y2MwT0VOeWF3dTR5MFJ0emYtRTlQLWdSS05nY3JBczN5am1xeUJaOFFBa0JFRTdpMTVUdWJXVjhaMERPOHZWSEZpV1BrNm5uWFl2eHMxOWFENGJ0NlFzc2g",
+    "related": [
+      [
+        "Far-right AfD wins election for premier in east German state",
+        "Euronews.com"
+      ],
+      [
+        "Germany’s far-right AfD nears real power for first time",
+        "BBC"
+      ],
+      [
+        "Germany’s AfD party forms first far-right state government since World War Two",
+        "The Independent"
+      ],
+      [
+        "Germany’s far-right AfD candidate elected state premier of Saxony-Anhalt – Europe live",
+        "The Guardian"
+      ],
+      [
+        "AfD loses initial vote for far-right party to govern a German state for first time since Nazi era",
+        "AP News"
+      ]
+    ],
+    "event_key": "germany_saxony_anhalt_afd_state_premier_election_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "독일 극우 [[AfD]]\n주총리 선거 승리",
+      "sub": "2차 대전 이후 처음으로 독일 주 정부 집권",
+      "chips": [
+        {
+          "k": "정당",
+          "v": "독일 대안당"
+        }
+      ],
+      "alt": "독일 극우 AfD 주총리 선거 승리",
+      "map": {
+        "lat": 51.9280976,
+        "lon": 11.6812243,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "독일"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "독일\n작센안할트주",
+      "video_only": true,
+      "map": {
+        "lat": 51.9280976,
+        "lon": 11.6812243,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "작센안할트주"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "극우 정당 집권",
+          "d": "독일 대안당(AfD)이 주총리 선거에서 승리했습니다 (유로뉴스·BBC·가디언)."
+        },
+        {
+          "t": "전후 최초 기록",
+          "d": "제2차 세계대전 이후 독일에서 극우 정당이 주 정부를 이끄는 것은 이번이 처음입니다 (인디펜던트·가디언·BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "독일 대안당 주총리 선거 승리"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "향후 연방정부와의 갈등 수위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "BBC",
+        "Euronews.com",
+        "The Guardian",
+        "The Independent",
+        "2026.12.08 21:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 독일 극우 정당 AfD가 주총리 선거에서 승리했습니다.\n\n· 제2차 세계대전 이후 독일에서 극우 정당이 주 정부를 이끄는 것은 이번이 처음입니다 (BBC·가디언)\n· 선거에서 승리하며 주 총리를 배출했습니다 (유로뉴스·AP)\n\n여러분은 이번 선거 결과, 어떻게 보십니까?\n\n출처: 유로뉴스·BBC·인디펜던트·가디언·AP 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "독일 극우 정당인 독일대안당이 총리 선거에서 승리했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "제2차 세계대전 이후 독일에서 극우 정당이 주 정부를 이끄는 것은 이번이 처음이라고 외신이 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "독일대안당은 주 총리를 배출하며 첫 주 정부 구성에 나섰습니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 연방정부와의 관계에 미칠 영향은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 선거 결과, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "독일 극우 정당\n[[첫 집권]] 성공?",
+  "broll": [
+    "parliament building",
+    "german flag"
+  ],
+  "place_en": "Saxony-Anhalt, Germany"
+}
