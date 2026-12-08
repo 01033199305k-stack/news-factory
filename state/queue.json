@@ -1,53 +1,5 @@
 [
   {
-    "slug": "2026-12-08-news-qatar-condemns-iran-gas-carrier-attack-2026",
-    "event_ms": 1796732632000,
-    "category": "국제",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 카타르, 호르무즈 해협 가스 운반선 피격 이란 규탄\n\n· 카타르는 가스 운반선 움 살랄호가 공격받은 것에 대해 강력하게 규탄했습니다 (알자지라·더 페닌슐라 카타르)\n· 사우디아라비아 등 걸프 국가들은 이란을 향해 공격을 중단하라고 요구했습니다 (아랍 뉴스)\n\n여러분은 이번 걸프 지역의 긴장 고조 상황, 어떻게 보십니까?\n\n출처: 알자지라·더 페닌슐라 카타르·아랍 뉴스 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "국제",
-      "카타르"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18124415476951399",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DgsR4Jfkc2v",
-        "kind": "carousel",
-        "at": 1796742137
-      },
-      "youtube": {
-        "id": "IIGF2x6oRXI",
-        "permalink": "https://youtube.com/shorts/IIGF2x6oRXI",
-        "kind": "shorts",
-        "at": 1796742300
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796744455
-      }
-    },
-    "attempts": {
-      "instagram": 3,
-      "tiktok": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-12-08-news-gangwon-heavy-snow-warning-2026",
     "event_ms": 1796732160000,
     "category": "재난",
@@ -77,10 +29,15 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgsTBh5G2An",
         "kind": "carousel",
         "at": 1796742738
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1796744615
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2,
+      "tiktok": 1
     },
     "video": "video.mp4"
   },
@@ -113,10 +70,15 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgsV6GZG11f",
         "kind": "carousel",
         "at": 1796744252
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1796744615
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }
