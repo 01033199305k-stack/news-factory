@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-09-news-poland-bison-swamp-rescue-2026",
+  "topic": "폴란드 습지에 갇힌 들소 9마리 극적으로 구조돼",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 04:54 KST",
+  "source": "The Guardian·The Telegraph·Euronews.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipwFBVV95cUxNQ3J4dXM5b2ttSHlEclpHNW1RRFAzZVY3YmFKcllDbmVSLUFGOXFvMWU4RFlfSWRLcy1WTFlFS0VSXzBnOUU4M3FzWDF1dkNoT3ZQTGZvM19DOXJycGRiQ1A4MS1iSm03RkhpUF95Q2gwaUtDTHFKeWxpYWpUZ2ZjN1dkcVRiRTJxcmxQbE56emJ2UTB3cHRpWmFBcGJGck5pcXhnazk3OA",
+    "related": [
+      [
+        "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
+        "The Guardian"
+      ],
+      [
+        "Nine bison hauled to safety after getting trapped in Polish bog",
+        "Euronews.com"
+      ],
+      [
+        "Firefighters save bison from swamp... then run for their lives",
+        "The Telegraph"
+      ],
+      [
+        "Herd of bison rescued in Poland after getting stuck up to their necks in mud",
+        "Notes From Poland"
+      ],
+      [
+        "Rescuers pull 9 bison trapped in swamp",
+        "The Elkhart Truth"
+      ]
+    ],
+    "event_key": "poland_bison_swamp_rescue_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "폴란드 습지에 갇힌 [[들소]] 9마리\n극적으로 구조돼",
+      "sub": "진흙에 빠졌던 들소들이 소방관들에 의해 안전하게 구출됐습니다.",
+      "chips": [
+        {
+          "k": "구조",
+          "v": "9마리"
+        },
+        {
+          "k": "장소",
+          "v": "폴란드"
+        }
+      ],
+      "alt": "폴란드 습지에 갇힌 들소 9마리 극적으로 구조돼",
+      "map": {
+        "lat": 52.215933,
+        "lon": 19.134422,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "폴란드"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "폴란드",
+      "video_only": true,
+      "map": {
+        "lat": 52.215933,
+        "lon": 19.134422,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "폴란드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "진흙 늪",
+          "d": "들소들이 진흙에 빠진 채 갇혀 있었습니다 (The Guardian·Euronews.com)."
+        },
+        {
+          "t": "소방관 투입",
+          "d": "소방관들이 들소를 구조했습니다 (The Telegraph)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "들소 9마리 구조 (The Guardian 외)",
+        "폴란드 습지 발생 (Euronews.com)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "들소들이 늪에 빠진 정확한 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Euronews.com",
+        "Notes From Poland",
+        "The Elkhart Truth",
+        "The Guardian",
+        "The Telegraph",
+        "2026.12.09 07:21 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 폴란드 습지에 갇힌 들소 9마리 극적으로 구조돼\n\n· 진흙에 빠진 들소들이 소방관들에 의해 안전하게 구출됐습니다 (The Guardian·Euronews.com)\n\n출처: The Guardian·Euronews.com·The Telegraph 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "폴란드 습지에서 진흙에 갇혔던 들소 9마리가 극적으로 구조됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언 등 외신은 들소들이 진흙에 빠진 상태였다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "소방관들이 투입되어 안전하게 구출 작업을 마쳤습니다.",
+      "card": "points"
+    },
+    {
+      "text": "들소들이 늪에 빠진 정확한 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "폴란드 습지에 갇힌\n[[들소 9마리]]의 운명은?",
+  "broll": [
+    "bison swamp rescue mud",
+    "firefighters forest rescue"
+  ],
+  "place_en": "Poland"
+}
