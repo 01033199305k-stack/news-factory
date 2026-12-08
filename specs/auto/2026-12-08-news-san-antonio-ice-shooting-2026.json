@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-08-news-san-antonio-ice-shooting-2026",
+  "topic": "미 텍사스서 ICE 요원 발포로 남성 1명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 10:07 KST",
+  "source": "NBC News·The New York Times·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc",
+    "related": [
+      [
+        "San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says",
+        "NBC News"
+      ],
+      [
+        "ICE Agent Shoots a Man in San Antonio, the Police Say",
+        "The New York Times"
+      ],
+      [
+        "District attorney will launch independent probe into ICE shooting in San Antonio",
+        "The Washington Post"
+      ],
+      [
+        "San Antonio ICE shooting raises questions about proper use of force",
+        "The Texas Tribune"
+      ],
+      [
+        "What we know and don't know about the San Antonio ICE shooting",
+        "San Antonio Express-News"
+      ]
+    ],
+    "event_key": "san_antonio_ice_shooting_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 텍사스서 ICE 요원 발포로\n남성 [[1명]] 부상",
+      "sub": "지방검찰청, 독립 조사 착수 방침 발표",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "1명"
+        }
+      ],
+      "alt": "미 텍사스서 ICE 요원 발포로 남성 1명 부상",
+      "map": {
+        "lat": 29.4246002,
+        "lon": -98.4951405,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n샌안토니오",
+      "video_only": true,
+      "map": {
+        "lat": 29.4246002,
+        "lon": -98.4951405,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "샌안토니오"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "상태",
+          "d": "총격을 받은 남성은 기관 삽관 및 진정 치료를 받고 있으며 회복될 것으로 예상된다고 변호인이 밝혔습니다 (NBC 뉴스)."
+        },
+        {
+          "t": "독립 조사",
+          "d": "지방검찰청은 이번 사건에 대한 독립적인 조사를 진행할 예정입니다 (워싱턴 포스트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "텍사스주 샌안토니오",
+        "ICE 요원 총기 발포",
+        "남성 1명 부상 (NBC 뉴스·워싱턴 포스트)"
+      ],
+      "unconfirmed": [
+        "정확한 발포 경위 및 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "NBC News",
+        "San Antonio Express-News",
+        "The New York Times",
+        "The Texas Tribune",
+        "The Washington Post",
+        "2026.12.08 13:03 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 텍사스서 ICE 요원 발포로 남성 1명 부상\n\n· 총격을 입은 남성은 현재 병원에서 치료를 받고 있으며 회복할 것으로 예상된다고 전해졌습니다 (NBC 뉴스)\n· 지방검찰청은 이번 사건과 관련해 독립적인 조사를 시작할 계획이라고 밝혔습니다 (워싱턴 포스트)\n\n출처: NBC 뉴스·워싱턴 포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 텍사스주 샌안토니오에서 이민세관단속국 요원의 총기 발포로 남성 1명이 다쳤습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NBC 뉴스는 총격을 받은 남성이 병원에서 치료를 받고 있으며 회복할 것으로 예상된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "지방검찰청은 이번 사건에 대해 독립적인 조사를 진행할 방침입니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 발포 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미 텍사스서\n[[ICE 요원]]의 총기 발포",
+  "broll": [
+    "police car night",
+    "hospital ambulance street"
+  ],
+  "place_en": "San Antonio, Texas"
+}

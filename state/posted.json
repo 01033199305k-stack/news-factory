@@ -61341,5 +61341,59 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796701247
+  },
+  {
+    "slug": "2026-12-08-news-us-navy-suicides-iran-war-2026",
+    "event_ms": 1796696312000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 이란 전쟁 발발 후 미 해군 승조원 14명 사망 (CBS 뉴스)\n\n· 항공모함에서 124번의 극단적 선택 시도가 있었습니다 (NOTUS)\n· 미 해군은 관련 통계를 공식 공개했습니다 (뉴욕타임스)\n\n출처: CBS 뉴스·뉴욕타임스·NDTV 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18139935565637964",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgrAJ1ajD_R",
+        "kind": "carousel",
+        "at": 1796699291
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1796699404
+      },
+      "tiktok": {
+        "id": "7716773099445701894",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716773099445701894",
+        "kind": "video",
+        "at": 1796701368
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796702901
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 1
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796702901
   }
 ]

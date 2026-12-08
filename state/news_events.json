@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "ukraine_kerch_bridge_attack_2026",
-    "topic": "우크라이나, 크림대교 타격 유럽산 미사일 사용",
-    "slug": "2026-11-18-news-ukraine-kerch-bridge-attack-2026",
-    "cluster": "CBMihAFBVV95cUxNczkySkg0dEZvQ1Rpdks4SmZDNFhUQk5iVkFHckpKSEdUbk1WbW5iaHJPV3B2S2FNRVk3QmtRMFlWdzFiVy16eHFMbEtib19ESmxNQ2I1cFhOTGFISTdocUVPeTZhVEFSRVNyenRYZVlHc25OX1FWUlRQbzRLdU12eTVTWHI",
-    "badge": "breaking",
-    "at": 1795011708.05592,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
-    "event_key": "israel_gaza_central_operation_2026",
-    "topic": "이스라엘군, 가자지구 중부서 지상 작전 돌입",
-    "slug": "2026-11-18-news-israel-gaza-central-operation-2026",
-    "cluster": "CBMitgFBVV95cUxNS1AxOUxYTnlDdkpEdHpkU3NETy1XcDZaX1VTNlNEU0dWTmxER25jS3BSMTdDTWM2MXluamRyd21GamVUTmZ5eGRiQ3lLVGFaVEN3MU9ZZFZtREJQN2VKSHBXTk5faUd1eDAzeG5LRjg2bnhhRmszQzFZU0ZmQkIzSEowdERFTlZPWTRVSmd1UzBDOTlhX3lvTWl1MXFFRmNhQXhXSlJZa21FcGlYaXJSWVl2amNzd9IBuwFBVV95cUxPTE1aQ0N4dlBxMzhta01ua3puNEJXNW9oTE0weTRPZENSN1RlUjNVSkhpNzBUSWxSME5HMnJxclNxY1dDeWxrUmJmWWVRVnhadUV3N3R4bDhCN3M4eHNwWUUtQ3ZfdC1sZENYanpjUHNqcXV3NTN0bldRa25ydGxlb1NZZHJfN0FuanVaMm55d0VYVDdmeThjYXVoMGVDeTNDQjJLYm5vc0xaN3kzYWV5UzRQUVVVd3lGbEhj",
-    "badge": "breaking",
-    "at": 1795021881.1522334,
-    "country": "팔레스타인",
-    "category": "국제"
-  },
-  {
     "event_key": "hakeem_jeffries_democrats_speaker_nomination_2026",
     "topic": "미 민주당, 하킴 제프리스를 하원의장 후보로 지명",
     "slug": "2026-11-19-news-hakeem-jeffries-democrats-speaker-nomination-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796699247.1422749,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "san_antonio_ice_shooting_2026",
+    "topic": "미 텍사스서 ICE 요원 발포로 남성 1명 부상",
+    "slug": "2026-12-08-news-san-antonio-ice-shooting-2026",
+    "cluster": "CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc",
+    "badge": "breaking",
+    "at": 1796702613.3473408,
+    "country": "미국",
+    "category": "사고"
+  },
+  {
+    "event_key": "iran_nuclear_fatwa_araghchi_2026",
+    "topic": "이란 외무장관, 핵무기 금지 지침 변화 시사",
+    "slug": "2026-12-08-news-iran-nuclear-fatwa-araghchi-2026",
+    "cluster": "CBMigwJBVV95cUxON1lQUkxSdTlPTEVrbnRoS0xzT1d6bEpnSnc0cVVWS2hOQnlrQ0VscGg3N2RNU3p6NV9XNnZ0SzdtYXdxQzJEa0h0T1pQalFvWHA1UDUzMl81VW5kTk9FSGVPZWhhVFlDM2R2VG5fWHF3NjBvVU14TzBUQ3lHdTV4OXhVOWwwLVZpTUpuVXU1NWlHb1JCLUZNempCTHh5UllXbWpqajVBZEdMNXBBb2JtWloxQmNvZmxIT3M3YmxIVmRNbmQ4dUNfZllQajgxeTFxSFBnWGE5UzcwQWdHREgtTFl3czU1REpnZGEtWU1SOXhWcVFiTzVCT2dUb1psQm5wd3hj0gGIAkFVX3lxTE5waDFiVm9pWmoyYnJQb1lXZGtzNU5rcGZxSE1HaXpYYmhJenZHVjJFZTlxRWloWnMwbEtXNGl1U0M1anhIQUhXcjhsa2xUMWtWazJsOFktMnphUWRyQUx1YVpvOFN6dWZneTdvb2xzZVY0Yl9UVjlsNVUxOGZfRlVTSUU3NGQ1eTc2Q0xnaHRGdkJrZFZvaU9PWFJwOWtWYmNTMnBUYndFbk16QzJGdU14WDFsNzZJeHdOa3Y2N0RnVDRWTVY4algyVDk0RlhnRTdKNEx4Sy1JNExaUXBGUmFYNTJ1YjRFcmxiaEExSktfemNxQ3BUWkgwTGhfQXlObDd5d1UyR0RfSQ",
+    "badge": "breaking",
+    "at": 1796702640.552014,
+    "country": "이란",
+    "category": "국제"
   }
 ]
