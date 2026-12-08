@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-09-news-frank-miller-dies-at-69",
+  "topic": "만화 거장 프랭크 밀러 향년 69세로 별세",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 01:28 KST",
+  "source": "BBC·NBC News·9News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimAFBVV95cUxOb2tiNEN6bDlxUE9fSGN0WTczRGhFT0lOZWpTMnRIcDc0YVZPMEt1UGJhUUplSnhURTBidG9qUUhkZ2hwQkotLTJpLWhHVkdlQWFoRmxJNWJfTE5LLTAwbmFTT1F4bEpnUVlPN0FsX3ZaY1JlbTdIa0tYMUZyYTk1UUZKdVRPamxVV0VNTmRKOWZTQ0xBVDBuUQ",
+    "related": [
+      [
+        "Frank Miller Dies at 69: Comic Book Icon Was Behind ‘Dark Knight Returns,’ ‘Sin City,’ ‘300’ and More",
+        "Variety"
+      ],
+      [
+        "Frank Miller, Comic Book Titan Behind ‘Batman: Dark Knight Returns,’ ‘Sin City’ and ‘300,’ Dies at 69",
+        "The Hollywood Reporter"
+      ],
+      [
+        "Comic book legend Frank Miller dies at 69",
+        "9News"
+      ],
+      [
+        "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
+        "NBC News"
+      ],
+      [
+        "Batman and Daredevil comic book creator Frank Miller dies at 69",
+        "BBC"
+      ]
+    ],
+    "event_key": "frank_miller_dies_at_69"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "만화 거장 [[프랭크 밀러]]\n향년 69세로 별세",
+      "sub": "다크 나이트 리턴즈·신 시티 등 집필",
+      "chips": [
+        {
+          "k": "향년",
+          "v": "69세"
+        }
+      ],
+      "alt": "만화 거장 프랭크 밀러 향년 69세로 별세",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대표작",
+          "d": "배트맨 다크 나이트 리턴즈와 신 시티, 300 등의 원작자입니다 (Variety·BBC)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 나이 69세 (Variety·BBC)",
+        "대표작 다크 나이트 리턴즈·신 시티"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "9News",
+        "BBC",
+        "NBC News",
+        "The Hollywood Reporter",
+        "Variety",
+        "2026.12.09 02:24 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 만화 거장 프랭크 밀러 향년 69세로 별세 (Variety·BBC)\n\n· 배트맨 다크 나이트 리턴즈와 신 시티, 300 등을 집필했습니다 (Variety·The Hollywood Reporter)\n· 만화계의 전설적인 작가로 알려졌습니다 (9News)\n\n출처: Variety·The Hollywood Reporter·9News·NBC News·BBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "만화 거장 프랭크 밀러가 향년 69세로 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "Variety 등 외신은 배트맨 다크 나이트 리턴즈와 신 시티 원작자가 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "고인은 300 등의 작품을 제작한 것으로 전해졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사망 원인은 아직 공식 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "만화계의 거장\n[[프랭크 밀러]]의 별세",
+  "broll": [
+    "comic book store",
+    "graphic novel pages"
+  ],
+  "place_en": "United States"
+}
