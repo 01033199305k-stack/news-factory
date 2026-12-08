@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-08-news-nepal-floods-death-toll-5000",
+  "topic": "네팔 여름 홍수 공식 사망자 수 5,000명 넘어섰습니다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 11:01 KST",
+  "source": "Al Jazeera·Reuters·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiwgFBVV95cUxNXzVXY2lTY2F1SkJIZ09rb2tNOW8ycHowM2pfSVV5el9YV2w2ZlBOdUQzaFhGWGpDaGhRX3RNYlJ6TlVaNVJDQXZtSENUS0xpQk0wYXJ4eTN0ZWpQR0RrNl9XRG1VeWRucndfRm80ZkxQRGdhaWw3UVFBbjFhWjV3OS1FcFVkb2FaRmNXbGNIdkFYNkJqaVFuUW1RV3RHZjh0cG8yUmttMTR0X09qZUxaV1ZEZ3Y2eW5JeGxMRzRGNkdDUQ",
+    "related": [
+      [
+        "Nearly 4,000 missing in Nepal floods declared dead, including about 70 Americans",
+        "The Washington Post"
+      ],
+      [
+        "Nepal flood survivors wait for aid as winter sets in",
+        "Al Jazeera"
+      ],
+      [
+        "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+        "The New York Times"
+      ],
+      [
+        "Nepal declares dead thousands missing since August floods",
+        "Reuters"
+      ],
+      [
+        "Nepal flood survivors seethe as aid lags 100 days after thousands killed",
+        "WDHN"
+      ]
+    ],
+    "event_key": "nepal_floods_death_toll_5000"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "네팔 여름 홍수 공식 사망자 수\n[[5,000명]] 넘어섰습니다",
+      "sub": "실종자 수천 명 사망 처리, 미국인 70여 명 포함",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "5,000명 이상"
+        },
+        {
+          "k": "실종",
+          "v": "약 4,000명"
+        }
+      ],
+      "alt": "네팔 여름 홍수 공식 사망자 수 5,000명 넘어섰습니다",
+      "map": {
+        "lat": 27.708317,
+        "lon": 85.3205817,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "네팔"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "네팔\n카트만두",
+      "video_only": true,
+      "map": {
+        "lat": 27.708317,
+        "lon": 85.3205817,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카트만두"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 집계",
+          "d": "네팔 당국은 여름 발생한 홍수 실종자 수천 명을 사망 처리했습니다 (로이터)."
+        },
+        {
+          "t": "미국인 피해",
+          "d": "사망자 중에는 미국인 약 70명이 포함됐다고 워싱턴포스트가 보도했습니다."
+        },
+        {
+          "t": "생존자 반응",
+          "d": "겨울이 다가오는 가운데 생존자들은 구호품이 늦어지고 있습니다 (알자지라·WDHN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망자 5,000명 이상 (뉴욕타임스·로이터)",
+        "실종자 약 4,000명 사망 처리 (워싱턴포스트·로이터)"
+      ],
+      "unconfirmed": [
+        "정확한 외국인 총 사망자 수",
+        "구호품 공급 완료 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Reuters",
+        "The New York Times",
+        "The Washington Post",
+        "WDHN",
+        "2026.12.08 11:19 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 네팔 여름 홍수 공식 사망자 수 5,000명 넘어섰습니다\n\n· 네팔 당국은 홍수 실종자 수천 명을 사망으로 처리했습니다 (로이터)\n· 사망자 중에는 미국인 약 70명이 포함됐다고 워싱턴포스트가 전했습니다\n· 겨울이 다가오는 가운데 생존자들은 구호품 지급 지연에 반발하고 있습니다 (알자지라)\n\n출처: 워싱턴포스트·알자지라·뉴욕타임스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "네팔 여름 홍수의 공식 사망자가 5,000명을 넘어섰습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "당국은 실종자 수천 명을 사망 처리했으며, 이 가운데 미국인 약 70명이 포함됐다고 워싱턴포스트가 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "겨울이 시작되는 가운데 생존자들은 구호품 지급이 늦어지고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구호 완료 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "네팔 여름 홍수\n[[공식 사망자 수]]는?",
+  "broll": [
+    "flood disaster town winter",
+    "destroyed bridge river mud"
+  ],
+  "place_en": "Kathmandu, Nepal"
+}

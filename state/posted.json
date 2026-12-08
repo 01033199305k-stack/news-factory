@@ -61177,5 +61177,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796695833
+  },
+  {
+    "slug": "2026-12-08-news-trump-hegseth-shutdown-ukraine-aid-withdrawal-2026",
+    "event_ms": 1796691010000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 정부 셔트다운 시 우크라이나 지원 중단 경고 (Politico)\n\n· 트럼프 대통령은 민주당과의 예산안 대립 속 정부 폐쇄 시 우크라이나 지원과 해외 미군 철수를 경고했습니다 (CNN)\n· 헤그세스 국방장관 지명자는 관련 명령 초안을 작성한 것으로 전해졌습니다 (WSJ)\n\n이번 미 정부의 예산안 대립과 해외 주둔 미군 재배치 계획, 여러분은 어떻게 보십니까?\n\n출처: Politico·WSJ·CNN 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18102081983412845",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgq5UHwEaxG",
+        "kind": "carousel",
+        "at": 1796695708
+      },
+      "youtube": {
+        "id": "nF79MtOPOxc",
+        "permalink": "https://youtube.com/shorts/nF79MtOPOxc",
+        "kind": "shorts",
+        "at": 1796696174
+      },
+      "tiktok": {
+        "id": "7716751360049401108",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716751360049401108",
+        "kind": "video",
+        "at": 1796696306
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796696573
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796696573
   }
 ]
