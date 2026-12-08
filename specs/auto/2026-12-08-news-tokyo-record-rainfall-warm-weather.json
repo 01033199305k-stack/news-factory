@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-08-news-tokyo-record-rainfall-warm-weather",
+  "topic": "도쿄 연간 강수량 역대 최대 12월 초여름 날씨 기록",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 21:22 KST",
+  "source": "MBC 뉴스·YTN 사이언스·연합뉴스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiZ0FVX3lxTE9CZXNXSFA5YnIyMktldEE0N21Lc1VlUl9MbTRGbE1QdVNvT29Zd0cwbGktNXBtdTJqY0oxMU9scVdMTmhGbHYwSWxqVEJiSXFZNlR1b2Rmb1d5a0cxUDBVMDY0ZW1fV3c",
+    "related": [
+      [
+        "日 도쿄 올해 강수량 역대 최대…겨울 더위도 기승",
+        "연합뉴스TV"
+      ],
+      [
+        "도쿄, 136년 만의 '더운 12월'‥10월 중하순 기온 '이례적 더위'",
+        "MBC 뉴스"
+      ],
+      [
+        "12월인데 열사병?...이상 기후에 마라톤 잇따라 취소",
+        "YTN 사이언스"
+      ],
+      [
+        "도쿄 연간 강수량 역대 최대…日 곳곳 12월에 '초여름 더위'",
+        "연합뉴스"
+      ],
+      [
+        "‘수퍼 엘니뇨’ 탓에...日 마라톤 사상 첫 중단, 그리스는 영하권 한파에 휴교",
+        "조선일보"
+      ]
+    ],
+    "event_key": "tokyo_record_rainfall_warm_weather"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "도쿄 연간 [[강수량]] 역대 최대\n12월 초여름 날씨 기록",
+      "sub": "이상기후로 인해 마라톤 대회가 잇따라 취소됐습니다.",
+      "chips": [
+        {
+          "k": "기온",
+          "v": "136년 만"
+        }
+      ],
+      "alt": "도쿄 연간 강수량 역대 최대 12월 초여름 날씨 기록",
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "일본"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "일본\n도쿄",
+      "video_only": true,
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "도쿄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "역대 최대 강수량",
+          "d": "도쿄의 올해 연간 강수량이 역대 최대를 기록했습니다 (연합뉴스)."
+        },
+        {
+          "t": "12월 이례적 더위",
+          "d": "12월임에도 10월 중하순 수준의 초여름 더위가 기승을 부리고 있습니다 (MBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "도쿄 연간 강수량 역대 최대 기록",
+        "12월 초여름 날씨 및 이례적 고온"
+      ],
+      "unconfirmed": [
+        "정확한 기상 이변의 상세 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "MBC 뉴스",
+        "YTN 사이언스",
+        "연합뉴스",
+        "연합뉴스TV",
+        "조선일보",
+        "2026.12.08 22:46 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 도쿄 연간 강수량 역대 최대\n\n· 도쿄의 올해 연간 강수량이 역대 최대로 집계됐습니다 (연합뉴스)\n· 12월임에도 10월 중하순 기온을 기록하며 이례적인 초여름 더위가 나타났습니다 (MBC)\n\n출처: 연합뉴스·MBC·YTN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "도쿄의 올해 연간 강수량이 역대 최대로 기록됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "12월임에도 10월 중하순 수준의 초여름 더위가 기승을 부리고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이상기후 여파로 마라톤 대회가 잇따라 취소됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 이상기후의 상세 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "도쿄에서 [[12월]]에\n벌어진 일은?",
+  "broll": [
+    "rain city street",
+    "weather station thermometer"
+  ],
+  "place_en": "Tokyo, Japan"
+}
