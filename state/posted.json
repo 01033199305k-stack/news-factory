@@ -61766,5 +61766,59 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796711051
+  },
+  {
+    "slug": "2026-12-08-news-asian-stocks-gain-central-banks-2026",
+    "event_ms": 1796712679000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 아시아 증시가 월스트리트 하락세를 딛고 상승했습니다\n\n· 엔비디아 등 AI 주식 하락 여파를 거치며 주요국 주가가 올랐다고 AP통신 등이 보도했습니다\n· 중앙은행들의 정책 방향에 시장의 관심이 집중되고 있습니다 (로이터·Investing.com)\n\n여러분은 최근 글로벌 증시 흐름, 어떻게 보십니까?\n\n출처: 로이터·WSJ·AP통신 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "일본"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18152294548605254",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgrkTwrG9ZO",
+        "kind": "carousel",
+        "at": 1796718246
+      },
+      "youtube": {
+        "skipped": "하루 업로드 한도 초과",
+        "at": 1796718743
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796720860
+      },
+      "tiktok": {
+        "id": "7716867085393054996",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716867085393054996",
+        "kind": "video",
+        "at": 1796723256
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 2
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796723266
   }
 ]
