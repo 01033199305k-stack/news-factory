@@ -62030,5 +62030,110 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796744731
+  },
+  {
+    "slug": "2026-12-08-news-gangwon-heavy-snow-warning-2026",
+    "event_ms": 1796732160000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 강원 산지 초겨울 이례적 폭설로 모레까지 최대 70cm 이상 쌓입니다\n\n· 강원 산간 지역에 대설경보가 발령됐습니다 (KBS·YTN)\n\n출처: KBS·중앙일보·YTN 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18104595188670505",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgsTBh5G2An",
+        "kind": "carousel",
+        "at": 1796742738
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1796744615
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796745436
+      },
+      "tiktok": {
+        "id": "7716972326402690324",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716972326402690324",
+        "kind": "video",
+        "at": 1796747750
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 2
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796747760
+  },
+  {
+    "slug": "2026-12-08-news-measles-deaths-new-definition-epidemiologists-2026",
+    "event_ms": 1796740140000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미 보건 전문가들, 홍역 사망자 집계 위한 새로운 기준 마련\n\n· 역학자들이 홍역 관련 사망으로 인정되는 기준을 새롭게 정의 (NBC 뉴스·뉴욕타임스)\n· 주 보건 관리들과 전문가들 사이에서 사망자 집계 방식 개선 요구 반영 (워싱턴포스트)\n\n질문: 보건 당국의 새로운 사망자 집계 기준 도입, 어떻게 보십니까?\n\n출처: NBC 뉴스·뉴욕타임스·워싱턴포스트 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg"
+    ],
+    "done": {
+      "threads": {
+        "id": "18136669540840932",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgsV6GZG11f",
+        "kind": "carousel",
+        "at": 1796744252
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1796744615
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796745436
+      },
+      "tiktok": {
+        "failed": "createPost: Invalid post: Video could not be read from its URL.",
+        "at": 1796747760
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796747760
   }
 ]
