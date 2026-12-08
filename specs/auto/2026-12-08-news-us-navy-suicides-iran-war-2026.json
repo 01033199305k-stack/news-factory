@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-08-news-us-navy-suicides-iran-war-2026",
+  "topic": "이란 전쟁 발발 이후 미 해군 승조원 14명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 11:18 KST",
+  "source": "CBS News·NDTV·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiuwFBVV95cUxQNkxvRlhOVE9GM1JfcnBISE9HUDItTFYyMy1Ic2lfVnhYeS13b3B0ZHBkekJHVEIyUkgzNWNocXhqRzNSV1hfZEVLWnZpdTVGbDJ3N2RhaGVrRWpzUEQtSGdWdGo5dkJ2aHlzbnN3SGJTN3NteGhRZFRpd3BMZVJrSTIxZkV5Si1IVmpCTDNQRjZfVHZqeUw4ZUxMRkZrUDV0WmJnY1BKcWJFczUzaXpuZVhoOEdQajdSSXdR",
+    "related": [
+      [
+        "14 US Sailors Died By Suicide Across Navy Carriers Since Iran War Began: Report",
+        "NDTV"
+      ],
+      [
+        "Navy discloses 14 suicides across carrier strike groups since Iran war began",
+        "CBS News"
+      ],
+      [
+        "Navy Reports 14 Suicide Deaths and 124 Attempts Since Iran War Began",
+        "NOTUS"
+      ],
+      [
+        "Navy Records Reveal Extent of Suicide Problem During Iran War",
+        "The New Republic"
+      ],
+      [
+        "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "us_navy_suicides_iran_war_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이란 전쟁 발발 이후\n미 해군 승조원 [[14명 사망]]",
+      "sub": "항공모함 타격대 소속 장병들 극단적 선택",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "14명"
+        },
+        {
+          "k": "시도",
+          "v": "124회"
+        }
+      ],
+      "alt": "이란 전쟁 발발 이후 미 해군 승조원 14명 사망",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "극단적 선택 시도",
+          "d": "항공모함에서 124번의 시도가 있었습니다 (NOTUS·뉴욕타임스)."
+        },
+        {
+          "t": "해군 공식 발표",
+          "d": "미 해군은 이란 전쟁 시작 후 관련 기록을 공개했습니다 (CBS 뉴스·NOTUS·뉴욕타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 14명 (CBS 뉴스·뉴욕타임스)",
+        "시도 124회 (NOTUS·뉴욕타임스)",
+        "항공모함 타격대 (CBS 뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 원인 및 후속 대책"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "NDTV",
+        "NOTUS",
+        "The New Republic",
+        "The New York Times",
+        "2026.12.08 12:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이란 전쟁 발발 후 미 해군 승조원 14명 사망 (CBS 뉴스)\n\n· 항공모함에서 124번의 극단적 선택 시도가 있었습니다 (NOTUS)\n· 미 해군은 관련 통계를 공식 공개했습니다 (뉴욕타임스)\n\n출처: CBS 뉴스·뉴욕타임스·NDTV 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란 전쟁이 시작된 이후 미 해군 승조원 14명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS 뉴스는 항공모함 타격대에서 극단적 선택이 잇따랐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "항모 내에서 124번의 시도가 있었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 원인과 대책은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미 해군 항모에서\n어떤 일이?",
+  "broll": [
+    "aircraft carrier ocean",
+    "navy ship sea"
+  ],
+  "place_en": "Washington, D.C., United States"
+}

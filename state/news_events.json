@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "riyadh_missile_explosion_2026",
-    "topic": "사우디 수도 리야드서 미사일 요격 폭발 발생",
-    "slug": "2026-11-18-news-riyadh-missile-explosion-2026",
-    "cluster": "CBMiqwFBVV95cUxPcTkxOG1MNU1FMVlyTHV2Mjg1Sl9ENU5XbFRNZnQweGp4T0JPenBCMkFSVlREU1JRRGVsc24zTmRkOXhtNXZ2dW9sS2ZOb2RNSXlUUVQ3eHJtN05ZRkY4eEVLeVdudjJpXzlrWWpQQWk5UkQxdWdVOTc0OUlqdWFwSU5mSXZ2TWhkMjdYTjM2ZnczdmVHQWpOUE5xdG1nb3VJaTVzN3Mxd3Y0bU3SAbABQVVfeXFMT1hQbEM3U0VQTEY3Nmp3QXdhb21kMldLUjk4SVF6VDdtaVB5bmRPWWZxTUN1dEppYVppbkpxSUNmNGpXVkVtNFlwYXc1aFlKcGMzYXp0MlRzTjZHTzdLLVlfOFBwcFFFbFc2TWplSlI0YnhTbGtYQ0J2d3VWS0hDblFVaFNGV3gyc1h0anliVGdfRVF1WVVPSDdDOEN6cXYzX2xibVhZckEyZ1lSVjlxa3U",
-    "badge": "breaking",
-    "at": 1795011011.2403724,
-    "country": "사우디아라비아",
-    "category": "국제"
-  },
-  {
     "event_key": "ukraine_kerch_bridge_attack_2026",
     "topic": "우크라이나, 크림대교 타격 유럽산 미사일 사용",
     "slug": "2026-11-18-news-ukraine-kerch-bridge-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796697095.6723526,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "us_navy_suicides_iran_war_2026",
+    "topic": "이란 전쟁 발발 이후 미 해군 승조원 14명 사망",
+    "slug": "2026-12-08-news-us-navy-suicides-iran-war-2026",
+    "cluster": "CBMiuwFBVV95cUxQNkxvRlhOVE9GM1JfcnBISE9HUDItTFYyMy1Ic2lfVnhYeS13b3B0ZHBkekJHVEIyUkgzNWNocXhqRzNSV1hfZEVLWnZpdTVGbDJ3N2RhaGVrRWpzUEQtSGdWdGo5dkJ2aHlzbnN3SGJTN3NteGhRZFRpd3BMZVJrSTIxZkV5Si1IVmpCTDNQRjZfVHZqeUw4ZUxMRkZrUDV0WmJnY1BKcWJFczUzaXpuZVhoOEdQajdSSXdR",
+    "badge": "breaking",
+    "at": 1796699247.1422749,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]
