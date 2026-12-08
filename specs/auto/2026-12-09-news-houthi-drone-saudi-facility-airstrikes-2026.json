@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-09-news-houthi-drone-saudi-facility-airstrikes-2026",
+  "topic": "예멘 후티 공습으로 사우디 시설 피해 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 04:55 KST",
+  "source": "Al Jazeera·Reuters·The Hindu 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw",
+    "related": [
+      [
+        "Houthi drone injures four, disrupts operations at Saudi gas facility",
+        "Reuters"
+      ],
+      [
+        "Houthi drone strikes iconic Riyadh tower",
+        "Al Jazeera"
+      ],
+      [
+        "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+        "The Hindu"
+      ],
+      [
+        "Yemen's Houthis threaten attack on Kingdom Centre in Riyadh",
+        "Xinhua"
+      ],
+      [
+        "Breaking News Live Updates, December 9: Afghanistan claims airstrikes in Pakistan's Balochistan, says 24 personnel hit",
+        "The Times of India"
+      ]
+    ],
+    "event_key": "houthi_drone_saudi_facility_airstrikes_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "예멘 후티 공습으로\n사우디 시설 피해 발생",
+      "sub": "사우디아라비아 가스 시설이 드론 공격을 받아 사상자와 운영 차질이 발생했습니다",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "4명"
+        },
+        {
+          "k": "주체",
+          "v": "후티 반군"
+        }
+      ],
+      "alt": "예멘 후티 공습으로 사우디 시설 피해 발생",
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n리야드",
+      "video_only": true,
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리야드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "드론 공격",
+          "d": "예멘 후티 반군의 드론 공격으로 사우디 가스 시설에서 4명이 부상을 입고 운영에 차질이 빚어졌습니다 (Reuters)."
+        },
+        {
+          "t": "추가 타격",
+          "d": "사우디 수도 리야드의 고층 빌딩도 후티의 공격을 받았습니다 (Al Jazeera·The Hindu)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사우디 가스 시설 드론 피격",
+        "부상자 4명 발생"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 추가 집계",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Reuters",
+        "The Hindu",
+        "The Times of India",
+        "Xinhua",
+        "2026.12.09 06:48 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 예멘 후티 공습으로 사우디 시설 피해 발생\n\n· 예멘 후티 반군의 드론 공격으로 사우디아라비아 가스 시설에서 4명이 다쳤습니다 (Reuters)\n· 수도 리야드의 타워 건물도 공격을 받아 운영에 차질이 발생했습니다 (Al Jazeera·The Hindu)\n\n출처: Reuters·Al Jazeera·The Hindu 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "사우디아라비아의 가스 시설이 예멘 후티 반군의 드론 공격을 받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 이번 공격으로 4명이 부상을 입고 시설 운영에 차질이 생겼다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "수도 리야드의 고층 건물들도 공격을 받았습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "중동 지역 갈등에 대해 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "중동 갈등 심화"
+    }
+  ],
+  "hook": "사우디 [[가스 시설]]에서\n일어난 일은?",
+  "broll": [
+    "industrial gas facility",
+    "skyscraper city skyline"
+  ],
+  "place_en": "Riyadh, Saudi Arabia"
+}

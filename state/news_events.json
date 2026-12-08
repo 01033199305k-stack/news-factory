@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "jeonbuk_heavy_snow_traffic_disruption_2026",
-    "topic": "전북 15cm 안팎 눈 도로·여객선 통제",
-    "slug": "2026-11-20-news-jeonbuk-heavy-snow-traffic-disruption-2026",
-    "cluster": "CBMiZkFVX3lxTE81M0pnQ2tyTHFwaVczd2xhNGNRczBzajRnSWZXbk4tYzdYUjRtdXN0aW5wUG1JcWFWZEtaYklHeGNTQmktY2w2NWpnWHJqRGNEV2ZmeGdxMEExVjVvc0pjSFNpRG5aQQ",
-    "badge": "breaking",
-    "at": 1795144171.7824686,
-    "country": "대한민국",
-    "category": "재난"
-  },
-  {
     "event_key": "riyadh_tallest_skyscraper_hit_houthi_strike_2026",
     "topic": "사우디 리야드 최고층 타워 후티 반군 공격으로 피격",
     "slug": "2026-11-20-news-riyadh-tallest-skyscraper-hit-houthi-strike-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1796764023.3502443,
     "country": "미국",
+    "category": "국제"
+  },
+  {
+    "event_key": "houthi_drone_saudi_facility_airstrikes_2026",
+    "topic": "예멘 후티 공습으로 사우디 시설 피해 발생",
+    "slug": "2026-12-09-news-houthi-drone-saudi-facility-airstrikes-2026",
+    "cluster": "CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw",
+    "badge": "breaking",
+    "at": 1796766500.6694605,
+    "country": "사우디아라비아",
     "category": "국제"
   }
 ]
