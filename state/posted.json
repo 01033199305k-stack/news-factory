@@ -62511,5 +62511,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796771937
+  },
+  {
+    "slug": "2026-12-09-news-yeosu-chemical-research-institute-fire-2026",
+    "event_ms": 1796764380000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 여수 화학연구소에서 불…인명 피해 없어\n\n· 여수 한 연구기관 실증센터 건조기계에서 불이 났습니다 (연합뉴스·KBS·MBC)\n· 소방당국이 진화 작업을 벌였습니다 (뉴스1·뉴시스)\n\n출처: 연합뉴스·KBS·뉴스1·뉴시스·MBC 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "폭발화재",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18125005846944940",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgtJZlUFmj2",
+        "kind": "carousel",
+        "at": 1796771244
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1796771371
+      },
+      "tiktok": {
+        "id": "7717074761892826374",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717074761892826374",
+        "kind": "video",
+        "at": 1796771606
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796772003
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796772003
   }
 ]
