@@ -61285,5 +61285,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796697255
+  },
+  {
+    "slug": "2026-12-08-news-us-removes-iran-tankers-sanctions-2026",
+    "event_ms": 1796688498000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 정부, 이란 연계 유조선 8척 제재 해제\n\n· 미국 재무부가 이란 관련 선박 8척을 제재 목록에서 제외했습니다 (로이터·인텔리뉴스)\n· 이번 조치는 해당 선박들의 해체 절차를 준비하기 위한 목적이라고 보도됐습니다 (로이터)\n\n어떤 영향이 있을지, 여러분은 이번 조치를 어떻게 보십니까?\n출처: 로이터·인텔리뉴스·포스뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18113711117295536",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgq8DmWliAn",
+        "kind": "carousel",
+        "at": 1796697142
+      },
+      "youtube": {
+        "id": "-xY8nqhH-JY",
+        "permalink": "https://youtube.com/shorts/-xY8nqhH-JY",
+        "kind": "shorts",
+        "at": 1796697407
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796698691
+      },
+      "tiktok": {
+        "id": "7716772544061148434",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716772544061148434",
+        "kind": "video",
+        "at": 1796701237
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 2
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796701247
   }
 ]
