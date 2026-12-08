@@ -29,10 +29,20 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgrGoS8FaDH",
         "kind": "carousel",
         "at": 1796702702
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796702999
+      },
+      "tiktok": {
+        "id": "7716780747155148052",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7716780747155148052",
+        "kind": "video",
+        "at": 1796703147
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   },
@@ -66,10 +76,17 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgrGuw1lbMH",
         "kind": "carousel",
         "at": 1796702737
+      },
+      "youtube": {
+        "id": "UFO9K9sZzyM",
+        "permalink": "https://youtube.com/shorts/UFO9K9sZzyM",
+        "kind": "shorts",
+        "at": 1796703015
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2,
+      "tiktok": 1
     },
     "video": "video.mp4"
   }
