@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "anthropic_ipo_pricing_83_dollars_2026",
-    "topic": "AI 기업 앤스로픽 IPO 공모가 83달러",
-    "slug": "2026-11-19-news-anthropic-ipo-pricing-83-dollars-2026",
-    "cluster": "CBMizAFBVV95cUxQYmJBc3JzY0NwYkFWVWFEbGtLUTlvYTRHeFdVUlhTTUhhNFp6TzNIS1ZhejNINXk3ekxNc2lwNklyaXRDNWt3NjJkRldjZkpsTmNDSVYyNHNOTG1FRjBtOFZYelV6b3d1YXk5NmM0LW5RZUp1UHVHLU5FNVgzNlZQX2ZxUmpfTkhpYVBEYm5ZclBZUlk4dEJfYm95SF9aaFV1ZVAtclZZbVJnVE1Sd0xmN21ZLU9uSFh1Si1KRUhfRzhHVGJhT0VYQlEzNmg",
-    "badge": "brief",
-    "at": 1795043743.431269,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
-    "event_key": "israel_gaza_ground_offensive_2026",
-    "topic": "이스라엘군, 휴전 이후 처음으로 가자지구 중부 지상 작전 돌입",
-    "slug": "2026-11-19-news-israel-gaza-ground-offensive-2026",
-    "cluster": "CBMiW0FVX3lxTE9hTVBjZ3ZTR2x5c0NaYmhGUl9VUUg0enFwUWNmUW9RR0hNSElNN1NfRWxMRkdDWkx6UFZNY0xlMG9WNUJfU0V4amltWU1WOGN6Ykt6WVktakgwaG8",
-    "badge": "breaking",
-    "at": 1795046999.8723454,
-    "country": "팔레스타인",
-    "category": "국제"
-  },
-  {
     "event_key": "c5",
     "topic": "미국·중국·러시아 정상 회담 Apec 계기 첫 회동",
     "slug": "2026-11-19-news-c5",
@@ -2998,5 +2978,25 @@
     "at": 1796707487.7991157,
     "country": "볼리비아",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "australia_spy_arrest_china_2026",
+    "topic": "호주 경찰, 중국 간첩 혐의로 현지 회계사 체포",
+    "slug": "2026-12-08-news-australia-spy-arrest-china-2026",
+    "cluster": "CBMilgFBVV95cUxNQzFhVUh5Y3hSZ0R6dnJlaF80VHpaWHRRVmpCb1FqU3JrQ0ZtbTBtU2dmTXNWOWdTRFl3QUMwalZKZVVLY1d1WW00cXE4QnlhbHo5eGFzSlFXYjA0MGFaNEpQOGplbUFEaGxVdWdocEtnUWJ1WGVyNG5sZHZpYVJqUGpGa1BsRVRrTFVsOHQtWXoxTEF2MEE",
+    "badge": "breaking",
+    "at": 1796708060.8173,
+    "country": "호주",
+    "category": "국제"
+  },
+  {
+    "event_key": "pakistan_airstrikes_afghanistan_nimroz_2026",
+    "topic": "파키스탄, 아프간 공습으로 보안 인력 3명 사망",
+    "slug": "2026-12-08-news-pakistan-airstrikes-afghanistan-nimroz-2026",
+    "cluster": "CBMi6AFBVV95cUxQdmk3bDNjb2h3MjZDNjkyWEtNUjRmM3RITXFHSHZObkNjVGdPZWpta2Rrb2ltY3B4MElEdFUwUFBWbXRBSnUwbFVOSDg1cGtIVExnTjVnanZwendyaVhJcGtTbHJmRXJXMW5iY3hScUVQVkVsdldHMVNjZVJtVTBkTzlZclNpSmdFOU83bXc4ejR0MHN2RzVtUktVeUJkbDRhckFYcTFVY0JMQUpYbkVIbmhtS25PMmJpZFpveVV3ZGg0UHlVZVBlc0p0dEhtU01zZHhpVEtzNktlN1lLMEZ0czVDclF5VVFJ0gHuAUFVX3lxTFBJMjFWQllrSGZ6SlpEOEgxTlFzVHJGeGI3Z0JQQ1ROWGVfd1g2OEVZbDZGM25YMmpVS05BODdoYnFPMHNfYy1OUjV5Z0Y5Q1diZF9ERFd6aDFJUmd5dTlqTEZaTEY4VTRzOTlGQjE0X1YxaWpuOHlGc09OYlFUOGxZRjg4eFlEZDQ1WUZmM291RlRRUVRzRmg3T1VQVmNOdlI1Rk8wX1JUS1ZseF9hR3ZVWHBySkJ6ZlhsdWlabEpESjhCTktZYTYwMmswakQyeERXaTNJdVM1YlJTSU9PdzhnOXhKMTVXTVdIeGhrQ1E",
+    "badge": "breaking",
+    "at": 1796708082.9154723,
+    "country": "아프가니스탄",
+    "category": "국제"
   }
 ]
