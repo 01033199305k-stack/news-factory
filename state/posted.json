@@ -61924,5 +61924,57 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796736079
+  },
+  {
+    "slug": "2026-12-08-news-tokyo-record-rainfall-warm-weather",
+    "event_ms": 1796732520000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 도쿄 연간 강수량 역대 최대\n\n· 도쿄의 올해 연간 강수량이 역대 최대로 집계됐습니다 (연합뉴스)\n· 12월임에도 10월 중하순 기온을 기록하며 이례적인 초여름 더위가 나타났습니다 (MBC)\n\n출처: 연합뉴스·MBC·YTN 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "일본"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18131746138897026",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgsJXdJIAqO",
+        "kind": "carousel",
+        "at": 1796737675
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1796737791
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796738293
+      },
+      "tiktok": {
+        "failed": "틱톡 게시 실패 (Buffer 6b180ed27d5867eeec41bef2): TikTok has detected a large number of posts published through the API for this channel. Wait 24 hours before trying to publish again.",
+        "at": 1796738883
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796738883
   }
 ]
