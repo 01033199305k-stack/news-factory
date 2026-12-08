@@ -61504,5 +61504,109 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796704537
+  },
+  {
+    "slug": "2026-12-08-news-belgium-prison-escape-daughter-clothes-2026",
+    "event_ms": 1796701221000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 벨기에 교도소에서 수감자가 딸로 위장해 탈옥했습니다\n\n· 딸과 옷을 바꿔 입는 수법으로 교도소를 빠져나갔습니다 (Sky News·BBC)\n· 벨기에 경찰은 탈옥한 여성을 쫓고 있습니다 (Reuters)\n\n출처: Sky News·BBC·Reuters 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "벨기에"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17909585601602681",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgrLLddllJT",
+        "kind": "carousel",
+        "at": 1796705070
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1796705270
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796706382
+      },
+      "tiktok": {
+        "failed": "틱톡 게시 실패 (Buffer 6b17954ba28b87b0a4186b55): TikTok has detected a large number of posts published through the API for this channel. Wait 24 hours before trying to publish again.",
+        "at": 1796707771
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796707771
+  },
+  {
+    "slug": "2026-12-08-news-indonesia-papua-riots-deaths-evacuation-2026",
+    "event_ms": 1796699460000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 인도네시아 파푸아 지역 유혈 폭동으로 사망자가 60명을 넘어섰습니다\n\n· 폭동으로 60명 이상이 숨지고 3,600명 넘게 대피했습니다 (The Times of India)\n· 인도네시아 정부는 군 병력을 파견하고 의료 지원에 나섰습니다 (Firstpost·ANTARA News)\n\n출처: The Times of India·Firstpost·ANTARA News 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "인도네시아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17987980187900582",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgrLPbuFl82",
+        "kind": "carousel",
+        "at": 1796705103
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796705270
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796706382
+      },
+      "tiktok": {
+        "failed": "틱톡 게시 실패 (Buffer 6b1795bce9a01f6c1ca0c48f): TikTok has detected a large number of posts published through the API for this channel. Wait 24 hours before trying to publish again.",
+        "at": 1796707885
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796707885
   }
 ]

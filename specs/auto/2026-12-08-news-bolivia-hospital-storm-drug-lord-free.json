@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-08-news-bolivia-hospital-storm-drug-lord-free",
+  "topic": "볼리비아 병원 기습한 32명 브라질 마약왕 탈옥",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 13:24 KST",
+  "source": "The Times of India·GazetteXtra·Latin Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi_AFBVV95cUxPQVNQbTZieEJ0eWp2NF9ydEVjREtXNWgtaVZzMUhrRm1PZ1AyRGdJSnlhTXFwQ1FzNU5wRWwwMG0tRGVuT1M4TEJieUROZTNCZERvS1VZMW1vbGJVOGhtSzN5ZktJS2dIbGllRWdkakdSc1pOTmJiTnpJaUQzcW9zY215TExzd04tS2Z2MTJXYklMaGVyOUFQdFl2NzZfRGItTDZlSFg0Zm96QmtocmpRR2dFN3RNUWlueG9pakdybnBac2U3eGw3LVdRR29EUnlLLVFLRml4QmVPSWlUVVZ1VjVKNEZWdHkwektHYU14R1pXNTlkQUNGS0JyMmU",
+    "related": [
+      [
+        "32 gunmen storm Bolivia hospital to free Brazil drug lord ‘Pablo Escobar of Goias’ - watch",
+        "The Times of India"
+      ],
+      [
+        "Bolivia Armed Attack",
+        "GazetteXtra"
+      ],
+      [
+        "32 Gunmen Storm a Bolivian Clinic to Free the 'Pablo Escobar of Goiás': Who is Engri Junior de Almeida Maia?",
+        "Latin Times"
+      ],
+      [
+        "Armed Gang Storms Bolivian Clinic to Free Brazilian Crime Boss",
+        "Wisevoter"
+      ],
+      [
+        "Caught On Camera: 32 Armed Men Storm Hospital To Free Crime Boss Known As 'Pablo Escobar Of Goias'",
+        "NDTV Profit"
+      ]
+    ],
+    "event_key": "bolivia_hospital_storm_drug_lord_free"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "볼리비아 병원 기습한 32명\n브라질 마약왕 [[탈옥]]",
+      "sub": "무장 괴한들이 병원을 급습해 마약왕을 구출했습니다.",
+      "chips": [
+        {
+          "k": "무장 괴한",
+          "v": "32명"
+        }
+      ],
+      "alt": "볼리비아 병원 기습한 32명 브라질 마약왕 탈옥",
+      "map": {
+        "lat": -17.0568696,
+        "lon": -64.9912286,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "볼리비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "볼리비아",
+      "video_only": true,
+      "map": {
+        "lat": -17.0568696,
+        "lon": -64.9912286,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "볼리비아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "병원 습격",
+          "d": "32명의 무장 괴한이 볼리비아의 한 병원을 급습했습니다 (The Times of India·Latin Times)."
+        },
+        {
+          "t": "마약왕 탈옥",
+          "d": "브라질 출신의 범죄 조직 우두머리가 구조됐습니다 (NDTV Profit)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "무장 괴한 32명 참여 (The Times of India·Latin Times)",
+        "브라질 마약왕 구출 (NDTV Profit)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 도주 경로 및 현재 소재"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "GazetteXtra",
+        "Latin Times",
+        "NDTV Profit",
+        "The Times of India",
+        "Wisevoter",
+        "2026.12.08 14:24 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 볼리비아 병원 기습한 32명 무장 괴한, 브라질 마약왕 탈옥시켜\n\n· 32명의 무장 괴한이 볼리비아의 한 병원을 급습했습니다 (The Times of India·Latin Times)\n· 브라질 출신의 범죄 조직 우두머리가 구조됐습니다 (NDTV Profit)\n\n출처: The Times of India·Latin Times·NDTV Profit 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "볼리비아의 한 병원에 32명의 무장 괴한이 난입했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "The Times of India는 괴한들이 브라질 출신의 마약왕을 구출했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 도주 경로는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "볼리비아 병원에\n[[무장 괴한]] 32명이?",
+  "broll": [
+    "hospital building exterior",
+    "police car night"
+  ],
+  "place_en": "Bolivia"
+}
