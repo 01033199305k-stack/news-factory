@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-09-news-steven-cheung-white-house-resignation-2026",
+  "topic": "스티븐 청 백악관 통신국장 사임",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 04:43 KST",
+  "source": "CNN·Reuters·Sky News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilAFBVV95cUxOdEctODJ1Z1d0amZ4cmx5SVZ0Z1BidnhFNW1XWTUySkRRY3BVWlBOVlRwdTZxMjVOUkxNMTh6M29zYktqQjgxVTdkOUVhX0VxM25Zb0MxcXByWmNyQTVKXzRKOTliSFpnUmhFZWxVVHc5RGFzM01QLU5MeGlIV1hUbG9acU4yRFZaamlFTjBGamExSzlK",
+    "related": [
+      [
+        "Steven Cheung stepping down as Trump’s White House communications director",
+        "The Guardian"
+      ],
+      [
+        "Trump’s combative communications director plans to depart the White House",
+        "CNN"
+      ],
+      [
+        "Trump loses another White House official as top aide announces resignation",
+        "The Independent"
+      ],
+      [
+        "White House communications chief Steve Cheung to leave role",
+        "Reuters"
+      ],
+      [
+        "Trump's director of communications Steven Cheung to leave role",
+        "Sky News"
+      ]
+    ],
+    "event_key": "steven_cheung_white_house_resignation_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "스티븐 청 백악관 통신국장 사임",
+      "sub": "백악관 통신국장이 사임합니다.",
+      "chips": [
+        {
+          "k": "직책",
+          "v": "통신국장"
+        }
+      ],
+      "alt": "스티븐 청 백악관 통신국장 사임",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사임 발표",
+          "d": "스티븐 청 백악관 통신국장이 자리에서 물러난다고 외신들이 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "스티븐 청 백악관 통신국장 사임"
+      ],
+      "unconfirmed": [
+        "후임 인선 및 사임 배경"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "Reuters",
+        "Sky News",
+        "The Guardian",
+        "The Independent",
+        "2026.12.09 06:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 트럼프 백악관의 스티븐 청 통신국장이 사임합니다\n\n· 스티븐 청 백악관 통신국장이 물러납니다 (로이터·CNN)\n\n· 정치·외교 소식, 여러분은 어떻게 보십니까?\n\n출처: 로이터·CNN·가디언·인디펜던트·스카이뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "스티븐 청 백악관 통신국장이 자리에서 물러납니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 백악관 통신국장이 사임을 발표했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 후임 인선이나 사임 배경은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 인사를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "미국 백악관 인사"
+    }
+  ],
+  "hook": "백악관 통신국장\n[[스티븐 청]]의 사임",
+  "broll": [
+    "white house exterior",
+    "washington d.c. press conference"
+  ],
+  "place_en": "Washington, D.C."
+}
