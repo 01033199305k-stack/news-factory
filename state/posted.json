@@ -62407,5 +62407,57 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796768774
+  },
+  {
+    "slug": "2026-12-09-news-poland-bison-swamp-rescue-2026",
+    "event_ms": 1796759640000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 폴란드 습지에 갇힌 들소 9마리 극적으로 구조돼\n\n· 진흙에 빠진 들소들이 소방관들에 의해 안전하게 구출됐습니다 (The Guardian·Euronews.com)\n\n출처: The Guardian·Euronews.com·The Telegraph 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "폴란드"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18085349090717622",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgtEPdglBeN",
+        "kind": "carousel",
+        "at": 1796768542
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796768643
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796769810
+      },
+      "tiktok": {
+        "failed": "틱톡 게시 실패 (Buffer 6b18883599573674663d438e): An unknown error has occurred. Please retry the post again, and get in touch if this persists.",
+        "at": 1796769965
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796769965
   }
 ]
