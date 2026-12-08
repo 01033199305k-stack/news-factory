@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russia_strikes_kyiv_bridges_2026",
-    "topic": "러시아, 키이우 교량 3곳 밤새 탄도미사일 공습",
-    "slug": "2026-11-20-news-russia-strikes-kyiv-bridges-2026",
-    "cluster": "CBMiS0FVX3lxTE93b3R3MTZOLU1HQ0Z3MGF3MVpubUdRdUxPZ0hkMWNvNDBQUkRkOU9JcFJsM0hUeEdiSFBCLWR6Z1BVWjhhZ3o1NUlWNA",
-    "badge": "breaking",
-    "at": 1795154814.0988457,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "us_floats_ukraine_land_for_nato_membership_2026",
     "topic": "미국, 영토 양도 조건 우크라 나토 가입 제안",
     "slug": "2026-11-20-news-us-floats-ukraine-land-for-nato-membership-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796768494.2032402,
     "country": "폴란드",
     "category": "사고"
+  },
+  {
+    "event_key": "pakistan_afghanistan_airstrikes_retaliation_2026",
+    "topic": "파키스탄·아프간 서로 공습 보복 공격으로 양측 피해",
+    "slug": "2026-12-09-news-pakistan-afghanistan-airstrikes-retaliation-2026",
+    "cluster": "CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk",
+    "badge": "breaking",
+    "at": 1796769579.3998547,
+    "country": "파키스탄",
+    "category": "국제"
   }
 ]
