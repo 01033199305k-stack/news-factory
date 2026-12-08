@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-09-news-yeosu-chemical-research-institute-fire-2026",
+  "topic": "여수 화학연구소에서 불 인명 피해 없어",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 06:13 KST",
+  "source": "KBS 뉴스·MBC 뉴스·뉴스1 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFB6VnIxbldpaUFOTXV0MzNGTXpsaThIOXhoLUtYeUFwTl91QU5NZEM0QURDaWo5TkZWczhvYU5MdENRdnRDR25xWUViSTVwZXFWWWRWc1NabXZKWVE",
+    "related": [
+      [
+        "여수 화학연구소에서 불…밤사이 사건·사고",
+        "KBS 뉴스"
+      ],
+      [
+        "여수 한 연구기관 실증센터서 불…진화 중",
+        "뉴시스"
+      ],
+      [
+        "전남광주 여수시 화학연구소 불‥\"건조기계에서 시작\"",
+        "MBC 뉴스"
+      ],
+      [
+        "여수 한국화학연구원서 화재…소방당국 진압 중",
+        "뉴스1"
+      ],
+      [
+        "여수 화학연구소서 불…인명피해 없어",
+        "연합뉴스"
+      ]
+    ],
+    "event_key": "yeosu_chemical_research_institute_fire_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "여수 화학연구소에서 불\n[[인명 피해]] 없어",
+      "sub": "연구기관 실증센터 건조기계에서 화재 발생",
+      "chips": [
+        {
+          "k": "장소",
+          "v": "화학연구소"
+        }
+      ],
+      "alt": "여수 화학연구소에서 불 인명 피해 없어",
+      "map": {
+        "lat": 34.7546257,
+        "lon": 127.659859,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n여수",
+      "video_only": true,
+      "map": {
+        "lat": 34.7546257,
+        "lon": 127.659859,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "여수"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "화재 발생",
+          "d": "여수 화학연구소 실증센터 건조기계에서 불이 났습니다 (연합뉴스·KBS·MBC)."
+        },
+        {
+          "t": "진화 작업",
+          "d": "소방당국이 진화 작업을 벌였습니다 (뉴스1·뉴시s)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "여수 화학연구소 실증센터 화재",
+        "인명 피해 없음"
+      ],
+      "unconfirmed": [
+        "정확한 화재 원인",
+        "재산 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "뉴스1",
+        "뉴시스",
+        "연합뉴스",
+        "2026.12.09 08:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 여수 화학연구소에서 불…인명 피해 없어\n\n· 여수 한 연구기관 실증센터 건조기계에서 불이 났습니다 (연합뉴스·KBS·MBC)\n· 소방당국이 진화 작업을 벌였습니다 (뉴스1·뉴시스)\n\n출처: 연합뉴스·KBS·뉴스1·뉴시스·MBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "여수 화학연구소 실증센터에서 불이 났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "연합뉴스는 건조기계에서 시작된 불로 인명 피해는 없다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "소방당국이 진화 작업을 벌였습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 원인과 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "여수 [[화학연구소]]에서\n무슨 일이?",
+  "broll": [
+    "research laboratory interior",
+    "fire department ambulance"
+  ],
+  "place_en": "Yeosu, South Korea"
+}
