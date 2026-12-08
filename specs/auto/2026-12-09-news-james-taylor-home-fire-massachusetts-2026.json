@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-09-news-james-taylor-home-fire-massachusetts-2026",
+  "topic": "가수 제임스 테일러 저택에 대형 화재 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 03:37 KST",
+  "source": "The Guardian·The New York Times·Yahoo News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiiwFBVV95cUxQaE4xMmgzVHNZRHRyNV9SZ1JIWkU4Ql8wQ0R0TzRrbFZJTU5PMmNXeFVyUFc2M0JQdG9VTTNTR2ZnWXB5TTZqWlk2Q20wZUljcG1aX0p5ZEtHbjQxX2N5VnRYNHJUZGZEU2xGdXNiNmhZVE9Eck44SzNjTXpGVl93UktLU1FIcWwwVGpj",
+    "related": [
+      [
+        "Singer James Taylor, family safe after overnight blaze causes ‘catastrophic damage’ to Lenox home",
+        "The Boston Globe"
+      ],
+      [
+        "House of Singer James Taylor Destroyed by Fire in Massachusetts",
+        "The New York Times"
+      ],
+      [
+        "Home of James Taylor destroyed by intense fire in Massachusetts",
+        "The Guardian"
+      ],
+      [
+        "Fire destroys Massachusetts home owned by singer James Taylor",
+        "WBUR"
+      ],
+      [
+        "Fire destroys singer James Taylor’s Massachusetts home",
+        "Yahoo"
+      ]
+    ],
+    "event_key": "james_taylor_home_fire_massachusetts_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "가수 제임스 테일러 저택에\n대형 [[화재]] 발생",
+      "sub": "미국 매사추세츠주 자택 전소",
+      "chips": [],
+      "alt": "가수 제임스 테일러 저택에 대형 화재 발생",
+      "map": {
+        "lat": 42.3568223,
+        "lon": -73.2850851,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n매사추세츠주 레녹스",
+      "video_only": true,
+      "map": {
+        "lat": 42.3568223,
+        "lon": -73.2850851,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "매사추세츠주 레녹스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "화재 피해",
+          "d": "미국 매사추세츠주에 있는 가수 제임스 테일러의 자택이 화재로 큰 피해를 입었습니다 (The New York Times·가디언)."
+        },
+        {
+          "t": "안전 확인",
+          "d": "가족과 가수 제임스 테일러는 모두 무사히 대피해 안전한 상태입니다 (The Boston Globe)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "가수 제임스 테일러 자택 화재 발생",
+        "가족 및 본인 안전 확인",
+        "매사추세츠주 소재 주택 전소"
+      ],
+      "unconfirmed": [
+        "화재 원인 조사 중",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "The Boston Globe",
+        "The Guardian",
+        "The New York Times",
+        "WBUR",
+        "Yahoo",
+        "2026.12.09 05:41 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 가수 제임스 테일러 매사추세츠 자택서 대형 화재 발생\n\n· 자택이 화재로 전소되며 큰 피해를 입었습니다 (The New York Times·가디언)\n· 가수 본인과 가족은 모두 무사히 대피해 안전합니다 (The Boston Globe)\n\n출처: The New York Times·The Boston Globe·가디언 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "가수 제임스 테일러의 미국 매사추세츠주 자택에서 대형 화재가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "보스턴 글로브 등은 자택이 불에 타 큰 피해를 입었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "가수 본인과 가족은 모두 무사히 대피했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "가수 [[제임스 테일러]] 자택에서\n무슨 일이?",
+  "broll": [
+    "house fire night",
+    "firefighters responding"
+  ],
+  "place_en": "Lenox, Massachusetts"
+}

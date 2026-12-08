@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "gyeongsan_studio_fire_2026",
-    "topic": "경북 경산 원룸 불 3명 부상·19명 대피",
-    "slug": "2026-11-20-news-gyeongsan-studio-fire-2026",
-    "cluster": "CBMiZkFVX3lxTE9aeUNUMERna1U3XzlzTk1GdVFVc3V4anVtbVZGaHZLXzlkQ0x3bS1aUjFMd0NKY1JqTVhQa01YUjJ5SWluT1Y0UmdwWkNYVWJ1ZUszbllTMmlhUVZkdHdaalZJbWQ5UQ",
-    "badge": "breaking",
-    "at": 1795136876.5282218,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "wall_street_dow_tumbles_1100_points_2026",
     "topic": "미 다우 1,100포인트 급락 글로벌 기술주 동반 폭락",
     "slug": "2026-11-20-news-wall-street-dow-tumbles-1100-points-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796756021.364365,
     "country": "에스토니아",
     "category": "국제"
+  },
+  {
+    "event_key": "james_taylor_home_fire_massachusetts_2026",
+    "topic": "가수 제임스 테일러 저택에 대형 화재 발생",
+    "slug": "2026-12-09-news-james-taylor-home-fire-massachusetts-2026",
+    "cluster": "CBMiiwFBVV95cUxQaE4xMmgzVHNZRHRyNV9SZ1JIWkU4Ql8wQ0R0TzRrbFZJTU5PMmNXeFVyUFc2M0JQdG9VTTNTR2ZnWXB5TTZqWlk2Q20wZUljcG1aX0p5ZEtHbjQxX2N5VnRYNHJUZGZEU2xGdXNiNmhZVE9Eck44SzNjTXpGVl93UktLU1FIcWwwVGpj",
+    "badge": "breaking",
+    "at": 1796762496.1582882,
+    "country": "미국",
+    "category": "폭발·화재"
   }
 ]
