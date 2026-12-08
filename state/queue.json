@@ -81,10 +81,14 @@
         "permalink": "https://youtube.com/shorts/HclCh9NecRY",
         "kind": "shorts",
         "at": 1796708348
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796708770
       }
     },
     "attempts": {
-      "instagram": 2,
+      "instagram": 3,
       "tiktok": 1
     },
     "video": "video.mp4"
@@ -123,10 +127,14 @@
       "youtube": {
         "skipped": "유튜브는 한국·주요국 관련 소식만",
         "at": 1796708358
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796708770
       }
     },
     "attempts": {
-      "instagram": 2,
+      "instagram": 3,
       "tiktok": 1
     },
     "video": "video.mp4"
