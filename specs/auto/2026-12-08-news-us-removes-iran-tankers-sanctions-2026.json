@@ -1,0 +1,131 @@
+{
+  "slug": "2026-12-08-news-us-removes-iran-tankers-sanctions-2026",
+  "topic": "미국 정부, 이란 연계 유조선 8척 제재 해제",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 09:08 KST",
+  "source": "Reuters·Forth.News·IntelliNews 등 3개 매체 보도 종합",
+  "news": {
+    "id": "CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw",
+    "related": [
+      [
+        "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+        "Reuters"
+      ],
+      [
+        "US delists eight tankers including Iran-linked vessel in fourth sanctions clean-up",
+        "IntelliNews"
+      ],
+      [
+        "US Treasury Removes Eight Iran‑Linked Tankers, Expands Sanctions Modernization Effort",
+        "Forth.News"
+      ]
+    ],
+    "event_key": "us_removes_iran_tankers_sanctions_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 정부, 이란 연계 유조선\n[[8척]] 제재 해제",
+      "sub": "이란 관련 선박 대상 제재 목록에서 제외했습니다",
+      "chips": [
+        {
+          "k": "해제 규모",
+          "v": "유조선 8척"
+        }
+      ],
+      "alt": "미국 정부, 이란 연계 유조선 8척 제재 해제",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "제재 해제",
+          "d": "미국 재무부가 이란과 연계된 유조선 8척을 제재 대상에서 제외했다고 로이터 등이 보도했습니다."
+        },
+        {
+          "t": "목적",
+          "d": "이번 조치는 선박 폐기를 위한 절차를 밟기 위한 것으로 보인다고 매체들은 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이란 연계 유조선 8척 제재 해제 (로이터)",
+        "미국 재무부 발표"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "향후 추가 제재 완화 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Forth.News",
+        "IntelliNews",
+        "Reuters",
+        "2026.12.08 11:31 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 정부, 이란 연계 유조선 8척 제재 해제\n\n· 미국 재무부가 이란 관련 선박 8척을 제재 목록에서 제외했습니다 (로이터·인텔리뉴스)\n· 이번 조치는 해당 선박들의 해체 절차를 준비하기 위한 목적이라고 보도됐습니다 (로이터)\n\n어떤 영향이 있을지, 여러분은 이번 조치를 어떻게 보십니까?\n출처: 로이터·인텔리뉴스·포스뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 정부가 이란과 연계된 유조선 8척을 제재 목록에서 해제했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 이번 조치가 선박 폐기 절차를 준비하기 위한 것이라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "제재 해제 대상에 오른 선박들의 향후 처리는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 미국의 조치를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "이번 조치 어떻게 보십니까?"
+    }
+  ],
+  "hook": "미국이 풀어준\n[[유조선]] 8척은?",
+  "broll": [
+    "oil tanker sea",
+    "cargo ship port"
+  ],
+  "place_en": "Washington, DC, United States"
+}
