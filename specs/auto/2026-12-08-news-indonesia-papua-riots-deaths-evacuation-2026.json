@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-08-news-indonesia-papua-riots-deaths-evacuation-2026",
+  "topic": "인도네시아 파푸아주 유혈 폭동으로 사망 60명 넘어",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 12:11 KST",
+  "source": "BBC·The Times of India·ANTARA News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi5wFBVV95cUxNUVRXclZUQmlkcC15U0JpRnRRNDFzYjhDVXFlOTdwSGV0VS1MLXk4UEJIRWhSRk5hV3NrLUsxM0xBREJieVJUX1oxd3N6LXQ4ZVlHN0NDcm1zSE4wSm1jbDlPQk85b3hKUzhGbXg4eGhPaWZDVFd6cm9NQUd2ZUJ3X2R1bWpyRnFlZHV2NWZYdkhzUU5DR2Vfci1yRzB1anR5REdsbVBPeWV4Wl9kVGNqNEhkYmpCczlmaUlUZnlPWkRUMHYtTTNyUGhXVUhaV0IzU0ktSHg4Y2tiVUdneWN6QVRjcVRRZDjSAewBQVVfeXFMTm9wREJLTkNWUlhXRE04SFcyeFdZRDlTTWozX1JxZ0lHVzlHNG5RU3hXal9xRmRJUVhocmEySFFsVXQ2b3FWZWZ6NmdOUjBtcGc0aWtFRmJvZDNGRkJnOFBiWUdNMUE3WnZrUXU0N2ZwZW9yMFRiV2RqTWxRTUYzNXo3OW9DZkFIbWVBd2dqVlF3RmdoWGNoZ28xYlNCTWlNNDVLSE9pejVUUC1rbTVJbXNUUzAtMmZOQlJHeWJtV241Z181bS1sQ3FyLWxDM1V3NTlYblVrWlFEZm9JYS01UTJINENIdmtHeW1NRjg",
+    "related": [
+      [
+        "Over 3,600 evacuated from Indonesia's Papua as deadly riots kill over 60",
+        "The Times of India"
+      ],
+      [
+        "How deadly riots in Indonesia's Papua region unfolded",
+        "BBC"
+      ],
+      [
+        "Indonesia says evacuating hundreds from riot-hit Papuan cities",
+        "The New Indian Express"
+      ],
+      [
+        "Papua Riots 2026: 11,000 Flee Homes as Indonesia Deploys Troops & Evacuates | Firstpost Live",
+        "Firstpost"
+      ],
+      [
+        "Govt sends teams, 2 tons of medical aid to Papua strengthening service",
+        "ANTARA News"
+      ]
+    ],
+    "event_key": "indonesia_papua_riots_deaths_evacuation_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "인도네시아 파푸아주\n유혈 폭동으로 [[사망 60명 넘어]]",
+      "sub": "3,600명 이상 대피 및 의료 지원 투입",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "60명 이상"
+        },
+        {
+          "k": "대피",
+          "v": "3,600명 이상"
+        }
+      ],
+      "alt": "인도네시아 파푸아주 유혈 폭동으로 사망 60명 넘어",
+      "map": {
+        "lat": -2.4749149,
+        "lon": 138.08485,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "인도네시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "인도네시아\n파푸아",
+      "video_only": true,
+      "map": {
+        "lat": -2.4749149,
+        "lon": 138.08485,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "파푸아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "인명 피해",
+          "d": "인도네시아 파푸아 지역 유혈 폭동으로 60명 이상이 숨졌습니다 (The Times of India)"
+        },
+        {
+          "t": "주민 대피",
+          "d": "폭동을 피해 3,600명 이상이 대피했습니다 (The Times of India)"
+        },
+        {
+          "t": "정부 대응",
+          "d": "인도네시아 정부는 병력을 배치하고 의료 구호품을 보냈습니다 (Firstpost·ANTARA News)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 60명 이상",
+        "대피 3,600명 이상"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "폭동 발생 정확한 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ANTARA News",
+        "BBC",
+        "Firstpost",
+        "The New Indian Express",
+        "The Times of India",
+        "2026.12.08 13:43 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 인도네시아 파푸아 지역 유혈 폭동으로 사망자가 60명을 넘어섰습니다\n\n· 폭동으로 60명 이상이 숨지고 3,600명 넘게 대피했습니다 (The Times of India)\n· 인도네시아 정부는 군 병력을 파견하고 의료 지원에 나섰습니다 (Firstpost·ANTARA News)\n\n출처: The Times of India·Firstpost·ANTARA News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "인도네시아 파푸아 지역에서 발생한 유혈 폭동으로 60명 이상이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "타임스 오브 인도나는 폭동을 피해 3,600명 이상이 대피했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "인도네시아 정부는 군 병력을 투입하고 의료 지원품을 급파했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "인도네시아 파푸아주\n[[유혈 폭동]] 발생?",
+  "broll": [
+    "smoke city street",
+    "military truck road"
+  ],
+  "place_en": "Papua, Indonesia"
+}

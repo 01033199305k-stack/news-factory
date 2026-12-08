@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-08-news-belgium-prison-escape-daughter-clothes-2026",
+  "topic": "벨기에 교도소 수감자 딸 옷으로 위장 탈옥",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 12:40 KST",
+  "source": "BBC·Reuters·Sky News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqwFBVV95cUxQSkVIY2xZbHM3c1RseGNFMGhFU3dSNTQ2Z2ExcHRSOE1rYlFKWVBHN2hmcVFxSTVHcDJzeFhnMU96SFZmR1MyMmlHdjNoZVRoY2tkUE1JeGpGTzJ4dV9UeW1IdFpBWXlhYktMcU9IT3BrME5CMnk5NDdMNXAwNmpoNGZ2OW1zelJPdUtPOTUwcGNsMmZlREpuY2hyU1l3OXJIbGkzZ3JRODdEVGc",
+    "related": [
+      [
+        "Murderer escapes prison in Belgium after swapping clothes with daughter",
+        "Sky News"
+      ],
+      [
+        "Belgian murderer swaps clothes with daughter to escape prison",
+        "BBC"
+      ],
+      [
+        "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+        "The Guardian"
+      ],
+      [
+        "Belgium police launch hunt for woman who escaped prison disguised as daughter",
+        "Reuters"
+      ],
+      [
+        "Murderer allegedly breaks out of prison by posing as her own child",
+        "The Independent"
+      ]
+    ],
+    "event_key": "belgium_prison_escape_daughter_clothes_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "벨기에 교도소 수감자\n딸 옷으로 [[위장 탈옥]]",
+      "sub": "벨기에 경찰, 탈옥한 수감자 추적 중",
+      "chips": [
+        {
+          "k": "장소",
+          "v": "벨기에"
+        }
+      ],
+      "alt": "벨기에 교도소 수감자 딸 옷으로 위장 탈옥",
+      "map": {
+        "lat": 50.8467372,
+        "lon": 4.352493,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "벨기에"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "벨기에",
+      "video_only": true,
+      "map": {
+        "lat": 50.8467372,
+        "lon": 4.352493,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "벨기에"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "탈옥 수법",
+          "d": "딸과 옷을 바꿔 입고 교도소를 빠져나갔습니다 (Sky News·BBC)"
+        },
+        {
+          "t": "경찰 대응",
+          "d": "벨기에 경찰은 탈옥한 여성을 추적에 나섰습니다 (Reuters)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "딸과 의복 교환 탈옥",
+        "벨기에 경찰 추적 중"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 탈옥 경로 및 공범 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Reuters",
+        "Sky News",
+        "The Guardian",
+        "The Independent",
+        "2026.12.08 13:43 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 벨기에 교도소에서 수감자가 딸로 위장해 탈옥했습니다\n\n· 딸과 옷을 바꿔 입는 수법으로 교도소를 빠져나갔습니다 (Sky News·BBC)\n· 벨기에 경찰은 탈옥한 여성을 쫓고 있습니다 (Reuters)\n\n출처: Sky News·BBC·Reuters 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "벨기에의 한 교도소에서 수감자가 딸로 위장해 탈옥했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC 등 외신은 수감자가 딸과 옷을 바꿔 입고 교도소를 빠져나갔다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "벨기에 경찰은 행방을 쫓고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "벨기에 교도소에서\n[[딸 옷으로]] 탈옥?",
+  "broll": [
+    "prison exterior fence",
+    "police car blue lights"
+  ],
+  "place_en": "Brussels, Belgium"
+}
