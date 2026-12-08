@@ -1,51 +1,5 @@
 [
   {
-    "slug": "2026-12-08-news-bolivia-hospital-storm-drug-lord-free",
-    "event_ms": 1796703840000,
-    "category": "기타 사건",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 볼리비아 병원 기습한 32명 무장 괴한, 브라질 마약왕 탈옥시켜\n\n· 32명의 무장 괴한이 볼리비아의 한 병원을 급습했습니다 (The Times of India·Latin Times)\n· 브라질 출신의 범죄 조직 우두머리가 구조됐습니다 (NDTV Profit)\n\n출처: The Times of India·Latin Times·NDTV Profit 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "기타 사건",
-      "볼리비아"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18016818317991063",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DgrP4jgkfJd",
-        "kind": "carousel",
-        "at": 1796707539
-      },
-      "youtube": {
-        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
-        "at": 1796707658
-      },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796708733
-      }
-    },
-    "attempts": {
-      "instagram": 3,
-      "tiktok": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-12-08-news-australia-spy-arrest-china-2026",
     "event_ms": 1796700632000,
     "category": "국제",
@@ -89,7 +43,7 @@
     },
     "attempts": {
       "instagram": 3,
-      "tiktok": 1
+      "tiktok": 2
     },
     "video": "video.mp4"
   },
@@ -135,7 +89,7 @@
     },
     "attempts": {
       "instagram": 3,
-      "tiktok": 1
+      "tiktok": 2
     },
     "video": "video.mp4"
   }
