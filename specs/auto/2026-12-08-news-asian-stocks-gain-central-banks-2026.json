@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-08-news-asian-stocks-gain-central-banks-2026",
+  "topic": "아시아 증시 상승 월스트리트 하락세 딛고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 15:51 KST",
+  "source": "AP News·Reuters·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ",
+    "related": [
+      [
+        "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+        "Reuters"
+      ],
+      [
+        "Asian Stocks Broadly Gain, Shrugging off Wall Street Losses",
+        "WSJ"
+      ],
+      [
+        "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+        "LancasterOnline"
+      ],
+      [
+        "Asia stocks rise cautiously as AI jitters persist; RBA holds rates",
+        "Investing.com"
+      ],
+      [
+        "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+        "AP News"
+      ]
+    ],
+    "event_key": "asian_stocks_gain_central_banks_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아시아 증시 [[상승]]\n월스트리트 하락세 딛고",
+      "sub": "중앙은행 정책 주목하며 주요국 주가 상승세",
+      "chips": [
+        {
+          "k": "증시",
+          "v": "상승"
+        }
+      ],
+      "alt": "아시아 증시 상승 월스트리트 하락세 딛고",
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "일본"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "일본\n도쿄",
+      "video_only": true,
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "도쿄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "월스트리트 영향",
+          "d": "엔비디아 등 인공지능 주식의 하락으로 월스트리트가 밀린 영향을 받았다고 AP통신 등이 보도했습니다."
+        },
+        {
+          "t": "중앙은행 초점",
+          "d": "중앙은행들의 행보에 시장이 주목하고 있다고 로이터통신이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "아시아 증시 상승세 (로이터·WSJ·AP통신)",
+        "유가 및 호주 달러 하락 (로이터통신)"
+      ],
+      "unconfirmed": [
+        "미국 증시 하락세의 향후 아시아 시장 파급 효과"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Investing.com",
+        "LancasterOnline",
+        "Reuters",
+        "WSJ",
+        "2026.12.08 17:21 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아시아 증시가 월스트리트 하락세를 딛고 상승했습니다\n\n· 엔비디아 등 AI 주식 하락 여파를 거치며 주요국 주가가 올랐다고 AP통신 등이 보도했습니다\n· 중앙은행들의 정책 방향에 시장의 관심이 집중되고 있습니다 (로이터·Investing.com)\n\n여러분은 최근 글로벌 증시 흐름, 어떻게 보십니까?\n\n출처: 로이터·WSJ·AP통신 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아시아 증시가 월스트리트의 하락세를 딛고 상승했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "엔비디아 등 인공지능 주식의 부진으로 미국 시장이 밀린 영향을 받았다고 AP통신이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "중앙은행들의 통화 정책 방향에 시장의 관심이 집중되고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 최근 글로벌 증시의 흐름, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "향후 증시 전망은?"
+    }
+  ],
+  "hook": "아시아 증시가 [[상승한]]\n이유는?",
+  "broll": [
+    "stock exchange screen",
+    "financial district building"
+  ],
+  "place_en": "Tokyo, Japan"
+}

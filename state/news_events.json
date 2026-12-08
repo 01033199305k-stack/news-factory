@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "c5",
-    "topic": "미국·중국·러시아 정상 회담 Apec 계기 첫 회동",
-    "slug": "2026-11-19-news-c5",
-    "cluster": "CBMiVkFVX3lxTE1JaDV1Q0dGNjZ3bW8xZEFsR3hsRzFlb1dFUGFoUFlxejBDaUNyeHZqRnpyZkRTTkhHSWFNU2IxeWhoV0M0c1p5ZEcyMmRFMmpJb2R2TmxB",
-    "badge": "brief",
-    "at": 1795054577.6486707,
-    "country": "중국",
-    "category": "국제"
-  },
-  {
     "event_key": "nvidia_jensen_huang_board_dispute_2026",
     "topic": "엔비디아 이사회 분열 젠슨 황 복귀 촉구 확산",
     "slug": "2026-11-19-news-nvidia-jensen-huang-board-dispute-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796708082.9154723,
     "country": "아프가니스탄",
     "category": "국제"
+  },
+  {
+    "event_key": "asian_stocks_gain_central_banks_2026",
+    "topic": "아시아 증시 상승 월스트리트 하락세 딛고",
+    "slug": "2026-12-08-news-asian-stocks-gain-central-banks-2026",
+    "cluster": "CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ",
+    "badge": "breaking",
+    "at": 1796718120.0046277,
+    "country": "일본",
+    "category": "경제·과학"
   }
 ]
