@@ -62243,5 +62243,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796756789
+  },
+  {
+    "slug": "2026-12-09-news-james-taylor-home-fire-massachusetts-2026",
+    "event_ms": 1796755068000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 가수 제임스 테일러 매사추세츠 자택서 대형 화재 발생\n\n· 자택이 화재로 전소되며 큰 피해를 입었습니다 (The New York Times·가디언)\n· 가수 본인과 가족은 모두 무사히 대피해 안전합니다 (The Boston Globe)\n\n출처: The New York Times·The Boston Globe·가디언 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "폭발화재",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18092452907291540",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgs4zYcAVc3",
+        "kind": "carousel",
+        "at": 1796762548
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1796762654
+      },
+      "tiktok": {
+        "id": "7717036838984191240",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717036838984191240",
+        "kind": "video",
+        "at": 1796762776
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796763488
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796763488
   }
 ]
