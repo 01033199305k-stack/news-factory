@@ -1,0 +1,138 @@
+{
+  "slug": "2026-12-08-news-gangwon-heavy-snow-warning-2026",
+  "topic": "강원 산지 초겨울 이례적 폭설 모레까지 최대 70cm 이상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.08 21:16 KST",
+  "source": "KBS 뉴스·YTN·경기일보 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE50VXpraFNadEFacWtxbUZxZC1lbWVEakFSYnBlR3lJR3VJRE0yQVdudmQ1UnpRWW53OUdFbndOX0tQRzhQZFJHZHdTZjFhenk1ZTdURTlJM0RGN28",
+    "related": [
+      [
+        "강원 산지 초겨울 이례적 폭설 예고…최대 70cm↑",
+        "KBS 뉴스"
+      ],
+      [
+        "장마가 눈폭탄으로 바뀐다…70㎝ ‘무거운 눈’ 비상 걸린 이곳",
+        "중앙일보"
+      ],
+      [
+        "[오늘 날씨] 그칠 줄 모르는 겨울비…출근길 또 우산 챙기세요",
+        "경기일보"
+      ],
+      [
+        "강원 산간 대설경보 발령...모레까지 70cm 이상 폭설",
+        "YTN"
+      ],
+      [
+        "강원산지 초겨울 이례적 폭설 예고…모레까지 최대 70cm↑",
+        "KBS 뉴스"
+      ]
+    ],
+    "event_key": "gangwon_heavy_snow_warning_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "강원 산지 초겨울 이례적 폭설\n모레까지 최대 [[70cm]] 이상",
+      "sub": "대설경보 발령…무거운 눈으로 비상",
+      "chips": [
+        {
+          "k": "적설량",
+          "v": "70cm 이상"
+        },
+        {
+          "k": "특보",
+          "v": "대설경보"
+        }
+      ],
+      "alt": "강원 산지 초겨울 이례적 폭설 모레까지 최대 70cm 이상",
+      "map": {
+        "lat": 37.7725252,
+        "lon": 128.3820739,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n강원도",
+      "video_only": true,
+      "map": {
+        "lat": 37.7725252,
+        "lon": 128.3820739,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "강원도"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대설경보 발령",
+          "d": "강원 산간 지역에 대설경보가 내려졌습니다 (KBS·YTN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "최대 70cm 이상 폭설 예고 (KBS·중앙일보·YTN)",
+        "강원 산간 대설경보 발령 (YTN)"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 및 교통 통제 상황"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "YTN",
+        "경기일보",
+        "중앙일보",
+        "2026.12.09 00:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 강원 산지 초겨울 이례적 폭설로 모레까지 최대 [[70cm]] 이상 쌓입니다\n\n· 강원 산간 지역에 대설경보가 발령됐습니다 (KBS·YTN)\n\n출처: KBS·중앙일보·YTN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "강원 산간에 초겨울 이례적인 폭설이 예고됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "모레까지 최대 70센티미터 이상의 눈이 쌓일 것으로 보입니다.",
+      "card": "points"
+    },
+    {
+      "text": "현재 강원 산간에는 대설경보가 발령되었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 상황과 교통 통제 정보는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "강원 산지에\n[[폭설]] 내린 이유는?",
+  "broll": [
+    "snow covered mountains",
+    "heavy snow road"
+  ],
+  "place_en": "Gangwon-do, South Korea"
+}

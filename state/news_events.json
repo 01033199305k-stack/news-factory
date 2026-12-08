@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "florida_historic_flooding_schools_closed_2026",
-    "topic": "미 플로리다 기습 폭우 도로 침수·학교 휴교",
-    "slug": "2026-11-19-news-florida-historic-flooding-schools-closed-2026",
-    "cluster": "CBMigwFBVV95cUxQV0NxeURtekl6aG5EMGVrdG50UHR6ZXhIaWQwN25mTE5ldVVtMkJDb3FxWTgxVlZPbmt2SDV3a2duckdwYk1ncVAyT2hNM2tKeXVXaHVUdXpNbDNIMlZRQmN4cHVhaGxzWjNYelN6NHRieHVBZFpsQUpLUWg4YVM5V1JUSQ",
-    "badge": "breaking",
-    "at": 1795108482.6455219,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "cheonan_disabled_child_abuse_death_2026",
     "topic": "천안서 발달장애 아동 학대 사망 정황",
     "slug": "2026-11-20-news-cheonan-disabled-child-abuse-death-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796742087.9194975,
     "country": "카타르",
     "category": "국제"
+  },
+  {
+    "event_key": "gangwon_heavy_snow_warning_2026",
+    "topic": "강원 산지 초겨울 이례적 폭설 모레까지 최대 70cm 이상",
+    "slug": "2026-12-08-news-gangwon-heavy-snow-warning-2026",
+    "cluster": "CBMiW0FVX3lxTE50VXpraFNadEFacWtxbUZxZC1lbWVEakFSYnBlR3lJR3VJRE0yQVdudmQ1UnpRWW53OUdFbndOX0tQRzhQZFJHZHdTZjFhenk1ZTdURTlJM0RGN28",
+    "badge": "breaking",
+    "at": 1796742689.662134,
+    "country": "대한민국",
+    "category": "재난"
   }
 ]
