@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "c4_cte_blood_test_research",
-    "topic": "생존 환자 CTE 진단 가능한 혈액 검사 연구 결과 발표",
-    "slug": "2026-11-20-news-c4-cte-blood-test-research",
-    "cluster": "CBMifEFVX3lxTE43Y1dZN2pYZExyRlZfLXpYckxjTnZxWWkySjRRUE5wNkN3SS1qYlM5TTBvVVVmVFdoNjJCODVFRksxXzdOcE55d1Q2VGxPekljZG91TFlNdE9HOEFzaHc4NjJheC1zczNKeW51dWhGamh4cEFXbHNnSEJKMnk",
-    "badge": "breaking",
-    "at": 1795129714.2241442,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "gyeongsan_studio_fire_2026",
     "topic": "경북 경산 원룸 불 3명 부상·19명 대피",
     "slug": "2026-11-20-news-gyeongsan-studio-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796750693.851779,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "estonia_uk_troops_trenches_2026",
+    "topic": "유럽 국경 지키려 영국군 에스토니아에 참호 파고 있다",
+    "slug": "2026-12-09-news-estonia-uk-troops-trenches-2026",
+    "cluster": "CBMiW0FVX3lxTE9ONDdaMy0xTGlsbXhSZTk4TmVnaTY2SGs5Vk9QWXVRT0xWWTlsRE1jalFqblR6VTVzQ1I1TWdmd014X2UzMWdDUjJaVnlFSThfZE8zaDg2QjR6OEU",
+    "badge": "breaking",
+    "at": 1796756021.364365,
+    "country": "에스토니아",
+    "category": "국제"
   }
 ]

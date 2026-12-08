@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-09-news-estonia-uk-troops-trenches-2026",
+  "topic": "유럽 국경 지키려 영국군 에스토니아에 참호 파고 있다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 02:18 KST",
+  "source": "BBC·Sky News·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE9ONDdaMy0xTGlsbXhSZTk4TmVnaTY2SGs5Vk9QWXVRT0xWWTlsRE1jalFqblR6VTVzQ1I1TWdmd014X2UzMWdDUjJaVnlFSThfZE8zaDg2QjR6OEU",
+    "related": [
+      [
+        "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+        "BBC"
+      ],
+      [
+        "UK troops dig trenches in Estonia to ‘deter Russian aggression’",
+        "The Guardian"
+      ],
+      [
+        "Royal Engineers dig trenches to protect Europe’s border from Russia",
+        "The Telegraph"
+      ],
+      [
+        "Nato digs in as Estonia warns war with Russia could come by 2028",
+        "The Times"
+      ],
+      [
+        "UK troops dig trenches on Estonia's border to counter possible Russian attacks",
+        "Sky News"
+      ]
+    ],
+    "event_key": "estonia_uk_troops_trenches_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "유럽 국경 지키려\n영국군 [[에스토니아]]에 참호 파고 있다",
+      "sub": "러시아의 잠재적 공격 억제 목적",
+      "chips": [
+        {
+          "k": "파견",
+          "v": "영국군"
+        },
+        {
+          "k": "목적",
+          "v": "러시아 억제"
+        }
+      ],
+      "alt": "유럽 국경 지키려 영국군 에스토니아에 참호 파고 있다",
+      "map": {
+        "lat": 57.8395806,
+        "lon": 27.6515068,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "에스토니아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "에스토니아\n국경 지역",
+      "video_only": true,
+      "map": {
+        "lat": 57.8395806,
+        "lon": 27.6515068,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "국경 지역"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "참호 작업",
+          "d": "영국 왕립공병대가 에스토니아 국경에 참호를 파고 있습니다 (가디언·더 타임스)."
+        },
+        {
+          "t": "경고",
+          "d": "에스토니아는 러시아와의 전쟁이 올 수 있다고 경고했습니다 (더 타임스·스카이 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국군 에스토니아 참호 구축",
+        "러시아의 공격 억제 목적"
+      ],
+      "unconfirmed": [
+        "러시아의 구체적 공격 시점",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Sky News",
+        "The Guardian",
+        "The Telegraph",
+        "The Times",
+        "2026.12.09 03:53 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 유럽 국경 지키려 영국군 에스토니아에 참호 파고 있습니다\n\n· 영국 왕립공병대가 에스토니아 국경에 참호를 구축하고 있습니다 (가디언·더 타임스)\n· 에스토니아는 러시아와의 전쟁이 올 수 있다고 경고했습니다 (더 타임스·스카이 뉴스)\n\n여러분은 러시아와 나토의 긴장 고조, 어떻게 보십니까?\n출처: 가디언·더 타임스·스카이 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "유럽 국경을 지키기 위해 영국군이 에스토니아에 참호를 파고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언과 더 타임스는 영국 왕립공병대가 러시아의 공격을 억제하기 위해 이 작업을 벌이고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "에스토니아는 러시아와의 전쟁이 다가올 수 있다고 경고했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "러시아의 구체적인 공격 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 나토와 러시아의 대치 국면, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "유럽 국경에\n[[참호]]를 파는 이유",
+  "broll": [
+    "soldiers digging trenches",
+    "military border fence"
+  ],
+  "place_en": "Estonia border"
+}
