@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-09-news-iran-government-shutdown-fuel",
+  "topic": "이란, 연료 부족과 독감 확산에 정부 기관 전면 폐쇄",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 20:08 KST",
+  "source": "BBC·The Guardian·The Hindu 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi8AFBVV95cUxQSHZNUnBfTFdGMm5Lbi1nTkZlNWwtbmpFS2dhQWNGTm9FaG9ramNnYUJROU8tMm1lSHpBemQyVWJCRXpqS05vMW9BVk56TkhhXzVkalBMZXhKOC01c2RhSldnWHQ2WmJIZ0FWVS1fTDRZaWVYbFNIYTlzSkhua2stVDlHbFJYWl9hWXBXWnprTktzQXc0VzNBd0lWcTJic0VzbVR6d3FzVFFKbHdYRjNmWFY0eC1mTVhrUHFHdDFfakROX1R5Tllzb1pVaEdwVzdjTGFYQ1VCTGFUSXA2SGxfWG0yS3B1T21NZkJNbHlyZznSAfYBQVVfeXFMTmRONkM4TU8yU2NFOVRUV05lUHIzMm5uUmxRR29BME1KeW1JX1Z5RGZRRnl3Uk5VVTViWlJaLU5fSG5pdUwwblJjWC1GdEcteFlyOWFrcG94cVViSnFHSWJUSUs0UnE2by0zV0NfZWt6SXd0MnN2SHE2YjE1ejZFcnF2RjNvWDVPa1dRUXJOb2RqU2dFaGNobDc4azVzNktJRXJuejVkUTN0TUVmVUlXM2dCSDVIUlUwSV9ZY0VOLWVUcXJ1UXZkanVMd2pTNm5pLUVfbkE4elVKb2gyOG4tWHR4SkRnWFVHaHQ4Q0hkeDlFQlB6cS1R",
+    "related": [
+      [
+        "Iran shuts down government to save fuel as US claims economic pressure has brought Tehran ‘to the...",
+        "Moneycontrol.com"
+      ],
+      [
+        "Iran in public shutdown over flu outbreak and gas shortages",
+        "BBC"
+      ],
+      [
+        "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+        "The Guardian"
+      ],
+      [
+        "Iran Shuts Down to Contend With Flu and Energy Crisis",
+        "The New York Times"
+      ],
+      [
+        "Iran declares December 9 a public holiday to conserve fuel",
+        "The Hindu"
+      ]
+    ],
+    "event_key": "iran_government_shutdown_fuel"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이란, 연료 부족과 독감 확산에 [[정부 기관]] 전면 폐쇄",
+      "sub": "에너지난과 보건 위기로 공공 업무가 중단됐습니다",
+      "chips": [],
+      "alt": "이란, 연료 부족과 독감 확산에 정부 기관 전면 폐쇄",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "조치 내용",
+          "d": "연료 절약을 위해 정부 기관과 기업 등 공공 장소를 닫았습니다 (가디언)"
+        },
+        {
+          "t": "배경",
+          "d": "전쟁으로 인한 에너지 공급난과 독감 확산이 겹쳤습니다 (가디언·BBC·뉴욕타임스)"
+        },
+        {
+          "t": "미국 측 입장",
+          "d": "미국은 경제적 압박이 테헤란을 압박했다고 주장했습니다 (머니컨트롤)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이란 정부 기관 및 기업 휴업 (가디언)",
+        "에너지난 및 독감 확산 (BBC)"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 및 향후 운영 일정",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Moneycontrol.com",
+        "The Guardian",
+        "The Hindu",
+        "The New York Times",
+        "2026.12.09 22:42 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이란이 연료 부족과 독감 확산으로 정부 기관을 전면 폐쇄했습니다\n\n· 연료를 절약하기 위해 정부 사무실과 기업들의 문을 닫았습니다 (가디언)\n· 전쟁으로 인한 에너지 공급 차질과 독감 확산이 겹쳤습니다 (가디언·BBC·뉴욕타임스)\n· 미국은 경제적 압박이 이란을 압박했다고 주장했습니다 (머니컨트롤)\n\n여러분은 이번 조치가 중동 정세에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: 가디언·BBC·뉴욕타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란이 연료 부족과 독감 확산으로 정부 기관을 전면 폐쇄했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언 등은 연료를 절약하기 위해 정부 사무실과 기업들의 문을 닫았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "전쟁으로 인한 에너지 공급 차질이 겹친 것으로 나타났습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 업무 재개 일정은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 이란의 조치가 중동 정세에 어떤 영향을 미칠 것으로 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "연료 부족과 독감에\n[[이란]]이 내린 조치는?",
+  "broll": [
+    "empty government building street",
+    "fuel storage facility"
+  ],
+  "place_en": "Tehran, Iran"
+}

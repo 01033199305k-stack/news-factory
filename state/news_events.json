@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "taean_haegangho_missing_fishing_boat_2026",
-    "topic": "태안 해역 실종 어선 수색 사흘째 부이 발견",
-    "slug": "2026-11-21-news-taean-haegangho-missing-fishing-boat-2026",
-    "cluster": "CBMiWkFVX3lxTFBKdUllTTV6VkZ1Zzl3akRzVVZxMlQxLTVHYkpHUldjbUNDNmNJelFfOGhaVEF0WS1kWDUxUlAtUjdmMldXM0dqX2VUUWVjclJoSlZNUTAxSFRxZw",
-    "badge": "breaking",
-    "at": 1795228712.4227457,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "pancreatic_cancer_new_drug_trial_2026",
     "topic": "췌장암 신약 임상서 90% 환자 종양 축소",
     "slug": "2026-11-21-news-pancreatic-cancer-new-drug-trial-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1796820164.2034307,
     "country": "이스라엘",
+    "category": "국제"
+  },
+  {
+    "event_key": "iran_government_shutdown_fuel",
+    "topic": "이란, 연료 부족과 독감 확산에 정부 기관 전면 폐쇄",
+    "slug": "2026-12-09-news-iran-government-shutdown-fuel",
+    "cluster": "CBMi8AFBVV95cUxQSHZNUnBfTFdGMm5Lbi1nTkZlNWwtbmpFS2dhQWNGTm9FaG9ramNnYUJROU8tMm1lSHpBemQyVWJCRXpqS05vMW9BVk56TkhhXzVkalBMZXhKOC01c2RhSldnWHQ2WmJIZ0FWVS1fTDRZaWVYbFNIYTlzSkhua2stVDlHbFJYWl9hWXBXWnprTktzQXc0VzNBd0lWcTJic0VzbVR6d3FzVFFKbHdYRjNmWFY0eC1mTVhrUHFHdDFfakROX1R5Tllzb1pVaEdwVzdjTGFYQ1VCTGFUSXA2SGxfWG0yS3B1T21NZkJNbHlyZznSAfYBQVVfeXFMTmRONkM4TU8yU2NFOVRUV05lUHIzMm5uUmxRR29BME1KeW1JX1Z5RGZRRnl3Uk5VVTViWlJaLU5fSG5pdUwwblJjWC1GdEcteFlyOWFrcG94cVViSnFHSWJUSUs0UnE2by0zV0NfZWt6SXd0MnN2SHE2YjE1ejZFcnF2RjNvWDVPa1dRUXJOb2RqU2dFaGNobDc4azVzNktJRXJuejVkUTN0TUVmVUlXM2dCSDVIUlUwSV9ZY0VOLWVUcXJ1UXZkanVMd2pTNm5pLUVfbkE4elVKb2gyOG4tWHR4SkRnWFVHaHQ4Q0hkeDlFQlB6cS1R",
+    "badge": "breaking",
+    "at": 1796823777.4344637,
+    "country": "이란",
     "category": "국제"
   }
 ]
