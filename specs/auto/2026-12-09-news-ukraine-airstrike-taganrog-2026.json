@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-09-news-ukraine-airstrike-taganrog-2026",
+  "topic": "우크라이나, 러 항구도시 타간로크 공습 사상자 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 21:29 KST",
+  "source": "France 24·Medianews.az·Operativ Məlumat Mərkəzi 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiwgFBVV95cUxPQ3VKeGFKMEZONkZnY003eFEzOGE4Q1V5ZF9ETFp0a0F4M0d6Y0tVLW10OUFVZVh5MUo2WEpUWnlPTmNKZnVXRlpncFZKVFpJY0tqR1dQdnBOS3I4Q09mVldCZVV5QmlpX0pEMHlBVWVIZ1JNM3JsM3kydUZFdlVBTk5ZUVMweUNNMkt2Q1dfbmM2YWVlelYyQnlpeTlrRzFndGF1Tm85andTZ28wSFZSUnNxMFBxYjA1clFDaEZTeGtCQQ",
+    "related": [
+      [
+        "Multiple People Killed in ‘Major’ Ukrainian Strike on Taganrog, Officials Say",
+        "The Moscow Times"
+      ],
+      [
+        "Taganrozhtsev urged to observe security measures because of the air defense · EIA",
+        "eia.media"
+      ],
+      [
+        "27 people taken to hospital after attack in Taganrog",
+        "Operativ Məlumat Mərkəzi"
+      ],
+      [
+        "Ukraine hit Taganrog: There are dead and injured people.",
+        "Medianews.az"
+      ],
+      [
+        "Ukrainian air strike hits Russian port city of Taganrog, local governor says",
+        "France 24"
+      ]
+    ],
+    "event_key": "ukraine_airstrike_taganrog_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라이나, 러 항구도시 [[타간로크]] 공습\n사상자 발생",
+      "sub": "러시아 본토 타간로크 지역에 공습이 발생해 인명 피해가 보고됐습니다.",
+      "chips": [],
+      "alt": "우크라이나, 러 항구도시 타간로크 공습 사상자 발생",
+      "map": {
+        "lat": 47.215495,
+        "lon": 38.928362,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n타간로크",
+      "video_only": true,
+      "map": {
+        "lat": 47.215495,
+        "lon": 38.928362,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "타간로크"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사상자 발생",
+          "d": "공습으로 인해 여러 명이 사망하고 27명이 병원으로 이송됐습니다 (모스크바 타임스·Operativ Məlumat Mərkəzi)."
+        },
+        {
+          "t": "러시아 측 대응",
+          "d": "러시아 당국은 현지 주민들에게 방공망 작동에 따른 보안 조치를 준수할 것을 당부했습니다 (EIA)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "우크라이나의 타간로크 공습",
+        "사망자 및 다수 부상자 발생"
+      ],
+      "unconfirmed": [
+        "정확한 사망자 수",
+        "우크라이나 측 공식 입장"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "France 24",
+        "Medianews.az",
+        "Operativ Məlumat Mərkəzi",
+        "The Moscow Times",
+        "eia.media",
+        "2026.12.09 23:43 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라이나가 러시아 타간로크를 공습해 다수의 사상자가 발생했습니다.\n\n· 이번 공격으로 현지에서 여러 명이 숨지고 27명이 병원으로 옮겨졌습니다 (모스크바 타임스·Operativ Məlumat Mərkəzi).\n· 러시아 당국은 주민들에게 공습 경보 및 보안 수칙을 철저히 준수할 것을 요청했습니다 (EIA).\n\n출처: 모스크바 타임스·EIA·Operativ Məlumat Mərkəzi·Medianews.az·프랑스 24 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나가 러시아 본토 타간로크 지역을 공습해 사상자가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 공습으로 여러 명이 숨지고 27명이 병원으로 이송됐다고 보도됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지 러시아 당국은 주민들에게 보안 조치를 준수할 것을 당부했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사망자 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "러시아 [[타간로크]]에\n날아든 폭격",
+  "broll": [
+    "city street",
+    "emergency vehicle"
+  ],
+  "place_en": "Taganrog, Russia"
+}
