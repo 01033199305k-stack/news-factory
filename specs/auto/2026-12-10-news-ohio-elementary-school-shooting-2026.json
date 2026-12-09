@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-10-news-ohio-elementary-school-shooting-2026",
+  "topic": "미 오하이오주 초등학교 밖 총격으로 여아 2명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 02:04 KST",
+  "source": "CBS News·The Guardian·10TV 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimwFBVV95cUxORzV5ZTFIUmQxZUFEUDUtMy03Vmo0WlZ1MTFYYjZ0N0Y2QWktREtsUXVkQUpudHFUcllSMnpZV0VIckpha3pZdGRwNlpDWnExV3NhUVlVck5NZ3pGWndqd0lwRFlyTzFlbTFSMnpvaXR6N0tXREd5RjdhZHFRRHJlY3lWM2M5S3pERnF3bzNqeFRhM1NjSmJ3VUd0cw",
+    "related": [
+      [
+        "Woman fatally shoots 2 girls outside Ohio elementary school, police say",
+        "CBS News"
+      ],
+      [
+        "Police identify 2 girls killed, suspect in shooting outside Weinland Park Elementary School",
+        "10TV"
+      ],
+      [
+        "News conference gets emotional as city leaders express anger, frustration",
+        "WSYX"
+      ],
+      [
+        "Ohio mother allegedly shoots dead two girls in altercation with her daughter",
+        "The Guardian"
+      ],
+      [
+        "Two girls dead in shooting near Columbus elementary school",
+        "NBC4 WCMH-TV"
+      ]
+    ],
+    "event_key": "ohio_elementary_school_shooting_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 오하이오주 초등학교 밖 총격으로\n[[여아 2명]] 사망",
+      "sub": "용의자 여성 신원 확인",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        }
+      ],
+      "alt": "미 오하이오주 초등학교 밖 총격으로 여아 2명 사망",
+      "map": {
+        "lat": 39.9622601,
+        "lon": -83.0007065,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n오하이오주 콜럼버스",
+      "video_only": true,
+      "map": {
+        "lat": 39.9622601,
+        "lon": -83.0007065,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "오하이오주 콜럼버스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "장소",
+          "d": "오하이오주 초등학교 인근에서 사건이 발생했습니다 (CBS 뉴스·가디언)."
+        },
+        {
+          "t": "용의자",
+          "d": "총격을 가한 용의자는 여성으로 확인됐습니다 (가디언)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "여아 2명 사망 (CBS 뉴스)",
+        "초등학교 인근 발생 (NBC4)",
+        "여성 용의자 신원 확인"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 범행 동기",
+        "피해자와 용의자의 관계"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "10TV",
+        "CBS News",
+        "NBC4 WCMH-TV",
+        "The Guardian",
+        "WSYX",
+        "2026.12.10 02:42 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 오하이오주 초등학교 밖 총격으로 여아 2명 사망\n\n· 오하이오주 초등학교 인근에서 총격 사건 발생 (CBS 뉴스·가디언)\n· 총을 발사한 용의자 여성 확인 (가디언)\n\n출처: CBS 뉴스·가디언·NBC4 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 오하이오주의 한 초등학교 밖에서 총격으로 어린이 2명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS 뉴스는 학교 인근에서 사건이 발생했다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "총을 쏜 용의자는 여성이었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "오하이오주 [[초등학교]] 밖에서\n벌어진 일은?",
+  "broll": [
+    "elementary school exterior",
+    "police tape street"
+  ],
+  "place_en": "Columbus, Ohio, USA"
+}

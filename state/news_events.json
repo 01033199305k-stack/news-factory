@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "iraq_basra_power_plant_explosion_2026",
-    "topic": "이라크 바스라 발전소에서 폭발·화재 발생",
-    "slug": "2026-11-21-news-iraq-basra-power-plant-explosion-2026",
-    "cluster": "CBMirgFBVV95cUxNS09WSFZPbGR3SkNhZzFFMUFEU0o5QmVkRFVEdWJUOXNaMDBDLWV3a0Fhb1E4WjNXQlU4WUtrMDc3S29NQkMzazA0MlV0Y0hPV2tjWmhPQmZpMG1nLWFvR055Yl94QTZfd1VmZjZTYUJxbzZhNjU0MU0wNUFva1BveW9uSm5sOVVsX2VPZXhtRjZGc1ZHSG54eDFjRXgxWE04T2wybGZfc0Juc1ZpRkE",
-    "badge": "breaking",
-    "at": 1795256558.245048,
-    "country": "이라크",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "mexico_cartel_leader_el_chapo_isidro_captured_2026",
     "topic": "멕시코 군부 작전 중 마약왕 이시드로 체포",
     "slug": "2026-11-21-news-mexico-cartel-leader-el-chapo-isidro-captured-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796836748.4259772,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "ohio_elementary_school_shooting_2026",
+    "topic": "미 오하이오주 초등학교 밖 총격으로 여아 2명 사망",
+    "slug": "2026-12-10-news-ohio-elementary-school-shooting-2026",
+    "cluster": "CBMimwFBVV95cUxORzV5ZTFIUmQxZUFEUDUtMy03Vmo0WlZ1MTFYYjZ0N0Y2QWktREtsUXVkQUpudHFUcllSMnpZV0VIckpha3pZdGRwNlpDWnExV3NhUVlVck5NZ3pGWndqd0lwRFlyTzFlbTFSMnpvaXR6N0tXREd5RjdhZHFRRHJlY3lWM2M5S3pERnF3bzNqeFRhM1NjSmJ3VUd0cw",
+    "badge": "breaking",
+    "at": 1796838167.5387344,
+    "country": "미국",
+    "category": "총격·테러"
   }
 ]
