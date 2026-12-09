@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "south_korea_ai_cheating_exam_2026",
-    "topic": "수능 시험장서 적발된 인공지능 부정행위",
-    "slug": "2026-11-20-news-south-korea-ai-cheating-exam-2026",
-    "cluster": "CBMiXkFVX3lxTE14S3gxd05rQ3lzZ2FRVHpTcGpnRExCUVdSd21hNXdudkl2SEdOZXVMT3dtOHNDTmpPdXFuZGVtb1NZRHR6MkNfdEVNQlo1eDJyd0pVbWVvQi1LNEpWbnc",
-    "badge": "breaking",
-    "at": 1795180138.4731538,
-    "country": "대한민국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "uk_eu_brexit_reset_deal_2026",
     "topic": "영국·EU 관계 리셋 10년 만에 합의 타결",
     "slug": "2026-11-20-news-uk-eu-brexit-reset-deal-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796775450.588462,
     "country": "영국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "busan_bus_drivers_rescue_japan_snow_2026",
+    "topic": "일본 폭설 속 차량 갇히자 부산 버스기사들 출동",
+    "slug": "2026-12-09-news-busan-bus-drivers-rescue-japan-snow-2026",
+    "cluster": "CBMiW0FVX3lxTE1Sa2t1bm5oT3ZjLUJrWTRJVXRJNEdfWDBkR04tRElIcnNEQ20yQ1lQWEdEakxrd01rSE5lWmZHXzRfeU5SYjZ4bTBzSDU0RERTbHFxSmljV191RTA",
+    "badge": "breaking",
+    "at": 1796788221.8285058,
+    "country": "일본",
+    "category": "사고"
   }
 ]
