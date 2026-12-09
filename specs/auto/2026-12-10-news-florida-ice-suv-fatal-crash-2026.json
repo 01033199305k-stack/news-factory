@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-10-news-florida-ice-suv-fatal-crash-2026",
+  "topic": "미 플로리다서 ICE 단속 피해 도주하던 SUV 교통사고 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 05:15 KST",
+  "source": "ABC News·The Guardian·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiogFBVV95cUxOSHU1bnQ2S2NROU40ZDVSaHIza3czTGVZUXhlQVhjdWVMSlduS2JiREliQ2lQeTBjSnBvY3QzTWlBcDBTeU5HUTZ2UW5sTFBodUtzREp2ZHlfemIwSHlzZU5zM3EzX0RTWXRhMmxodDhoSGVQYzFaSllGQ29pWGotaS1mV3lsa2ZFaXRwVVl4UzEzdmFDZFRNZVBwdDdoeGV0bVE",
+    "related": [
+      [
+        "Teen driver fleeing ICE in Florida causes fatal crash, authorities say",
+        "The Washington Post"
+      ],
+      [
+        "FHP: Two in custody after SUV fleeing CBP agents causes deadly crash on Baymeadows Road",
+        "firstcoastnews.com"
+      ],
+      [
+        "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+        "The Guardian"
+      ],
+      [
+        "Dashcam footage captures deadly crash involving SUV fleeing ICE traffic stop at Baymeadows and Philips Hwy",
+        "News4JAX"
+      ],
+      [
+        "1 dead, 2 in custody after SUV allegedly speeds away from ICE stop and crashes: Police",
+        "ABC News - Breaking News, Latest News and Videos"
+      ]
+    ],
+    "event_key": "florida_ice_suv_fatal_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 플로리다서 ICE 단속 피해\n도주하던 SUV [[교통사고 사망]]",
+      "sub": "미국 플로리다주에서 이민세관단속국 요원들을 피해 달아나던 차량이 치명적인 사고를 일으켰습니다.",
+      "chips": [
+        {
+          "k": "체포",
+          "v": "2명"
+        },
+        {
+          "k": "연령",
+          "v": "18세"
+        }
+      ],
+      "alt": "미 플로리다서 ICE 단속 피해 도주하던 SUV 교통사고 사망",
+      "map": {
+        "lat": 30.3262247,
+        "lon": -81.6579179,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n잭슨빌",
+      "video_only": true,
+      "map": {
+        "lat": 30.3262247,
+        "lon": -81.6579179,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "잭슨빌"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사건 경위",
+          "d": "18세 운전자가 이민세관단속국 단속을 피해 도주하다가 사고를 냈습니다 (워싱턴포스트·가디언)."
+        },
+        {
+          "t": "검거 상황",
+          "d": "관련자 2명이 구금되었습니다 (ABC뉴스·퍼스트코스트뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "18세 운전자의 도주 중 사고 (워싱턴포스트·가디언)",
+        "2명 구금 (ABC뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 사상자 수",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "News4JAX",
+        "The Guardian",
+        "The Washington Post",
+        "firstcoastnews.com",
+        "2026.12.10 07:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 플로리다서 ICE 단속 피해 도주하던 SUV 교통사고 사망 (워싱턴포스트·가디언)\n\n· 18세 운전자가 이민세관단속국 요원들을 피해 도주하다 사고를 냈습니다 (워싱턴포스트·가디언)\n· 차량에 있던 2명이 구금되었습니다 (ABC뉴스·퍼스트코스트뉴스)\n\n출처: 워싱턴포스트·가디언·ABC뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 플로리다주에서 이민세관단속국 요원들을 피해 도주하던 차량이 교통사고를 일으켰습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 18세 운전자가 단속을 피하려 도주하다 사고를 냈으며 2명이 구금됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사고로 인한 정확한 사상자 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "단속 피해 도주하던\nSUV에 [[무슨 일이]]",
+  "broll": [
+    "police car night",
+    "road accident"
+  ],
+  "place_en": "Jacksonville, Florida"
+}
