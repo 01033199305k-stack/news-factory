@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "sp500_nasdaq_correction_ai_selloff_2026",
-    "topic": "미 S&P 500 폭락 증시 조정장 진입",
-    "slug": "2026-11-21-news-sp500-nasdaq-correction-ai-selloff-2026",
-    "cluster": "CBMid0FVX3lxTE0tY1RiS3BadWcwVVMwU2oteTAzRVdyVEpSeUwtUGJOU3RZV3BmOEJQRmtrT25udndSRVUxRDVpSkRCLUdCS2lDc3dTRm9Ja19qNzh3MlNXVDVDM0UwQXItVWgyMUJnaV9xY2RlWEJmbnBCWWE1ZEdz0gF8QVVfeXFMUDFCSzhsWkpPUEpfV1BiOTNJUkJCbGNwaFVlUmtCcm42WTNmaXF6RVdpbnNwcWJOV1V6QWRtSjVMdFBuLU5kSmFwM0Q5S0ZQOVdPdVVlMGh3dVQyQnAtY0lXcU9xbjN0NE5pYUU1MEM5cU1WN25lc3pYUmpJaQ",
-    "badge": "breaking",
-    "at": 1795216169.5370216,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "gyeongbu_line_sojeongni_freight_train_derailment_2026",
     "topic": "소정리역 화물열차 탈선 경부선 일반열차 중단",
     "slug": "2026-11-21-news-gyeongbu-line-sojeongni-freight-train-derailment-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796815510.4230921,
     "country": "파키스탄",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "eu_china_us_trade_kill_switch_2026",
+    "topic": "EU, 중국·미국 맞대응 위한 킬 스위치 도입 추진",
+    "slug": "2026-12-09-news-eu-china-us-trade-kill-switch-2026",
+    "cluster": "CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ",
+    "badge": "breaking",
+    "at": 1796817941.0340517,
+    "country": "벨기에",
+    "category": "경제·과학"
   }
 ]
