@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "gyeongbu_line_sojeongni_freight_train_derailment_2026",
-    "topic": "소정리역 화물열차 탈선 경부선 일반열차 중단",
-    "slug": "2026-11-21-news-gyeongbu-line-sojeongni-freight-train-derailment-2026",
-    "cluster": "CBMid0FVX3lxTFB3dnNBSXdJZzN3Z3c5Qlo1cUpYRGttN19CQmZIT1hfMm1wZnVPajFxWkZPWWI0cVgxdXlvNjZJY1lLaU01U0Z0eHM0WWxpNnRib1hRQjlkeGk2Sk5wM0U3NUZCbmxidWtKQmstUG1NZEowa1VTTzZr0gF3QVVfeXFMTXo0MWJfdWVuek0tTTFsR2pKdGpnOWozbFBLTXkzSDRXVURvRURsN3FmYW8yZUk0THY3d0NBdG52M3NNUE82NmtRSXBiZTQyYWpCS0lPZU4wUVJUNGtrbGliczFxZ042b1hMOWFqN1F2VXU3YnlhQ0E",
-    "badge": "breaking",
-    "at": 1795220461.2768295,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "taean_haegangho_missing_fishing_boat_2026",
     "topic": "태안 해역 실종 어선 수색 사흘째 부이 발견",
     "slug": "2026-11-21-news-taean-haegangho-missing-fishing-boat-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796817941.0340517,
     "country": "벨기에",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "israel_knesset_overturns_judicial_reforms_2026",
+    "topic": "이스라엘 의회, 사법 개혁 관련 법안 폐기",
+    "slug": "2026-12-09-news-israel-knesset-overturns-judicial-reforms-2026",
+    "cluster": "CBMimgFBVV95cUxQSVR3UmxKNWJnaUtoV0k0MEVJVDMzT0t4cjUwbWZfRTNxN2RPbklWUkNRZkF1WU4zSmdZTnVqWnVwZ0RpR3dXeERSMUhoSGM3MUVtZjBKVmFnS2VEdmdScE55QlFzVFpEZGw1NXFscmVPWUdqUFJFZ21mbTc2UmJYNWhyeDB0cTFtODJPeVFhY3ZjbGd3TWlLSkdB0gGfAUFVX3lxTFB2S0JYRWVoQWZYTHpSSFpPX2tmN1BxOXRXR1FMTlF4R3ZQWGtRVk81NUlia2tvelpMMkZ6TThHNUVvRFEwNlF0VXdXSGx0SkxlS3l3YlhfQmYyMWtwQXJyMzEyaWtCTjFEcTN3TWkta1lWTF94MDBiOWdpSWRfNVRXa051a0tnU2IyNHgxSUFnV2VKNlVxWXo3TkVRbkFISQ",
+    "badge": "breaking",
+    "at": 1796820164.2034307,
+    "country": "이스라엘",
+    "category": "국제"
   }
 ]
