@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-09-news-iran-cyber-attacks-water-uk-us-2026",
+  "topic": "영국·미국 시설 노린 사이버 공격, 배후로 이란 지목돼",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 22:00 KST",
+  "source": "Al Jazeera·NPR·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE",
+    "related": [
+      [
+        "Hacks on water facilities more widespread than previously thought, new research finds",
+        "NPR"
+      ],
+      [
+        "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+        "The Guardian"
+      ],
+      [
+        "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+        "Al Jazeera"
+      ],
+      [
+        "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+        "WIRED"
+      ],
+      [
+        "Britain says Iran highly likely behind cyberattack on UK company",
+        "Reuters"
+      ]
+    ],
+    "event_key": "iran_cyber_attacks_water_uk_us_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영국·미국 시설 노린 사이버 공격,\n배후로 [[이란]] 지목돼",
+      "sub": "영국 안보장관, 자국 기업 해킹에 이란 관여 가능성 높다고 밝혀",
+      "chips": [
+        {
+          "k": "배후",
+          "v": "이란"
+        },
+        {
+          "k": "대상",
+          "v": "수자원·산업시설"
+        }
+      ],
+      "alt": "영국·미국 시설 노린 사이버 공격, 배후로 이란 지목돼",
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n런던",
+      "video_only": true,
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "런던"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "영국 입장",
+          "d": "영국 안보장관은 자국 기업을 향한 사이버 공격의 배후로 이란이 유력하다고 밝혔습니다 (가디언·로이터)."
+        },
+        {
+          "t": "미국 상황",
+          "d": "미국 수자원 시설을 해킹하는 데 사용된 악성코드는 인공지능이 코딩했을 가능성이 있다고 매체들은 전했습니다 (와이어드·NPR)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국 기업 및 미국 수자원 시설 해킹 발생",
+        "영국 정부, 배후로 이란 지목"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 피해 규모 및 시스템 복구 시기"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "NPR",
+        "Reuters",
+        "The Guardian",
+        "WIRED",
+        "2026.12.09 23:27 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영국·미국 시설 노린 사이버 공격, 배후로 이란 지목돼\n\n· 영국 안보장관은 자국 기업을 향한 사이버 공격의 배후로 이란이 유력하다고 밝혔습니다 (가디언·로이터)\n· 미국 수자원 시설을 해킹하는 데 사용된 악성코드는 인공지능이 코딩했을 가능성이 있다고 매체들은 전했습니다 (와이어드·NPR)\n\n여러분은 주요 기반시설을 겨냥한 사이버전에 대해 어떻게 생각하십니까?\n출처: 가디언·로이터·와이어드·NPR·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국과 미국의 주요 기반시설이 사이버 공격을 받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 영국 정부가 자국 기업을 해킹한 배후로 이란이 유력하다고 밝혔다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미국 수자원 시설을 노린 악성코드는 인공지능으로 제작되었을 가능성이 제기됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 시스템 복구 시기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 국가 기반시설을 겨냥한 사이버전에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "영국·미국 노린\n[[사이버 공격]], 배후는?",
+  "broll": [
+    "cyber security screen code",
+    "water treatment plant facility"
+  ],
+  "place_en": "London, United Kingdom"
+}
