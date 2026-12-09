@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-10-news-ny-lirr-train-strike-michael-bishop-2026",
+  "topic": "미 뉴욕서 열차 치여 교사 숨져",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 00:40 KST",
+  "source": "New York Post·Newsday·PIX11 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitAFBVV95cUxQQXFNeWdSbnFzWWZ0YWlJa05YWVY4YzVxbFBIOUpNUEVLSlZpaW1FZ21iVm0xWmZwOERDakUweUxaYzB0OHJIOHNqUlN6QWh0dE9MV29qaHFLWW5LYVhrLWVmNzVfRXE2SFhybzV6SlhnUkVfY3JvYmpnb3dyblNFVXE2eVhYNkMxSFpMUnl4akdhRDJMZWZzMHViUDdfbnhzRzR3WEM5T0RXMkE0TXYxMkR6aUk",
+    "related": [
+      [
+        "Beloved HS coach and brother of famous comedian Des Bishop fatally struck by LIRR train",
+        "New York Post"
+      ],
+      [
+        "Beloved NY teacher struck and killed by LIRR train",
+        "PIX11"
+      ],
+      [
+        "Hannah Berner’s Husband Des Bishop’s Brother Michael, 48, Dies After Being Hit by Train in N.Y.",
+        "People.com"
+      ],
+      [
+        "Michael Bishop, brother of comedian Des Bishop, dies after being struck by train in New York",
+        "The Irish Times"
+      ],
+      [
+        "North Shore High School teacher, coach Mike Bishop killed on LIRR tracks",
+        "Newsday"
+      ]
+    ],
+    "event_key": "ny_lirr_train_strike_michael_bishop_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 뉴욕서 열차 치여\n[[교사]] 숨져",
+      "sub": "코미디언의 형이자 고교 코치가 변을 당했습니다.",
+      "chips": [
+        {
+          "k": "나이",
+          "v": "48세"
+        }
+      ],
+      "alt": "미 뉴욕서 열차 치여 교사 숨져",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 신원",
+          "d": "숨진 이는 48세 교사 겸 코치인 마이클 비숍이라고 피플 등이 보도했습니다."
+        },
+        {
+          "t": "가족 관계",
+          "d": "그는 유명 코미디언 데스 비숍의 형이라고 뉴욕 포스트가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "LIRR 열차 사고로 사망 (뉴욕 포스트)",
+        "나이 48세 (피플)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 사고 발생 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "New York Post",
+        "Newsday",
+        "PIX11",
+        "People.com",
+        "The Irish Times",
+        "2026.12.10 02:18 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 뉴욕서 48세 교사 열차 사고로 숨져\n\n· 뉴욕 LIRR 선로에서 48세 교사 마이클 비숍이 열차에 치여 사망했습니다 (뉴욕 포스트·피플)\n· 숨진 이는 유명 코미디언 데스 비숍의 형이자 고교 코치였습니다 (뉴욕 포스트·아이리시 타임스)\n\n출처: 뉴욕 포스트·피플·아이리시 타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴욕에서 열차 사고로 교사가 숨지는 일이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴욕 포스트 등은 48세 교사 마이클 비숍이 LIRR 열차에 치여 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "그는 유명 코미디언 데스 비숍의 형으로 알려졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 발생 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 뉴욕 선로에서\n[[열차 사고]] 발생",
+  "broll": [
+    "train tracks station",
+    "police tape night"
+  ],
+  "place_en": "New York, NY"
+}

@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "iran_claims_downing_us_drone_hormuz_2026",
-    "topic": "이란 측, 호르무즈 해협서 미국 드론 격추 주장",
-    "slug": "2026-11-21-news-iran-claims-downing-us-drone-hormuz-2026",
-    "cluster": "CBMickFVX3lxTE1kcDFzSWtiVWp2TTlMT0U2YlA4SmN6b3h3Z1hmdndrQlRKc0ZSVUJCNXZFZUlKSWxydWZnb2RhQ3JSYWxzN2oxeWZvUUVLdFRlY2pVYUd3SFFDZG1TT3BwQnJBS0hKdzdSd0FYMEdIaV95QQ",
-    "badge": "breaking",
-    "at": 1795249112.2585785,
-    "country": "이란",
-    "category": "국제"
-  },
-  {
-    "event_key": "seosan_apartment_store_gas_explosion_2026",
-    "topic": "충남 서산 아파트 상가서 가스 폭발 화재",
-    "slug": "2026-11-21-news-seosan-apartment-store-gas-explosion-2026",
-    "cluster": "CBMid0FVX3lxTE9WYXVfRTE5UW9CUFZUSUMwNDl0ckFoamVqZGVCeG1fS1hmc3g5d3liWEg0MUJJS2t0MnBGaDZRRDdTVnBPR085czNrTnVqU1hEQ2dhMmk1VHMxLTNHVU5qSE5vZmJvQjFCdy1ZVGxnblBSOC1xZmNR0gF3QVVfeXFMTTJyZjZHaF82YkF4cXV2WlZGYy0yTVpvZF9UYjRjLUlMdTliLTcxSTFwUU9ObTBlZEFRcm9Ea01qNm50a1g3X1lBV2J2ek9XbEpTYlk3N3NiXzdKZUNwYnFlQWhOUDNPV0NGcFFiUTM1S2h1TE9DeGs",
-    "badge": "breaking",
-    "at": 1795249193.8587806,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "iraq_basra_power_plant_explosion_2026",
     "topic": "이라크 바스라 발전소에서 폭발·화재 발생",
     "slug": "2026-11-21-news-iraq-basra-power-plant-explosion-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796829213.9621093,
     "country": "유럽연합",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "india_zoo_tiger_escape_2026",
+    "topic": "인도 동물원 탈출 식인 호랑이 5일째 수색 작전",
+    "slug": "2026-12-09-news-india-zoo-tiger-escape-2026",
+    "cluster": "CBMi0AFBVV95cUxNang3MktmLU5VMnh1c0hsRjJyVk44THZZQ3NsU05IN01RM0diTEZtNm9lNThqT3VnUVlwbnhhd3U0UWJZYkVLRmc0dGpPS09VbmgyX0RJQjk0aFVyaHdmYWU1S3BqRWFVWUU1S3dTN0tremZjT3gxMWoybEthc0hhY3VhWXBiYktIbWlFTzNNSVpKSE1Od3dDVEFIRFFTdEVOYnA2aHgzOTgzWWdnU0VSMVBmRmRxaXBnVDBXdTB4TFV6emNJSE9MUmRrOUw2Z0Z5",
+    "badge": "breaking",
+    "at": 1796836724.7834356,
+    "country": "인도",
+    "category": "기타 사건"
+  },
+  {
+    "event_key": "ny_lirr_train_strike_michael_bishop_2026",
+    "topic": "미 뉴욕서 열차 치여 교사 숨져",
+    "slug": "2026-12-10-news-ny-lirr-train-strike-michael-bishop-2026",
+    "cluster": "CBMitAFBVV95cUxQQXFNeWdSbnFzWWZ0YWlJa05YWVY4YzVxbFBIOUpNUEVLSlZpaW1FZ21iVm0xWmZwOERDakUweUxaYzB0OHJIOHNqUlN6QWh0dE9MV29qaHFLWW5LYVhrLWVmNzVfRXE2SFhybzV6SlhnUkVfY3JvYmpnb3dyblNFVXE2eVhYNkMxSFpMUnl4akdhRDJMZWZzMHViUDdfbnhzRzR3WEM5T0RXMkE0TXYxMkR6aUk",
+    "badge": "breaking",
+    "at": 1796836748.4259772,
+    "country": "미국",
+    "category": "사고"
   }
 ]

@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-09-news-india-zoo-tiger-escape-2026",
+  "topic": "인도 동물원 탈출 식인 호랑이 5일째 수색 작전",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 23:22 KST",
+  "source": "CBS News·NDTV·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi0AFBVV95cUxNang3MktmLU5VMnh1c0hsRjJyVk44THZZQ3NsU05IN01RM0diTEZtNm9lNThqT3VnUVlwbnhhd3U0UWJZYkVLRmc0dGpPS09VbmgyX0RJQjk0aFVyaHdmYWU1S3BqRWFVWUU1S3dTN0tremZjT3gxMWoybEthc0hhY3VhWXBiYktIbWlFTzNNSVpKSE1Od3dDVEFIRFFTdEVOYnA2aHgzOTgzWWdnU0VSMVBmRmRxaXBnVDBXdTB4TFV6emNJSE9MUmRrOUw2Z0Z5",
+    "related": [
+      [
+        "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+        "The Guardian"
+      ],
+      [
+        "Man-Eater Tiger Eludes Capture For 5th Day, Stressed Elephants Delay Op",
+        "NDTV"
+      ],
+      [
+        "Tiger that previously killed 2 people escapes zoo in India, triggering search with drones and live animals as bait",
+        "CBS News"
+      ],
+      [
+        "Two kumki elephants aid search for elusive Vandalur tiger; animal still within forest area, says Minister",
+        "The Hindu"
+      ],
+      [
+        "A tiger on the run has commandos, drones and elephants on its trail in India",
+        "Boston Herald"
+      ]
+    ],
+    "event_key": "india_zoo_tiger_escape_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "인도 동물원 탈출 [[식인 호랑이]]\n5일째 수색 작전",
+      "sub": "드론과 코끼리까지 동원해 수색 중입니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        },
+        {
+          "k": "수색",
+          "v": "5일째"
+        }
+      ],
+      "alt": "인도 동물원 탈출 식인 호랑이 5일째 수색 작전",
+      "map": {
+        "lat": 12.8921486,
+        "lon": 80.0829603,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "인도"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "인도\n반달루르",
+      "video_only": true,
+      "map": {
+        "lat": 12.8921486,
+        "lon": 80.0829603,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "반달루르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망 피해",
+          "d": "이 호랑이는 이전 사람 2명을 숨지게 했다고 CBS 뉴스가 보도했습니다."
+        },
+        {
+          "t": "수색 장비",
+          "d": "인도 당국은 드론과 코끼리를 동원해 추적하고 있다고 가디언 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사람 2명 사망 (CBS 뉴스)",
+        "수색 5일째 진행 (NDTV)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "호랑이의 정확한 현재 위치",
+        "포획 완료 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Boston Herald",
+        "CBS News",
+        "NDTV",
+        "The Guardian",
+        "The Hindu",
+        "2026.12.10 02:18 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 인도 동물원에서 탈출한 호랑이 수색 5일째 이어져\n\n· 이 호랑이는 이전 사람 2명을 숨지게 했습니다 (CBS 뉴스)\n· 현장에 드론과 코끼리 등이 동원됐습니다 (가디언·NDTV)\n\n출처: 가디언·NDTV·CBS 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "인도에서 동물원을 탈출한 호랑이가 5일째 수색 중입니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS 뉴스는 이 호랑이가 이전 사람 2명을 숨지게 했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "가디언 등은 드론과 코끼리가 동원됐다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "호랑이의 정확한 포획 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "인도 동물원에서 탈출한\n[[호랑이]] 수색",
+  "broll": [
+    "zoo enclosure tiger",
+    "forest drone aerial"
+  ],
+  "place_en": "Vandalur, India"
+}
