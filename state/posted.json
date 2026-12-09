@@ -62774,5 +62774,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796795043
+  },
+  {
+    "slug": "2026-12-09-news-hezbollah-lebanon-protests-strike-2026",
+    "event_ms": 1796795815000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 레바논 헤즈볼라가 전국 총파업을 촉구하며 정부에 반발하고 있습니다\n\n· 헤즈볼らは 폭발물 사건과 관련해 전국 총파업을 요구했습니다 (알자지라)\n· 베이루트 시위 도중 충돌이 발생해 군인 3명이 다쳤습니다 (내셔널 헤럴드)\n\n여러분은 레바논의 이번 사태를 어떻게 보십니까?\n\n출처: 알자지라·내셔널 헤럴드·타임스 오브 이스라엘 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "레바논"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18118336067175214",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgt5bo_kVGn",
+        "kind": "carousel",
+        "at": 1796796431
+      },
+      "youtube": {
+        "id": "rUI2cjLUJDU",
+        "permalink": "https://youtube.com/shorts/rUI2cjLUJDU",
+        "kind": "shorts",
+        "at": 1796796561
+      },
+      "tiktok": {
+        "id": "7717182523415170325",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717182523415170325",
+        "kind": "video",
+        "at": 1796796693
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796797212
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796797212
   }
 ]
