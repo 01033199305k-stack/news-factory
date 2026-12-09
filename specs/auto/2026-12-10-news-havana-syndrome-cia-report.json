@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-10-news-havana-syndrome-cia-report",
+  "topic": "미 하원 위원회 조사 결과, CIA가 '하바나 증후군' 조사를 개입·왜곡했습니다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 07:36 KST",
+  "source": "Axios·BBC·CBS News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMioAFBVV95cUxONnBpclppSElVRjJDaUtsTDg2WS0wQU11OG54NE5McE5hNWM4OUdzMDgzVWdhQzdrdVM2aVNCRElYVzRRaXRlWGJpcDRCbVdnUDVMRFFKdktTN1hwWUlQejRJRHFSTVBTVEJMcXM4VGRESHIweTRsU1pRUWlCeFBsWGIyVHRSeDRDRHdvYW5rSXZJNnFsNDI5M0NyNzRmZC1I",
+    "related": [
+      [
+        "NIH director says Havana syndrome study was manipulated, apologizes to victims",
+        "Politico"
+      ],
+      [
+        "House panel says CIA interfered with findings about 'Havana syndrome'",
+        "NPR"
+      ],
+      [
+        "Lawmakers allege federal agencies downplayed medical symptoms of \"Havana Syndrome\"",
+        "CBS News"
+      ],
+      [
+        "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+        "BBC"
+      ],
+      [
+        "\"Ray guns,\" Salem witch trials and a mocking happy hour: GOP's Havana syndrome report",
+        "Axios"
+      ]
+    ],
+    "event_key": "havana_syndrome_cia_report"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 하원 위원회 조사 결과,\n[[CIA]]가 '하바나 증후군' 조사를 개입·왜곡했습니다",
+      "sub": "연방 기관들이 증상을 축소했다는 의혹이 제기됐습니다",
+      "chips": [
+        {
+          "k": "기관",
+          "v": "CIA"
+        }
+      ],
+      "alt": "미 하원 위원회 조사 결과, CIA가 '하바나 증후군' 조사를 개입·왜곡했습니다",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "조사 개입",
+          "d": "하원 패널은 CIA가 하바나 증후군 조사 결과에 개입했다고 밝혔습니다 (BBC)."
+        },
+        {
+          "t": "피해자 조롱",
+          "d": "의원들은 연방 기관들이 피해자들의 의료 증상을 축소하고 조롱했다고 전했습니다 (CBS 뉴스·BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "하원 위원회 조사 발표",
+        "CIA의 조사 개입 및 왜곡 의혹",
+        "피해자 증상 축소 지적"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "CIA 및 관련 기관의 공식 대응"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Axios",
+        "BBC",
+        "CBS News",
+        "NPR",
+        "Politico",
+        "2026.12.10 08:23 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 하원 위원회 조사 결과, CIA가 '하바나 증후군' 조사를 개입·왜곡했습니다\n\n· 하원 패널은 CIA가 하바나 증후군 조사 결과에 개입했다고 밝혔습니다 (BBC)\n· 의원들은 연방 기관들이 피해자들의 의료 증상을 축소하고 조롱했다고 전했습니다 (CBS 뉴스·BBC)\n\n여러분은 정보기관의 조사 개입 의혹에 대해 어떻게 보십니까?\n\n출처: Politico·NPR·CBS 뉴스·BBC·Axios 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 하원 위원회는 CIA가 하바나 증후군 조사 결과에 개입했다고 밝혔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "의원들은 연방 기관들이 피해자들의 의료 증상을 축소하고 조롱했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "관련 기관의 공식 입장은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 정보기관의 조사 개입 의혹에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "정보국의 조작 의혹"
+    }
+  ],
+  "hook": "하바나 증후군 조사,\n[[CIA]]의 개입?",
+  "broll": [
+    "government building exterior",
+    "capitol hill washington"
+  ],
+  "place_en": "Washington, D.C., USA"
+}
