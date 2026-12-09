@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "harry_kane_ankle_injury",
-    "topic": "잉글랜드 축구대표팀 해리 케인 발목 부상으로 결장",
-    "slug": "2026-11-21-news-harry-kane-ankle-injury",
-    "cluster": "CBMibEFVX3lxTFBrc1Vwb0RJazI1RHptem5lSU01S0I3LUNPWVlZVXlVbUhHanM5NmJPOWIyZnhOX1R3LXNBbTVNMURMUjVzcGhBZTVJRGtUUTRJZDd6Yi1ubWZTa3Zoc3dMRVNjM2JRR3AxSF9EUQ",
-    "badge": "breaking",
-    "at": 1795245092.1549919,
-    "country": "독일",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "iran_claims_downing_us_drone_hormuz_2026",
     "topic": "이란 측, 호르무즈 해협서 미국 드론 격추 주장",
     "slug": "2026-11-21-news-iran-claims-downing-us-drone-hormuz-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796827406.995632,
     "country": "러시아",
     "category": "사고"
+  },
+  {
+    "event_key": "eu_china_trade_kill_switch_2026",
+    "topic": "유럽연합(EU), 중국 겨냥 수입품 '킬 스위치' 도입",
+    "slug": "2026-12-09-news-eu-china-trade-kill-switch-2026",
+    "cluster": "CBMihAFBVV95cUxOdkRTbU03QnBXaExLbjROMkZyX09hSmF5MG5UNHpoRXUydnFoTGtSOHBpTG1HSkl5RmpsQ0lDWGgwVm9ZVWVZWVROc3RxT3BBaGI4S2xhZWhSNkZUSk4zVmhILS1MM1lfSW5ld1I4X094SUVPWDBVV1VtQUNrNXUxcjBMcG4",
+    "badge": "breaking",
+    "at": 1796829213.9621093,
+    "country": "유럽연합",
+    "category": "경제·과학"
   }
 ]
