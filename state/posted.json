@@ -63154,5 +63154,57 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796827800
+  },
+  {
+    "slug": "2026-12-09-news-ukraine-airstrike-taganrog-2026",
+    "event_ms": 1796819360000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 우크라이나가 러시아 타간로크를 공습해 다수의 사상자가 발생했습니다.\n\n· 이번 공격으로 현지에서 여러 명이 숨지고 27명이 병원으로 옮겨졌습니다 (모스크바 타임스·Operativ Məlumat Mərkəzi).\n· 러시아 당국은 주민들에게 공습 경보 및 보안 수칙을 철저히 준수할 것을 요청했습니다 (EIA).\n\n출처: 모스크바 타임스·EIA·Operativ Məlumat Mərkəzi·Medianews.az·프랑스 24 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "러시아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18032834648928220",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgu0miqFEV2",
+        "kind": "carousel",
+        "at": 1796827451
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796827685
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796828032
+      },
+      "tiktok": {
+        "failed": "틱톡 게시 실패 (Buffer 6b196e67a3d5994b458c2986): TikTok has detected a large number of posts published through the API for this channel. Wait 24 hours before trying to publish again.",
+        "at": 1796828895
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796828895
   }
 ]
