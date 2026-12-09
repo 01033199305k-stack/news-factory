@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "slug": "2026-12-09-news-north-korea-ballistic-missile-launch-2026",
+    "event_ms": 1796802864000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 북한이 바다 방향으로 단거리 탄도미사일 여러 발을 발사했습니다.\n\n· 외신은 북한이 탄도미사일을 바다로 쏜 것으로 보도했습니다 (알자지라·UPI)\n· 한국 측은 북한이 미확인 발사체를 발사했다고 밝혔습니다 (워싱턴 포스트)\n\n연이은 미사일 발사 상황을 어떻게 보십니까?\n\n출처: 알자지라·워싱턴 포스트·UPI 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "북한"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18083804549572086",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DguTGFkFt6_",
+        "kind": "carousel",
+        "at": 1796809882
+      },
+      "youtube": {
+        "id": "49UsiSK5WOU",
+        "permalink": "https://youtube.com/shorts/49UsiSK5WOU",
+        "kind": "shorts",
+        "at": 1796810118
+      },
+      "tiktok": {
+        "id": "7717240752375418130",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717240752375418130",
+        "kind": "video",
+        "at": 1796810250
+      }
+    },
+    "attempts": {
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  }
+]

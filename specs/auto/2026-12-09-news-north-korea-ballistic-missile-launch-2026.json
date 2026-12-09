@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-09-news-north-korea-ballistic-missile-launch-2026",
+  "topic": "북한, 바다 향해 단거리 탄도미사일 발사",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 16:54 KST",
+  "source": "Al Jazeera·Fox News·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo",
+    "related": [
+      [
+        "North Korea fires possible ballistic missile into the sea",
+        "Al Jazeera"
+      ],
+      [
+        "South Korea says North Korea launched an unidentified projectile toward the sea",
+        "The Washington Post"
+      ],
+      [
+        "North Korea Fires Multiple Ballistic Missiles: Seoul",
+        "Barron's"
+      ],
+      [
+        "North Korea’s nuclear weapons are a 'clear and present danger' to the USA",
+        "Fox News"
+      ],
+      [
+        "North Korea fires multiple short-range ballistic missiles",
+        "upi"
+      ]
+    ],
+    "event_key": "north_korea_ballistic_missile_launch_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "북한, 바다 향해\n[[단거리 탄도미사일]] 발사",
+      "sub": "한국 당국 및 외신, 여러 발의 미사일 발사 보도",
+      "chips": [
+        {
+          "k": "발사",
+          "v": "탄도미사일"
+        }
+      ],
+      "alt": "북한, 바다 향해 단거리 탄도미사일 발사",
+      "map": {
+        "lat": 39.0196585,
+        "lon": 125.7526222,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "북한"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "북한\n동해",
+      "video_only": true,
+      "map": {
+        "lat": 39.0196585,
+        "lon": 125.7526222,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "동해"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "해상 발사",
+          "d": "북한이 바다 방향으로 단거리 탄도미사일 여러 발을 발사했다고 전해졌습니다 (UPI)."
+        },
+        {
+          "t": "한국 발표",
+          "d": "한국 측은 북한이 바다 쪽으로 미확인 발사체를 발사했다고 밝혔습니다 (워싱턴 포스트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "북한 탄도미사일 발사"
+      ],
+      "unconfirmed": [
+        "정확한 비행거리 및 고도",
+        "상세 발사 의도"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Barron's",
+        "Fox News",
+        "The Washington Post",
+        "upi",
+        "2026.12.09 18:50 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 북한이 바다 방향으로 단거리 탄도미사일 여러 발을 발사했습니다.\n\n· 외신은 북한이 탄도미사일을 바다로 쏜 것으로 보도했습니다 (알자지라·UPI)\n· 한국 측은 북한이 미확인 발사체를 발사했다고 밝혔습니다 (워싱턴 포스트)\n\n연이은 미사일 발사 상황을 어떻게 보십니까?\n\n출처: 알자지라·워싱턴 포스트·UPI 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "북한이 바다 방향으로 단거리 탄도미사일 여러 발을 발사했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 발사는 한국 당국과 외신을 통해 알려졌습니다.",
+      "card": "map"
+    },
+    {
+      "text": "UPI 등 외신은 북한이 단거리 탄도미사일을 쏜 것으로 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미사일의 정확한 비행거리와 고도는 조사 중입니다.",
+      "card": "check"
+    },
+    {
+      "text": "잇따른 미사일 발사 상황, 여러분은 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[북한]] 미사일 발사\n어디로 쐈나",
+  "broll": [
+    "military missile launch",
+    "sea horizon"
+  ],
+  "place_en": "Pyongyang, North Korea"
+}
