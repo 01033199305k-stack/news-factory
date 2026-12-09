@@ -1,0 +1,150 @@
+{
+  "slug": "2026-12-09-news-pakistan-orakzai-militants-abduct-police-2026",
+  "topic": "무장단체 경찰초소 습격 경찰관 10명 피납",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 19:02 KST",
+  "source": "The Times of India·Aaj English TV·Free Press Journal 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi5AFBVV95cUxQR2FzQ1pELS1acnFKTFM4R2IzZWVwblA0UlVpd0JId1UxRTcxYWhNSVh5Y28zZkFmNzllVzRobTJGNFZySUV0eWFna19aRUItamJaQl80aXV4MlFBWXlkSGJBOXpPZEJXR3dqZ25nUmJCdG1kU1pFelRlam1VUXFUT3RJRG9GV0tEamFKbjA1dm0xNVJLYlV5d3FicUZfOGYxbGdmTE1vTm5fdUJEZEdPUEVva1FhYXVyMlB6R01CVzVzVGpTQ0Vnd2hrS1lWcmxwNVBZUE1wYzI1V0U5Y2swLThPWmjSAeoBQVVfeXFMTTNybXBhbVJKSUVhOERrWUFVUmJTVEZXNUlWNWNlcjBCUXRVQjNYMHM2VTQ4NnZvbUpfYUViUVR6UTZJMDgyb05TM3JzUDB4LTNEdzNDUE1mUGd2ZmVzUmlPdGFqbS1QUzRZaGVDX2R1NTVRSTMwSWZDbTU0bzZqS0N2TExDSHJMVzRWenlBaDdnWUFyUkVkb1hyeWczb2Z0anhaZmNGTWZZWnNyUWJkNlJwYzJWTnlib050RWplR0xBQWRoT09tMlpxYWYtYzVFdzZLQk5iZGtLWXF5STFmTGxlenVqbHRwZmlB",
+    "related": [
+      [
+        "10 policemen kidnapped after 40-minute gunbattle at checkpost in Pakistan",
+        "The Times of India"
+      ],
+      [
+        "Over 30 militants attack police checkpost in northwest Pakistan, abduct 10 personnel",
+        "Telegraph India"
+      ],
+      [
+        "Major Militant Attack in Orakzai: 10 Police Personnel Abducted, How Did Attackers Seize the Checkpost?",
+        "Tribal News Network"
+      ],
+      [
+        "Pakistan: 10 Policemen Abducted After 30 Militants Attack Checkpost In Khyber Pakhtunkhwa",
+        "Free Press Journal"
+      ],
+      [
+        "10 policemen abducted in militant attack on Orakzai checkpost",
+        "Aaj English TV"
+      ]
+    ],
+    "event_key": "pakistan_orakzai_militants_abduct_police_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "무장단체 [[경찰초소]] 습격\n경찰관 10명 피납",
+      "sub": "파키스탄 북서부에서 무장대원 30여 명이 초소를 공격했습니다",
+      "chips": [
+        {
+          "k": "피납",
+          "v": "10명"
+        }
+      ],
+      "alt": "무장단체 경찰초소 습격 경찰관 10명 피납",
+      "map": {
+        "lat": 33.712802,
+        "lon": 71.2678805,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "파키스탄"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "파키스탄\n카이버파크툰크와주",
+      "video_only": true,
+      "map": {
+        "lat": 33.712802,
+        "lon": 71.2678805,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카이버파크툰크와주"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "무장대원 30명 습격",
+          "d": "30명이 넘는 무장대원이 파키스탄 북서부 경찰 검문소를 공격했습니다 (텔레그래프 인디아)."
+        },
+        {
+          "t": "40분간 총격전",
+          "d": "초소에서 40분 동안 총격전이 벌어졌습니다 (타임스 오브 인디아)."
+        },
+        {
+          "t": "경찰관 10명 납치",
+          "d": "무장단체는 초소에서 경찰관 10명을 납치했습니다 (텔레그래프 인디아)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "무장단체 경찰초소 기습",
+        "경찰관 10명 피납 (타임스 오브 인디아)",
+        "40분간 총격전 발생 (타임스 오브 인디아)"
+      ],
+      "unconfirmed": [
+        "납치된 경찰관 생사 여부",
+        "배후 무장단체 신원",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Aaj English TV",
+        "Free Press Journal",
+        "Telegraph India",
+        "The Times of India",
+        "Tribal News Network",
+        "2026.12.09 20:24 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 파키스탄서 무장단체가 경찰초소를 습격해 경찰관 10명을 납치했습니다.\n\n· 파키스탄 북서부 카이버파크툰크와주에서 무장대원 30여 명이 검문소를 공격했습니다 (프리 프레스 저널).\n· 40분간 교전이 이어진 끝에 경찰관 10명이 피납됐습니다 (타임스 오브 인디아).\n· 피납된 대원들의 생사는 아직 확인되지 않았습니다.\n\n출처: 타임스 오브 인디아·텔레그래프 인디아 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "파키스탄 북서부에서 무장단체가 경찰초소를 습격해 경찰관 10명을 납치했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사건은 카이버파크툰크와주 오락자이 지역 검문소에서 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "타임스 오브 인디아는 무장대원 공격 이후 40분간 총격전이 벌어졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "무장단체는 초소를 공격해 경찰 대원 10명을 납치했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "피납된 경찰관들의 생사와 배후 단체는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[경찰초소]] 습격\n경찰 10명 납치",
+  "broll": [
+    "police checkpoint night",
+    "desert mountains terrain"
+  ],
+  "place_en": "Khyber Pakhtunkhwa, Pakistan"
+}
