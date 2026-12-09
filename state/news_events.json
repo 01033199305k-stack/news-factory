@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "uk_eu_brexit_reset_deal_2026",
-    "topic": "영국·EU 관계 리셋 10년 만에 합의 타결",
-    "slug": "2026-11-20-news-uk-eu-brexit-reset-deal-2026",
-    "cluster": "CBMidkFVX3lxTE9ZWDNaRkk4ck9vUjZOVE01VGpaRWpLZXl2djFWNU1WV1VIQ1JKelRyQW5scVBBaVZRamRPczNJbHlFREs4RVhVMWxwZC1xdG8zZjRIaEJsRVh6V2dLbVhHM1BQNWVWM1RDZmpYbHBOeUhDU0oxcUE",
-    "badge": "brief",
-    "at": 1795187226.780863,
-    "country": "벨기에",
-    "category": "국제"
-  },
-  {
     "event_key": "denmark_expels_russian_attache_assassination_plot_2026",
     "topic": "덴마크 내 암살 공작 혐의 러시아 무관 추방",
     "slug": "2026-11-21-news-denmark-expels-russian-attache-assassination-plot-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796788221.8285058,
     "country": "일본",
     "category": "사고"
+  },
+  {
+    "event_key": "us_justice_department_nvidia_chip_smuggling_2026",
+    "topic": "미국 법무부, 엔비디아 기술 중국 밀반출 혐의로 중국인 CEO 등 기소",
+    "slug": "2026-12-09-news-us-justice-department-nvidia-chip-smuggling-2026",
+    "cluster": "CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw",
+    "badge": "brief",
+    "at": 1796792808.2353735,
+    "country": "미국",
+    "category": "국제"
   }
 ]

@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-09-news-us-justice-department-nvidia-chip-smuggling-2026",
+  "topic": "미국 법무부, 엔비디아 기술 중국 밀반출 혐의로 중국인 CEO 등 기소",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.09 12:33 KST",
+  "source": "Reuters·The New York Times·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw",
+    "related": [
+      [
+        "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+        "Reuters"
+      ],
+      [
+        "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+        "The New York Times"
+      ],
+      [
+        "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+        "CNBC"
+      ],
+      [
+        "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
+        "Yahoo Finance"
+      ],
+      [
+        "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+        "Department of Justice (.gov)"
+      ]
+    ],
+    "event_key": "us_justice_department_nvidia_chip_smuggling_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "미국 [[법무부]], 엔비디아 기술 중국 밀반출 혐의로 중국인 CEO 등 기소",
+      "sub": "메가스피드 임원진과 중국 스파이 기관의 다수 접촉 정황 포착",
+      "chips": [
+        {
+          "k": "기소",
+          "v": "중국인 CEO 등"
+        }
+      ],
+      "alt": "미국 법무부, 엔비디아 기술 중국 밀반출 혐의로 중국인 CEO 등 기소",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기술 밀반출 공모",
+          "d": "미국 법무부는 메가스피드 등이 엔비디아 기술을 중국으로 유출하려 공모했다고 밝혔습니다 (로이터)."
+        },
+        {
+          "t": "중국 첩보기관 연계",
+          "d": "뉴욕타임스 등은 메가스피드 고객사가 중국 스파이 기관과 여러 차례 접촉했다고 보도했습니다 (뉴욕타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "엔비디아 기술 중국 밀반출",
+        "중국인 CEO 등 기소"
+      ],
+      "unconfirmed": [
+        "유출된 기술의 정확한 군사적 전용 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "Department of Justice (.gov)",
+        "Reuters",
+        "The New York Times",
+        "Yahoo Finance",
+        "2026.12.09 14:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 미국 법무부, 엔비디아 기술 중국 밀반출 혐의로 중국인 CEO 등 기소\n\n· 미국 법무부는 메가스피드 등이 엔비디아 기술을 중국으로 유출하려 공모했다고 밝혔습니다 (로이터)\n· 뉴욕타임스 등은 메가스피드 측이 중국 스파이 기관과 여러 차례 접촉했다고 보도했습니다 (뉴욕타임스)\n\n여러분은 이번 기술 유출 사건, 어떻게 보십니까?\n\n출처: 로이터·뉴욕타임스·CNBC·미국 법무부 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 법무부가 엔비디아 기술을 중국에 밀반출한 혐의로 중국인 CEO 등을 기소했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 메가스피드 등이 미국 기술을 중국으로 유출하려 공모했다고 밝혔습니다.",
+      "card": "points",
+      "screen": "기술 밀반출 공모"
+    },
+    {
+      "text": "뉴욕타임스는 해당 기업이 중국 스파이 기관과 여러 차례 접촉했다고 보도했습니다.",
+      "card": "points",
+      "screen": "중국 첩보기관 연계"
+    },
+    {
+      "text": "유출된 기술이 구체적으로 어디에 쓰였는지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 기술 유출 사건, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국이 [[엔비디아]] 기술\n중국 밀반출 적발?",
+  "broll": [
+    "microchip semiconductor lab",
+    "stock exchange screen"
+  ],
+  "place_en": "Washington, D.C."
+}
