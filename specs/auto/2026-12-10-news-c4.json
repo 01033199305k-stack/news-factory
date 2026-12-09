@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-10-news-c4",
+  "topic": "미 연방준비제도 기준금리 0.25%p 인상 결정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 06:38 KST",
+  "source": "AP News·The New York Times·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi3AFBVV95cUxOcWtHemVhaVpzM29JT201Sk53UVFsZl9jc29hdkRVNmZ0Wkx1N2RPNkxPbUNmZGNtZG9ocWdZZ3FZQk9nSE9vak16WllCdHYwTTlGTWdtZmNfYkJ4c2liMWVIcGhpU3F4bFcwaHJuV1ctc0N2akJVakVEQmF0VkdHb2F5VHZKZFIwQ2tCUVlBQTVBQXJRYVVXR0d1d2NCMkZDd21IQlFRcC1kalBXWTJBc25SWkN1YXJWbFJUVml3LUxUNTdIMU9JVnVsRVdNUUR4UDhMc2lBVFBFdWxL",
+    "related": [
+      [
+        "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
+        "Yahoo Finance"
+      ],
+      [
+        "Fed Meeting Live Updates: Officials Raise Interest Rates",
+        "The New York Times"
+      ],
+      [
+        "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+        "CNBC"
+      ],
+      [
+        "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+        "AP News"
+      ],
+      [
+        "How the Fed’s interest rate hike affects you",
+        "Vox"
+      ]
+    ],
+    "event_key": "c4"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 연방준비제도 기준금리\n[[0.25%p]] 인상 결정",
+      "sub": "추가 인상 시사",
+      "chips": [
+        {
+          "k": "금리 인상",
+          "v": "0.25%p"
+        }
+      ],
+      "alt": "미 연방준비제도 기준금리 0.25%p 인상 결정",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기준금리 인상",
+          "d": "미국 연방준비제도가 기준금리를 0.25%포인트 올리기로 결정했습니다 (야후파이낸스·AP통신)."
+        },
+        {
+          "t": "추가 인상 신호",
+          "d": "향후 추가 금리 인상 가능성을 열어두었습니다 (AP통신)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미 연준 기준금리 0.25%p 인상",
+        "추가 인상 가능성 시사 (AP통신)"
+      ],
+      "unconfirmed": [
+        "구체적인 향후 금리 인상 시기와 폭"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNBC",
+        "The New York Times",
+        "Vox",
+        "Yahoo Finance",
+        "2026.12.10 07:21 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 연방준비제도 기준금리 0.25%p 인상 결정 (야후파이낸스·AP통신)\n\n· 미국 연방준비제도가 기준금리를 0.25%포인트 올리기로 결정했습니다 (야후파이낸스·AP통신)\n· 연준은 추가 인상에 나설 수 있음을 시사했습니다 (AP통신)\n\n이번 미 연준의 금리 인상 결정, 여러분은 어떻게 보십니까?\n\n출처: 야후파이낸스·뉴욕타임스·CNBC·AP통신·폭스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 연방준비제도가 기준금리를 0.25%포인트 올리기로 결정했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP통신은 연준이 추가 인상 가능성도 함께 시사했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 추가 인상 시기는 아직 확실하지 않습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 연준의 금리 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "기준금리 인상, 어떻게 보십니까?"
+    }
+  ],
+  "hook": "미 연방준비제도의\n[[기준금리]] 결정은?",
+  "broll": [
+    "stock exchange screen",
+    "financial district street"
+  ],
+  "place_en": "Washington, D.C., USA"
+}

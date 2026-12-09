@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-10-news-c1",
+  "topic": "사우디 수도 랜드마크 99층 빌딩 후티 공습으로 13명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 06:46 KST",
+  "source": "CNN·NBC News·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE",
+    "related": [
+      [
+        "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+        "The Washington Post"
+      ],
+      [
+        "Landmark Saudi Skyscraper Is Hit in Houthi Attack, Injuring 13, Officials Say",
+        "The New York Times"
+      ],
+      [
+        "Iconic Kingdom Tower skyscraper in Saudi capital damaged in Houthi attack",
+        "CNN"
+      ],
+      [
+        "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
+        "NBC News"
+      ],
+      [
+        "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+        "CNBC"
+      ]
+    ],
+    "event_key": "c1"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "사우디 수도 랜드마크 99층 빌딩\n후티 공습으로 [[13명 부상]]",
+      "sub": "99층 높이의 빌딩 건물 일부 파손",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "13명"
+        },
+        {
+          "k": "건물",
+          "v": "99층"
+        }
+      ],
+      "alt": "사우디 수도 랜드마크 99층 빌딩 후티 공습으로 13명 부상",
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n리야드",
+      "video_only": true,
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리야드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "99층 빌딩 타격",
+          "d": "후티 반군의 공습으로 사우디아라비아 수도 리야드의 99층 랜드마크 빌딩이 타격을 입었습니다 (워싱턴포스트·뉴욕타임스)."
+        },
+        {
+          "t": "인명 피해",
+          "d": "이번 공격으로 13명이 다쳤다고 공식 확인됐습니다 (뉴욕타임스·NBC뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사우디 리야드 99층 빌딩 피격",
+        "부상 13명 (뉴욕타임스·NBC뉴스)",
+        "후티 반군 소행"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모 및 재산 손실 상세 내역",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "CNN",
+        "NBC News",
+        "The New York Times",
+        "The Washington Post",
+        "2026.12.10 07:21 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 사우디 수도 랜드마크 빌딩 후티 공습으로 13명 부상 (워싱턴포스트·뉴욕타임스)\n\n· 후티 반군의 공습으로 사우디 리야드의 99층 빌딩이 타격을 입었습니다 (워싱턴포스트·CNBC)\n· 이번 공격으로 13명이 다쳤다고 공식 확인됐습니다 (뉴욕타임스·NBC뉴스)\n\n출처: 워싱턴포스트·뉴욕타임스·CNN·NBC뉴스·CNBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "사우디아라비아 수도 리야드의 랜드마크 빌딩이 공습을 받아 13명이 다쳤습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴욕타임스는 후티 반군의 소행으로 99층 빌딩이 타격을 입었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "추가 인명 피해나 정확한 시설 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "사우디 수도 [[랜드마크]] 빌딩에\n무슨 일이?",
+  "broll": [
+    "skyscraper night",
+    "city street smoke"
+  ],
+  "place_en": "Riyadh, Saudi Arabia"
+}
