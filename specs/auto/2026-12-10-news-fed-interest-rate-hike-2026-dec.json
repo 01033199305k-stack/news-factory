@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-10-news-fed-interest-rate-hike-2026-dec",
+  "topic": "미 연방준비제도, 기준금리 0.25%p 인상 결정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 02:45 KST",
+  "source": "ABC News·Reuters·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR",
+    "related": [
+      [
+        "Fed Meeting Today: Trump Pushes For Lower Interest Rates; Investors Await Fed Decision — Live Updates",
+        "WSJ"
+      ],
+      [
+        "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
+        "CNBC"
+      ],
+      [
+        "Fed meeting live updates: Fed raises rates by 25 basis points for the second time this year",
+        "Yahoo Finance"
+      ],
+      [
+        "Fed poised to unveil rate hike, updated policymakers' projections",
+        "Reuters"
+      ],
+      [
+        "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
+        "ABC News - Breaking News, Latest News and Videos"
+      ]
+    ],
+    "event_key": "fed_interest_rate_hike_2026_dec"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 연방준비제도, 기준금리\n[[0.25%p]] 인상 결정",
+      "sub": "물가 대응 강화",
+      "chips": [
+        {
+          "k": "인상폭",
+          "v": "0.25%p"
+        },
+        {
+          "k": "횟수",
+          "v": "올해 두 번째"
+        }
+      ],
+      "alt": "미 연방준비제도, 기준금리 0.25%p 인상 결정",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "추가 인상 시사",
+          "d": "연준은 추가 금리 인상 가능성을 시사했다고 씨엔비씨 등이 보도했습니다."
+        },
+        {
+          "t": "트럼프 반발",
+          "d": "도널드 트럼프 대통령의 인하 압박 속에서도 금리 인상이 단행됐다고 월스트리트저널 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "기준금리 0.25%포인트 인상 (야후파이낸스)",
+        "올해 두 번째 금리 인상 (야후파이낸스)",
+        "추가 인상 신호 (씨엔비씨)"
+      ],
+      "unconfirmed": [
+        "구체적인 향후 경제 성장률 전망치"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "CNBC",
+        "Reuters",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.10 04:21 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 연방준비제도, 기준금리 0.25%p 인상 결정\n\n· 미 연방준비제도가 올해 두 번째로 기준금리를 0.25%포인트 올렸습니다 (야후파이낸스)\n· 연준은 추가 금리 인상 가능성을 시사했습니다 (씨엔비씨)\n· 트럼프 대통령의 인하 압박 속에 금리 인상이 단행됐습니다 (월스트리트저널)\n\n독자 여러분은 이번 연준의 금리 인상 결정, 어떻게 보십니까?\n\n출처: 월스트리트저널·씨엔비씨·야후파이낸스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 연방준비제도가 기준금리를 0.25%포인트 인상했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "야후파이낸스는 이번 인상이 올해 들어 두 번째라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "연준은 추가 인상 가능성이 있다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 경제 전망치는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 연준의 금리 인상 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "금리 인상 결정"
+    }
+  ],
+  "hook": "미 연준이 올해 두 번째로\n[[금리]]를 올린 이유는?",
+  "broll": [
+    "stock exchange screen",
+    "financial district street"
+  ],
+  "place_en": "Washington, D.C., USA"
+}
