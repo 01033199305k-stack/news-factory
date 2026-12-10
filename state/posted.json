@@ -63688,5 +63688,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796859324
+  },
+  {
+    "slug": "2026-12-10-news-seoul-subway-line-5-smoke-2026",
+    "event_ms": 1796860320000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 서울 지하철 5호선 광나루역 선로서 연기 발생해 운행 중단\n\n· 선로 연기 발생으로 인해 군자역부터 강동역까지 양방향 열차 운행이 중단됐습니다 (뉴스1·문화일보)\n\n출처: KBS 뉴스·머니투데이·경향신문·뉴스1·문화일보 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg"
+    ],
+    "done": {
+      "threads": {
+        "id": "18133821745695373",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgv1JJVCByZ",
+        "kind": "carousel",
+        "at": 1796861291
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796861403
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796868440
+      },
+      "tiktok": {
+        "failed": "createPost: Invalid post: Video could not be read from its URL.",
+        "at": 1796872108
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796872108
   }
 ]
