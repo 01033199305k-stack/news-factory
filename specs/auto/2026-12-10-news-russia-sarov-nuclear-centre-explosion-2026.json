@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-10-news-russia-sarov-nuclear-centre-explosion-2026",
+  "topic": "러 원자력 센터 폭발 과학자 등 5명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 18:57 KST",
+  "source": "Reuters·The Guardian·The Independent 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB",
+    "related": [
+      [
+        "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project: documents",
+        "Reuters"
+      ],
+      [
+        "US ‘nuke sniffer’ plane arrives in UK after deadly explosion at Russian nuclear plant",
+        "The Independent"
+      ],
+      [
+        "US Air Force WC-135R Constant Phoenix Radiation-Detection Aircraft Landing at RAF Mildenhall, UK Draws Israel’s Attention",
+        "Raksha Anirveda"
+      ],
+      [
+        "Sarov Nuclear Centre Fire: Must Russia Tell the World What Happened?",
+        "Diplomacy and Law"
+      ],
+      [
+        "Five killed in fire at Russian nuclear research centre",
+        "The Guardian"
+      ]
+    ],
+    "event_key": "russia_sarov_nuclear_centre_explosion_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러 원자력 센터 폭발\n[[과학자 등 5명]] 사망",
+      "sub": "군사 프로젝트 연구진이 숨지고 미 방사능 탐지기가 출동했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "5명"
+        }
+      ],
+      "alt": "러 원자력 센터 폭발 과학자 등 5명 사망",
+      "map": {
+        "lat": 54.9231153,
+        "lon": 43.342674,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n사로프",
+      "video_only": true,
+      "map": {
+        "lat": 54.9231153,
+        "lon": 43.342674,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "사로프"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "원자력 센터 화재",
+          "d": "러시아 사로프 원자력 연구센터에서 폭발과 화재가 발생했습니다."
+        },
+        {
+          "t": "연구진 인명 피해",
+          "d": "군사 프로젝트를 담당하던 과학자를 포함해 5명이 숨졌습니다 (로이터·가디언)."
+        },
+        {
+          "t": "미 방사능 탐지기",
+          "d": "사고 이후 미 공군의 방사능 측정 특수 비행기가 영국에 도착했습니다 (인디펜던트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사로프 원자력 센터 화재",
+        "사망자 5명 발생"
+      ],
+      "unconfirmed": [
+        "폭발의 정확한 원인",
+        "방사능 누출 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Diplomacy and Law",
+        "Raksha Anirveda",
+        "Reuters",
+        "The Guardian",
+        "The Independent",
+        "2026.12.10 20:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아 원자력 연구센터서 폭발 발생해 5명 사망\n\n· 사로프 원자력 연구센터 화재로 군사 프로젝트 연구진 등 5명 사망 (가디언·로이터)\n· 사고 이후 미 공군 방사능 측정 특수 비행기 영국 착륙 (인디펜던트)\n· 정확한 폭발 원인 및 방사능 누출 여부는 아직 밝혀지지 않음\n\n출처: 로이터·인디펜던트·가디언 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아 사로프 원자력 연구센터에서 폭발과 화재가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신들에 따르면 이번 사고로 군사 프로젝트를 수행하던 과학자 등 5명이 숨졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사고 이후 미국 공군의 방사능 탐지 특수 비행기가 영국에 도착했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 폭발 원인과 방사능 누출 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "러 원자력 센터\n[[폭발사고]] 발생",
+  "broll": [
+    "nuclear plant exterior",
+    "smoke rising night"
+  ],
+  "place_en": "Sarov, Russia"
+}

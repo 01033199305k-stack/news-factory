@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_fbi_usda_database_hack_2026",
-    "topic": "미 FBI 전산망 해킹 범죄 전산망 침입받아",
-    "slug": "2026-11-22-news-us-fbi-usda-database-hack-2026",
-    "cluster": "CBMiZEFVX3lxTE9qZGhVMnlWbTBqVTRJTU95ZjdFTHBEeDIyZHgtQ1pSZ3NCMDhUSGZZazZ0V0ptR0I2ZDZhSUhtUFZRNGRsN3dOMzRZenJHNGlidHB4QnBkYlVVcldoUi13ZjdlZ3g",
-    "badge": "brief",
-    "at": 1795310023.3511896,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "zelenskyy_agrees_three_way_peace_talks_2026",
     "topic": "젤렌스키, 성탄절 전 3자 종전협상 동의",
     "slug": "2026-11-22-news-zelenskyy-agrees-three-way-peace-talks-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796890411.9416373,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "russia_sarov_nuclear_centre_explosion_2026",
+    "topic": "러 원자력 센터 폭발 과학자 등 5명 사망",
+    "slug": "2026-12-10-news-russia-sarov-nuclear-centre-explosion-2026",
+    "cluster": "CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB",
+    "badge": "breaking",
+    "at": 1796900964.3713737,
+    "country": "러시아",
+    "category": "폭발·화재"
   }
 ]
