@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-11-news-us-dow-jones-drop-1000-2026",
+  "topic": "뉴욕증시 다우지수 1000포인트 급락 AI 투자와 금리 우려 겹쳐",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 00:33 KST",
+  "source": "AP News·Reuters·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR",
+    "related": [
+      [
+        "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+        "CNBC"
+      ],
+      [
+        "Stock market today: Dow, S&P 500, Nasdaq slide with CPI inflation report, Jensen Huang's congressional hearing in focus",
+        "Yahoo Finance"
+      ],
+      [
+        "US markets subdued after Fed signals more aggressive stance on rates",
+        "AP News"
+      ],
+      [
+        "US futures fall after hawkish Fed as inflation test looms",
+        "Reuters"
+      ],
+      [
+        "Most of Wall Street falls, but gains for Broadcom and other AI stocks keep the losses in check",
+        "Pittsburgh Post-Gazette"
+      ]
+    ],
+    "event_key": "us_dow_jones_drop_1000_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "뉴욕증시 [[다우지수]] 1000포인트 급락\nAI 투자와 금리 우려 겹쳐",
+      "sub": "매파적 연준 기조 속 증시 매도세 심화",
+      "chips": [
+        {
+          "k": "다우지수",
+          "v": "1000P 하락"
+        }
+      ],
+      "alt": "뉴욕증시 다우지수 1000포인트 급락 AI 투자와 금리 우려 겹쳐",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "지수 하락",
+          "d": "CNBC 등 외신은 AI 구축과 금리 우려로 다우지수가 1000포인트 하락했다고 보도했습니다."
+        },
+        {
+          "t": "시장 반응",
+          "d": "AP 통신은 연방준비제도의 더 공격적인 금리 기조 시그널 이후 시장이 하락세를 보였다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "다우지수 1000포인트 하락 (CNBC)",
+        "AI 투자 및 금리 우려 반영"
+      ],
+      "unconfirmed": [
+        "향후 증시 추가 변동성"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNBC",
+        "Pittsburgh Post-Gazette",
+        "Reuters",
+        "Yahoo Finance",
+        "2026.12.11 01:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 뉴욕증시 다우지수 1000포인트 급락\n\n· AI 투자 우려와 금리 인상 경계감에 매도세 집중 (CNBC)\n· 연방준비제도의 매파적 기조 시그널이 시장에 영향 (AP)\n\n어떻게 보십니까? 최근 글로벌 증시 변동성에 대한 여러분의 생각은 어떠신가요?\n\n출처: CNBC·AP 통신·야후 파이낸스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "뉴욕증시 다우지수가 1000포인트 급락했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC는 AI 투자 확대와 금리 우려로 매도세가 집중됐다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "AP 통신은 연방준비제도의 더 공격적인 금리 기조가 시장에 영향을 미쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 주가 하락세가 지속될지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 최근 글로벌 증시의 변동성을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "뉴욕증시 [[다우지수]]\n1000포인트 폭락한 이유는?",
+  "broll": [
+    "stock exchange screen",
+    "financial district street"
+  ],
+  "place_en": "New York, USA"
+}

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "florida_record_floods_water_rescues_2026",
-    "topic": "미 플로리다 폭우 수백 명 구조",
-    "slug": "2026-11-22-news-florida-record-floods-water-rescues-2026",
-    "cluster": "CBMifkFVX3lxTE1SYloxVmFJaFU4UW1Cdkt2MUFzNElWdk5OSFVDYV96ZmVvX2M5NktnMXlwVmdyS3hJcFpCbEduUVEtVDlweGh0b3ltRlZZOE9fcXI5aFE3UWNSRTZpWVh2X2RUdC1NZzhzSVFYd0VIdjk3VXNpY093cW0taTdRQQ",
-    "badge": "breaking",
-    "at": 1795327721.0374959,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "geoje_multi_family_house_parking_fire_2026",
     "topic": "거제 다가구주택 불 8명 부상·21명 대피",
     "slug": "2026-11-22-news-geoje-multi-family-house-parking-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796908184.9702067,
     "country": "이스라엘",
     "category": "국제"
+  },
+  {
+    "event_key": "us_dow_jones_drop_1000_2026",
+    "topic": "뉴욕증시 다우지수 1000포인트 급락 AI 투자와 금리 우려 겹쳐",
+    "slug": "2026-12-11-news-us-dow-jones-drop-1000-2026",
+    "cluster": "CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR",
+    "badge": "breaking",
+    "at": 1796919022.8749814,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
