@@ -1,0 +1,134 @@
+{
+  "slug": "2026-12-11-news-don-mclean-singer-songwriter-dies-2026",
+  "topic": "'아메리칸 파이' 가수 돈 맥클린 별세",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 06:35 KST",
+  "source": "BBC·CNN·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMif0FVX3lxTE8xdERRT0lQQmFjUF9hd3FieWdyODJ4R2ZxT01RaHB6YXRKc3RXMXJ3MFI0cFNScnVjTmt0RjQyV1NQb1QyZnVNYllsZXhURlQ3S1Y5cmRYX3VEeDlsZ0RXTlRnSVpjb05yeTRHTHVNNE11eEJYZGZ1LXFnMmRPRDA",
+    "related": [
+      [
+        "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+        "The Guardian"
+      ],
+      [
+        "Don McLean, singer of American Pie, dies at 81",
+        "BBC"
+      ],
+      [
+        "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
+        "The New York Times"
+      ],
+      [
+        "Don McLean’s Girlfriend Paris Dylan, 32, ‘Beyond Devastated’ by Musician’s Death at 81: ‘My World Is Gone’",
+        "People.com"
+      ],
+      [
+        "‘American Pie’ singer Don McLean has died at 81",
+        "CNN"
+      ]
+    ],
+    "event_key": "don_mclean_singer_songwriter_dies_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "'아메리칸 파이' 가수\n[[돈 맥클린]] 별세",
+      "sub": "향년 81세의 나이로 세상을 떠나",
+      "chips": [
+        {
+          "k": "향년",
+          "v": "81세"
+        }
+      ],
+      "alt": "'아메리칸 파이' 가수 돈 맥클린 별세",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "외신 보도",
+          "d": "'아메리칸 파이' 등으로 유명한 싱어송라이터 돈 맥클린이 향년 81세로 별세했다고 가디언과 BBC 등이 보도했습니다."
+        },
+        {
+          "t": "유족 입장",
+          "d": "연인 패리스 딜런이 그의 사망에 깊은 슬픔을 표했다고 피플 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "가수 돈 맥클린 향년 81세 사망 (가디언·BBC·CNN)"
+      ],
+      "unconfirmed": [
+        "정확한 사망 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "People.com",
+        "The Guardian",
+        "The New York Times",
+        "2026.12.11 08:00 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] '아메리칸 파이' 가수 돈 맥클린 향년 81세로 별세 (가디언·BBC·CNN)\n\n· '아메리칸 파이'를 부른 싱어송라이터가 세상을 떠났습니다 (가디언·BBC·CNN·뉴욕타임스)\n· 연인 패리스 딜런이 그의 죽음에 큰 슬픔을 표했습니다 (피플)\n\n출처: 가디언·BBC·뉴욕타임스·피플·CNN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "'아메리칸 파이'를 부른 싱어송라이터 돈 맥클린이 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언과 BBC 등 외신은 고인이 향년 81세의 나이로 세상을 떠났다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사망 원인은 아직 공식적으로 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "'아메리칸 파이' 부른\n[[가수]]가 떠났다",
+  "broll": [
+    "acoustic guitar vintage",
+    "vinyl record spinning"
+  ],
+  "place_en": "United States"
+}

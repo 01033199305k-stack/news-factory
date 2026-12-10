@@ -1,46 +1,95 @@
 [
   {
-    "slug": "2026-12-11-news-uk-bans-eritrean-visas-2026",
-    "event_ms": 1796933292013,
-    "category": "국제",
+    "slug": "2026-12-11-news-microsoft-windows-vulnerability-nemesiis-2026",
+    "event_ms": 1796936573000,
+    "category": "경제·과학",
     "images": [
       "01_cover.png",
       "02_points.png",
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[정리] 영국 정부가 에리트레아 국민의 방문 비자 발급을 전면 중단했습니다.\n\n· 자국민 추방자의 송환 수용 거부에 따른 대항 조치 (BBC)\n· 특정 국가 전체 국민 대상 방문 비자 금지는 영국 사상 처음 (가디언·CNN)\n\n영국 정부의 이번 전면 비자 중단 조치에 대해 어떻게 생각하십니까?\n\n출처: BBC·CNN·가디언·알자지라·더힌두 보도 종합",
-    "topic_tag": "세계뉴스",
+    "text": "[속보] 마이크로소프트, 윈도우 치명적 취약점 긴급 보안 패치 배포 (로이터)\n\n· ASP.NET을 실행하는 IIS 서버를 노린 대규모 공격이 확인됐습니다 (Ars Technica·헌트리스)\n· 실제 공격에 악용되고 있어 긴급 수정 조치가 이뤄졌습니다 (로이터)\n\n출처: 로이터·아르스테크니카·헌트리스 보도 종합",
+    "topic_tag": "해외사건사고",
     "hashtags": [
-      "세계뉴스",
-      "국제",
-      "영국"
+      "해외사건사고",
+      "경제과학",
+      "미국"
     ],
     "uploaded": [
       "01_cover.jpg",
       "02_points.jpg",
       "03_check.jpg",
-      "04_outro.jpg"
+      "04_outro.jpg",
+      "video.mp4"
     ],
     "done": {
       "threads": {
-        "id": "18139036217505505",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/Dgx-kuBmbtp",
+        "id": "17957313354311840",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgySVagmXTJ",
         "kind": "carousel",
-        "at": 1796933345
+        "at": 1796943702
       },
       "youtube": {
         "skipped": "유튜브는 한국·주요국 관련 소식만",
-        "at": 1796933481
+        "at": 1796944005
       },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1796940593
+      "tiktok": {
+        "id": "7717815766094990593",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717815766094990593",
+        "kind": "video",
+        "at": 1796944129
       }
     },
     "attempts": {
-      "instagram": 3,
-      "tiktok": 2
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-11-news-don-mclean-singer-songwriter-dies-2026",
+    "event_ms": 1796938500000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] '아메리칸 파이' 가수 돈 맥클린 향년 81세로 별세 (가디언·BBC·CNN)\n\n· '아메리칸 파이'를 부른 싱어송라이터가 세상을 떠났습니다 (가디언·BBC·CNN·뉴욕타임스)\n· 연인 패리스 딜런이 그의 죽음에 큰 슬픔을 표했습니다 (피플)\n\n출처: 가디언·BBC·뉴욕타임스·피플·CNN 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18020817908971885",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgySZzqGdVE",
+        "kind": "carousel",
+        "at": 1796943742
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1796944005
+      },
+      "tiktok": {
+        "id": "7717816304266267956",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717816304266267956",
+        "kind": "video",
+        "at": 1796944261
+      }
+    },
+    "attempts": {
+      "instagram": 1
     },
     "video": "video.mp4"
   }

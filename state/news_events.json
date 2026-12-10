@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "voyager1_reaches_one_light_day_data_halt_2026",
-    "topic": "보이저 1호, 지구서 1광일 거리 도달",
-    "slug": "2026-11-22-news-voyager1-reaches-one-light-day-data-halt-2026",
-    "cluster": "CBMijAFBVV95cUxPRzNfZ1BhYkJTeG5vM002UFBGZXBtSUxGUV9aSkh5RFNjSzNkUWdSd2o4Q3pJRFBsVEZ6dFBaaVBSdXc0YTROXzZDQ2F4aTR2RVdOaUx4c09uSVBicGY3VEp6TnFYUVFXOGhUQVhVMlRDX19ySXJVaDNNVFE4RldXeXBJeU1QRnhsQTdTLQ",
-    "badge": "brief",
-    "at": 1795342529.1182396,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
-    "event_key": "kyiv_region_russian_drone_hit_building_2026",
-    "topic": "우크라이나 키이우 주 드론 공격에 14명 실종",
-    "slug": "2026-11-22-news-kyiv-region-russian-drone-hit-building-2026",
-    "cluster": "CBMivAFBVV95cUxPUmFwN2pYTHZEVndFX2hfN3VOQnduN3pEYnZXa2tfT1d1UGZDejk3ZU11dkwwLTdsUTltdm0taU8wTnpNTkZVV045Z3pkc0czd2FSS1lEZDhyLVVCNFJvNk9xUHR2ZUxydnAyYTJDVzd3RWIwQ1E0YjAyc2R6bkpkbkt1aThfVldjUGRKbkhXanhraVo3SkJHcHBuMmxBcXJreDhQSEx1QV9ZUXhDOHdhbmZMRkZoeVBOXzJ5ag",
-    "badge": "brief",
-    "at": 1795349356.3499908,
-    "country": "우크라이나",
-    "category": "총격·테러"
-  },
-  {
     "event_key": "libya_benghazi_naval_base_explosion_2026",
     "topic": "리비아 벵가지 해군기지서 연쇄 폭발과 화재",
     "slug": "2026-11-22-news-libya-benghazi-naval-base-explosion-2026",
@@ -2998,5 +2978,25 @@
     "at": 1796933292.0131354,
     "country": "영국",
     "category": "국제"
+  },
+  {
+    "event_key": "microsoft_windows_vulnerability_nemesiis_2026",
+    "topic": "마이크로소프트 윈도우 긴급 보안 패치 배포",
+    "slug": "2026-12-11-news-microsoft-windows-vulnerability-nemesiis-2026",
+    "cluster": "CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ",
+    "badge": "breaking",
+    "at": 1796943630.5171006,
+    "country": "미국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "don_mclean_singer_songwriter_dies_2026",
+    "topic": "'아메리칸 파이' 가수 돈 맥클린 별세",
+    "slug": "2026-12-11-news-don-mclean-singer-songwriter-dies-2026",
+    "cluster": "CBMif0FVX3lxTE8xdERRT0lQQmFjUF9hd3FieWdyODJ4R2ZxT01RaHB6YXRKc3RXMXJ3MFI0cFNScnVjTmt0RjQyV1NQb1QyZnVNYllsZXhURlQ3S1Y5cmRYX3VEeDlsZ0RXTlRnSVpjb05yeTRHTHVNNE11eEJYZGZ1LXFnMmRPRDA",
+    "badge": "breaking",
+    "at": 1796943641.1301146,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]
