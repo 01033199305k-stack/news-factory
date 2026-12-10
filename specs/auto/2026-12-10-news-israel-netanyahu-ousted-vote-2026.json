@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-10-news-israel-netanyahu-ousted-vote-2026",
+  "topic": "이스라엘 의회, 네타냐후 총리 퇴출 표결 실시 예정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 20:25 KST",
+  "source": "Financial Times·Sky News·The Economist 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxOS0VPSjF5R1VJX3NvMExPMEEwQVQ5MVROMU8ydE5YMDZoUmN2cmc2dTRVbElyNzEycktUMmExclF2WjR3ZHBQZkstdDczaHNIYzFENlJscUpZODdLU2tVWmNiMzVrelUxNUx1X0NFQThmanlyT1EwcmJQdmZiQ0NGSWQxY2U",
+    "related": [
+      [
+        "Israel’s Eisenkot readies for vote to oust Netanyahu",
+        "Financial Times"
+      ],
+      [
+        "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+        "The Guardian"
+      ],
+      [
+        "Benjamin Netanyahu set to be ousted as prime minister in Israeli parliament vote",
+        "Sky News"
+      ],
+      [
+        "Gadi Eisenkot has a bulging intray",
+        "The Economist"
+      ],
+      [
+        "What will a new Israeli government mean for relations with Britain?",
+        "The Independent"
+      ]
+    ],
+    "event_key": "israel_netanyahu_ousted_vote_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘 의회, 네타냐후 총리\n[[퇴출 표결]] 실시 예정",
+      "sub": "가디 아이젠코트가 후임 총리로 유력하게 거론됩니다",
+      "chips": [
+        {
+          "k": "총리 교체",
+          "v": "표결 진행"
+        }
+      ],
+      "alt": "이스라엘 의회, 네타냐후 총리 퇴출 표결 실시 예정",
+      "map": {
+        "lat": 31.7788472,
+        "lon": 35.2257856,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n예루살렘",
+      "video_only": true,
+      "map": {
+        "lat": 31.7788472,
+        "lon": 35.2257856,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "예루살렘"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "후임 후보",
+          "d": "가디 아이젠코트가 베냐민 네타냐후 총리를 대신해 새 총리로 선출될 예정이라고 가디언 등이 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이스라엘 의회 표결 진행 (가디언·파이낸셜 타임스)",
+        "네타냐후 총리 퇴출 위기 (스카이 뉴스)"
+      ],
+      "unconfirmed": [
+        "새 정부 출범 후 대외 정책 변화 방향",
+        "표결 결과 및 최종 확정 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Financial Times",
+        "Sky News",
+        "The Economist",
+        "The Guardian",
+        "The Independent",
+        "2026.12.10 22:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘 의회, 베냐민 네타냐후 총리 퇴출 표결 진행 예정\n\n· 가디 아이젠코트가 후임 총리로 유력하게 거론되고 있다고 가디언 등이 보도했습니다\n\n여러분은 이번 이스라엘의 총리 교체 움직임을 어떻게 보십니까?\n출처: 가디언·파이낸셜 타임스·스카이 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘 의회가 베냐민 네타냐후 총리를 퇴출하기 위한 표결을 진행할 예정입니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언 등 외신은 가디 아이젠코트가 새 총리로 선출될 가능성이 높다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "새 정부 출범에 따른 구체적인 정책 방향은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 이스라엘의 총리 교체 움직임, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "총리 교체, 어떻게 보십니까?"
+    }
+  ],
+  "hook": "이스라엘 의회에서\n[[네타냐후]] 총리 운명은?",
+  "broll": [
+    "parliament building exterior",
+    "city street politic"
+  ],
+  "place_en": "Jerusalem"
+}
