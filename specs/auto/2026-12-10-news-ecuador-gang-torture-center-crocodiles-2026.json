@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-10-news-ecuador-gang-torture-center-crocodiles-2026",
+  "topic": "에콰도르 범죄 조직 근거지서 악어 10마리 발견돼",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 18:28 KST",
+  "source": "BBC·CBS News·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiswFBVV95cUxOSEN6LWprNEs0X09IdTZPNGxPQlA1V0ZYTXB3NG1SZGZ2T2tYeDZIZjVra3phbVVkdlQtNlpFR0NRQUswVjNDZm8tUE9mOU1pWGMzU1hPY3Z1ZWVWcFlwSWQyZmNmY01PNDFvalJlLUVPb0Fna0FPczFpeExGT1AxRFhrVjB5SEY1QWZQY1AwdXFxbGc5Z0Qxd2NnNV9MYTF2aS1GWG1hUzVfdzdkMWIyc3YySQ",
+    "related": [
+      [
+        "10 crocodiles ‘used to make victims disappear’ found at alleged gang property in Ecuador",
+        "New York Post"
+      ],
+      [
+        "Crocodiles found at alleged gang property in Ecuador",
+        "Reuters"
+      ],
+      [
+        "Crocodiles used to disappear victims of powerful gang found in Ecuador \"torture center\"",
+        "CBS News"
+      ],
+      [
+        "Ecuador raid uncovers 10 crocodiles at criminal gang torture centre, allegedly used to make victims 'disappear' - video",
+        "The Times of India"
+      ],
+      [
+        "Ecuador finds crocodiles allegedly used to 'dispose' of gang's victims",
+        "BBC"
+      ]
+    ],
+    "event_key": "ecuador_gang_torture_center_crocodiles_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "에콰도르 범죄 조직 근거지서\n[[악어]] 10마리 발견돼",
+      "sub": "희생자들의 시신을 은폐하는 데 사용된 것으로 전해졌습니다",
+      "chips": [
+        {
+          "k": "악어",
+          "v": "10마리"
+        }
+      ],
+      "alt": "에콰도르 범죄 조직 근거지서 악어 10마리 발견돼",
+      "map": {
+        "lat": -1.3397668,
+        "lon": -79.3666965,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "에콰도르"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "에콰도르",
+      "video_only": true,
+      "map": {
+        "lat": -1.3397668,
+        "lon": -79.3666965,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "에콰도르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "고문 센터",
+          "d": "에콰도르 범죄 조직의 은신처에서 발견됐습니다 (BBC·로이터)."
+        },
+        {
+          "t": "시신 은폐",
+          "d": "악어들이 피해자들의 흔적을 없애는 데 동원됐다고 전해졌습니다 (뉴욕 포스트·CBS)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "악어 10마리 발견 (BBC·로이터)",
+        "범죄 조직 은신처 (뉴욕 포스트·CBS)"
+      ],
+      "unconfirmed": [
+        "희생자 정확한 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CBS News",
+        "New York Post",
+        "Reuters",
+        "The Times of India",
+        "2026.12.10 21:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 에콰도르 범죄 조직 은신처에서 악어 10마리가 발견됐습니다\n\n· 조직의 고문 센터로 지목된 장소에서 확인됐으며 (로이터·BBC)\n· 피해자들의 시신을 은폐하는 데 사용된 것으로 전해졌습니다 (뉴욕 포스트·CBS)\n\n출처: 로이터·BBC·뉴욕 포스트·CBS 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "에콰도르 범죄 조직의 은신처에서 악어 10마리가 발견됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC 등 외신은 경찰이 급습한 고문 센터에서 이 같은 동물이 확인됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "악어들은 조직이 피해자들의 시신을 은폐하는 데 사용된 것으로 전해졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "에콰도르 범죄 조직\n은신처에 [[악어]]가?",
+  "broll": [
+    "police tape investigation night",
+    "empty warehouse interior"
+  ],
+  "place_en": "Ecuador"
+}
