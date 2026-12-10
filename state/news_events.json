@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "iran_strikes_bahrain_industrial_facility_2026",
-    "topic": "이란, 바레인 공습 산업 시설 피격돼 불",
-    "slug": "2026-11-22-news-iran-strikes-bahrain-industrial-facility-2026",
-    "cluster": "CBMiuAFBVV95cUxOTzltZHhpNzJyRTg4dE5kYUJSOUJ4azFWY2txckEtQUlGQVVfTEtIUUpWN3dHZWlocXlZWGFidVRIMjN3ZDM4d2xQWVZ0UFAxRm81TGFfbFNZRzMxTXJOemdzOHRNeWJOLXhEWF83a3N0a1hiR0FjbUE1eGZVX002eVpMNHJyX2JoVXp5bFdjcDJBYkhOWFE4a1AzN0hSRE1wTDFmNGxvaFR6TkR6bkd4a3FSSUU1anZp",
-    "badge": "breaking",
-    "at": 1795295414.9659863,
-    "country": "바레인",
-    "category": "국제"
-  },
-  {
     "event_key": "trump_proposes_10_percent_credit_card_interest_cap_2026",
     "topic": "트럼프, 신용카드 금리 10% 상한 추진 공언",
     "slug": "2026-11-22-news-trump-proposes-10-percent-credit-card-interest-cap-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796861231.3532379,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "post_c3_us_stock_ban",
+    "topic": "미 하원, 고위 관료 주식 거래 금지 법안 통과",
+    "slug": "2026-12-10-news-post-c3-us-stock-ban",
+    "cluster": "CBMitgFBVV95cUxQTnhYbEM3UUowNHFPTG1wUzBKS2hha3FMRWVMMlUxZG1FTUxmb3V1clRraEU5cVBHTHRYdmpxMmhOQ1gyWWdpaHE4N3p4czdfdzN5bDUzOEhTTld3UVF4LTZRX1AtWEVhVXRaVVRfVEdKb1dLNHlZR2tPcDBvZHRYRmViU2NjMWF3MHRnenIxQmpiVzM0VDZHTWJnaFZXOVJmUzhKQTlIV1ZsUzlWYmIzT19pbTdSUQ",
+    "badge": "brief",
+    "at": 1796881663.59049,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]

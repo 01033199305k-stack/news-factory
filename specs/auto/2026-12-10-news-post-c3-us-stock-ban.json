@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-10-news-post-c3-us-stock-ban",
+  "topic": "미 하원, 고위 관료 주식 거래 금지 법안 통과",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.10 12:32 KST",
+  "source": "CNN·NPR·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitgFBVV95cUxQTnhYbEM3UUowNHFPTG1wUzBKS2hha3FMRWVMMlUxZG1FTUxmb3V1clRraEU5cVBHTHRYdmpxMmhOQ1gyWWdpaHE4N3p4czdfdzN5bDUzOEhTTld3UVF4LTZRX1AtWEVhVXRaVVRfVEdKb1dLNHlZR2tPcDBvZHRYRmViU2NjMWF3MHRnenIxQmpiVzM0VDZHTWJnaFZXOVJmUzhKQTlIV1ZsUzlWYmIzT19pbTdSUQ",
+    "related": [
+      [
+        "House votes to ban lawmakers and top federal officials from buying stocks while in office",
+        "The Washington Post"
+      ],
+      [
+        "House passes bill to limit Washington officials' stock trading. Time is running out for the Senate to act.",
+        "Yahoo Finance"
+      ],
+      [
+        "House passes bill that would ban lawmakers from buying stocks",
+        "NPR"
+      ],
+      [
+        "House lawmakers pass bill to restrict Trump, themselves from stock trading",
+        "CNN"
+      ],
+      [
+        "Congressional Republicans race to pass stock trading ban before Democrats take power",
+        "CNBC"
+      ]
+    ],
+    "event_key": "post_c3_us_stock_ban"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "미 하원, 고위 관료 주식 거래 금지\n[[법안]] 통과",
+      "sub": "의원과 연방 고위 공직자 대상",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "고위 관료"
+        }
+      ],
+      "alt": "미 하원, 고위 관료 주식 거래 금지 법안 통과",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "법안 내용",
+          "d": "재임 중 주식 매수를 금지하는 법안이 미 하원을 통과했다고 워싱턴 포스트 등이 보도했습니다."
+        },
+        {
+          "t": "상원 처리",
+          "d": "상원의 표결 처리를 앞두고 있다고 야후 파이낸스가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미 하원 통과",
+        "재임 중 주식 거래 금지"
+      ],
+      "unconfirmed": [
+        "상원 최종 통과 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "CNN",
+        "NPR",
+        "The Washington Post",
+        "Yahoo Finance",
+        "2026.12.10 14:47 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 미 하원, 고위 관료 주식 거래 금지 법안 통과\n\n· 재임 중 주식 매수를 제한하는 법안이 미 하원을 통과했습니다 (워싱턴 포스트)\n· 민주당 정권 교체 전 상원의 처리를 앞두고 있습니다 (CNBC)\n\n여러분은 공직자의 주식 거래 제한 조치, 어떻게 보십니까?\n\n출처: 워싱턴 포스트·야후 파이낸스·NPR·CNN·CNBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 하원이 고위 관료의 주식 거래를 금지하는 법안을 통과시켰습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "워싱턴 포스트 등은 의원과 연방 고위 공직자의 재임 중 주식 매수가 제한된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "법안은 상원으로 넘겨져 처리를 앞두고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "상원에서 최종 통과될지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 공직자의 주식 거래 제한 조치, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국 의회에서\n[[주식 거래]] 금지?",
+  "broll": [
+    "stock exchange screen",
+    "government building washington"
+  ],
+  "place_en": "Washington, DC, USA"
+}
