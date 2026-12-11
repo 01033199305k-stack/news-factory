@@ -64376,5 +64376,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796958507
+  },
+  {
+    "slug": "2026-12-11-news-us-senate-aviation-safety-bill-2026",
+    "event_ms": 1796950012000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미 상원, 항공 안전 강화 법안 최종 가결\n\n· 미 상원이 오랜 기간 논의된 항공 안전 법안을 통과시켰습니다 (Politico·Reuters)\n· 워싱턴 DC 공중 충돌 사고 이후 의회가 안전 개혁을 추진해 왔습니다 (The New York Times·The Washington Post)\n\n이번 항공 안전 법안 통과에 대해 어떻게 생각하십니까?\n\n출처: Politico·Reuters·The Washington Post 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18152968984542472",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgyuaFcAOc7",
+        "kind": "carousel",
+        "at": 1796958433
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1796958571
+      },
+      "tiktok": {
+        "id": "7717878315452878098",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717878315452878098",
+        "kind": "video",
+        "at": 1796958693
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796959915
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796959915
   }
 ]
