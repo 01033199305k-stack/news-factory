@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "iowa_army_chemical_detonation_emergency",
-    "topic": "미 육군, 아이오와주서 긴급 폭발물 화학물질 파괴 작전 추진",
-    "slug": "2026-11-23-news-iowa-army-chemical-detonation-emergency",
-    "cluster": "CBMiwAFBVV95cUxQcE04UmszekRHMXFQUW1pVVNwRjVMeDJIa216NGlNdGpMUGVaak1xRUhmS1FrQ2hOQkw0VkgzX2NSRVNTWXF5MmxjMlhpRmwtZS1lY0hIQ3BXRmhBRk1YbnNBY3ROZnRJLUVtMDNTd1VxaWhmMjRlNkZubElBbkZHMUdKUmxaYkk5bUtVUGdRcFNhU1hBY3dMRDFFVTlUMFJ3UF9CZUVWb3lsNFg4N3pCZU1MZnp4bjNLUGVKNGpkVXk",
-    "badge": "brief",
-    "at": 1795392531.7091582,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "houthis_saudi_rabigh_refinery_attack_2026",
     "topic": "예멘 후티 반군, 사우디 라빅 정유공장 공격 주장 부상 6명 발생",
     "slug": "2026-11-23-news-houthis-saudi-rabigh-refinery-attack-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1796957629.1407986,
     "country": "사우디아라비아",
+    "category": "국제"
+  },
+  {
+    "event_key": "us_senate_aviation_safety_bill_2026",
+    "topic": "미 상원, 항공 안전 강화 법안 최종 가결",
+    "slug": "2026-12-11-news-us-senate-aviation-safety-bill-2026",
+    "cluster": "CBMilAFBVV95cUxQeHFoYVQ3bWlDejA1UkNCTi0wNjR4WnJzb0h1aHJnTTZoOWsxOF94SEpRQXRzb3U0b21Uc1F1ZDk4aGpXQWlMNy16enVHcnZtLU5RNGZSaUxHYkNZZGNUcGt3eUlQMldrbUczVllBcjVETUNsVWk1VW9xcGgxaGRENWhqWWVKamluSE93UGI2eFNVWVlB",
+    "badge": "breaking",
+    "at": 1796958377.9453325,
+    "country": "미국",
     "category": "국제"
   }
 ]

@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-11-news-us-senate-aviation-safety-bill-2026",
+  "topic": "미 상원, 항공 안전 강화 법안 최종 가결",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 09:46 KST",
+  "source": "Politico·Reuters·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilAFBVV95cUxQeHFoYVQ3bWlDejA1UkNCTi0wNjR4WnJzb0h1aHJnTTZoOWsxOF94SEpRQXRzb3U0b21Uc1F1ZDk4aGpXQWlMNy16enVHcnZtLU5RNGZSaUxHYkNZZGNUcGt3eUlQMldrbUczVllBcjVETUNsVWk1VW9xcGgxaGRENWhqWWVKamluSE93UGI2eFNVWVlB",
+    "related": [
+      [
+        "Senate passes long-sought air safety bill",
+        "Politico"
+      ],
+      [
+        "US Senate approves landmark aviation safety legislation",
+        "Reuters"
+      ],
+      [
+        "Congress ready to vote on aviation safety reforms to prevent another D.C. midair collision",
+        "NBC4 Washington"
+      ],
+      [
+        "Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision",
+        "The New York Times"
+      ],
+      [
+        "Nearly two years after DCA crash, lawmakers reach deal on aviation safety bill",
+        "The Washington Post"
+      ]
+    ],
+    "event_key": "us_senate_aviation_safety_bill_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 상원, [[항공 안전]] 강화\n법안 최종 가결",
+      "sub": "워싱턴 공중 충돌 사고 이후 2년 만에 마련된 새로운 안전 규정",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "미 상원"
+        },
+        {
+          "k": "분야",
+          "v": "항공 안전 법안"
+        }
+      ],
+      "alt": "미 상원, 항공 안전 강화 법안 최종 가결",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "법안 통과",
+          "d": "미 상원이 오랜 기간 논의된 항공 안전 법안을 통과시켰습니다 (Politico·Reuters)."
+        },
+        {
+          "t": "배경",
+          "d": "워싱턴 DC 공중 충돌 사고 이후 의회가 안전 개혁을 추진해 왔습니다 (The New York Times·The Washington Post)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미 상원 항공 안전 법안 통과",
+        "워싱턴 충돌 사고 후속 대책"
+      ],
+      "unconfirmed": [
+        "하원 최종 표결 및 시행 시기"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "NBC4 Washington",
+        "Politico",
+        "Reuters",
+        "The New York Times",
+        "The Washington Post",
+        "2026.12.11 12:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 상원, 항공 안전 강화 법안 최종 가결\n\n· 미 상원이 오랜 기간 논의된 항공 안전 법안을 통과시켰습니다 (Politico·Reuters)\n· 워싱턴 DC 공중 충돌 사고 이후 의회가 안전 개혁을 추진해 왔습니다 (The New York Times·The Washington Post)\n\n이번 항공 안전 법안 통과에 대해 어떻게 생각하십니까?\n\n출처: Politico·Reuters·The Washington Post 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 상원이 오랜 기간 논의된 항공 안전 법안을 통과시켰습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "워싱턴 DC 공중 충돌 사고 이후 의회가 안전 개혁을 추진해 왔습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "미 상원이 통과시킨\n[[항공 안전]] 법안",
+  "broll": [
+    "airplane in sky",
+    "aviation control room"
+  ],
+  "place_en": "Washington, D.C., USA"
+}
