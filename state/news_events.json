@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "delta_air_lines_system_failure_flight_delays_2026",
-    "topic": "델타항공 전산 장애로 미 전역 항공편 지연",
-    "slug": "2026-11-23-news-delta-air-lines-system-failure-flight-delays-2026",
-    "cluster": "CBMiggFBVV95cUxPcUZUc1RpZ3l3U1ROTEtuY083Z1FtQm5WQ25SbmxHQlEyUzJMOGp1OHltNXlSVm1MclZqVzNpYThZOFpsdXhlTEctWmFOVkotcUJXSTZFVkEyRnBEdGx1SjNhMUREVXlWcHdtSGEwRzZRUWpzSnZfaU9kcTNjQXZVcGJB",
-    "badge": "brief",
-    "at": 1795378262.9214125,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "iowa_army_chemical_detonation_emergency",
     "topic": "미 육군, 아이오와주서 긴급 폭발물 화학물질 파괴 작전 추진",
     "slug": "2026-11-23-news-iowa-army-chemical-detonation-emergency",
@@ -2998,5 +2988,15 @@
     "at": 1796953054.671576,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "saudi_crown_prince_cancels_g20_2026",
+    "topic": "사우디 왕세자 G20 정상회의 불참",
+    "slug": "2026-12-11-news-saudi-crown-prince-cancels-g20-2026",
+    "cluster": "CBMingFBVV95cUxPYjhOMHhFT214TU5vbHBJWmVhU2Y0X0JTaDhmY25uU2dLb05rSTg4ZlQ1b0FWVHNRR1pibzlSYzZ4c05HWTJBVjY1RHR1X0UwZGI3TUx2YUwxTGYybGNWWFhZaENIeXBaREtDQWRZckstTTlVTkVsZWVmYm8tbFBPWV8wdmh6MnBKb1phaEhsYkFfTU1va2s0aW9LZUhVZw",
+    "badge": "breaking",
+    "at": 1796957629.1407986,
+    "country": "사우디아라비아",
+    "category": "국제"
   }
 ]

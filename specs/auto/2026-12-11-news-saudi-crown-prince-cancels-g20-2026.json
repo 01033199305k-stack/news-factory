@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-11-news-saudi-crown-prince-cancels-g20-2026",
+  "topic": "사우디 왕세자 G20 정상회의 불참",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 09:05 KST",
+  "source": "AP News·Bloomberg.com·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMingFBVV95cUxPYjhOMHhFT214TU5vbHBJWmVhU2Y0X0JTaDhmY25uU2dLb05rSTg4ZlQ1b0FWVHNRR1pibzlSYzZ4c05HWTJBVjY1RHR1X0UwZGI3TUx2YUwxTGYybGNWWFhZaENIeXBaREtDQWRZckstTTlVTkVsZWVmYm8tbFBPWV8wdmh6MnBKb1phaEhsYkFfTU1va2s0aW9LZUhVZw",
+    "related": [
+      [
+        "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
+        "AP News"
+      ],
+      [
+        "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate",
+        "WSJ"
+      ],
+      [
+        "Saudi crown prince cancels trip to Miami for G20 along with visits to Italy, Greece",
+        "Al-Monitor"
+      ],
+      [
+        "Saudi Crown Prince Cancels G20 Plans Amid Strife With Houthis",
+        "Bloomberg.com"
+      ],
+      [
+        "Saudi Crown Prince Plans to Ditch G20 Summit at Trump Golf Club",
+        "The New Republic"
+      ]
+    ],
+    "event_key": "saudi_crown_prince_cancels_g20_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "사우디 왕세자\n[[G20 정상회의]] 불참",
+      "sub": "후티 반군 공격 격화에 미국 방문 일정 전면 취소",
+      "chips": [
+        {
+          "k": "사유",
+          "v": "후티 공격 격화"
+        }
+      ],
+      "alt": "사우디 왕세자 G20 정상회의 불참",
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n리야드",
+      "video_only": true,
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리야드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "G20 참석 전면 취소",
+          "d": "사우디 왕세자가 플로리다에서 열릴 G20 정상회의 참석을 취소했습니다 (AP·블룸버그)."
+        },
+        {
+          "t": "유럽 순방도 중단",
+          "d": "이탈리아와 그리스 방문 일정도 함께 취소됐습니다 (알모니터)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사우디 왕세자 G20 불참",
+        "후티 반군 공격 격화"
+      ],
+      "unconfirmed": [
+        "사우디 측 대리 참석자 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al-Monitor",
+        "Bloomberg.com",
+        "The New Republic",
+        "WSJ",
+        "2026.12.11 11:53 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 사우디 왕세자가 G20 정상회의 불참을 결정했습니다.\n\n· 후티 반군 공격이 격화하자 미국 방문 일정을 취소했습니다 (AP·블룸버그)\n· 이탈리아와 그리스 순방 일정도 함께 취소됐습니다 (알모니터)\n\n이번 불참 결정이 중동 정세에 어떤 영향을 줄까요?\n\n출처: AP·블룸버그·알모니터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "사우디아라비아 왕세자가 미국에서 열리는 G20 정상회의 불참을 결정했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "후티 반군의 공격이 격화하면서 미국 방문을 취소했다고 AP 통신이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이탈리아와 그리스 순방 일정도 함께 취소되었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 이번 결정 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[사우디 왕세자]]가\n미국 안 가는 이유",
+  "broll": [
+    "diplomatic summit flags",
+    "g20 summit hall"
+  ],
+  "place_en": "Riyadh, Saudi Arabia"
+}
