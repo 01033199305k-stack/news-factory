@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "libya_benghazi_naval_base_explosion_2026",
-    "topic": "리비아 벵가지 해군기지서 연쇄 폭발과 화재",
-    "slug": "2026-11-22-news-libya-benghazi-naval-base-explosion-2026",
-    "cluster": "CBMinwFBVV95cUxQSWM3MGdwLTVVbHhtSG1NM3l1Y2lCdFBkRHZEV0M0Y2I3Sk53MVhQd2VHZENrdEg3emYxc1NNU1pKUG9qeURhR1NoMVFsenlqTkZmcGJmQlR6VnVBd3E3SG9FdlVhZU5ad09RSmNNaDB6MEQ3TnhlcVlNcW5KYnV4NmtOak5lcVJIRWRxMEg1VzBsclJTdlRoOHNNS1QzYTQ",
-    "badge": "breaking",
-    "at": 1795353082.5637212,
-    "country": "리비아",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "indonesia_factory_fire_2026",
     "topic": "인도네시아 공장 화재로 사망 3명 발생",
     "slug": "2026-11-22-news-indonesia-factory-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796943641.1301146,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "israel_gadi_eisenkot_pm_2026",
+    "topic": "이스라엘 총리 교체 가디 아이젠코트 신임 총리 취임",
+    "slug": "2026-12-11-news-israel-gadi-eisenkot-pm-2026",
+    "cluster": "CBMi0AFBVV95cUxQUnFIT3NOczh5QVRNaURYMUk0U1B1SWVCZGQ4RjFNcGU4cHR1dnl2TnlLT01Ea1RGODlKWWFvV2dyNWE1UkFPQjBhdXdYNXJQdmllalFOSm1yc1lPUWdGWm9rd2tTUk4yZWMzdkFVSEZjWk53N1lDcEpsb0piQnJYSnhPcndCZWJLY0o1dkZOYThaS1h4OUxwMWgwTlZmRmZzTTdaNExDUlZCRmptX3BXUkFOejM3RGwzcTBnVDIwRC12R2l2U0Q4TlBIVEktRnVZ0gHXAUFVX3lxTE1DQzR5VWg3UmNrWVZacUxUb2JpMGIxMW9PZ3hOQ0hzNFBLRGJlSjBzdnZzRzNDWmkyb19RdkM4dnlWc1hwQ19GRko0eVdvYVRxOVIwMVFGVVFESWEtWlpvdkdGNGQxTHpXaEctNnQ2ZTRpZ09mdnNDSkpZcEp5dFduWGh3N2pVYndWdERsUGYtTER0RExzSFpyeGhDWDJWelVuSmk5UzBqbktpcW1QQmd0SU9KOTg2RVMtNm50S1J2VHRnb0xxTjJIS0x6VEhhdmZqbHRyQ1BB",
+    "badge": "breaking",
+    "at": 1796951182.5128233,
+    "country": "이스라엘",
+    "category": "국제"
   }
 ]

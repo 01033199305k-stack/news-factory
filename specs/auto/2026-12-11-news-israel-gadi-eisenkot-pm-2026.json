@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-11-news-israel-gadi-eisenkot-pm-2026",
+  "topic": "이스라엘 총리 교체 가디 아이젠코트 신임 총리 취임",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 09:16 KST",
+  "source": "Al Jazeera·BBC·CNN 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMi0AFBVV95cUxQUnFIT3NOczh5QVRNaURYMUk0U1B1SWVCZGQ4RjFNcGU4cHR1dnl2TnlLT01Ea1RGODlKWWFvV2dyNWE1UkFPQjBhdXdYNXJQdmllalFOSm1yc1lPUWdGWm9rd2tTUk4yZWMzdkFVSEZjWk53N1lDcEpsb0piQnJYSnhPcndCZWJLY0o1dkZOYThaS1h4OUxwMWgwTlZmRmZzTTdaNExDUlZCRmptX3BXUkFOejM3RGwzcTBnVDIwRC12R2l2U0Q4TlBIVEktRnVZ0gHXAUFVX3lxTE1DQzR5VWg3UmNrWVZacUxUb2JpMGIxMW9PZ3hOQ0hzNFBLRGJlSjBzdnZzRzNDWmkyb19RdkM4dnlWc1hwQ19GRko0eVdvYVRxOVIwMVFGVVFESWEtWlpvdkdGNGQxTHpXaEctNnQ2ZTRpZ09mdnNDSkpZcEp5dFduWGh3N2pVYndWdERsUGYtTER0RExzSFpyeGhDWDJWelVuSmk5UzBqbktpcW1QQmd0SU9KOTg2RVMtNm50S1J2VHRnb0xxTjJIS0x6VEhhdmZqbHRyQ1BB",
+    "related": [
+      [
+        "Gadi Eisenkot replaces Benjamin Netanyahu as Israeli Prime Minister",
+        "The Hindu"
+      ],
+      [
+        "Benjamin Netanyahu: What comes next for Israel’s longest-serving leader?",
+        "CNN"
+      ],
+      [
+        "World reacts as Gadi Eisenkot prepares to lead Israel",
+        "Al Jazeera"
+      ],
+      [
+        "Hamas vows Palestinians will continue resistance under new Israeli government",
+        "The Hindu"
+      ],
+      [
+        "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+        "BBC"
+      ]
+    ],
+    "event_key": "israel_gadi_eisenkot_pm_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘 총리 교체\n[[가디 아이젠코트]] 신임 총리 취임",
+      "sub": "베냐민 네타냐후 총리가 신임 투표 결과로 퇴출됐습니다.",
+      "chips": [
+        {
+          "k": "신임 총리",
+          "v": "가디 아이젠코트"
+        }
+      ],
+      "alt": "이스라엘 총리 교체 가디 아이젠코트 신임 총리 취임",
+      "map": {
+        "lat": 31.7788472,
+        "lon": 35.2257856,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n예루살렘",
+      "video_only": true,
+      "map": {
+        "lat": 31.7788472,
+        "lon": 35.2257856,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "예루살렘"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "총리 교체",
+          "d": "가디 아이젠코트가 신임 투표에서 승리하며 베냐민 네타냐후의 뒤를 이어 이스라엘 총리로 취임했습니다 (BBC·더 힌두)."
+        },
+        {
+          "t": "하마스 반응",
+          "d": "하마스는 새로운 이스라엘 정부 아래에서도 팔레스타인 저항을 계속하겠다고 밝혔습니다 (더 힌두)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "가디 아이젠코트 이스라엘 총리 취임 (BBC)",
+        "베냐민 네타냐후 총리 퇴출 (BBC)"
+      ],
+      "unconfirmed": [
+        "새 정부의 구체적인 정책 방향",
+        "향후 중동 정세에 미칠 영향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "CNN",
+        "The Hindu",
+        "2026.12.11 10:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘 가디 아이젠코트 신임 총리 취임\n\n· 가디 아이젠코트 신임 투표 승리로 이스라엘 총리 취임 (BBC)\n· 최장수 지도자 베냐민 네타냐후 총리 퇴출 (BBC)\n· 하마스, 새 정부 체제에서도 저항 지속 선언 (더 힌두)\n\n이스라엘의 정권 교체와 중동 정세 변화, 여러분은 어떻게 보십니까?\n출처: BBC·더 힌두·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘에 가디 아이젠코트 신임 총리가 취임했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "최장수 지도자였던 베냐민 네타냐후는 총리직에서 퇴출됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "하마스 측은 새로운 정부 아래에서도 팔레스타인 저항을 이어가겠다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "새로운 이스라엘 정부의 출범이 향후 정세에 어떤 영향을 미칠지 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이스라엘의 이번 정권 교체, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "이스라엘 총리 교체\n[[새로운 지도자]] 누구?",
+  "broll": [
+    "parliament building israel",
+    "jerusalem street"
+  ],
+  "place_en": "Jerusalem"
+}
