@@ -29,10 +29,20 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DgyuaFcAOc7",
         "kind": "carousel",
         "at": 1796958433
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1796958571
+      },
+      "tiktok": {
+        "id": "7717878315452878098",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717878315452878098",
+        "kind": "video",
+        "at": 1796958693
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
