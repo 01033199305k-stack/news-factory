@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_drone_strikes_russia_oil_refineries_perm_novoshakhtinsk_2026",
-    "topic": "우크라 드론 공격 러 석유 시설 피격",
-    "slug": "2026-11-23-news-ukraine-drone-strikes-russia-oil-refineries-perm-novoshakhti",
-    "cluster": "CBMiS0FVX3lxTE5HbjljbWplWThFbmROc0VZV3BiYXZqQTYxM25sMV9lbFY0RENNU09OYTZhay11UGExTks0S084Z2xVUVduWTAxeUNlNA",
-    "badge": "breaking",
-    "at": 1795425082.6908443,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "indonesia_navy_seizes_china_bangladesh_chemical_ship_2026",
     "topic": "인도네시아 해군 중국 화물선 적발",
     "slug": "2026-11-23-news-indonesia-navy-seizes-china-bangladesh-chemical-ship-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796976706.1862693,
     "country": "파키스탄",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "seoul_yaksu_station_car_crash_2026",
+    "topic": "서울 약수역 사거리서 승용차 돌진 사고",
+    "slug": "2026-12-11-news-seoul-yaksu-station-car-crash-2026",
+    "cluster": "CBMikAFBVV95cUxOZEtTZ1ZXSWpLVF9ubzBPbEpvWVJtLVg3aXVjeXVRbVkzbUx6QU1nMlFUd1plekJ0cTdhOGtieWZfdXdtcE5hb2VodG5WWXZ5cDRYb1NEZDNuTHdhS0dCR0R3Wl9sa1l3N0RsbTZuNlhtdjNJVmk4YTBLeDFTZExzdWZIWVVVX3lJTWxKVllYelE",
+    "badge": "breaking",
+    "at": 1796983892.9698803,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]

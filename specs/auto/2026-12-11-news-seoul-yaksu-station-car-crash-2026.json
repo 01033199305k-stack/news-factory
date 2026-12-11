@@ -1,0 +1,123 @@
+{
+  "slug": "2026-12-11-news-seoul-yaksu-station-car-crash-2026",
+  "topic": "서울 약수역 사거리서 승용차 돌진 사고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 16:26 KST",
+  "source": "JTBC·MBC 뉴스·뉴시스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMikAFBVV95cUxOZEtTZ1ZXSWpLVF9ubzBPbEpvWVJtLVg3aXVjeXVRbVkzbUx6QU1nMlFUd1plekJ0cTdhOGtieWZfdXdtcE5hb2VodG5WWXZ5cDRYb1NEZDNuTHdhS0dCR0R3Wl9sa1l3N0RsbTZuNlhtdjNJVmk4YTBLeDFTZExzdWZIWVVVX3lJTWxKVllYelE",
+    "related": [
+      [
+        "서울 약수역 사거리서 교통사고...2명 사망, 1명 부상",
+        "조선일보"
+      ],
+      [
+        "서울 약수역 사거리서 승용차 돌진‥2명 사망·1명 부상",
+        "MBC 뉴스"
+      ],
+      [
+        "약수역 승용차 돌진 2명 사망·1명 부상…운전자 ‘급발진’ 주장",
+        "JTBC"
+      ],
+      [
+        "현장 통제된 약수역사거리",
+        "뉴시스"
+      ],
+      [
+        "서울 약수사거리서 차량이 보행자 덮쳐…1명 사망·1명 심정지",
+        "동아일보"
+      ]
+    ],
+    "event_key": "seoul_yaksu_station_car_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "서울 약수역 사거리서\n[[승용차 돌진]] 사고",
+      "sub": "보행자 덮쳐 2명 사망·1명 부상 발생했습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        },
+        {
+          "k": "부상",
+          "v": "1명"
+        }
+      ],
+      "alt": "서울 약수역 사거리서 승용차 돌진 사고"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 발생",
+          "d": "서울 약수역 사거리에서 승용차가 돌진해 보행자들을 덮쳤다고 조선일보 등이 보도했습니다."
+        },
+        {
+          "t": "인명 피해",
+          "d": "이번 사고로 2명이 사망하고 1명이 부상을 입거나 심정지 상태로 병원에 이송됐습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "서울 약수역 사거리 사고",
+        "사망 2명",
+        "부상 1명"
+      ],
+      "unconfirmed": [
+        "차량 급발진 여부 등 정확한 사고 원인",
+        "경찰의 구체적인 조사 결과"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "JTBC",
+        "MBC 뉴스",
+        "뉴시스",
+        "동아일보",
+        "조선일보",
+        "2026.12.11 19:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 서울 약수역 사거리서 승용차 돌진 사고…2명 사망·1명 부상\n\n· 서울 약수역 사거리에서 승용차가 돌진해 보행자를 덮치는 사고가 발생했습니다 (MBC·동아일보)\n· 이 사고로 2명이 사망하고 1명이 부상을 입었습니다 (조선일보·MBC)\n· 운전자는 차량의 급발진을 주장하고 있습니다 (JTBC)\n\n출처: 조선일보·MBC·JTBC·동아일보 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "서울 약수역 사거리에서 승용차가 돌진해 보행자를 덮치는 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "조선일보는 이번 사고로 2명이 숨지고 1명이 부상을 입었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "운전자는 차량의 급발진을 주장하고 있는 것으로 나타났습니다.",
+      "card": "points"
+    },
+    {
+      "text": "경찰의 정확한 사고 원인 조사는 아직 끝나지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "서울 약수역에서\n무슨 일이?",
+  "broll": [
+    "police car street night",
+    "ambulance emergency light"
+  ],
+  "place_en": "Yaksu Station, Seoul"
+}
