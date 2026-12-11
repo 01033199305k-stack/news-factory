@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-12-news-milwaukee-islamic-center-shooting-2026",
+  "topic": "밀워키 이슬람 사원 총격 사건 다수 피해 우려",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.12 05:05 KST",
+  "source": "CNN·NBC News·Sky News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiiAFBVV95cUxQeXN5N1RhWjkzSzRhV2trcE5aNENWMkZaVThpSFdZdmhYNVdiTHZSU0JkYWRSZVZEaDlRVXBZS1BQZFg0YVctRU1HaW5ITWlLaFFRV1R3SVR3Z1pNb1U5bVlCTzlJOGxBZnM5Z1RFRWJsNVRZQS0xcG93MEZfZDJ1X0trMm56Wml6",
+    "related": [
+      [
+        "Milwaukee police responding to shooting with possibly ‘multiple’ victims at Islamic center",
+        "CNN"
+      ],
+      [
+        "Live updates: Milwaukee Islamic Dawah Center shooting",
+        "FOX6 News Milwaukee"
+      ],
+      [
+        "Milwaukee police responding to shooting at mosque",
+        "Milwaukee Journal Sentinel"
+      ],
+      [
+        "Live updates: Shooting reported at Milwaukee Islamic Da’wa Center",
+        "NBC News"
+      ],
+      [
+        "'Multiple victims' feared in mass shooting at mosque in Milwaukee",
+        "Sky News"
+      ]
+    ],
+    "event_key": "milwaukee_islamic_center_shooting_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "밀워키 이슬람 사원\n[[총격 사건]] 다수 피해 우려",
+      "sub": "현지 경찰 출동 대응…다수 피해자 발생 가능성 보도",
+      "chips": [
+        {
+          "k": "사건",
+          "v": "사원 총격"
+        }
+      ],
+      "alt": "밀워키 이슬람 사원 총격 사건 다수 피해 우려",
+      "map": {
+        "lat": 43.0386475,
+        "lon": -87.9090751,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n밀워키",
+      "video_only": true,
+      "map": {
+        "lat": 43.0386475,
+        "lon": -87.9090751,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "밀워키"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "이슬람 사원 총격",
+          "d": "밀워키의 이슬람 다와 센터에서 총격 사건이 발생했다고 CNN과 NBC 등이 전했습니다."
+        },
+        {
+          "t": "다수 피해 우려",
+          "d": "다수의 피해자가 발생했을 가능성이 있으며 경찰이 대응 중이라고 외신들이 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "밀워키 이슬람 사원 총격 발생",
+        "경찰 현장 출동 대응"
+      ],
+      "unconfirmed": [
+        "정확한 사상자 수",
+        "용의자 신원 및 범행 동기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "FOX6 News Milwaukee",
+        "Milwaukee Journal Sentinel",
+        "NBC News",
+        "Sky News",
+        "2026.12.12 06:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 밀워키의 한 이슬람 사원에서 총격이 발생해 다수 피해가 우려됩니다.\n\n· 밀워키 이슬람 다와 센터에서 총격이 발생했습니다. (CNN·NBC)\n· 다수의 피해자가 발생했을 가능성이 전해졌으며 경찰이 대응 중입니다. (CNN·스카이뉴스)\n· 정확한 사상자 수와 범행 동기는 아직 확인되지 않았습니다.\n\n출처: CNN·NBC·스카이뉴스·밀워키저널센티널 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "밀워키의 한 이슬람 사원에서 총격 사건이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN과 스카이뉴스는 다수의 피해자가 발생했을 가능성이 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지 경찰이 현장에서 대응을 이어가고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사상자 수와 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "밀워키 [[이슬람 사원]]\n총격 발생",
+  "broll": [
+    "police lights night",
+    "mosque exterior"
+  ],
+  "place_en": "Milwaukee, United States"
+}
