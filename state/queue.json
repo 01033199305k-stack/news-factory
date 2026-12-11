@@ -44,6 +44,53 @@
       }
     },
     "attempts": {
+      "instagram": 2
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-11-news-us-states-unemployment-system-cyberattack-2026",
+    "event_ms": 1796950380000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 6개 주의 실업수당 전산망이 사이버 공격으로 마비됐습니다.\n\n· 공격 여파로 여러 주의 실업수당 청구와 주정부 공무원 급여 지급이 차질을 빚고 있습니다 (AP).\n· 수사 당국은 인공지능(AI)이 연루된 공격으로 보고 범죄 수사에 착수했습니다 (CNN).\n· 전산망의 완전 복구 시점과 공격 배후는 아직 확인되지 않았습니다.\n\n출처: AP·CNN·USA투데이·뉴욕타임스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18085756937342514",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgykQn7GxfD",
+        "kind": "carousel",
+        "at": 1796953101
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1796953201
+      },
+      "tiktok": {
+        "id": "7717855259569245441",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7717855259569245441",
+        "kind": "video",
+        "at": 1796953323
+      }
+    },
+    "attempts": {
       "instagram": 1
     },
     "video": "video.mp4"

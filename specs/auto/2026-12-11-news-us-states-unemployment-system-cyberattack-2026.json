@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-11-news-us-states-unemployment-system-cyberattack-2026",
+  "topic": "미국 주정부 전산망 마비 실업수당 지급 차질",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 09:53 KST",
+  "source": "AP News·Axios·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug",
+    "related": [
+      [
+        "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+        "AP News"
+      ],
+      [
+        "Criminal investigation underway after apparent AI-involved attack shuts down several state unemployment systems",
+        "CNN"
+      ],
+      [
+        "'Going to hurt': Cyberattacks disrupt unemployment portals in 6 states",
+        "USA Today"
+      ],
+      [
+        "States report payroll disruptions amid cyber threat avalanche",
+        "Axios"
+      ],
+      [
+        "State Unemployment Benefits Systems Are Hit in Cyberattack",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "us_states_unemployment_system_cyberattack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 주정부 전산망 마비\n[[실업수당 지급]] 차질",
+      "sub": "6개 주 시스템 마비에 AI 연루 범죄 수사 착수",
+      "chips": [
+        {
+          "k": "피해 지역",
+          "v": "6개 주"
+        }
+      ],
+      "alt": "미국 주정부 전산망 마비 실업수당 지급 차질",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n미국 전역",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국 전역"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "실업수당·급여 차질",
+          "d": "사이버 공격으로 여러 주의 실업수당 청구와 공무원 급여 지급이 영향을 받고 있습니다 (AP 통신)."
+        },
+        {
+          "t": "AI 연루 정황 수사",
+          "d": "인공지능이 개입된 공격으로 보고 사법 당국의 범죄 수사가 시작됐습니다 (CNN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 복수 주 실업수당 전산망 마비",
+        "사법 당국 범죄 수사 착수"
+      ],
+      "unconfirmed": [
+        "정확한 공격 배후",
+        "전산망 완전 복구 시점",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Axios",
+        "CNN",
+        "The New York Times",
+        "USA Today",
+        "2026.12.11 10:37 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 6개 주의 실업수당 전산망이 사이버 공격으로 마비됐습니다.\n\n· 공격 여파로 여러 주의 실업수당 청구와 주정부 공무원 급여 지급이 차질을 빚고 있습니다 (AP).\n· 수사 당국은 인공지능(AI)이 연루된 공격으로 보고 범죄 수사에 착수했습니다 (CNN).\n· 전산망의 완전 복구 시점과 공격 배후는 아직 확인되지 않았습니다.\n\n출처: AP·CNN·USA투데이·뉴욕타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 6개 주의 실업수당 전산망이 사이버 공격으로 멈췄습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 여러 주에서 실업수당 청구와 공무원 급여 지급에 차질이 빚어지고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "CNN은 인공지능이 연루된 정황을 두고 수사 당국이 수사에 착수했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 공격 배후와 시스템 복구 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 주정부 [[전산망]]\n갑자기 멈춘 이유",
+  "broll": [
+    "server room",
+    "cyber security screen"
+  ],
+  "place_en": "United States"
+}

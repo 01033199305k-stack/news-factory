@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "indonesia_factory_fire_2026",
-    "topic": "인도네시아 공장 화재로 사망 3명 발생",
-    "slug": "2026-11-22-news-indonesia-factory-fire-2026",
-    "cluster": "CBMikAFBVV95cUxQQjhsX0o4dG1tTkc2NF9sVmlTM0kwUE5KYi1VbFRaZjdOeU9PVlZKYUxpeV9fNXc4NTNNdTJBT0RabGJTZkxENjg1T082bDZTc1lfSnlSZ1ptSWM5dGVYT2ZHelhIVWRNMl9sWGZCb29MR1Q5OUotNmtzSjZ0eEtiVm9wUjNmaExSbXA3UVFENmfSAZYBQVVfeXFMTTNsRE5yRkVlWVhVRXFoVlBSUGUwcTNRaDg2a1ZWcVFXTVJCWmFubF9rc2hkSHJfYjRyTi00VURKeGZocHo4ZVNqZTd1QktKSmlSTmhXMk0xcUN2WEJVVzhZX1FpalBsLTdYMUkxWTlUT1FER2FlUk1FTzlqeDNUaFBwV0FUU3dSejE5XzhBYlRLUXgyZ25n",
-    "badge": "brief",
-    "at": 1795363739.033362,
-    "country": "인도네시아",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "delta_air_lines_system_failure_flight_delays_2026",
     "topic": "델타항공 전산 장애로 미 전역 항공편 지연",
     "slug": "2026-11-23-news-delta-air-lines-system-failure-flight-delays-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796951182.5128233,
     "country": "이스라엘",
     "category": "국제"
+  },
+  {
+    "event_key": "us_states_unemployment_system_cyberattack_2026",
+    "topic": "미국 주정부 전산망 마비 실업수당 지급 차질",
+    "slug": "2026-12-11-news-us-states-unemployment-system-cyberattack-2026",
+    "cluster": "CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug",
+    "badge": "breaking",
+    "at": 1796953054.671576,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]
