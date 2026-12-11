@@ -65074,5 +65074,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797023507
+  },
+  {
+    "slug": "2026-12-12-news-milwaukee-islamic-center-shooting-2026",
+    "event_ms": 1797019551000,
+    "category": "총격·테러",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 밀워키의 한 이슬람 사원에서 총격이 발생해 다수 피해가 우려됩니다.\n\n· 밀워키 이슬람 다와 센터에서 총격이 발생했습니다. (CNN·NBC)\n· 다수의 피해자가 발생했을 가능성이 전해졌으며 경찰이 대응 중입니다. (CNN·스카이뉴스)\n· 정확한 사상자 수와 범행 동기는 아직 확인되지 않았습니다.\n\n출처: CNN·NBC·스카이뉴스·밀워키저널센티널 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "총격테러",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18176945683459517",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg0qU1gmid1",
+        "kind": "carousel",
+        "at": 1797023392
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1797026891
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+        "at": 1797027004
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797030673
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797030673
   }
 ]

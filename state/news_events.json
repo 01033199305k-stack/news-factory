@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "israel_settler_attacks_west_bank_2026",
-    "topic": "요르단강 서안서 정착촌 주민 공격 팔레스타인 마을 잇따라 방화",
-    "slug": "2026-11-24-news-israel-settler-attacks-west-bank-2026",
-    "cluster": "CBMiyAFBVV95cUxNNFlTbjNvZEpEcnVqdlJpYjVoYWluSkVVS09RS2RTeUF1a0FlOVlvWTkwdlNLVi1xYVgxSFhLTkRIdjB5LWN0ekFnVzdiNzRCLW56aWhfWFhjWldJRGpKNDlqRlU1cGVWOGpZMjNSMjE4R0syYXFCQ3A1N3VIMElGWmtRVnFQanY3bmk1VE5IUlV0UFdBTHJWalB0TXdHdWxGc0dsczhIYkR0TFNycWt6YmRyTVItamd6a1lXZ1VYWjJTalJRQlBpMg",
-    "badge": "breaking",
-    "at": 1795456945.3607404,
-    "country": "이스라엘",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "estonia_russia_border_closure",
     "topic": "에스토니아, 러시아 국경 폐쇄 결정 모스크바 \"새로운 철의 장막\" 반발",
     "slug": "2026-11-24-news-estonia-russia-border-closure",
@@ -2998,5 +2988,15 @@
     "at": 1797023341.7065754,
     "country": "미국",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "yemen_taiz_houthis_clashes_airstrikes_2026",
+    "topic": "예멘 타이즈 격전 사망자 100명 달해",
+    "slug": "2026-12-12-news-yemen-taiz-houthis-clashes-airstrikes-2026",
+    "cluster": "CBMiuAFBVV95cUxQWDJGeGxWZlFrY1ljdDRlNm1heUlQVUdVZE05YmI4N0JkOU9lbFdRSGd1X1p1LUU2T2xieDYtalRoR1I2RnVYamp1NkMxSzh6X3hlQ1QwLUFuTWxqSDVzRzZFZGxjQkhhaGRkdzFlV0d1OGtEY3hiUnpJODNlVnhjM29yWU04WlAxOEZtY01uaXFwTzdFMVlLcFhxeDdMNkY0bHk5eDFsZW93eXBYa3Y4aFRnZ09OYXMz0gG-AUFVX3lxTE0yblNXeXZhS18yR3pjT2hMYVdpSURkLUk1VHhWZHk3cGpNQWl6Sk1Uak52dVZJMXhhZnQ5TzJPV0tIRXQyck5CM0dXOUEyWnBKbElRSXVrTGM3QkpFS2pxQ3hnSE53aTBxN0p4TnBwbVUwaWVwMm1EeTdEd090cEFEYmtoaGhGSmVnWmoteklUQndxVkNGb3ZZSUdLd1E1RkI2eXpoMkhQc2l0UDMtQ3FaVFRmZERqN1hxbmE3YUE",
+    "badge": "breaking",
+    "at": 1797030458.0165737,
+    "country": "예멘",
+    "category": "국제"
   }
 ]
