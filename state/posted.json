@@ -64965,5 +64965,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797005412
+  },
+  {
+    "slug": "2026-12-12-usgs-us7000u5ly",
+    "event_ms": 1797004409259,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 일본 인근 규모 5.0 지진\n\n한국 시각 12월 12일 00시 53분, 일본 Tomioka에서 동쪽 104km. 깊이 30km.\n\n• 현지 피해 집계는 아직 없음\n\n출처: USGS us7000u5ly",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "일본",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18082868084727939",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg0MN3CFval",
+        "kind": "carousel",
+        "at": 1797007605
+      },
+      "youtube": {
+        "id": "J96FABXV-u0",
+        "permalink": "https://youtube.com/shorts/J96FABXV-u0",
+        "kind": "shorts",
+        "at": 1797007836
+      },
+      "tiktok": {
+        "id": "7718089963144875282",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7718089963144875282",
+        "kind": "video",
+        "at": 1797007968
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797012504
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797012504
   }
 ]
