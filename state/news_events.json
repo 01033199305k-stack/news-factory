@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "indonesia_navy_seizes_china_bangladesh_chemical_ship_2026",
-    "topic": "인도네시아 해군 중국 화물선 적발",
-    "slug": "2026-11-23-news-indonesia-navy-seizes-china-bangladesh-chemical-ship-2026",
-    "cluster": "CBMitgFBVV95cUxNVHMteDZVWnlBb3hIOE5DbGRDN3FNVmg4Q1QtakRmTzNsYUxGbm8xOV9ZWFFadFZicTZfSVExMHlNYkt0b2dfQlpuM1JBc1dPV2hCRWxQb05QaVdfRENXdWljY3VGXzhLMkwzRjVWTWxmM3Q2QnVhNWNoSEYtbXlZenRuUnB4cVg0S1AtaWlYSHhVQmVKME1kR2RfdkNWS0I2bmRUMDYzWkpWNG42eUl2dlM4a2hjUdIBvgFBVV95cUxQT0pKTEhyNG1jVnF0S2hpUjZYS2U3RlZQVUdsM1c2TjNrUnA2ZnRqY3ZPNWJaVG1WODRwbmZFYnJmcUlLY25kOU1fLTM0czA0QV9VRWF4ZlR4Y28wclVnQ3VfLWprbkVfSU1OSWktbWhmU3JFczkxX3VPdFlOSEM3bnRCU3J0N21JWkZUcGFybkFlbVdVNHlQbDVOZ0c2UF8xNW1oaEhWMGdkTEI0MlpGR0NZb0VvaFlBLWJVYmV3",
-    "badge": "breaking",
-    "at": 1795425275.6609461,
-    "country": "인도네시아",
-    "category": "국제"
-  },
-  {
     "event_key": "sudan_khartoum_un_building_drone_strike_2026",
     "topic": "수단 수도 드론 피격 UN 건물 파손 피해",
     "slug": "2026-11-23-news-sudan-khartoum-un-building-drone-strike-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796983892.9698803,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "ukraine_drone_attack_russia_ust_luga_2026",
+    "topic": "러 발트해 항구·화학공장 우크라 드론 공격 받아",
+    "slug": "2026-12-11-news-ukraine-drone-attack-russia-ust-luga-2026",
+    "cluster": "CBMiS0FVX3lxTFBPR0s4NGJIckdDamNsaF92b01pbkMxNjBBRjJuMnNIUGJpNlgzS2pLTHRtNWdJOTJaTEFXcV9jbVNPdXhMbmYyN0ZTRQ",
+    "badge": "breaking",
+    "at": 1796990943.4372673,
+    "country": "러시아",
+    "category": "국제"
   }
 ]

@@ -64755,5 +64755,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1796984044
+  },
+  {
+    "slug": "2026-12-11-news-seoul-yaksu-station-car-crash-2026",
+    "event_ms": 1796973960000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 서울 약수역 사거리서 승용차 돌진 사고…2명 사망·1명 부상\n\n· 서울 약수역 사거리에서 승용차가 돌진해 보행자를 덮치는 사고가 발생했습니다 (MBC·동아일보)\n· 이 사고로 2명이 사망하고 1명이 부상을 입었습니다 (조선일보·MBC)\n· 운전자는 차량의 급발진을 주장하고 있습니다 (JTBC)\n\n출처: 조선일보·MBC·JTBC·동아일보 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18116946662610377",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DgzfEuLlTS-",
+        "kind": "carousel",
+        "at": 1796983938
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1796987252
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+        "at": 1796987364
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1796991158
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1796991158
   }
 ]
