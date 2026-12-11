@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-11-news-chatgpt-lawsuit-teen-deaths",
+  "topic": "미국 유족들, 오픈에이아이 챗GPT 상대로 소송",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 10:29 KST",
+  "source": "BBC·The Times of India·EWN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi4AJBVV95cUxQaFhwdldKVU9OZVNkZU9oX3Qtdk9zUG9XNS1uaDAtbXRGaV9CYWxaaXFjVHh1WWRYQ0I1bjFLTzlGT1RzSTFxRDFDQ3hvN1BxbVZCbDB6X0RKbzlBNDlBVmRfZGtxU1NBM2tReFNINWk2enhCRWtOVjFHRG5NeEdybXY1VWU2MGdEMUVnNHZGaWh0QnhGN0NhVHhWejNDblRkQ2pzdml2NU5Dd3dUTmRNelVlTGdoM0tVUnJqOE9YTmJwdWxLVGwyd0RPTzV1OVhXT3dCV0hzNHFmTER4X0d5bW5fV0tPaEZIV3N5aWtzMElHZmIwMjJwa2lYWnFTY3lnZ1g1Y0pKaWliSzI1TjNIbW45OW5Oc29WQ3JhemJuZmM4OVgtN3RSTmZwNXdPZ3FXX3NER01RQm9Gcm93OURzSF8xWG1CcEpIMXN0REFuaGJWaGh3Umk5cmhiX0NVcFZL0gHmAkFVX3lxTE85d2RDczliS3QtRXVESFRNdXNJMjFJblVkQ0xyaE5QeXRQVXM0QTZzbk9RU0xXMl9wb2NFSXFoMTFVV1NQRFFmSGlTWU9EUzN6Ykp0RmYyd2lOOTltcDhTYVc5QnA5WVNLbGx6UUhLVFl6YXAzR3hEQlhaR0NfZTJBeS1TY05mRzJDdUV0RVJON1R4ZGZ5aWtLQmpWUUdRNEZPMnpZeGEzOUkwRUpXRWtXQkppQTNzUWgxMFFaLXpKT0RGTk16b2UtaWlIYUhydkpFWmR4dk1IY1doaGhEcUdOV0hVOGNTbkdVaGkxeGhTdmx4aG5EVlk2WHk3VDd3MUhuc2RLazM0VjMycUVGU2dsOWxYazRKM0ctQTdMU2dBZkdZTUNqQWJ5QlFmc3RMZFE1T3BaUFBoYnc2R29IWHdBQzd3RmZfNGxTS3pLUzdCMkt2Zlk1M01KV3F3T3k2OXFHSXc4Rnc",
+    "related": [
+      [
+        "19-year-old American teenager dies of drug overdose after allegedly following ChatGPT's advice on mixing",
+        "The Times of India"
+      ],
+      [
+        "AI warning from doctors as families blame ChatGPT for sons' deaths",
+        "BBC"
+      ],
+      [
+        "Parents of Sparks boy, 12, who died by suicide sue ChatGPT",
+        "Reno Gazette Journal"
+      ],
+      [
+        "Two families say ChatGPT played role in their sons' deaths",
+        "EWN"
+      ],
+      [
+        "Doctors Warn Over AI Health Advice As Two Families Sue OpenAI Over Sons’ Deaths",
+        "Outlook India"
+      ]
+    ],
+    "event_key": "chatgpt_lawsuit_teen_deaths"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 유족들, 오픈에이아이\n[[챗GPT]] 상대로 소송",
+      "sub": "자녀 사망에 AI 조언이 영향 미쳤다고 주장",
+      "chips": [
+        {
+          "k": "제소",
+          "v": "오픈에이아이"
+        }
+      ],
+      "alt": "미국 유족들, 오픈에이아이 챗GPT 상대로 소송",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "의사 경고",
+          "d": "의사들은 AI의 건강 관련 조언에 대해 위험성을 경고했습니다 (BBC·아웃룩 인도)."
+        },
+        {
+          "t": "피해 사례",
+          "d": "두 가족이 아들의 죽음에 챗GPT가 역할을 했다고 주장하고 있습니다 (EWN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "유족들이 오픈에이아이를 상대로 소송 제기 (레노 가제트 저널)",
+        "의사들의 AI 건강 조언 경고 (BBC)"
+      ],
+      "unconfirmed": [
+        "법원의 최종 판결 및 오픈에이아이의 공식 책임 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "EWN",
+        "Outlook India",
+        "Reno Gazette Journal",
+        "The Times of India",
+        "2026.12.11 13:14 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 유족들, 오픈에이아이 챗GPT 상대로 소송 제기 (레노 가제트 저널)\n\n· 자녀들의 사망에 챗GPT가 역할을 했다고 유족들이 주장했습니다 (EWN)\n· 의사들은 AI의 건강 관련 조언에 대해 위험성을 경고했습니다 (BBC)\n\n출처: BBC·EWN·아웃룩 인도 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 유족들이 오픈에이아이를 상대로 소송을 제기했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "레노 가제트 저널은 자녀들의 사망에 챗GPT의 조언이 영향을 미쳤다고 유족들이 주장했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "의사들은 AI의 건강 관련 조언에 대해 위험성을 경고했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "법원의 최종 판결은 아직 나오지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 인공지능의 조언을 어디까지 신뢰할 수 있다고 보십니까?",
+      "card": "ask",
+      "screen": "AI 조언 신뢰하시나요?"
+    }
+  ],
+  "hook": "오픈에이아이 상대로\n[[유족들]]이 소송 제기한 이유",
+  "broll": [
+    "smartphone screen artificial intelligence",
+    "court building exterior"
+  ],
+  "place_en": "Washington, DC, USA"
+}
