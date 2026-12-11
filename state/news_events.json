@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "manchester_coop_live_evacuated_substance",
-    "topic": "영국 맨체스터 공연장, '미확인 물질'로 대피",
-    "slug": "2026-11-23-news-manchester-coop-live-evacuated-substance",
-    "cluster": "CBMiW0FVX3lxTE1HNGpOUU9EdzBOejBScHFVcXFvR3I0a21LNUtUQW9aa08tU01yd1llUFh4LXR5Q0FqWHU2eG44b2ZRTmdWcGNLNi1rQjlmLWFWX0hlNFVpOXBmYVU",
-    "badge": "breaking",
-    "at": 1795417598.3367763,
-    "country": "영국",
-    "category": "사고"
-  },
-  {
     "event_key": "ohio_parma_baby_shower_shooting_2026",
     "topic": "베이비샤워서 총격 3명 사망·1명 부상",
     "slug": "2026-11-23-news-ohio-parma-baby-shower-shooting-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796966853.7523618,
     "country": "미국",
     "category": "국제"
+  },
+  {
+    "event_key": "australia_cyberattack_tsunami_2026",
+    "topic": "호주 덮친 사이버 공격에 마트 매대 텅 비어",
+    "slug": "2026-12-11-news-australia-cyberattack-tsunami-2026",
+    "cluster": "CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB",
+    "badge": "breaking",
+    "at": 1796972919.271472,
+    "country": "호주",
+    "category": "경제·과학"
   }
 ]

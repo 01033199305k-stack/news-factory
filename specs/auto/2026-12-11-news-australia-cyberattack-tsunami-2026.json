@@ -1,0 +1,150 @@
+{
+  "slug": "2026-12-11-news-australia-cyberattack-tsunami-2026",
+  "topic": "호주 덮친 사이버 공격에 마트 매대 텅 비어",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 13:08 KST",
+  "source": "BBC·NDTV·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB",
+    "related": [
+      [
+        "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+        "Reuters"
+      ],
+      [
+        "Anthony Albanese reassures Australians after high profile cyber attacks",
+        "BBC"
+      ],
+      [
+        "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+        "The Guardian"
+      ],
+      [
+        "Live: Shoppers met with empty shelves as Woolworths flags some supply issues",
+        "ABC News & Headlines – Australian Broadcasting Corporation"
+      ],
+      [
+        "Australia Hit By Cyberattack Tsunami: From Supermarkets To Banks, What Happened?",
+        "NDTV"
+      ]
+    ],
+    "event_key": "australia_cyberattack_tsunami_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "호주 덮친 [[사이버 공격]]에\n마트 매대 텅 비어",
+      "sub": "주요 유통망과 경제 위협",
+      "chips": [
+        {
+          "k": "피해 분야",
+          "v": "유통망 등"
+        },
+        {
+          "k": "원인 지목",
+          "v": "범죄 조직의 AI 활용"
+        }
+      ],
+      "alt": "호주 덮친 사이버 공격에 마트 매대 텅 비어",
+      "map": {
+        "lat": -35.2975906,
+        "lon": 149.1012676,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "호주"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "호주\n캔버라",
+      "video_only": true,
+      "map": {
+        "lat": -35.2975906,
+        "lon": 149.1012676,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "캔버라"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "총리 대응",
+          "d": "앤서니 알바니지 호주 총리가 AI CEOs를 만나 대응을 논의했습니다 (로이터)."
+        },
+        {
+          "t": "공급 차질",
+          "d": "울워스에서 공급 차질이 발생해 쇼핑객들이 빈 매대를 마주했습니다 (ABC 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "호주 사이버 공격 발생 (로이터·가디언)",
+        "울워스 등 유통망 공급 차질 발생 (ABC 뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 피해 경제 규모",
+        "배후 공격 세력의 실체",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News & Headlines – Australian Broadcasting Corporation",
+        "BBC",
+        "NDTV",
+        "Reuters",
+        "The Guardian",
+        "2026.12.11 16:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 호주 덮친 사이버 공격에 유통망 공급 차질 발생 (로이터·ABC 뉴스)\n\n· 호주 총리가 AI 기업 최고경영자들을 만나 사이버 공격 대응을 논의했습니다 (로이터)\n· 울워스 등 주요 대형마트 매대가 텅 비는 등 공급 차질이 빚어졌습니다 (ABC 뉴스)\n· 범죄 조직의 AI 활용이 사이버 공격을 키웠다고 지적되었습니다 (가디언)\n\n한국인 피해 여부는 아직 확인되지 않았습니다.\n출처: 로이터·가디언·ABC 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "호주가 대규모 사이버 공격을 받아 유통망에 차질이 빚어졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터통신은 총리가 AI 기업 대표들을 만나 대응을 논의했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "울워스 등 주요 마트에서는 상품 공급 차질로 매대가 텅 비었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 배후 세력은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "급증하는 AI 사이버 위협, 여러분은 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "AI 사이버 위협, 대책은?"
+    }
+  ],
+  "hook": "호주를 덮친 [[사이버 공격]]에\n마트 매대가 텅 빈 이유",
+  "broll": [
+    "empty grocery store shelves",
+    "computer screen code hacker"
+  ],
+  "place_en": "Canberra, Australia"
+}
