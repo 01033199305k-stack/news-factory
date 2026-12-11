@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-11-news-world-leaders-passport-data-leak-2026",
+  "topic": "여권 정보 유출 올트먼·왕실 피해",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 19:58 KST",
+  "source": "BBC·CNN·Yahoo News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiiAFBVV95cUxNZWxvdkJzTHJaM3ZUcFVQcGhzVUNGd3hJQVduQnEzUDNpU01xeUhCQ2xBLU5TNkN2UWZaZWdWT0xWZjZHUTA3SEotUWFGX2huUnhVOHg4VDJpWXRxdHJKRXV3aHdpYjk1VEx1aktSNHJXSWlHdG1vNDJCV2I0TElwWGxleVZyNzgt0gGOAUFVX3lxTFBPNkRyZHN4MllUMW9qNXJWb1ZqUl9OVUtwaXdYbU1XanRZX2U0S0lXMk84Q3k2bkRFNnVjNVpHamFDWjJvOUFocGtKNlRqQU5OSHZ6TVVucjcyV3Z6SFFEVmFFZUc0UnoyMElySFVIVGl2dDZDM3ZBTERJdFB1ZXV3OWpmVDlicE1tWUFwTEE",
+    "related": [
+      [
+        "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+        "CNBC"
+      ],
+      [
+        "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
+        "CNN"
+      ],
+      [
+        "Passports of world leaders, public figures published online after data breach",
+        "KCRA"
+      ],
+      [
+        "Royals and world leaders' personal documents apparently leaked in hack - follow live",
+        "BBC"
+      ],
+      [
+        "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
+        "Yahoo"
+      ]
+    ],
+    "event_key": "world_leaders_passport_data_leak_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[여권 정보]] 유출\n올트먼·왕실 피해",
+      "sub": "국경 사이버 보안 결함으로 세계 주요 인사 개인정보가 온라인에 공개됐습니다",
+      "chips": [],
+      "alt": "여권 정보 유출 올트먼·왕실 피해",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "영국 왕실·기업인 유출",
+          "d": "영국 해리 왕자와 메건 마클, 샘 올트먼, 빌 게이츠 등의 여권 정보가 포함됐습니다 (CNN·CNBC)."
+        },
+        {
+          "t": "나이지리아 차단 발표",
+          "d": "나이지리아 정부는 여권 데이터 유출 이후 인공지능을 활용해 수백만 건의 사이버 공격을 차단했다고 밝혔습니다 (Yahoo)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "주요 인사 여권 정보 유출 (CNN·BBC)",
+        "국경 사이버 보안 결함 노출 (CNBC)"
+      ],
+      "unconfirmed": [
+        "정확한 유출 경위 및 전체 피해 인원",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNBC",
+        "CNN",
+        "KCRA",
+        "Yahoo",
+        "2026.12.11 21:14 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 세계 주요 인사들의 여권 정보가 해킹으로 유출됐습니다.\n\n· 해리 왕자 부부, 샘 올트먼, 빌 게이츠 등의 여권 정보가 온라인에 공개됐습니다 (CNN·CNBC).\n· 국경 사이버 보안 결함이 원인으로 조사됐습니다 (CNBC).\n· 나이지리아 측은 유출 이후 AI로 수백만 건의 사이버 공격을 차단했다고 밝혔습니다 (Yahoo).\n\n출처: CNBC·CNN·BBC·KCRA·Yahoo 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "세계 주요 인사들의 여권 정보가 온라인에 유출되는 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "영국 해리 왕자와 샘 올트먼 등의 여권 정보가 공개됐다고 CNN이 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "나이지리아 측은 여권 유출 이후 인공지능으로 사이버 공격을 차단했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 유출 경위와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[유명인]] 여권이\n유출된 이유",
+  "broll": [
+    "cyber security computer screen",
+    "passport document detail"
+  ],
+  "place_en": "Washington D.C., United States"
+}
