@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_stock_futures_rebound_202611",
-    "topic": "미 증시 선물 급반등 나스닥 3%·다우 700p↑",
-    "slug": "2026-11-23-news-us-stock-futures-rebound-202611",
-    "cluster": "CBMisgFBVV95cUxNMFVRM2J2cTZ6eU02Qzk1TF83UmhsSEN3SlpHYjJuc2lDeXBVM0h6WkN2bEJCUlk5RnZNOFMta05FOXFqeTZQQWZnbFl2RG1WTWVNSXYwVWhZRFZxRkx6SDlhTWtUWk92UVBJa2FGWVk3ak9rOUVJYjZ6RDBqcUZCOEpiWmFVWGxvVmM1Y2prdDk2N19EZG0xWjU3aFV5QkJ6MjF4eExGSkd3TWxaWGRBVzhB",
-    "badge": "breaking",
-    "at": 1795399707.383882,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "taean_haegwangho_sinking_search_2026",
     "topic": "태안 침몰 어선 해광호 발견 실종 7명 수중 수색 돌입",
     "slug": "2026-11-23-news-taean-haegwangho-sinking-search-2026",
@@ -2998,5 +2988,15 @@
     "at": 1796959772.2746964,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "ukraine_russia_missile_strike_kyiv_dnipro_2026",
+    "topic": "러시아 미사일, 키이우와 드니프로 공습 핵심 기반시설 타격 (가디언·키이우 인디펜던트)",
+    "slug": "2026-12-11-news-ukraine-russia-missile-strike-kyiv-dnipro-2026",
+    "cluster": "CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR",
+    "badge": "breaking",
+    "at": 1796960011.0087159,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]

@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-11-news-ukraine-russia-missile-strike-kyiv-dnipro-2026",
+  "topic": "러시아 미사일, 키이우와 드니프로 공습 핵심 기반시설 타격 (가디언·키이우 인디펜던트)",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.11 10:21 KST",
+  "source": "NPR·The Guardian·Al Arabiya English 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR",
+    "related": [
+      [
+        "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on",
+        "The Guardian"
+      ],
+      [
+        "Russia hits Ukraine despite likely prisoner swap, early 2027 talks | Daily Sabah",
+        "Daily Sabah"
+      ],
+      [
+        "Russia hits Kyiv bridge in ongoing attack: Mayor",
+        "Al Arabiya English"
+      ],
+      [
+        "Russian ballistic missiles rock Kyiv, key infrastructure reportedly hit",
+        "The Kyiv Independent"
+      ],
+      [
+        "How escalating Russian drone strikes are changing daily life in Ukraine’s capital",
+        "NPR"
+      ]
+    ],
+    "event_key": "ukraine_russia_missile_strike_kyiv_dnipro_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러시아 미사일, 키이우와 드니프로 공습\n핵심 기반시설 타격 (가디언·키이우 인디펜던트)",
+      "sub": "푸틴 대통령이 계속 싸우겠다고 공언한 가운데 공습이 이어졌습니다",
+      "chips": [
+        {
+          "k": "표적",
+          "v": "키이우·드니프로"
+        }
+      ],
+      "alt": "러시아 미사일, 키이우와 드니프로 공습 핵심 기반시설 타격 (가디언·키이우 인디펜던트)",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기반시설 타격",
+          "d": "러시아 탄도미사일이 키이우의 핵심 기반시설을 타격했습니다 (키이우 인디펜던트)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "키이우 및 드니프로 미사일 공습",
+        "핵심 기반시설 타격"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 규모",
+        "시설 피해 상세 내역"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Arabiya English",
+        "Daily Sabah",
+        "NPR",
+        "The Guardian",
+        "The Kyiv Independent",
+        "2026.12.11 12:33 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아 미사일, 우크라이나 키이우와 드니프로 공습\n\n· 러시아 탄도미사일이 키이우의 핵심 기반시설을 타격했습니다 (키이우 인디펜던트)\n· 푸틴 대통령이 계속 싸우겠다고 공언한 가운데 공격이 이어졌습니다 (가디언)\n· 포로 교환 및 2027년 초 대화 가능성 언급에도 불구하고 러시아의 공격이 이어졌습니다 (데일리 사바)\n\n출처: 가디언·키이우 인디펜던트·데일리 사바 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아 미사일이 우크라이나 키이우와 드니프로를 공습했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "키이우 인디펜던트는 탄도미사일이 핵심 기반시설을 타격했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "푸틴 대통령이 계속 싸우겠다고 공언한 가운데 공격이 이어졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 인명 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "우크라이나 [[키이우]]에서\n발생한 일은?",
+  "broll": [
+    "missile strike smoke city",
+    "destroyed building ukraine"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}
