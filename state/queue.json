@@ -29,10 +29,18 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/Dg0qU1gmid1",
         "kind": "carousel",
         "at": 1797023392
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1797026891
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+        "at": 1797027004
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
