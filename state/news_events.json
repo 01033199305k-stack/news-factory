@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_sanctions_megaspeed_2026",
-    "topic": "미국 정부, 메가스피드 등 2개사 제재",
-    "slug": "2026-11-24-news-us-sanctions-megaspeed-2026",
-    "cluster": "CBMipAFBVV95cUxNNXE4aUdTVGFvS0Nqd0tXS2E2Y2IyU0dQSEhGRVM2WlVwdXRRczRRUlNuZ09QWjY0OUJrLVZYeEdTaE9hTW83VG9mMV9aVFNVZWQzT3QwMXZaNGd0WmV5LXE2QURZQ1lUSlI5VWdSLWlOYkp0OFZZVFlvMDVYbmhERk91cUZkcGd1dm1UTkMtTEJvU2pmRHk4WW95RUc0SmNQdllqbw",
-    "badge": "breaking",
-    "at": 1795504451.2055676,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "bahrain_iran_industrial_facility_strike_2026",
     "topic": "바레인, 이란 공습 받아 산업시설 피해 발생",
     "slug": "2026-11-24-news-bahrain-iran-industrial-facility-strike-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1797070204.1360953,
     "country": "캐나다",
+    "category": "국제"
+  },
+  {
+    "event_key": "riyadh_houthi_missile_drone_interception_tower_attack_2026",
+    "topic": "사우디 리야드 향한 미사일 연합군 요격 발표",
+    "slug": "2026-12-12-news-riyadh-houthi-missile-drone-interception-tower-attack-2026",
+    "cluster": "CBMizwFBVV95cUxPTGtCazhtNzdLU2oza3djeTNaV3M1VUhlTWFyOTg2RDhpZUtTZ0JxUTlnYjJ0bUszTENpMXBsODEzaG1uanpQQ0hXQUM5ZmR1LTFOVUZpdHZ3X0NQODZ2R1U3QkRtYUFPcG9mVkk2Y1k0dWRkQjVVd1lneGRMVVBFVWFfNDVBMlowYVZTOXNIU1ptRUVPRWIyOEdyYWJaME1oY1B5SDMycS1ob21CdmZvV0tXM0tBVWd1Y2ljc0lRdl9UTDFOclBza0NJd25tb28",
+    "badge": "breaking",
+    "at": 1797077267.7121508,
+    "country": "사우디아라비아",
     "category": "국제"
   }
 ]
