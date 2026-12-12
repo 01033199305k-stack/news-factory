@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-12-news-kyiv-car-bomb-ukrainian-general-killed-2026",
+  "topic": "키이우서 차량 폭발 우크라 장군 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.12 22:55 KST",
+  "source": "CNN·Reuters·The Economist 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ",
+    "related": [
+      [
+        "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes",
+        "Reuters"
+      ],
+      [
+        "Ukraine blames Russia after blast kills general in what appears to be one of the highest-profile assassinations of the war",
+        "CNN"
+      ],
+      [
+        "Vladimir Putin’s conflict moves to Kyiv’s streets",
+        "The Economist"
+      ],
+      [
+        "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+        "The New York Times"
+      ],
+      [
+        "Owner of car in deadly Kyiv car bombing holds Russian citizenship, Slidstvo.Info reports",
+        "The Kyiv Independent"
+      ]
+    ],
+    "event_key": "kyiv_car_bomb_ukrainian_general_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "키이우서 [[차량 폭발]]\n우크라 장군 사망",
+      "sub": "우크라이나 수도 키이우에서 장군을 겨냥한 암살 정황이 발생했습니다",
+      "chips": [],
+      "alt": "키이우서 차량 폭발 우크라 장군 사망",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "시내 차량 폭발",
+          "d": "우크라이나 키이우 시내에서 차량이 폭발해 장군이 사망했습니다 (로이터·CNN)."
+        },
+        {
+          "t": "러시아 소행 지목",
+          "d": "우크라이나 당국은 이번 사건을 러시아 측의 암살로 보고 있습니다 (CNN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "키이우 시내 차량 폭발",
+        "우크라이나 장군 사망 (로이터·CNN)"
+      ],
+      "unconfirmed": [
+        "폭발 배후의 공식 확인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "Reuters",
+        "The Economist",
+        "The Kyiv Independent",
+        "The New York Times",
+        "2026.12.13 01:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라이나 키이우 시내에서 차량 폭발로 장군 1명이 숨졌습니다.\n\n· 수도 키이우에서 차량 폭파 사건 발생 (로이터·NYT)\n· 우크라이나 당국은 러시아 측 소행으로 지목 (CNN)\n\n출처: 로이터·CNN·NYT 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나 수도 키이우에서 차량이 폭발해 장군 1명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 이번 폭발로 장군이 사망했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "우크라이나 당국은 이번 사건을 러시아의 암살로 보고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사건 경위와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[키이우]] 시내서\n차량 폭발 무슨 일",
+  "broll": [
+    "city street day",
+    "police car night"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}

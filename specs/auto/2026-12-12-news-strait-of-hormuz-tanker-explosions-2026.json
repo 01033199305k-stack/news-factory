@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-12-news-strait-of-hormuz-tanker-explosions-2026",
+  "topic": "호르무즈 해협서 유조선 폭발 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.12 23:00 KST",
+  "source": "Al Jazeera·Bloomberg·Financial Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxOY0JBY1dpaHVhRFk3LXUtYVZqM3Y4Q244RVBjNWotUEJGZ2pQSDhxd1hIclEyRVpLQ2JfbmJQbFQzS0JHbFhld1N1b3RFam9oWFNOUXlmajNRa0plWTB2S3d0SzdEdnNtbDhuUlRJblEyODNYLWZtS0g5U3ZyT1ljNjJXQVg",
+    "related": [
+      [
+        "Iran expands attacks to throttle Gulf oil exports",
+        "Financial Times"
+      ],
+      [
+        "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz",
+        "Al Jazeera"
+      ],
+      [
+        "Supertanker Hits Sea Mine South of Strait of Hormuz",
+        "Tasnim"
+      ],
+      [
+        "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
+        "Bloomberg"
+      ],
+      [
+        "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+        "gCaptain"
+      ]
+    ],
+    "event_key": "strait_of_hormuz_tanker_explosions_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "호르무즈 해협서\n[[유조선 폭발]] 발생",
+      "sub": "유조선 폭발과 기뢰 접촉 사건이 이어지며 수송 차질 우려가 커졌습니다",
+      "chips": [],
+      "alt": "호르무즈 해협서 유조선 폭발 발생",
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n호르무즈 해협",
+      "video_only": true,
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "호르무즈 해협"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "유조선 폭발 보고",
+          "d": "호르무즈 해협 남쪽 해상에서 유조선 폭발 사건이 발생했습니다 (알자지라·타스님)."
+        },
+        {
+          "t": "원유 수송 차질",
+          "d": "해상 위협이 늘면서 걸프 지역의 에너지 수송 차질 우려가 커졌습니다 (블룸버그)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "호르무즈 해협 인근 유조선 폭발 (알자지라·타스님)",
+        "걸프 지역 에너지 수송 차질 우려 (블룸버그)"
+      ],
+      "unconfirmed": [
+        "정확한 폭발 원인 및 주체",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Bloomberg",
+        "Financial Times",
+        "Tasnim",
+        "gCaptain",
+        "2026.12.13 01:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 호르무즈 해협 인근에서 유조선 폭발 사고가 발생했습니다.\n\n· 해협 남쪽 해상에서 유조선 폭발 보고 (알자지라·타스님)\n· 걸프 지역 원유 수송 차질 우려 확산 (블룸버그)\n\n이번 중동 해상 수송 위기 상황을 어떻게 보십니까?\n\n출처: 알자지라·타스님·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "호르무즈 해협 인근에서 유조선이 폭발하는 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사고는 호르무즈 해협 남쪽 해상에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "알자지라 방송은 이란 혁명수비대를 인용해 유조선 폭발 소식을 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "블룸버그 통신은 걸프 지역의 원유 수송 차질 우려가 커졌다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 중동 해상 위기 상황, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[호르무즈]] 해협서\n유조선 폭발 원인",
+  "broll": [
+    "oil tanker sea",
+    "cargo ship ocean"
+  ],
+  "place_en": "Strait of Hormuz"
+}
