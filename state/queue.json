@@ -1,101 +1,5 @@
 [
   {
-    "slug": "2026-12-12-news-kyiv-car-bomb-ukrainian-general-killed-2026",
-    "event_ms": 1797083721000,
-    "category": "국제",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 우크라이나 키이우 시내에서 차량 폭발로 장군 1명이 숨졌습니다.\n\n· 수도 키이우에서 차량 폭파 사건 발생 (로이터·NYT)\n· 우크라이나 당국은 러시아 측 소행으로 지목 (CNN)\n\n출처: 로이터·CNN·NYT 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "국제",
-      "우크라이나"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18118397261610681",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg2s0oBlYAa",
-        "kind": "carousel",
-        "at": 1797091804
-      },
-      "youtube": {
-        "id": "3alFsV6KH1k",
-        "permalink": "https://youtube.com/shorts/3alFsV6KH1k",
-        "kind": "shorts",
-        "at": 1797092074
-      },
-      "tiktok": {
-        "id": "7718451741280242964",
-        "permalink": "https://tiktok.com/@jigeum.segye/video/7718451741280242964",
-        "kind": "video",
-        "at": 1797092205
-      }
-    },
-    "attempts": {
-      "instagram": 2
-    },
-    "video": "video.mp4"
-  },
-  {
-    "slug": "2026-12-12-news-strait-of-hormuz-tanker-explosions-2026",
-    "event_ms": 1797084006000,
-    "category": "국제",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 호르무즈 해협 인근에서 유조선 폭발 사고가 발생했습니다.\n\n· 해협 남쪽 해상에서 유조선 폭발 보고 (알자지라·타스님)\n· 걸프 지역 원유 수송 차질 우려 확산 (블룸버그)\n\n이번 중동 해상 수송 위기 상황을 어떻게 보십니까?\n\n출처: 알자지라·타스님·블룸버그 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "국제",
-      "이란"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18135454114691490",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg2s4FYlad2",
-        "kind": "carousel",
-        "at": 1797091832
-      },
-      "youtube": {
-        "skipped": "유튜브는 한국·주요국 관련 소식만",
-        "at": 1797092084
-      },
-      "tiktok": {
-        "id": "7718452322396818695",
-        "permalink": "https://tiktok.com/@jigeum.segye/video/7718452322396818695",
-        "kind": "video",
-        "at": 1797092336
-      }
-    },
-    "attempts": {
-      "instagram": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-12-13-news-saudi-strike-yemen-saada-prison-2026",
     "event_ms": 1797090420000,
     "category": "국제",
@@ -140,7 +44,7 @@
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   },
@@ -187,7 +91,7 @@
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
