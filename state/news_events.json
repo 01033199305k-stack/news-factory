@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "seoul_yangcheon_motel_fire_2026",
-    "topic": "서울 목동 모텔 화재 50대 남성 1명 사망",
-    "slug": "2026-11-24-news-seoul-yangcheon-motel-fire-2026",
-    "cluster": "CBMickFVX3lxTE51WjU1TTdzSXVkWm5HWWpsNzVZN0VhZWpuUWZIWmpwZEV1TkY5RzBoLTI5c2NMVjZYbWV0Q21iMEVFTDZ4MzloVzF4VDdlUVNQQkhxeDVhdDNIXzBYdGpIeGFiekQ4dkJLcnBwRWZBSWswdw",
-    "badge": "breaking",
-    "at": 1795493600.911137,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "russia_nuclear_space_weapon_nato_response_2026",
     "topic": "러시아 우주 핵무기 추진 나토",
     "slug": "2026-11-24-news-russia-nuclear-space-weapon-nato-response-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797059020.6362903,
     "country": "세르비아",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "us_canada_trade_meeting_2026",
+    "topic": "미국·캐나다 무역 회담서 거친 발언 오가",
+    "slug": "2026-12-12-news-us-canada-trade-meeting-2026",
+    "cluster": "CBMi3wFBVV95cUxQQldTU2E4X190UDdDN0VEUlIyWVdOY1ZLanVSTXpBMFRrQ2c4eTZHZDRpSjR6OE55X1BKcDJjdmxwVzRTYW1BNEEzNkptTlhzcVZqYWI3X3JGVjh6WVlpckRIX0NHTkJsU0lpaWlSekNDYzFxaFAtWWJObjFMWmlveHROR2tZdkN2dTZTZlg5Q29SQ29jSTZPLXhQdEtiaWhQUkdkT19xcU02dHA4bVUwcUlFY2xpX0syTWoweGVyWnMtY0F3Unl2WWtLNUd6RW51cGtfb0xVaGZJYU9VaUp30gHkAUFVX3lxTFBpZUlVTnFxa3RfSFlNSmt3eGlOLWtrY0R6MUZfckRha1RMQWV4SDlEWnh5VjdpMTh6WnI2dEFaUEZibmd0Q0lZOGRLQzg2TGxnSVkzXzR2cXh6SDZtTHM4dDZRMXR2TWQzaE4zSzBrM05rdU5mQWZxbVlkOUlsMHhrX0Z0cVk4SVJ6UDVIMGlwdE5BTnBQWWg1Mnhmcm5TdW5EbDJjVHhBSGVLRG15TEt4OWN2WmNIc3FMeEg2SmNkUnNTcHc0cFNhbnBiTm9UUWZxcHpPdHVSamI0YkR4OGV0eHNGSw",
+    "badge": "breaking",
+    "at": 1797059329.8229547,
+    "country": "미국",
+    "category": "국제"
   }
 ]
