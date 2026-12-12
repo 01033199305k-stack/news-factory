@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-13-news-saudi-strike-yemen-saada-prison-2026",
+  "topic": "예멘 교도소 사우디 공습 최소 41명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.13 00:47 KST",
+  "source": "AP News·Al Jazeera·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg",
+    "related": [
+      [
+        "Death toll from strike on Houthi-run prison climbs to 41, and more Mideast news",
+        "AP News"
+      ],
+      [
+        "Iran war live: 4 killed in drone attack on coastguard HQ in Yemen’s Aden",
+        "Al Jazeera"
+      ],
+      [
+        "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+        "The New York Times"
+      ],
+      [
+        "Houthi authorities say 55 people killed in Saudi strike on north Yemen prison",
+        "The Times of Israel"
+      ],
+      [
+        "Houthi-run media says 55 killed in Saudi strikes on Yemen's Saada",
+        "Reuters"
+      ]
+    ],
+    "event_key": "saudi_strike_yemen_saada_prison_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "예멘 교도소 사우디 [[공습]]\n최소 41명 사망",
+      "sub": "사다 교도소 타격… 후티 반군은 사망자 55명 주장",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "41~55명"
+        },
+        {
+          "k": "타격 대상",
+          "v": "교도소"
+        }
+      ],
+      "alt": "예멘 교도소 사우디 공습 최소 41명 사망",
+      "map": {
+        "lat": 17.063405,
+        "lon": 43.914884,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "예멘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "예멘\n사다",
+      "video_only": true,
+      "map": {
+        "lat": 17.063405,
+        "lon": 43.914884,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "사다"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "예멘 북부 교도소 공습",
+          "d": "예멘 북부 사다의 후티 운영 교도소가 사우디 공습을 받아 인명 피해가 났습니다 (AP·로이터)."
+        },
+        {
+          "t": "사망자 집계 차이",
+          "d": "AP는 사망자가 41명으로 늘었다고 전했으나 후티 측은 55명이 숨졌다고 주장했습니다 (AP·로이터·타임스오브이스라엘)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "예멘 사다 교도소 공습 피격",
+        "사망자 다수 발생"
+      ],
+      "unconfirmed": [
+        "정확한 사망자 수 매체별 집계 차이 있음 (41~55명)",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "Reuters",
+        "The New York Times",
+        "The Times of Israel",
+        "2026.12.13 02:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 예멘 북부 사다의 교도소가 공습을 받아 최소 41명이 사망했습니다.\n\n· 사우디의 공습으로 후티 운영 교도소에 피해가 났습니다 (AP·로이터).\n· 후티 측은 사망자가 55명에 달한다고 밝혔습니다 (타임스오브이스라엘·로이터).\n· 사망자 수는 41명에서 55명까지 매체별 집계 차이가 있습니다 (AP·뉴욕타임스).\n\n출처: AP·로이터·뉴욕타임스·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "예멘의 한 교도소가 공습을 받아 수십 명이 목숨을 잃었습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "공격이 발생한 곳은 예멘 북부 사다 지역입니다.",
+      "card": "map"
+    },
+    {
+      "text": "AP 통신은 최소 41명이 숨졌다고 전했고 후티 측은 55명이라고 주장했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사망자 수는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "예멘 [[교도소]]에\n무슨 일이?",
+  "broll": [
+    "rubble building",
+    "ambulance night"
+  ],
+  "place_en": "Saada, Yemen"
+}
