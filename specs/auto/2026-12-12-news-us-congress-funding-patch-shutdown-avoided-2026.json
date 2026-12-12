@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-12-news-us-congress-funding-patch-shutdown-avoided-2026",
+  "topic": "미 의회, 3개월 예산안 승인 정부 셔터다운 위기 모면",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.12 10:00 KST",
+  "source": "AP News·CNN·NPR 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimAFBVV95cUxNMkluTnlQOU40MFpxMnNmODVVRFVRR3FhenFBRXNnU2FKOHlac1IwS2dfVElyNG8ydXVKV2FYSW9QekxlMTVYRlhpNXljQ2ItTkZWUjYwZ1o4ZDc2UklNOFpuU2dsY2JpWFFHYkhKUmV3M0QzQ0RkVmxnTkJkNnQ4QmhGOC1kek9JNng2SzdNOFhFMS1jMkJOUg",
+    "related": [
+      [
+        "Senate inches closer on vote to avoid an end-of-day government shutdown",
+        "NPR"
+      ],
+      [
+        "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay",
+        "Reuters"
+      ],
+      [
+        "Congress approves 3-month funding patch, ending shutdown threat",
+        "Politico"
+      ],
+      [
+        "Senate takes key step toward averting a midnight government shutdown",
+        "CNN"
+      ],
+      [
+        "Senators are on the clock as they try to avert a possible government shutdown",
+        "AP News"
+      ]
+    ],
+    "event_key": "us_congress_funding_patch_shutdown_avoided_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 의회, 3개월 예산안 승인\n[[정부 셔터다운]] 위기 모면",
+      "sub": "미국 의회가 임시 예산안을 처리했습니다.",
+      "chips": [
+        {
+          "k": "기간",
+          "v": "3개월"
+        },
+        {
+          "k": "대상",
+          "v": "미 의회"
+        }
+      ],
+      "alt": "미 의회, 3개월 예산안 승인 정부 셔터다운 위기 모면",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "예산안 처리",
+          "d": "미 의회가 3개월 분량의 임시 예산안을 승인했습니다 (폴리티코)."
+        },
+        {
+          "t": "위기 해소",
+          "d": "정부 업무 중단 사태 위기를 넘겼습니다 (CNN·AP News)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "3개월 임시 예산안 승인",
+        "정부 셔터다운 위기 모면"
+      ],
+      "unconfirmed": [
+        "표결 지연 요인 해소 여부",
+        "후속 예산안 합의 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNN",
+        "NPR",
+        "Politico",
+        "Reuters",
+        "2026.12.12 11:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 의회, 3개월 예산안 승인으로 정부 셔터다운 위기 모면 (CNN·AP News)\n\n· 미국 의회가 3개월 분량의 임시 예산안을 승인했습니다 (폴리티코)\n· 정부 업무 중단 사태 위기를 넘겼습니다 (CNN·AP News)\n\n이번 의회의 예산안 처리에 대해 어떻게 보십니까?\n\n출처: NPR·로이터·폴리티코·CNN·AP News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 의회가 3개월 임시 예산안을 승인했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신 등은 정부 셔터다운 위기를 모면했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "세부적인 후속 예산 조율 과정은 아직 남아 있습니다.",
+      "card": "check"
+    },
+    {
+      "text": "미국의 이번 예산안 처리를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국 의회에서\n[[예산안]] 통과됐나?",
+  "broll": [
+    "us capitol building",
+    "senate chamber washington"
+  ],
+  "place_en": "Washington, D.C., USA"
+}

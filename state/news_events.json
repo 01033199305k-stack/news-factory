@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russian_missile_hits_poland_nato_response_2026",
-    "topic": "러시아 미사일 폴란드 타격 나토, 조기경보기 파견 결정",
-    "slug": "2026-11-24-news-russian-missile-hits-poland-nato-response-2026",
-    "cluster": "CBMiuAFBVV95cUxOeTBzUEtPZ3RHS2tpdjlJNXRLMmVneUVHeWNmRC1IRWUzb3RCUk15alZwc1hvZ1Z2czFOZDV0YldySll3N1dLQU84YjlqN2VvVTVzeHY3TDRLbjM2dkNGZGxkSkpBb1Y0a0NTWlgtQmtvSVcyS1Q3NUZaZmwzd1NYd25JNUdneER3N181RUJzUzU1Zm80R0w5VjdieFRDTUtpalhHVWgzWjZCLXJwbUpZUVRkVUExajNy",
-    "badge": "breaking",
-    "at": 1795468088.677837,
-    "country": "폴란드",
-    "category": "국제"
-  },
-  {
     "event_key": "ulleungdo_airspace_alert_confusion_2026",
     "topic": "울릉도 전역에 경계경보 한때 발령",
     "slug": "2026-11-24-news-ulleungdo-airspace-alert-confusion-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797034058.901368,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "us_congress_funding_patch_shutdown_avoided_2026",
+    "topic": "미 의회, 3개월 예산안 승인 정부 셔터다운 위기 모면",
+    "slug": "2026-12-12-news-us-congress-funding-patch-shutdown-avoided-2026",
+    "cluster": "CBMimAFBVV95cUxNMkluTnlQOU40MFpxMnNmODVVRFVRR3FhenFBRXNnU2FKOHlac1IwS2dfVElyNG8ydXVKV2FYSW9QekxlMTVYRlhpNXljQ2ItTkZWUjYwZ1o4ZDc2UklNOFpuU2dsY2JpWFFHYkhKUmV3M0QzQ0RkVmxnTkJkNnQ4QmhGOC1kek9JNng2SzdNOFhFMS1jMkJOUg",
+    "badge": "breaking",
+    "at": 1797041433.2070308,
+    "country": "미국",
+    "category": "국제"
   }
 ]
