@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-13-news-gaza-israeli-airstrikes-baby-saved-2026",
+  "topic": "가자지구 공습 10명 사망 숨진 임산부 아기 구조",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.13 04:13 KST",
+  "source": "Al Jazeera·BBC·Reuters 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMisAFBVV95cUxNSTQzLTIzUXF2NXR6bWxRN0h5WGN3TWZ5UlFBRlZnVVAzZUlKVkdYNEhBSVY0QUVSak9aSk5JMnVzT3dnZ1FXbWdhbVFHZmcxM0JyX2dKQ3ItS0VTTTc5VnFuR2MzSFZfR09tM3ZhekZpN0V3Uzh6SzVKX0hRQ0FuS2FrNWFVNFVfLVdRSXdPX1I3VERCUENZTGg1dVVfMnJMNnBsOWtkV1BMZXJoMXBQSA",
+    "related": [
+      [
+        "Gaza baby saved by C-section after Israeli airstrike kills mother",
+        "The Guardian"
+      ],
+      [
+        "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "BBC"
+      ],
+      [
+        "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+        "The Guardian"
+      ],
+      [
+        "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+        "Reuters"
+      ],
+      [
+        "Pregnant woman and husband among nine killed in Israeli attacks on Gaza",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "gaza_israeli_airstrikes_baby_saved_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "가자지구 공습 [[10명]] 사망\n숨진 임산부 아기 구조",
+      "sub": "의료진이 응급 제왕절개 수술로 아기를 구했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "10명"
+        }
+      ],
+      "alt": "가자지구 공습 10명 사망 숨진 임산부 아기 구조",
+      "map": {
+        "lat": -37.7137478,
+        "lon": 145.0748898,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "팔레스타인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "팔레스타인\n가자지구",
+      "video_only": true,
+      "map": {
+        "lat": -37.7137478,
+        "lon": 145.0748898,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "가자지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "공습으로 10명 사망",
+          "d": "가자지구 공습으로 최소 10명이 숨졌습니다 (가디언·로이터)."
+        },
+        {
+          "t": "응급 수술로 아기 생존",
+          "d": "의료진이 숨진 임산부에게서 응급 제왕절개 수술로 아기를 살려냈습니다 (가디언·BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이스라엘의 가자지구 공습",
+        "사망 10명 (가디언·로이터)",
+        "숨진 임산부 아기 구조 (BBC)"
+      ],
+      "unconfirmed": [
+        "추가 공습 가능성",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Reuters",
+        "The Guardian",
+        "2026.12.13 06:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘 공습으로 가자지구서 10명이 숨졌습니다.\n\n· 이스라엘의 공습으로 최소 10명이 목숨을 잃었습니다 (가디언·로이터)\n· 의료진은 숨진 임산부에게서 응급 제왕절개 수술로 아기를 구했습니다 (BBC)\n\n출처: 가디언·BBC·로이터·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "가자지구에서 이스라엘의 공습으로 10명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "팔레스타인 가자지구에서 이스라엘의 공격이 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "가디언과 로이터는 이번 공습으로 최소 10명이 목숨을 잃었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "의료진은 숨진 임산부에게서 응급 제왕절개 수술로 아기를 살려냈습니다.",
+      "card": "points"
+    },
+    {
+      "text": "추가 공격 가능성은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[가자지구]] 공습 속\n무슨 일이?",
+  "broll": [
+    "hospital hallway",
+    "ambulance night"
+  ],
+  "place_en": "Gaza Strip"
+}
