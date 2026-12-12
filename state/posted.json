@@ -65667,5 +65667,113 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797098828
+  },
+  {
+    "slug": "2026-12-13-news-saudi-strike-yemen-saada-prison-2026",
+    "event_ms": 1797090420000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 예멘 북부 사다의 교도소가 공습을 받아 최소 41명이 사망했습니다.\n\n· 사우디의 공습으로 후티 운영 교도소에 피해가 났습니다 (AP·로이터).\n· 후티 측은 사망자가 55명에 달한다고 밝혔습니다 (타임스오브이스라엘·로이터).\n· 사망자 수는 41명에서 55명까지 매체별 집계 차이가 있습니다 (AP·뉴욕타임스).\n\n출처: AP·로이터·뉴욕타임스·타임스오브이스라엘 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "예멘"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18084980867729631",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg2zvfTiXcX",
+        "kind": "carousel",
+        "at": 1797095437
+      },
+      "youtube": {
+        "id": "kZdcBgM5E4Y",
+        "permalink": "https://youtube.com/shorts/kZdcBgM5E4Y",
+        "kind": "shorts",
+        "at": 1797095747
+      },
+      "tiktok": {
+        "id": "7718467531467443508",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7718467531467443508",
+        "kind": "video",
+        "at": 1797095879
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797102404
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797102404
+  },
+  {
+    "slug": "2026-12-13-news-belgium-government-collapses-pm-resigns-2026",
+    "event_ms": 1797087877000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 벨기에 정부가 예산 협상 결렬로 붕괴하고 총리가 사임했습니다.\n\n· 드베버 벨기에 총리는 예산 협상 결렬로 사임했습니다 (로이터·프랑스24·뉴욕타임스).\n· 필리프 국왕이 총리의 사임을 수락하며 정부가 붕괴했습니다 (알자지라·브뤼셀타임스).\n\n벨기에 정부 붕괴와 총리 사임, 어떻게 보십니까?\n출처: 로이터·프랑스24·뉴욕타임스·알자지라·브뤼셀타임스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "벨기에"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18382183405242367",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg2z0ApCWPP",
+        "kind": "carousel",
+        "at": 1797095475
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1797095757
+      },
+      "tiktok": {
+        "id": "7718468095186046260",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7718468095186046260",
+        "kind": "video",
+        "at": 1797096011
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797102404
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797102404
   }
 ]
