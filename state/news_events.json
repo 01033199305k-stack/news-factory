@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "huawei_us_trial_conviction_trade_secrets_2026",
-    "topic": "미 법원, 화웨이에 영업비밀 침해 등 유죄 선고",
-    "slug": "2026-11-25-news-huawei-us-trial-conviction-trade-secrets-2026",
-    "cluster": "CBMiXkFVX3lxTE56TkdNQ3lERDFNUGZVY3R3Y0tJNXg4d3pRd29oYUFRRmFYc0FwTTMxUlowSnZrS0M5SkUwUnhFU01JVXRYTDB4MXZreEk0YUZkUHY1QnFyakdjVDRFMUE",
-    "badge": "breaking",
-    "at": 1795563147.199926,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "us_iowa_army_ammunition_plant_detonation_2026",
     "topic": "미 육군 폭발물 제어 폭파 주민 대피 및 유독 먼지 경고",
     "slug": "2026-11-25-news-us-iowa-army-ammunition-plant-detonation-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797095385.7792256,
     "country": "벨기에",
+    "category": "국제"
+  },
+  {
+    "event_key": "us_saudi_nuclear_deal_israel_condition_2026",
+    "topic": "미국, 사우디 원전 협정에 이스라엘 수교 조건 걸어",
+    "slug": "2026-12-13-news-us-saudi-nuclear-deal-israel-condition-2026",
+    "cluster": "CBMitwFBVV95cUxNSXA2NzRyWnJ6OHg3ZENmOWRxU3FPN0lzd1d0eXU5MDRGX3VJeW9waUZqa3pCUk15aVhIcW1PYVdQRzNjVU05Q3dIbGdwbnpfOUlwdU14akkyUUZzNEh4NkJMYkpKZlQwbExBZ2dGQUtWY3NSWFlvaTk4UHpJclYzcVNZa3BoeTNZeU1kZkVVMnVEOGFZWjRKS0tCNHB4aW14eTh0TldQUGFNNTY3enc4S2JrZ0FablnSAbwBQVVfeXFMTWRxUlV2bHBZUU8xR0RGSk9uQ0dWdDEtU2NkdkN2M0NkSTItbmRteEM0c0FoVkdla3gwdDNGV29DWFc2a09fUWNDZ2Y5bGMwVndQQ0ROck9ycWJzQm9GVWVjcFpBTDZiRzBNbkRFNHhUZHNFWlRQRGowR2Z1MXdtR0R4RVdTZV9nN3FUOC04ZDRpT2ZEc0V0TGdZNW1MZkhDb3F3cTlRVVBMeWVYVVd3LWpuOVkteXNZSWVvTVQ",
+    "badge": "brief",
+    "at": 1797106085.4370284,
+    "country": "미국",
     "category": "국제"
   }
 ]
