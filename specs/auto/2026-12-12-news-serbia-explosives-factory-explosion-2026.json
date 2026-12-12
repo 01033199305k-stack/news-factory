@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-12-news-serbia-explosives-factory-explosion-2026",
+  "topic": "세르비아 폭발물 공장서 대형 폭발 사고 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.12 14:45 KST",
+  "source": "CNN·Reuters·DW.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks",
+    "related": [
+      [
+        "Powerful explosions rip through industrial area in Serbia",
+        "Reuters"
+      ],
+      [
+        "Massive explosion rocks Serbian town home to explosives manufacturer",
+        "CNN"
+      ],
+      [
+        "Blast at Serbian explosives factory leaves many injured",
+        "DW.com"
+      ],
+      [
+        "Powerful Blasts At Serbian Explosives Factory Prompt Evacuations Near Belgrade",
+        "Radio Free Europe/Radio Liberty"
+      ],
+      [
+        "A huge blast at an explosives factory about 50 miles from the Serbian capital causes injuries and forces evacuation",
+        "Idaho State Journal"
+      ]
+    ],
+    "event_key": "serbia_explosives_factory_explosion_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "세르비아 폭발물 공장서\n[[대형 폭발]] 사고 발생",
+      "sub": "인근 지역 주민 대피 및 부상자 발생",
+      "chips": [
+        {
+          "k": "위치",
+          "v": "수도 인근"
+        },
+        {
+          "k": "피해",
+          "v": "부상·대피"
+        }
+      ],
+      "alt": "세르비아 폭발물 공장서 대형 폭발 사고 발생",
+      "map": {
+        "lat": 44.8153318,
+        "lon": 20.4456588,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "세르비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "세르비아\n베오그라드 인근",
+      "video_only": true,
+      "map": {
+        "lat": 44.8153318,
+        "lon": 20.4456588,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베오그라드 인근"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "공장 폭발",
+          "d": "세르비아의 한 폭발물 제조 공장에서 강력한 폭발이 일어났다고 로이터·CNN 등이 보도했습니다."
+        },
+        {
+          "t": "주민 대피",
+          "d": "수도 베오그라드 인근 지역에서 주민 대피령이 내려졌다고 자유유럽방송이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "폭발물 제조 공장 폭발 발생",
+        "부상자 및 인근 주민 대피",
+        "수도에서 약 50마일 떨어진 위치"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 규모",
+        "폭발 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "DW.com",
+        "Idaho State Journal",
+        "Radio Free Europe/Radio Liberty",
+        "Reuters",
+        "2026.12.12 16:03 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 세르비아 폭발물 공장서 대형 폭발 사고 발생\n\n· 세르비아 폭발물 제조 공장에서 강력한 폭발이 일어났습니다 (로이터·CNN)\n· 수도 베오그라드 인근 지역에서 주민 대피령이 내려졌습니다 (자유유럽방송)\n\n출처: 로이터·CNN·DW·자유유럽방송 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "세르비아의 한 폭발물 제조 공장에서 강력한 폭발이 일어났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "수도 인근 공장에서 폭발이 발생해 부상자가 나오고 주민들이 대피했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 폭발 원인과 부상자 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "세르비아 폭발물 공장서\n[[대형 폭발]] 발생",
+  "broll": [
+    "industrial plant explosion smoke",
+    "factory fire night"
+  ],
+  "place_en": "Belgrade, Serbia"
+}

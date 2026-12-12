@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "california_extreme_tides_storm_flooding_2026",
-    "topic": "미 캘리포니아 폭풍우 기록적 해수면 침수 비상",
-    "slug": "2026-11-24-news-california-extreme-tides-storm-flooding-2026",
-    "cluster": "CBMigAFBVV95cUxOeGVxQjBhSFZySWJLdFVPQVpiNmx1UDZwempXRWVPVlhoQnJLXzNOSWlhaDhtWjRFY3MzbmQyYWNfUGhqcWpja0FoTzl5cEFZNGpsdUZoblFfenVGNmpLZVBkOUVKM0Q1clkycjVuWjItbHlBLVZNbzJ2S0NBaFdjTg",
-    "badge": "brief",
-    "at": 1795486151.2955444,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "seoul_yangcheon_motel_fire_2026",
     "topic": "서울 목동 모텔 화재 50대 남성 1명 사망",
     "slug": "2026-11-24-news-seoul-yangcheon-motel-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797052082.4586232,
     "country": "캐나다",
     "category": "국제"
+  },
+  {
+    "event_key": "serbia_explosives_factory_explosion_2026",
+    "topic": "세르비아 폭발물 공장서 대형 폭발 사고 발생",
+    "slug": "2026-12-12-news-serbia-explosives-factory-explosion-2026",
+    "cluster": "CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks",
+    "badge": "breaking",
+    "at": 1797059020.6362903,
+    "country": "세르비아",
+    "category": "폭발·화재"
   }
 ]
