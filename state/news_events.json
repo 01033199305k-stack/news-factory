@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "estonia_russia_border_closure",
-    "topic": "에스토니아, 러시아 국경 폐쇄 결정 모스크바 \"새로운 철의 장막\" 반발",
-    "slug": "2026-11-24-news-estonia-russia-border-closure",
-    "cluster": "CBMiqgFBVV95cUxOS3hoekpkTmwxcjE1NnNid3RFSXVsVGtob3A3dFNKVjRNZzVnaXMxRnV6N3pIellLeVdQRHNjUVpMR0R3aUpWaFV1MHBWRWljclZQbTdKakEzcUZ5cTBFNE5xVTlWSFNzTXlWN2tqRlpvbnk1M2RuUWRxclZMNmw2a01laUM0c09QNHRSY0c4amtsQS1XeV8zV3JCb2VFUzMwRUNqYVhrTHVIQQ",
-    "badge": "breaking",
-    "at": 1795458227.9795525,
-    "country": "에스토니아",
-    "category": "국제"
-  },
-  {
     "event_key": "russian_missile_hits_poland_nato_response_2026",
     "topic": "러시아 미사일 폴란드 타격 나토, 조기경보기 파견 결정",
     "slug": "2026-11-24-news-russian-missile-hits-poland-nato-response-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797030458.0165737,
     "country": "예멘",
     "category": "국제"
+  },
+  {
+    "event_key": "principal_financial_401k_outage_2026",
+    "topic": "미 퇴직연금 먹통 9일째 접속 불가",
+    "slug": "2026-12-12-news-principal-financial-401k-outage-2026",
+    "cluster": "CBMihwFBVV95cUxNTWFsWUxCdlJQak9ONVNNTGlCNldCVU5sUnlwby1LcXpRaGFZbDFLZ1FuV2F3LUtteTR0UmJ6S2dmd042bXpYakt6YURaU2ZVY2NrLXpTVFVZNmJWVDVkWXFfVTJEeGZfNFdiQUZ2ay1HZ0RRaGdvbEsycGdwTklReWhEcWNUNVU",
+    "badge": "breaking",
+    "at": 1797034058.901368,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]

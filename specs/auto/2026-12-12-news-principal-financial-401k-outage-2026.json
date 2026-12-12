@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-12-news-principal-financial-401k-outage-2026",
+  "topic": "미 퇴직연금 먹통 9일째 접속 불가",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.12 06:35 KST",
+  "source": "CBS News·CNN·NPR 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihwFBVV95cUxNTWFsWUxCdlJQak9ONVNNTGlCNldCVU5sUnlwby1LcXpRaGFZbDFLZ1FuV2F3LUtteTR0UmJ6S2dmd042bXpYakt6YURaU2ZVY2NrLXpTVFVZNmJWVDVkWXFfVTJEeGZfNFdiQUZ2ay1HZ0RRaGdvbEsycGdwTklReWhEcWNUNVU",
+    "related": [
+      [
+        "Principal Financial 401(k)s remain inaccessible for 9th straight day. Some customers are suing.",
+        "CBS News"
+      ],
+      [
+        "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+        "WSJ"
+      ],
+      [
+        "For nine days, millions of Americans have been locked out of their retirement accounts",
+        "NPR"
+      ],
+      [
+        "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+        "CNBC"
+      ],
+      [
+        "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider",
+        "CNN"
+      ]
+    ],
+    "event_key": "principal_financial_401k_outage_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 퇴직연금 [[먹통]]\n9일째 접속 불가",
+      "sub": "프린시펄 파이낸셜 전산 장애… 고객 소송 이어져",
+      "chips": [
+        {
+          "k": "장애 기간",
+          "v": "9일째"
+        }
+      ],
+      "alt": "미 퇴직연금 먹통 9일째 접속 불가",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n디모인",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "디모인"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "퇴직연금 접속 차단",
+          "d": "대형 퇴직연금 운용사인 프린시펄 파이낸셜의 전산 장애로 계좌 접속이 9일간 중단됐습니다 (CBS·WSJ)."
+        },
+        {
+          "t": "고객 소송 및 여파",
+          "d": "계좌 접근이 막힌 일부 고객들이 소송을 제기했으며 연계 기업들로 차질이 확산하고 있습니다 (CBS·CNBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "프린시펄 파이낸셜 전산 장애",
+        "401k 퇴직연금 계좌 접속 중단"
+      ],
+      "unconfirmed": [
+        "정확한 장애 원인",
+        "전체 시스템 복구 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "CNBC",
+        "CNN",
+        "NPR",
+        "WSJ",
+        "2026.12.12 09:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 대형 퇴직연금 운용사의 시스템 장애로 9일째 계좌 접속이 중단됐습니다.\n\n· 프린시펄 파이낸셜의 401k 연금 계좌가 전산 장애로 9일 연속 먹통 상태입니다 (CBS·WSJ·NPR)\n· 일부 고객들이 소송을 제기했습니다 (CBS)\n· 아메리칸 익스프레스 등 연계 기업 서비스에도 차질이 이어지고 있습니다 (CNBC)\n\n여러분은 이번 연금 전산 마비 사태, 어떻게 보십니까?\n\n출처: CBS·WSJ·NPR·CNBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국의 대형 퇴직연금 운용사인 프린시펄 파이낸셜의 전산망이 9일째 마비됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NPR 등 외신은 시스템 장애로 수백만 명의 연금 계좌 접근이 차단됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "일부 이용자들은 회사를 상대로 소송을 제기했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 장애 원인과 정확한 복구 시점은 아직 밝혀지지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 연금 시스템 마비 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[퇴직연금]] 계좌가\n9일간 묶인 이유",
+  "broll": [
+    "computer screen server",
+    "office building exterior"
+  ],
+  "place_en": "United States"
+}
