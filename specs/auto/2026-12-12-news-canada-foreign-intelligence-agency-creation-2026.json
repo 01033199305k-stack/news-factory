@@ -1,0 +1,134 @@
+{
+  "slug": "2026-12-12-news-canada-foreign-intelligence-agency-creation-2026",
+  "topic": "캐나다 최초의 해외 정보기관 창설",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.12 12:55 KST",
+  "source": "BBC·CNN·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5iTnkwMkVZaC1EazcyLUVBLURhRU1hS0twZWhXTEtDYzM3Y3JPb2tNSDhCczk4ZkZRWkRRUkxjT1RKbXgydnFJN253UHJkVGlDZ1lOT3FFc3pfTW8",
+    "related": [
+      [
+        "Move over, James Bond: Canada finally gets its own real-life spies",
+        "BBC"
+      ],
+      [
+        "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+        "The New York Times"
+      ],
+      [
+        "Birthplace of the Cold War, our 1st sex scandal and RCMP dirty tricks: a timeline of Canadian espionage",
+        "CBC"
+      ],
+      [
+        "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
+        "CNN"
+      ],
+      [
+        "Amid strains with U.S., Canada to launch its own foreign intelligence agency",
+        "The Washington Post"
+      ]
+    ],
+    "event_key": "canada_foreign_intelligence_agency_creation_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "캐나다 최초의\n[[해외 정보기관]] 창설",
+      "sub": "무역·외교 정보 수집 목적으로 첫 추진",
+      "chips": [],
+      "alt": "캐나다 최초의 해외 정보기관 창설",
+      "map": {
+        "lat": 61.0666922,
+        "lon": -107.991707,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "캐나다"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "캐나다",
+      "video_only": true,
+      "map": {
+        "lat": 61.0666922,
+        "lon": -107.991707,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "캐나다"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "창설 계획 공식 발표",
+          "d": "캐나다가 자체 해외 정보기관을 처음으로 창설할 예정입니다 (BBC·뉴욕타임스·CNN·워싱턴포스트)."
+        },
+        {
+          "t": "수집 대상 분야",
+          "d": "새 정보기관은 무역과 외교 관련 정보 수집을 전담할 계획입니다 (CNN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "캐나다 해외 정보기관 신설 추진"
+      ],
+      "unconfirmed": [
+        "정식 출범 시기 및 구체적 조직 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CBC",
+        "CNN",
+        "The New York Times",
+        "The Washington Post",
+        "2026.12.12 14:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 캐나다가 자체 해외 정보기관을 최초로 창설합니다.\n\n· 무역과 외교 정보 수집을 전담할 예정입니다 (CNN)\n· 미국과의 긴장 속에 자체 해외 정보기관을 출범시킬 예정입니다 (워싱턴포스트)\n\n캐나다의 독자 해외 정보기관 설립, 어떻게 보십니까?\n\n출처: BBC·뉴욕타임스·CBC·CNN·워싱턴포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "캐나다가 자체 해외 정보기관을 처음으로 창설합니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 캐나다가 무역과 외교 정보 수집용 첩보기관을 만든다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 출범 시기와 조직 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "캐나다의 독자 해외 정보기관 설립, 여러분은 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "캐나다가 자체\n[[첩보기관]] 만든 이유",
+  "broll": [
+    "government building Ottawa",
+    "canada flag parliament"
+  ],
+  "place_en": "Canada"
+}

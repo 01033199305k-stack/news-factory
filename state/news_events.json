@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ulleungdo_airspace_alert_confusion_2026",
-    "topic": "울릉도 전역에 경계경보 한때 발령",
-    "slug": "2026-11-24-news-ulleungdo-airspace-alert-confusion-2026",
-    "cluster": "CBMieEFVX3lxTE5lRmlHbEF0clcxOXpTQm9IdnJpckVReXFtNlA2MDhBMUt5TUxZMGxncV9BbklmRktNTjIzQ2NveEkyenRRQy1STThzd2R5V2dBTzVTZlYxQVNXdDBhdHZ2bXoxM2QwR2JlNUJZR18yYmFweHpoUHJzVtIBeEFVX3lxTE5zYUlnUHRCXzFWbXVRTGNyY3BOeWpMS285NXFyMjFqUWhZNldPaEwwR3FFdUozMEtXTTd6U0RGOENabkFibDZKTFdZcGE1Tlo1UkNtNU9aMEVZS0FDaFRPSWtqdGJKWmcyMDRRVVVxRGlwVnc2anlCNQ",
-    "badge": "breaking",
-    "at": 1795478953.0148199,
-    "country": "대한민국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "california_extreme_tides_storm_flooding_2026",
     "topic": "미 캘리포니아 폭풍우 기록적 해수면 침수 비상",
     "slug": "2026-11-24-news-california-extreme-tides-storm-flooding-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797041433.2070308,
     "country": "미국",
+    "category": "국제"
+  },
+  {
+    "event_key": "canada_foreign_intelligence_agency_creation_2026",
+    "topic": "캐나다 최초의 해외 정보기관 창설",
+    "slug": "2026-12-12-news-canada-foreign-intelligence-agency-creation-2026",
+    "cluster": "CBMiW0FVX3lxTE5iTnkwMkVZaC1EazcyLUVBLURhRU1hS0twZWhXTEtDYzM3Y3JPb2tNSDhCczk4ZkZRWkRRUkxjT1RKbXgydnFJN253UHJkVGlDZ1lOT3FFc3pfTW8",
+    "badge": "brief",
+    "at": 1797052082.4586232,
+    "country": "캐나다",
     "category": "국제"
   }
 ]
