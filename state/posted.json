@@ -65828,5 +65828,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797113230
+  },
+  {
+    "slug": "2026-12-13-news-gaza-israeli-airstrikes-baby-saved-2026",
+    "event_ms": 1797102780000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 이스라엘 공습으로 가자지구서 10명이 숨졌습니다.\n\n· 이스라엘의 공습으로 최소 10명이 목숨을 잃었습니다 (가디언·로이터)\n· 의료진은 숨진 임산부에게서 응급 제왕절개 수술로 아기를 구했습니다 (BBC)\n\n출처: 가디언·BBC·로이터·알자지라 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "팔레스타인"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18098230583251748",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg3O9Dzj5ST",
+        "kind": "carousel",
+        "at": 1797109707
+      },
+      "youtube": {
+        "id": "KHdoXrsMoVg",
+        "permalink": "https://youtube.com/shorts/KHdoXrsMoVg",
+        "kind": "shorts",
+        "at": 1797109855
+      },
+      "tiktok": {
+        "id": "7718528080976842005",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7718528080976842005",
+        "kind": "video",
+        "at": 1797109987
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797114238
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797114238
   }
 ]
