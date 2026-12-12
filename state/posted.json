@@ -65180,5 +65180,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797037645
+  },
+  {
+    "slug": "2026-12-12-news-principal-financial-401k-outage-2026",
+    "event_ms": 1797024900000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 대형 퇴직연금 운용사의 시스템 장애로 9일째 계좌 접속이 중단됐습니다.\n\n· 프린시펄 파이낸셜의 401k 연금 계좌가 전산 장애로 9일 연속 먹통 상태입니다 (CBS·WSJ·NPR)\n· 일부 고객들이 소송을 제기했습니다 (CBS)\n· 아메리칸 익스프레스 등 연계 기업 서비스에도 차질이 이어지고 있습니다 (CNBC)\n\n여러분은 이번 연금 전산 마비 사태, 어떻게 보십니까?\n\n출처: CBS·WSJ·NPR·CNBC 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18152724703596785",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg0-wghlQ35",
+        "kind": "carousel",
+        "at": 1797034104
+      },
+      "youtube": {
+        "id": "3u56lmbP6lI",
+        "permalink": "https://youtube.com/shorts/3u56lmbP6lI",
+        "kind": "shorts",
+        "at": 1797034289
+      },
+      "tiktok": {
+        "id": "7718204112810069266",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7718204112810069266",
+        "kind": "video",
+        "at": 1797034551
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797038651
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797038651
   }
 ]
