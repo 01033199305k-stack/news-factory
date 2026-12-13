@@ -1,0 +1,153 @@
+{
+  "slug": "2026-12-13-news-israel-eisenkot-government-netanyahu-protests-2026",
+  "topic": "네타냐후 축출 뒤 이스라엘 찬반 격돌",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.13 10:40 KST",
+  "source": "Al Jazeera·CNN·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi0gFBVV95cUxPNzZYaEJZU0hUMDAyYlVDNEdxNzdnd1N6THo4MnBPUG1BcmREWDhIM29PYlo3NlA5SWs4bGFPaTZ3WkY5ZG9yNFJLS2plQVd3LWsxMUxqcDJYZFdtZDJUb2FrMjZ4N0xXcGd3WGpjRWllcHNySFY4LTJXcy0zT3dGOFQ2Y2pFTTY2ZFdzMDU0bHZleGVCb3hSellRWXc5cTZwa0pxdlppR0hLZnIxSUFZVnA4TnJ6MTdZdEZUT1g3NC00aGd3aGxwZUhKZWJwY05Ca2fSAdcBQVVfeXFMTVBzZkE0UzNTUklaTUpsYkg2NElfUC1aWFVkM2NsM1FGUzJnbXM2TVdTVkNvR0c1Vm1HTFA4N19oWllWbEN3RDdIVWFDYlBsbTUxeVlkYTFLbW1oMEoyTHhUa2N4bHFlakthaWx1QTJoWkVxOFlkR1ZkYVVkSnhDdkIwVlhWSXB3c0wwclppOG56R3l4cXZmVk1teFZ3WHJwaUF2ZmpyMG4wQzZYaVJXQkVPbF9RVXNsOUhaeHVEcF9yQUVKZEtwYVcxUUdvbnItZWFUNGh6MnM",
+    "related": [
+      [
+        "30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours; Netanyahu: ‘We’re just getting started’",
+        "The Times of Israel"
+      ],
+      [
+        "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+        "The New York Times"
+      ],
+      [
+        "Israelis hail ‘miracle’ at Hostages Square rally after Eisenkot unseats Netanyahu",
+        "CNN"
+      ],
+      [
+        "Israelis hold rival rallies for and against Eisenkot’s new government",
+        "Al Jazeera"
+      ],
+      [
+        "Hundreds of anti-Eisenkot protesters clash with police, chant 'death to Arabs'",
+        "Haaretz"
+      ]
+    ],
+    "event_key": "israel_eisenkot_government_netanyahu_protests_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "[[네타냐후]] 축출 뒤\n이스라엘 찬반 격돌",
+      "sub": "새 정부 반대 시위로 30명 체포·고속도로 5시간 봉쇄",
+      "chips": [
+        {
+          "k": "장소",
+          "v": "텔아비브"
+        },
+        {
+          "k": "사안",
+          "v": "정권 교체"
+        }
+      ],
+      "alt": "네타냐후 축출 뒤 이스라엘 찬반 격돌",
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n텔아비브",
+      "video_only": true,
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "텔아비브"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "새 정부 반대 시위",
+          "d": "아이젠코트가 이끄는 새 정부가 출범하자 네타냐후의 촉구로 지지자 수천 명이 반대 시위를 벌였다고 뉴욕타임스가 전했습니다."
+        },
+        {
+          "t": "고속도로 점거와 체포",
+          "d": "타임스오브이스라엘은 우파 시위대가 텔아비브 고속도로를 5시간 동안 봉쇄해 30명이 체포됐다고 보도했습니다."
+        },
+        {
+          "t": "맞불 집회 개최",
+          "d": "CNN과 알자지라는 인질 광장에서 새 정부 출범을 환영하는 맞불 집회가 열리는 등 여론이 양분됐다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "아이젠코트 새 정부 출범",
+        "텔아비브 고속도로 5시간 봉쇄",
+        "우파 시위대 30명 체포"
+      ],
+      "unconfirmed": [
+        "새 연립정부의 향후 정국 안정 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "CNN",
+        "Haaretz",
+        "The New York Times",
+        "The Times of Israel",
+        "2026.12.13 14:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 이스라엘 정권 교체 뒤 텔아비브서 대규모 찬반 시위가 벌어졌습니다.\n\n· 아이젠코트 새 정부 출범에 맞서 네타냐후 지지자 수천 명이 반대 시위에 나섰습니다 (뉴욕타임스)\n· 우파 시위대가 고속도로를 5시간 동안 막아 30명이 체포됐습니다 (타임스오브이스라엘)\n· 인질 광장에서는 정권 교체를 환영하는 맞불 집회가 동시에 열렸습니다 (CNN·알자지라)\n\n정권 교체 이후 거세지는 이스라엘 내부의 충돌을 어떻게 보십니까?\n출처: 뉴욕타임스·타임스오브이스라엘·CNN·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘에서 정권이 교체된 뒤 대규모 찬반 시위가 벌어졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "텔아비브에서는 우파 시위대가 고속도로를 5시간 동안 점거했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "타임스오브이스라엘은 경찰과 충돌한 시위대 30명이 체포됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "네타냐후는 이제 시작일 뿐이라고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "극심한 분열을 겪고 있는 이스라엘 정국, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[네타냐후]] 밀려난\n이스라엘의 충돌",
+  "broll": [
+    "protest crowd street",
+    "police barrier highway"
+  ],
+  "place_en": "Tel Aviv, Israel"
+}

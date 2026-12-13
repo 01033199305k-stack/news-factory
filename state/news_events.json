@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "namhae_expressway_pileup_crash_2026",
-    "topic": "남해고속도로 6중 추돌 트레일러 넘어져 6명 사상",
-    "slug": "2026-11-25-news-namhae-expressway-pileup-crash-2026",
-    "cluster": "CBMid0FVX3lxTE1tUTFRenlWUUdOZ3ZIejJOQVZVdHZ5Mlp2TlRnbHUzdk5qdEM5Nk9pRzZlV1ZWYjZzR2F2WDZoeUZQSVNIWWQwUXJGNjZVQzBoMmRHNm1EdDFYTFkxeng3bEh2c1k0U292anZVQ2htODVJU0ptWTVz0gF3QVVfeXFMTmwtTzhqTHdGRU9oeDIwVk9GcVdxUXBmbGNCYkR0azMxVExMME1CZkZNMTRCQ1JxNUF0M3hWTWd2LVpIZFVKYXJDVEhzdzZPQndkc01idGJ0ZWs2M2pYWDNTMmk0RTJHaDJpOUlMcFUxOUlEbHh0VVE",
-    "badge": "breaking",
-    "at": 1795566470.3332558,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "china_shenzhou_24_launch_2026",
     "topic": "중국, 선주 24호 발사 성공 파키스탄 우주인 최초 탑승",
     "slug": "2026-11-25-news-china-shenzhou-24-launch-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797109652.2563164,
     "country": "팔레스타인",
+    "category": "국제"
+  },
+  {
+    "event_key": "israel_eisenkot_government_netanyahu_protests_2026",
+    "topic": "네타냐후 축출 뒤 이스라엘 찬반 격돌",
+    "slug": "2026-12-13-news-israel-eisenkot-government-netanyahu-protests-2026",
+    "cluster": "CBMi0gFBVV95cUxPNzZYaEJZU0hUMDAyYlVDNEdxNzdnd1N6THo4MnBPUG1BcmREWDhIM29PYlo3NlA5SWs4bGFPaTZ3WkY5ZG9yNFJLS2plQVd3LWsxMUxqcDJYZFdtZDJUb2FrMjZ4N0xXcGd3WGpjRWllcHNySFY4LTJXcy0zT3dGOFQ2Y2pFTTY2ZFdzMDU0bHZleGVCb3hSellRWXc5cTZwa0pxdlppR0hLZnIxSUFZVnA4TnJ6MTdZdEZUT1g3NC00aGd3aGxwZUhKZWJwY05Ca2fSAdcBQVVfeXFMTVBzZkE0UzNTUklaTUpsYkg2NElfUC1aWFVkM2NsM1FGUzJnbXM2TVdTVkNvR0c1Vm1HTFA4N19oWllWbEN3RDdIVWFDYlBsbTUxeVlkYTFLbW1oMEoyTHhUa2N4bHFlakthaWx1QTJoWkVxOFlkR1ZkYVVkSnhDdkIwVlhWSXB3c0wwclppOG56R3l4cXZmVk1teFZ3WHJwaUF2ZmpyMG4wQzZYaVJXQkVPbF9RVXNsOUhaeHVEcF9yQUVKZEtwYVcxUUdvbnItZWFUNGh6MnM",
+    "badge": "brief",
+    "at": 1797138621.6465976,
+    "country": "이스라엘",
     "category": "국제"
   }
 ]
