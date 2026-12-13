@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "fort_hood_shooter_execution_halt_2026",
-    "topic": "포트 후드 총기 난동범, 사형 집행 정지 신청",
-    "slug": "2026-11-25-news-fort-hood-shooter-execution-halt-2026",
-    "cluster": "CBMiowFBVV95cUxQS0FKNHlHNndoa1p1a08zekt3aUZXNkJ3SkF2ckQtYy1NTVFoVHRXdHliYThvNzk2M2E1RlhxOUZ3MEVnR2JvR3phc2JERXRBWXlEQkZ0djM1bnlxb2g2blJ6MWtvYjlmNzhPQUE3TU9pNEkyajFhLThzT053d25Oby1BRFhRTlA1cHhNVS0zdEdBM3FwMzZTb0pPTDcwWklkTFdB",
-    "badge": "breaking",
-    "at": 1795569726.9881124,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "wisconsin_measles_outbreak_third_death_2026",
     "topic": "위스콘신주 홍역 확산으로 3명째 사망자 발생",
     "slug": "2026-11-25-news-wisconsin-measles-outbreak-third-death-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797145636.095277,
     "country": "아이티",
+    "category": "기타 사건"
+  },
+  {
+    "event_key": "thailand_pattaya_korean_woman_death_man_arrested_2026",
+    "topic": "태국 콘도서 한국 여성 숨져 20대 남성 현지서 체포",
+    "slug": "2026-12-13-news-thailand-pattaya-korean-woman-death-man-arrested-2026",
+    "cluster": "CBMiWkFVX3lxTE54S0FNM3hnQmhUYW96dEtWQ1ZZWThUTnNpd0RBRVEyU05ZelJfQ2ZHODhQajZrZXFwLWNUYjBwVVdnRmEwYV9qdDlyOTFXVzBUSlFyT2pXRnh2Zw",
+    "badge": "breaking",
+    "at": 1797156479.0648155,
+    "country": "태국",
     "category": "기타 사건"
   }
 ]
