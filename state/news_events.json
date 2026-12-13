@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "wisconsin_measles_outbreak_third_death_2026",
-    "topic": "위스콘신주 홍역 확산으로 3명째 사망자 발생",
-    "slug": "2026-11-25-news-wisconsin-measles-outbreak-third-death-2026",
-    "cluster": "CBMipAFBVV95cUxQckZNQ1V3YTBhZVlUT3VyR2ZNZDduUjJDazUxd0lnUzJEVGJhWGZfdXVUdGM2MFlqbG1JdmFjejQ1SDlWV1B1ZTdRMENpNVJkOFZhaUR1NW9Fc1lYeTk0WXRibmcwclkxWVhaNE5TY0lGUjVnZWo4WTU3NklrZm5ycGwwTFpEMWFUajZJaG1WQ05QYzBYWk5fdjgxSFJtenJlYkJEdw",
-    "badge": "breaking",
-    "at": 1795570507.3873444,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "us_new_tariffs_global_trading_partners_2026",
     "topic": "미국 정부, 중국·인도 등 새로운 관세 부과 준비",
     "slug": "2026-11-25-news-us-new-tariffs-global-trading-partners-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797156479.0648155,
     "country": "태국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "russia_sarmat_missile_combat_alert_2026",
+    "topic": "푸틴 \"사르마트 핵미사일 실전 배치 완료했다\"",
+    "slug": "2026-12-13-news-russia-sarmat-missile-combat-alert-2026",
+    "cluster": "CBMixwFBVV95cUxObUY2T1ZhZUN5ZmlhVzdXbkJGazd0eTJnODVWMXUxeExPbGVNckZCTUtfb0E3NHo2cllyemFxS1E2elo5MEM1NTZ2aFBmRmQ0RVd2N203THN4Wkg1eVJST1BUYnQyZzhyX2U5UUFWNV9TNlk1ZE54bHhHN18wT2d4N1o2YnJhTDVobG5uQW5LbFEzSUpNeXlIcEpqWUl5bHFfbUVYb3hVZk9nZnMycGFHSzhnQUlodUktYjZxd1M3OS03blBJeXlj",
+    "badge": "brief",
+    "at": 1797167300.4005978,
+    "country": "러시아",
+    "category": "국제"
   }
 ]

@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-13-news-russia-sarmat-missile-combat-alert-2026",
+  "topic": "푸틴 \"사르마트 핵미사일 실전 배치 완료했다\"",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.13 18:19 KST",
+  "source": "The Independent·The Jerusalem Post·The Moscow Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixwFBVV95cUxObUY2T1ZhZUN5ZmlhVzdXbkJGazd0eTJnODVWMXUxeExPbGVNckZCTUtfb0E3NHo2cllyemFxS1E2elo5MEM1NTZ2aFBmRmQ0RVd2N203THN4Wkg1eVJST1BUYnQyZzhyX2U5UUFWNV9TNlk1ZE54bHhHN18wT2d4N1o2YnJhTDVobG5uQW5LbFEzSUpNeXlIcEpqWUl5bHFfbUVYb3hVZk9nZnMycGFHSzhnQUlodUktYjZxd1M3OS03blBJeXlj",
+    "related": [
+      [
+        "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service - TASS",
+        "The Moscow Times"
+      ],
+      [
+        "Russia has prepared itself for a European attack, Putin claims",
+        "The Independent"
+      ],
+      [
+        "Putin says Russia has placed Sarmat missile system on combat alert",
+        "Ukrinform"
+      ],
+      [
+        "Vladimir Putin says Sarmat nuclear missile is operational, ready to deploy by end of year",
+        "The Jerusalem Post"
+      ],
+      [
+        "Satan 2: Will the Russian nuclear missile redraw the deterrence equation in Europe?",
+        "صوت الإمارات"
+      ]
+    ],
+    "event_key": "russia_sarmat_missile_combat_alert_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "푸틴 \"[[사르마트]] 핵미사일\n실전 배치 완료했다\"",
+      "sub": "전투 대기 태세 투입 주장, 연내 전력화 예고",
+      "chips": [
+        {
+          "k": "핵미사일",
+          "v": "사르마트"
+        }
+      ],
+      "alt": "푸틴 \"사르마트 핵미사일 실전 배치 완료했다\"",
+      "map": {
+        "lat": 55.625578,
+        "lon": 37.6063916,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n모스크바",
+      "video_only": true,
+      "map": {
+        "lat": 55.625578,
+        "lon": 37.6063916,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "모스크바"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "전투 대기 태세 투입",
+          "d": "푸틴 대통령은 사르마트 시스템을 전투 대기 태세에 배치했다고 밝혔습니다 (우크린폼)."
+        },
+        {
+          "t": "연내 전력화 예고",
+          "d": "푸틴 대통령은 사르마트 미사일이 연말까지 배치될 준비를 마쳤다고 밝혔습니다 (예루살렘포스트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "푸틴 대통령의 사르마트 실전 배치 발표"
+      ],
+      "unconfirmed": [
+        "실제 전력화 여부 검증"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "The Independent",
+        "The Jerusalem Post",
+        "The Moscow Times",
+        "Ukrinform",
+        "صوت الإمارات",
+        "2026.12.13 22:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 푸틴 러시아 대통령이 사르마트 핵미사일을 실전 배치했다고 밝혔습니다.\n\n· 푸틴 대통령은 사르마트 미사일 시스템을 전투 대기 태세에 투입했다고 밝혔습니다 (우크린폼).\n· 해당 미사일이 연말까지 배치될 준비가 되었다고 덧붙였습니다 (예루살렘포스트).\n· 실제 전력화 완료 여부는 아직 공식 확인되지 않았습니다.\n\n러시아의 이번 핵전력 실전 배치 발표, 국제 정세에 어떤 영향을 미칠 것으로 보십니까?\n출처: 모스크바타임스·우크린폼·예루살렘포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아가 사르마트 핵미사일을 실전 배치했다고 밝혔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "푸틴 대통령은 시스템이 전투 대기 태세에 들어갔다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "실제 전력화가 완료됐는지는 아직 검증되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "러시아의 이번 핵전력 발표, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "러시아 [[핵미사일]]\n실전 배치 선언",
+  "broll": [
+    "military parade",
+    "kremlin moscow"
+  ],
+  "place_en": "Moscow, Russia"
+}
