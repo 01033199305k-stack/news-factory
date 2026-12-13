@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-13-news-ulleungdo-heavy-rain-landslide-warning-road-closed-2026",
+  "topic": "울릉에 산사태 주의보 일주도로 5.8km 통제",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.13 22:24 KST",
+  "source": "KBS 뉴스·MBC 뉴스·뉴스1 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMieEFVX3lxTFBZbXF4OTh5YTRfWkNKTDNhVkx4TTAwXzAxT0RmblhpVjlKQURZeGVTdGxVVXFyRkd3amdtMGJ6emp3MVFkd0Z1QXVyREZKRE9HYmo2UlZRdDkyTFVTYTVxa0l0cHRYa2pRcWRoN01QM0ZWX241eGFRYdIBeEFVX3lxTE4zZU9zaFNnelU0T2doMWxzVXBybHdsSV8zaHRndWlTeHVRaTFnMzFNUTBqRXYwMzdRZTJPRnpCOU9qQmx3bktlRk53amp3WHVPdlAtZE9ZR1RjTDBHU1E3NXRmOERya1l6Y0VDUkpHWkRRUkoybDlIMg",
+    "related": [
+      [
+        "'겨울 장마' 울릉군 산사태 주의보‥낙석에 도로 통제",
+        "MBC 뉴스"
+      ],
+      [
+        "경북 울릉도·독도에 호우주의보 해제",
+        "연합뉴스"
+      ],
+      [
+        "경북 울릉에 산사태주의보 발령…울릉도·독도 호우특보",
+        "KBS 뉴스"
+      ],
+      [
+        "울릉군 울릉읍·북면에 '산사태 주의보'…\"절개지·급경사지 접근 금지\"",
+        "뉴스1"
+      ],
+      [
+        "울릉도 집중호우에 낙석·토사 유출…일주도로 5.8㎞ 전면 통제",
+        "뉴시스"
+      ]
+    ],
+    "event_key": "ulleungdo_heavy_rain_landslide_warning_road_closed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "울릉에 [[산사태 주의보]]\n일주도로 5.8km 통제",
+      "sub": "집중호우로 낙석과 토사가 유출됐습니다",
+      "chips": [
+        {
+          "k": "통제 구간",
+          "v": "5.8km"
+        }
+      ],
+      "alt": "울릉에 산사태 주의보 일주도로 5.8km 통제",
+      "map": {
+        "lat": 37.4845293,
+        "lon": 130.9058854,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n경북 울릉군",
+      "video_only": true,
+      "map": {
+        "lat": 37.4845293,
+        "lon": 130.9058854,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "경북 울릉군"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "산사태 주의보 발령",
+          "d": "울릉읍과 북면에 산사태 주의보가 내려졌습니다 (뉴스1)."
+        },
+        {
+          "t": "일주도로 통행 통제",
+          "d": "낙석과 토사 유출로 울릉 일주도로 5.8km 구간이 전면 통제됐습니다 (뉴시스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "울릉읍·북면 산사태 주의보 발령",
+        "일주도로 5.8km 구간 전면 통제"
+      ],
+      "unconfirmed": [
+        "도로 복구 및 통행 재개 시점",
+        "추가 시설물 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "뉴스1",
+        "뉴시스",
+        "연합뉴스",
+        "2026.12.13 23:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 울릉도에 집중호우가 내려 산사태 주의보가 발령됐습니다.\n\n· 울릉읍과 북면에 산사태 주의보가 내려졌습니다 (뉴스1)\n· 낙석과 토사 유출로 일주도로 5.8km 구간이 전면 통제됐습니다 (뉴시스)\n· 급경사지와 절개지 접근 금지가 당부됐습니다 (뉴스1)\n\n출처: MBC·KBS·뉴스1·뉴시스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "경북 울릉도에 호우로 산사태 주의보가 내려졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "울릉읍과 북면 일대에 산사태 주의보가 발령됐습니다.",
+      "card": "map"
+    },
+    {
+      "text": "뉴시스는 토사와 낙석으로 일주도로 5.8km가 통제됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "도로 정상화 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[울릉 일주도로]]\n끊긴 까닭은",
+  "broll": [
+    "mountain landslide rain",
+    "coastal road storm"
+  ],
+  "place_en": "Ulleung-gun, Gyeongsangbuk-do, South Korea"
+}
