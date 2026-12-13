@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-14-news-putin-g20-zoom-attendance-miami-2026",
+  "topic": "푸틴, 마이애미 G20 화상 참석 확정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 00:56 KST",
+  "source": "Politico·The Guardian·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMikgFBVV95cUxQcm9YanpTY3BpMGVGSDBrU2tLZEtqNFA1RE5KTVFPUFJ4RVBfZ29nejREd3cwZlI5ZzAzeF9Yc0JnWF8xM0RYMC0zMUFWTmdHNnhYaGlFeWFtY2hfT1Zvai1icUhuX21QY2dxa2E5OWdNMk44blFrNHo2TWNKYW1mWDNDM2FLR1NyNUlNSlhwVkZUZw",
+    "related": [
+      [
+        "Putin will join G-20 on Zoom, Trump says",
+        "The Washington Post"
+      ],
+      [
+        "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+        "The Guardian"
+      ],
+      [
+        "Putin or not, Ukraine overshadows G20",
+        "Politico"
+      ],
+      [
+        "Zelensky takes aim at Trump for welcoming Russia to G20 while it attacks Ukraine",
+        "The Kyiv Independent"
+      ],
+      [
+        "Trump says Putin will join G20 via Zoom",
+        "The Hill"
+      ]
+    ],
+    "event_key": "putin_g20_zoom_attendance_miami_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "푸틴, 마이애미 G20\n[[화상 참석]] 확정",
+      "sub": "트럼프와 크렘린 발표, 젤렌스키는 반발",
+      "chips": [
+        {
+          "k": "참석 방식",
+          "v": "화상(Zoom)"
+        },
+        {
+          "k": "개최지",
+          "v": "마이애미"
+        }
+      ],
+      "alt": "푸틴, 마이애미 G20 화상 참석 확정",
+      "map": {
+        "lat": 25.7741566,
+        "lon": -80.1935973,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n마이애미",
+      "video_only": true,
+      "map": {
+        "lat": 25.7741566,
+        "lon": -80.1935973,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "마이애미"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "트럼프·크렘린 발표",
+          "d": "트럼프는 푸틴 대통령이 줌(Zoom)으로 참석한다고 밝혔고(워싱턴포스트), 크렘린궁은 화상 연결(video link)로 참석한다고 밝혔습니다(가디언)."
+        },
+        {
+          "t": "우크라이나 반발",
+          "d": "젤렌스키 우크라이나 대통령은 우크라이나를 공격 중인 러시아를 맞이한 트럼프를 비판했습니다 (키이우인디펜던트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "푸틴 대통령 G20 화상 참석",
+        "마이애미서 정상회의 개최"
+      ],
+      "unconfirmed": [
+        "각국 정상 화상 접촉 방식",
+        "우크라이나 관련 구체적 의제"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Politico",
+        "The Guardian",
+        "The Hill",
+        "The Kyiv Independent",
+        "The Washington Post",
+        "2026.12.14 02:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 푸틴 러시아 대통령이 마이애미 G20 정상회의에 화상으로 참석합니다.\n\n· 트럼프는 푸틴 대통령이 줌으로 참석한다고 밝혔고(워싱턴포스트), 크렘린궁은 화상 연결로 참석한다고 밝혔습니다(가디언).\n· 젤렌스키 우크라이나 대통령은 우크라이나를 공격 중인 러시아를 맞이한 트럼프를 비판했습니다 (키이우인디펜던트).\n\n러시아의 화상 참석, 이번 G20 정상회의를 어떻게 보십니까?\n출처: 워싱턴포스트·가디언·키이우인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "푸틴 러시아 대통령이 마이애미 G20에 화상으로 참석합니다.",
+      "card": "cover"
+    },
+    {
+      "text": "트럼프는 줌으로, 크렘린궁은 화상 연결로 참석한다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "젤렌스키 우크라이나 대통령은 러시아를 맞이한 트럼프를 비판했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "[[푸틴]] G20 참석,\n화상으로 성사?",
+  "broll": [
+    "international summit room",
+    "diplomatic press conference"
+  ],
+  "place_en": "Miami, United States"
+}
