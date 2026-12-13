@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-13-news-haiti-gang-battles-thousands-evacuated-carrefour-2026",
+  "topic": "아이티 갱단 교전에 수천 명 긴급 피난",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.13 13:25 KST",
+  "source": "AP News·Al Jazeera·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiswFBVV95cUxQYVhuOWplOWtKTm5fRXZGeFZ6aUFGSTlaZHVJRF9tdjdGTlExZURtbkJ5YlZocDJDaWVBX09sUm14LXdJSFlNSk03djZ4ZUZRc3dQY3hLM3lfWkZLVXdRa0JzdE1lOGYxUXJPb0N3M3BuaTVRbUxkMzhTQ2tFMUc5MVhvNm1mOGlKM3FHaDRsdWJuNjJZcFVBeDA2cVBlamlSREM5V1cwSXNrU0NfbkplQVk1NNIBuAFBVV95cUxQdl9oRWhSOXhvZUw2YU5yYUVLczFLa0tneExGalI1dEMtazZOc3oxcHQ0a0NiRFd6cDZ0dG5HREhtb0F2YVFKREJ0NDZuQlE5SkttX3hFYlh4dS1ERDJvUjlfcExJNXB5RE4zTS04RnRlblNlSGxVV3prUTQyNXNST0xFUlU3N2l5eDhhLU1zSlZfOVBiU2dLRVRleWFMU2hGTTRmdnd6YjJOdlNESWJfOWNMYkhRNnFw",
+    "related": [
+      [
+        "Haiti evacuates thousands from city near capital as forces battle gangs",
+        "Al Jazeera"
+      ],
+      [
+        "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs",
+        "CNN"
+      ],
+      [
+        "Haitians fleeing gang violence ferried to safety as fighting displaces thousands",
+        "Reuters"
+      ],
+      [
+        "Families evacuated to Haiti’s capital as international forces battle gangs in Carrefour, in photos",
+        "AP News"
+      ],
+      [
+        "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+        "UN News"
+      ]
+    ],
+    "event_key": "haiti_gang_battles_thousands_evacuated_carrefour_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아이티 갱단 교전에\n[[수천 명]] 긴급 피난",
+      "sub": "국제 부대와 교전 벌어져 수도 인근 주민 대피",
+      "chips": [
+        {
+          "k": "대피",
+          "v": "수천 명"
+        }
+      ],
+      "alt": "아이티 갱단 교전에 수천 명 긴급 피난",
+      "map": {
+        "lat": 18.5345373,
+        "lon": -72.4092495,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "아이티"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아이티\n카르푸르",
+      "video_only": true,
+      "map": {
+        "lat": 18.5345373,
+        "lon": -72.4092495,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카르푸르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "다국적군과 교전",
+          "d": "아이티 국제 부대가 수도 인근 카르푸르에서 갱단과 교전을 벌였습니다 (AP)."
+        },
+        {
+          "t": "주민 피난",
+          "d": "갱단 폭력을 피해 탈출한 주민 수천 명이 안전지대로 이동했습니다 (로이터·알자지라)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "국제 부대와 갱단 간 교전",
+        "주민 수천 명 피난"
+      ],
+      "unconfirmed": [
+        "정확한 사상자 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "CNN",
+        "Reuters",
+        "UN News",
+        "2026.12.13 16:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아이티 수도 인근 갱단 교전으로 주민 수천 명이 긴급 피난했습니다.\n\n· 국제 부대가 카르푸르 지역에서 갱단과 교전을 벌였습니다 (AP).\n· 폭력을 피해 대피한 주민 수천 명이 안전지대로 피신했습니다 (로이터·알자지라).\n· 구체적인 사상자 규모는 확인되지 않았습니다.\n\n출처: Al Jazeera·CNN·Reuters·AP News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아이티 수도 인근에서 갱단과 교전이 격화해 수천 명이 긴급 피난했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "국제 부대가 카르푸르 지역에서 갱단과 충돌했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "외신은 주민들이 안전지대로 탈출했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사상자 수와 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[아이티]] 수도 인근\n무슨 일이?",
+  "broll": [
+    "evacuation boat port",
+    "patrol boat sea"
+  ],
+  "place_en": "Carrefour, Haiti"
+}
