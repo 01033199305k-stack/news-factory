@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-14-news-canada-india-free-trade-agreement-tariffs-2026",
+  "topic": "캐나다·인도 무역 협정 거의 모든 관세 철폐",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 07:32 KST",
+  "source": "AP News·BBC·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1",
+    "related": [
+      [
+        "Canada and India reach trade deal to eliminate almost all tariffs",
+        "The Washington Post"
+      ],
+      [
+        "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+        "Reuters"
+      ],
+      [
+        "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+        "BBC"
+      ],
+      [
+        "Canada and India Reach Sweeping Trade Deal",
+        "The New York Times"
+      ],
+      [
+        "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
+        "AP News"
+      ]
+    ],
+    "event_key": "canada_india_free_trade_agreement_tariffs_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "캐나다·인도 무역 협정\n[[거의 모든 관세]] 철폐",
+      "sub": "농업 부문 관세 양보와 투자 약속 포함",
+      "chips": [
+        {
+          "k": "합의",
+          "v": "관세 철폐"
+        }
+      ],
+      "alt": "캐나다·인도 무역 협정 거의 모든 관세 철폐",
+      "map": {
+        "lat": 45.4208777,
+        "lon": -75.6901106,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "캐나다"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "캐나다\n오타와",
+      "video_only": true,
+      "map": {
+        "lat": 45.4208777,
+        "lon": -75.6901106,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "오타와"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "양국 관세 대폭 철폐",
+          "d": "양국 간 대부분의 관세를 인하하거나 완전히 철폐하기로 합의했습니다 (BBC·워싱턴포스트)."
+        },
+        {
+          "t": "농업 양보·투자 약속",
+          "d": "농업 부문의 관세 양보와 함께 투자 약속이 담겼습니다 (로이터)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "캐나다·인도 간 무역 협정 타결",
+        "대부분의 양자 관세 철폐 합의"
+      ],
+      "unconfirmed": [
+        "협정의 구체적인 공식 발효 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "BBC",
+        "Reuters",
+        "The New York Times",
+        "The Washington Post",
+        "2026.12.14 08:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 캐나다와 인도가 대부분의 관세를 철폐하는 무역 협정을 체결했습니다.\n\n· 양국은 거의 모든 양자 관세를 없애거나 대폭 낮추기로 합의했습니다 (워싱턴포스트·BBC).\n· 농업 부문 관세 양보와 투자 약속도 함께 담겼습니다 (로이터).\n\n이번 무역 협정이 글로벌 공급망에 어떤 변화를 가져올까요?\n출처: 워싱턴포스트·로이터·BBC·뉴욕타임스·AP 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "캐나다와 인도가 거의 모든 관세를 없애는 무역 협정을 체결했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 농업 부문 관세 양보와 투자 약속이 포함됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 협정 발효 시점 등 세부 일정은 아직 발표되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "양국의 이번 무역 협정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[캐나다·인도]]\n관세 철폐 협정",
+  "broll": [
+    "container cargo port",
+    "cargo ship sea"
+  ],
+  "place_en": "Ottawa, Canada"
+}
