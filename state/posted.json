@@ -66687,5 +66687,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797264411
+  },
+  {
+    "slug": "2026-12-14-news-pyeongchang-school-car-crash-2026",
+    "event_ms": 1797256564000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 평창 초등학교서 승용차 돌진 사고로 1명이 숨지고 2명이 다쳤습니다.\n\n· 70대 승용차 운전자가 숨졌습니다 (MBC·경향신문)\n· 초등학생 2명이 부상을 입었습니다 (경향신문·동아일보)\n· 승용차가 초등학교 구조물과 충돌했습니다 (KBS·연합뉴스)\n\n출처: MBC·경향신문·동아일보·KBS·연합뉴스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18115579013240959",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg7wJAnoGc2",
+        "kind": "carousel",
+        "at": 1797261317
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797261551
+      },
+      "tiktok": {
+        "id": "7719181556572572948",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7719181556572572948",
+        "kind": "video",
+        "at": 1797262101
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797268251
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797268251
   }
 ]
