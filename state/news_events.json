@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "north_korea_tactical_nuclear_deployment_2026",
-    "topic": "북한 김정은, 전술핵무기 확대 배치 촉구",
-    "slug": "2026-11-26-news-north-korea-tactical-nuclear-deployment-2026",
-    "cluster": "CBMisgFBVV95cUxPUEplVGpNTHVnOUo4YmJlaWtCRkNjckFyVVRXck9nTUNqblZvdlNtTXc5a3BEWFRqNU5TNTNJRmxZeGNJVGZXbU1NWkY5d3pnT09teGtCOTlJVmZlQk9RMkJBQVlTRzJKVDNvdmZiVVZqNGpzNkdla3dzbGZDODYzYXRuLWVmbG0xV0VhWkNXSm5xSE1MdW1HTjhveW1CalktZWdCUlJaMDNqb3NTOVpIMVB30gG3AUFVX3lxTE1uM0ZmQ2E0U1p0U3ZMaVZON1UtRG9aMGhZNmd6ejN3b2ttOEhjcWZZN2ZOZXU1UmMzaW9aeTc2WVZ2ZFNOZHF4dFhDUFJvdXU1SHF4WWJHencyWnViZFpPOWFNaWVrbXlZU2hvYVhWSmpBUEo4c21BQkk5bFhIei03VnljTE1UNTZtejVFeTZ0RFZMTlBpQ2pWT2lEX2VmOVI3MmZmVXhOWVVqNHNnTFF6dzJLSGNXMA",
-    "badge": "breaking",
-    "at": 1795666144.2834435,
-    "country": "북한",
-    "category": "국제"
-  },
-  {
     "event_key": "incheon_namdong_factory_fire_2026",
     "topic": "인천 남동산단 공장에서 화재 소방관 104명 투입 진압 중",
     "slug": "2026-11-26-news-incheon-namdong-factory-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797282381.933072,
     "country": "레바논",
     "category": "국제"
+  },
+  {
+    "event_key": "serbia_tnt_factory_explosion_1800_casualties_2026",
+    "topic": "세르비아 TNT 공장 완파 사상자 1800명 달해",
+    "slug": "2026-12-15-news-serbia-tnt-factory-explosion-1800-casualties-2026",
+    "cluster": "CBMiW0FVX3lxTE8wVFp2UXI4R0QzR1BGNTJiYmV6dDZaZjBjVEFGU0NGV3gzemxvNFRaQWtORVUwdU91a3ZZZjEzY3JtU2R3NDVmSEdsZWZLdk5pZ1k3UjRZS3VYOWc",
+    "badge": "breaking",
+    "at": 1797286064.4420846,
+    "country": "세르비아",
+    "category": "폭발·화재"
   }
 ]
