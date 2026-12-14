@@ -1,0 +1,150 @@
+{
+  "slug": "2026-12-14-news-iran-drone-attack-us-base-kuwait-2026",
+  "topic": "쿠웨이트 미군기지 이란 드론 공격 요격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 12:42 KST",
+  "source": "Al Jazeera·NDTV·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE",
+    "related": [
+      [
+        "Iran's IRGC says it targeted US drone communication centre in Kuwait",
+        "Reuters"
+      ],
+      [
+        "Iran Guards Say They Attacked US Drone Communication Centre In Kuwait",
+        "NDTV"
+      ],
+      [
+        "Iran claims drone attack on Kuwaiti airbase",
+        "Al Jazeera"
+      ],
+      [
+        "Live - IRGC claims attack on US base in Kuwait, Trump says US may strike again to finish Iran war",
+        "Iran International"
+      ],
+      [
+        "Kuwait military says intercepting drone attacks",
+        "Arab News"
+      ]
+    ],
+    "event_key": "iran_drone_attack_us_base_kuwait_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[쿠웨이트 미군기지]]\n이란 드론 공격 요격",
+      "sub": "이란 혁명수비대 공격 주장…쿠웨이트군 요격 발표",
+      "chips": [
+        {
+          "k": "표적",
+          "v": "미군 드론 기지"
+        },
+        {
+          "k": "쿠웨이트군",
+          "v": "요격 작전"
+        }
+      ],
+      "alt": "쿠웨이트 미군기지 이란 드론 공격 요격",
+      "map": {
+        "lat": 29.2733964,
+        "lon": 47.4979476,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "쿠웨이트"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "쿠웨이트",
+      "video_only": true,
+      "map": {
+        "lat": 29.2733964,
+        "lon": 47.4979476,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "쿠웨이트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "이란군 미군 기지 타격",
+          "d": "이란 혁명수비대는 쿠웨이트 내 미국 드론 통신 센터를 표적으로 공격했다고 밝혔습니다 (로이터)."
+        },
+        {
+          "t": "쿠웨이트군 요격 발표",
+          "d": "쿠웨이트군은 자국 영공을 향한 드론 공격을 요격하고 있다고 밝혔습니다 (아랍뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이란 혁명수비대 드론 공격 발표",
+        "쿠웨이트군 드론 요격 작전"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모",
+        "시설 피격 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Arab News",
+        "Iran International",
+        "NDTV",
+        "Reuters",
+        "2026.12.14 15:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이란, 쿠웨이트 미군 기지 드론 공격…쿠웨이트군 요격 중\n\n· 이란 혁명수비대는 쿠웨이트에 위치한 미국 드론 통신 센터를 표적으로 공격했다고 밝혔습니다 (로이터).\n· 쿠웨이트군은 날아온 드론 공격을 요격하고 있다고 공식 발표했습니다 (아랍뉴스).\n· 정확한 시설 파손 여부나 사상자 발생 규모는 확인되지 않았습니다.\n\n확산하는 중동 내 군사 충돌, 어떻게 보십니까?\n출처: 로이터·알자지라·아랍뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란이 쿠웨이트 내 미군 기지를 드론으로 공격했다고 주장했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이란 혁명수비대는 미군 드론 통신 센터를 표적으로 삼았다고 밝혔습니다.",
+      "card": "map"
+    },
+    {
+      "text": "쿠웨이트군은 날아오는 드론을 요격하고 있다고 발표했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 기지 피해나 인명 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "확산하는 중동 내 군사 충돌, 어떻게 보고 계십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[쿠웨이트 기지]]\n드론 공격 발생",
+  "broll": [
+    "military base desert",
+    "air defense missile"
+  ],
+  "place_en": "Kuwait"
+}
