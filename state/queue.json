@@ -1,1 +1,49 @@
-[]
+[
+  {
+    "slug": "2026-12-15-news-colombia-cauca-armed-attack-13-killed-2026",
+    "event_ms": 1797272162000,
+    "category": "총격·테러",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 콜롬비아 남서부에서 무장 공격이 발생해 최소 13명이 숨졌습니다.\n\n· 무장 공격으로 7명이 다쳤습니다 (로이터).\n· 가디언은 사건 지역이 게릴라가 통제하는 곳이라고 전했습니다 (가디언).\n· 구체적인 공격 배후와 동기는 아직 확인되지 않았습니다.\n\n출처: BBC·알자지라·가디언·로이터·AP 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "총격테러",
+      "콜롬비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18107701793385917",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg8R2EDj-7L",
+        "kind": "carousel",
+        "at": 1797278992
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1797279111
+      },
+      "tiktok": {
+        "id": "7719255148265999623",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7719255148265999623",
+        "kind": "video",
+        "at": 1797279233
+      }
+    },
+    "attempts": {
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  }
+]

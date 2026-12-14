@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-15-news-colombia-cauca-armed-attack-13-killed-2026",
+  "topic": "콜롬비아 남서부 총격 최소 13명 숨져",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 03:16 KST",
+  "source": "AP News·Al Jazeera·BBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5hNEd1c1ZyNDNPaTBYcDJUOWtLd1IyMy1EOXZTTU1xenA3d0VxUjhBSmtTa0RieFdwT1NKenM2d3NYakhxeGVfR1JxT2ZuUjBqSlZHOHBhUkoyRUU",
+    "related": [
+      [
+        "At least 13 killed in armed attack in Colombia, president says",
+        "BBC"
+      ],
+      [
+        "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
+        "Al Jazeera"
+      ],
+      [
+        "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+        "The Guardian"
+      ],
+      [
+        "At least 13 killed, seven injured in southwest Colombia attack",
+        "Reuters"
+      ],
+      [
+        "Gunmen kill at least 13 in attack in southwestern Colombia",
+        "AP News"
+      ]
+    ],
+    "event_key": "colombia_cauca_armed_attack_13_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "콜롬비아 남서부 총격\n최소 [[13명 숨져]]",
+      "sub": "게릴라 장악 카우카 지역서 무장 괴한 습격",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "최소 13명"
+        },
+        {
+          "k": "부상",
+          "v": "7명"
+        }
+      ],
+      "alt": "콜롬비아 남서부 총격 최소 13명 숨져",
+      "map": {
+        "lat": 2.715645,
+        "lon": -76.662665,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "콜롬비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "콜롬비아\n카우카",
+      "video_only": true,
+      "map": {
+        "lat": 2.715645,
+        "lon": -76.662665,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카우카"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "부상자 7명 발생",
+          "d": "로이터 통신은 이번 공격으로 7명이 다쳤다고 전했습니다."
+        },
+        {
+          "t": "게릴라 통제 구역",
+          "d": "가디언은 사건 발생 지역이 게릴라의 통제를 받는 곳이라고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "무장 공격으로 최소 13명 사망 (BBC·AP)",
+        "부상자 7명 발생 (로이터)"
+      ],
+      "unconfirmed": [
+        "공격 배후 및 범행 동기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "BBC",
+        "Reuters",
+        "The Guardian",
+        "2026.12.15 05:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 콜롬비아 남서부에서 무장 공격이 발생해 최소 13명이 숨졌습니다.\n\n· 무장 공격으로 7명이 다쳤습니다 (로이터).\n· 가디언은 사건 지역이 게릴라가 통제하는 곳이라고 전했습니다 (가디언).\n· 구체적인 공격 배후와 동기는 아직 확인되지 않았습니다.\n\n출처: BBC·알자지라·가디언·로이터·AP 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "콜롬비아 남서부에서 무장 공격으로 최소 13명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사건은 게릴라 영향권인 카우카 지역에서 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 7명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "공격 배후와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "게릴라 지역에서\n[[무슨 일]]이?",
+  "broll": [
+    "ambulance night",
+    "police car night"
+  ],
+  "place_en": "Cauca, Colombia"
+}
