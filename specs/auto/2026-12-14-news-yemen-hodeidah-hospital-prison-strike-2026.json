@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-14-news-yemen-hodeidah-hospital-prison-strike-2026",
+  "topic": "예멘 병원·교도소 공습으로 사망 50명 이상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 23:57 KST",
+  "source": "Al Jazeera·Reuters·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiXEFVX3lxTE52dnhmbXR6SE9sLTI0WGVfbzZfTUc4VG45REI4YjRteVViMW9rX2JDcWd3Y1NxYU94STFYWVFkWEwtM0NyWmxYMldIVFNEcVdHaUtJaDg0U1VWUDdY",
+    "related": [
+      [
+        "Iran-aligned Houthis say Saudi strike on Hodeidah hospital kills seven people",
+        "The Jerusalem Post"
+      ],
+      [
+        "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people",
+        "Reuters"
+      ],
+      [
+        "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+        "The Guardian"
+      ],
+      [
+        "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+        "The New York Times"
+      ],
+      [
+        "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "yemen_hodeidah_hospital_prison_strike_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "예멘 병원·교도소 공습으로\n[[사망 50명 이상]]",
+      "sub": "후티 보건부·외신 발표",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "50명 이상"
+        }
+      ],
+      "alt": "예멘 병원·교도소 공습으로 사망 50명 이상",
+      "map": {
+        "lat": 14.7978677,
+        "lon": 42.9544872,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "예멘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "예멘\n호데이다",
+      "video_only": true,
+      "map": {
+        "lat": 14.7978677,
+        "lon": 42.9544872,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "호데이다"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "교도소 공습",
+          "d": "예멘 교도소 공습으로 50명이 넘는 사망자가 발생했다고 뉴욕타임스가 후티 보건부를 인용해 보도했습니다."
+        },
+        {
+          "t": "병원 공습",
+          "d": "후티 측은 사우디의 호데이다 병원 공습으로 7명이 사망했다고 밝혔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "예멘 교도소 공습 사망 50명 이상",
+        "병원 공습 사망 7명"
+      ],
+      "unconfirmed": [
+        "정확한 공습 주체 및 무기 사용 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Reuters",
+        "The Guardian",
+        "The Jerusalem Post",
+        "The New York Times",
+        "2026.12.15 02:37 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 예멘 병원·교도소 공습으로 사망 50명 이상\n\n· 예멘 교도소 공습으로 50명이 넘는 사망자가 발생했습니다 (NYT)\n· 후티 측은 사우디의 호데이다 병원 공습으로 7명이 숨졌다고 밝혔습니다 (로이터)\n\n출처: 뉴욕타임스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "예멘 교도소 공습으로 50명이 넘는 사망자가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴욕타임스는 후티 보건부를 인용해 이같이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "후티 측은 사우디의 호데이다 병원 공습으로 7명이 숨졌다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 공습 주체와 피해 상세 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "예멘 병원과 교도소에서\n[[무슨 일이]]?",
+  "broll": [
+    "hospital building smoke",
+    "destroyed building yemen"
+  ],
+  "place_en": "Hodeidah, Yemen"
+}

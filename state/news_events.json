@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "canary_islands_migrant_record_2026",
-    "topic": "스페인 카나리아제도에 하루 동안 2,000명 넘어",
-    "slug": "2026-11-26-news-canary-islands-migrant-record-2026",
-    "cluster": "CBMilAFBVV95cUxPa3Jzb2VHSk9lV2k4UlRIWXRJdHBSUzE5a2JjYjc0dWVIRlpmY0dmVjNCSGk5MktVREE1UnNXaHZEb2c2bUFBeV9Oa0tuR2JwYU1rYzdJYXNSVEt3dEJ3cHhnNzZxaFE2YjRJM1FISE0zQlNzWHhQMHRmaW10cGNxamJabUExME9sSFpqMHJpc19kTm9X",
-    "badge": "breaking",
-    "at": 1795637290.7962556,
-    "country": "스페인",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "egypt_cairo_fuel_tanker_fire_2026",
     "topic": "이집트 카이로 고속도로에서 연료 탱크로리 전복 화재",
     "slug": "2026-11-26-news-egypt-cairo-fuel-tanker-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797268061.8112962,
     "country": "벨기에",
     "category": "국제"
+  },
+  {
+    "event_key": "yemen_hodeidah_hospital_prison_strike_2026",
+    "topic": "예멘 병원·교도소 공습으로 사망 50명 이상",
+    "slug": "2026-12-14-news-yemen-hodeidah-hospital-prison-strike-2026",
+    "cluster": "CBMiXEFVX3lxTE52dnhmbXR6SE9sLTI0WGVfbzZfTUc4VG45REI4YjRteVViMW9rX2JDcWd3Y1NxYU94STFYWVFkWEwtM0NyWmxYMldIVFNEcVdHaUtJaDg0U1VWUDdY",
+    "badge": "breaking",
+    "at": 1797269877.9939227,
+    "country": "예멘",
+    "category": "사고"
   }
 ]
