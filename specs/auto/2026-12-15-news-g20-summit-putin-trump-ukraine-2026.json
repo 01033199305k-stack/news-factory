@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-15-news-g20-summit-putin-trump-ukraine-2026",
+  "topic": "G20 정상회의서 푸틴·트럼프 우크라이나 전쟁 두고 설전",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 08:00 KST",
+  "source": "CNN·Reuters·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04",
+    "related": [
+      [
+        "G20 Summit Live Updates: Putin and Trump Spark Divisions Over Ukraine",
+        "The New York Times"
+      ],
+      [
+        "G20 summit live: Trump says it ‘takes two to tango’ on ending Ukraine war after Putin defends invasion to G20 leaders",
+        "CNN"
+      ],
+      [
+        "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+        "The Guardian"
+      ],
+      [
+        "Putin defends invasion of Ukraine in video message to G20",
+        "The Hill"
+      ],
+      [
+        "Western leaders denounce Putin over Ukraine at Trump's G20",
+        "Reuters"
+      ]
+    ],
+    "event_key": "g20_summit_putin_trump_ukraine_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "G20 정상회의서 [[푸틴]]·[[트럼프]]\n우크라이나 전쟁 두고 설전",
+      "sub": "서방 지도자들 G20에서 푸틴의 침공 강하게 비판",
+      "chips": [
+        {
+          "k": "회의",
+          "v": "G20"
+        },
+        {
+          "k": "주제",
+          "v": "우크라이나 전쟁"
+        }
+      ],
+      "alt": "G20 정상회의서 푸틴·트럼프 우크라이나 전쟁 두고 설전",
+      "map": {
+        "lat": -22.9381535,
+        "lon": -43.463841,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "브라질"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "브라질\n리우데자네이루",
+      "video_only": true,
+      "map": {
+        "lat": -22.9381535,
+        "lon": -43.463841,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리우데자네이루"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "푸틴의 화상 연설",
+          "d": "푸틴 러시아 대통령은 G20 정상회의 영상 메시지에서 우크라이나 침공을 정당화했다고 더힐 등 외신이 보도했습니다."
+        },
+        {
+          "t": "트럼프의 입장",
+          "d": "트럼프 미국 대통령은 전쟁 종식을 두고 양측이 모두 나서야 한다는 입장을 밝혔다고 CNN 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "푸틴 러시아 대통령의 G20 영상 메시지 참석",
+        "우크라이나 전쟁을 둘러싼 정상 간 설전"
+      ],
+      "unconfirmed": [
+        "전쟁 종식을 위한 구체적 합의 도출 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "Reuters",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "2026.12.15 08:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] G20 정상회의서 푸틴·트럼프 우크라이나 전쟁 두고 설전\n\n· 푸틴 러시아 대통령은 영상 메시지에서 우크라이나 침공을 정당화했습니다 (CNN·더힐)\n· 트럼프 미국 대통령은 전쟁 종식을 두고 양측이 모두 나서야 한다고 밝혔습니다 (CNN·가디언)\n· 서방 지도자들은 G20에서 푸틴 대통령의 입장을 강하게 비판했습니다 (로이터)\n\n여러분은 이번 G20 정상회의에서 나온 각국의 입장 갈등, 어떻게 보십니까?\n출처: 뉴욕타임스·CNN·가디언·더힐·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "G20 정상회의에서 우크라이나 전쟁을 두고 정상 간 설전이 벌어졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "푸틴 러시아 대통령은 영상 메시지에서 우크라이나 침공을 정당화했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "트럼프 미국 대통령은 전쟁 종식을 두고 양측이 모두 나서야 한다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "서방 지도자들은 푸틴 대통령의 발언을 강하게 비판했습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 G20 정상회의에서 나온 각국의 입장을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "정상들 입장 갈등"
+    }
+  ],
+  "hook": "G20 회의에서\n[[푸틴]]과 [[트럼프]]가?",
+  "broll": [
+    "stock exchange screen",
+    "conference meeting room"
+  ],
+  "place_en": "Rio de Janeiro, Brazil"
+}
