@@ -66473,5 +66473,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797239247
+  },
+  {
+    "slug": "2026-12-14-news-strait-of-hormuz-missile-attack-sailors-2026",
+    "event_ms": 1797236690000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 오만 인근 해상서 선박 미사일 피격, 인도 선원 2명 실종\n\n· 오만 인근 해상에서 두바이 등록 선박이 미사일 공격을 받아 화재가 발생했습니다 (퍼스트포스트)\n· 이 공격으로 인도 국적 선원 3명이 다치고 2명이 실종되었으며 9명은 구조되었습니다 (NDTV·더뉴인디언엑스프레스)\n\n출처: NDTV·힌두스탄타임스·퍼스트포스트 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "오만"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18107590880165745",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg7VlqtEd3Y",
+        "kind": "carousel",
+        "at": 1797247400
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797247636
+      },
+      "tiktok": {
+        "id": "7719119814182112532",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7719119814182112532",
+        "kind": "video",
+        "at": 1797247758
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797254613
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797254613
   }
 ]
