@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-15-news-lebanon-hezbollah-protests-beirut-roads",
+  "topic": "헤즈볼라 지지자들 도로 봉쇄 베이루트 일부 기능 마비",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 04:45 KST",
+  "source": "Al Jazeera·NBC News·The Economist 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipAFBVV95cUxNRzlTVUcxbi1Jbm5vbHB1R2hIMkFSU0VWN3NmRWJ2XzZ6NmdEQTVNTHNPQ0FaTXdId3pSZG1WSjFnLWJJQmtuaFlTbkZNaEVOLVdZS1ltNTZ1NHRZNm1LRTlJUWlHYkFtWHRfLXZiOEVxNWt3Njhacm51THBoOHRYNmp4b2Zpb3JsM0pIVUFUdUk3YTYxUHRtSG9HT0FRSmp5MU5sbw",
+    "related": [
+      [
+        "In show of force, Hezbollah supporters paralyze parts of Beirut",
+        "The Washington Post"
+      ],
+      [
+        "Pro-Hezbollah protesters block roads near Lebanon’s central bank as rallies spread",
+        "NBC News"
+      ],
+      [
+        "Hizbullah is refusing to give up its arms",
+        "The Economist"
+      ],
+      [
+        "Hezbollah warns of expanding Lebanon protests if demands ignored",
+        "Al Jazeera"
+      ],
+      [
+        "Hezbollah threatens to escalate protests as it blocks Beirut roads for hours",
+        "The Times of Israel"
+      ]
+    ],
+    "event_key": "lebanon_hezbollah_protests_beirut_roads"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "헤즈볼라 지지자들 도로 봉쇄\n베이루트 일부 기능 마비",
+      "sub": "요구 사항 수용되지 않으면 시위 확대 경고",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "헤즈볼라 지지자"
+        }
+      ],
+      "alt": "헤즈볼라 지지자들 도로 봉쇄 베이루트 일부 기능 마비",
+      "map": {
+        "lat": 33.8892265,
+        "lon": 35.5025585,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "레바논"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "레바논\n베이루트",
+      "video_only": true,
+      "map": {
+        "lat": 33.8892265,
+        "lon": 35.5025585,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이루트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "중앙은행 인근",
+          "d": "레바논 중앙은행 인근 도로를 봉쇄하고 시위를 확산하고 있습니다 (NBC News)"
+        },
+        {
+          "t": "추가 시위 경고",
+          "d": "헤즈볼라 측은 요구가 무시되면 시위를 더 확대하겠다고 경고했습니다 (알자지라)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "레바논 베이루트 도로 봉쇄",
+        "헤즈볼라 지지자 시위 확산"
+      ],
+      "unconfirmed": [
+        "정부의 공식 대응 여부",
+        "추가 충돌 가능성"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "NBC News",
+        "The Economist",
+        "The Times of Israel",
+        "The Washington Post",
+        "2026.12.15 06:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 레바논 베이루트에서 헤즈볼라 지지자들이 도로를 봉쇄했습니다\n\n· 중앙은행 인근 도로를 막아 도시 일부 기능이 마비됐습니다 (워싱턴포스트)\n· 헤즈볼라 측은 요구 사항이 받아들여지지 않으면 시위를 더 확대하겠다고 경고했습니다 (알자지라)\n\n이번 시위 사태, 어떻게 보십니까?\n출처: 워싱턴포스트·NBC뉴스·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "레바논 베이루트에서 헤즈볼라 지지자들이 도로를 봉쇄했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "중앙은행 인근 도로를 막아 도시 일부 기능이 멈춰 섰습니다.",
+      "card": "points"
+    },
+    {
+      "text": "헤즈볼라 측은 요구가 무시되면 시위를 확대하겠다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정부의 구체적인 대응 방향은 아직 전해지지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 시위 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "베이루트 도로를 막아선\n[[헤즈볼라]] 지지자들",
+  "broll": [
+    "protest crowd street",
+    "city traffic blockade"
+  ],
+  "place_en": "Beirut, Lebanon"
+}

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "nyc_macys_parade_postponed_storm_2026",
-    "topic": "뉴욕시 폭풍우 예보로 메이시스 퍼레이드 연기",
-    "slug": "2026-11-26-news-nyc-macys-parade-postponed-storm-2026",
-    "cluster": "CBMijAFBVV95cUxNaVZHYnZSbkwwSnZWekxkalE1algzbkVPTlY1bWF2dkd6dzcwRDdwUDNSZGtsa3hLQ2t3STV1RHVKdXgyNEFhckthRDkzdnl2amZZZk93NmVfVXhVSTJXN2xLYkQzZWRYYnEyM1psQ2pzSC1mWm9LZml1dENlZlVibW8wUHloVlloTEctcQ",
-    "badge": "breaking",
-    "at": 1795657749.1541302,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "north_korea_tactical_nuclear_deployment_2026",
     "topic": "북한 김정은, 전술핵무기 확대 배치 촉구",
     "slug": "2026-11-26-news-north-korea-tactical-nuclear-deployment-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797278941.5184162,
     "country": "콜롬비아",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "lebanon_hezbollah_protests_beirut_roads",
+    "topic": "헤즈볼라 지지자들 도로 봉쇄 베이루트 일부 기능 마비",
+    "slug": "2026-12-15-news-lebanon-hezbollah-protests-beirut-roads",
+    "cluster": "CBMipAFBVV95cUxNRzlTVUcxbi1Jbm5vbHB1R2hIMkFSU0VWN3NmRWJ2XzZ6NmdEQTVNTHNPQ0FaTXdId3pSZG1WSjFnLWJJQmtuaFlTbkZNaEVOLVdZS1ltNTZ1NHRZNm1LRTlJUWlHYkFtWHRfLXZiOEVxNWt3Njhacm51THBoOHRYNmp4b2Zpb3JsM0pIVUFUdUk3YTYxUHRtSG9HT0FRSmp5MU5sbw",
+    "badge": "breaking",
+    "at": 1797282381.933072,
+    "country": "레바논",
+    "category": "국제"
   }
 ]
