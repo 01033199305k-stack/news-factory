@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-14-news-us-indiana-bloomington-mall-shooting-2026",
+  "topic": "미국 쇼핑몰서 총격 1명 사망·고객 대피",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 07:31 KST",
+  "source": "AP News·The New York Times·Fox 59 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixwFBVV95cUxNM3VqMEhUUktXVl9EczEwTlowY2gzcjBXdTZfUE1QSnNSek9xQTBGT2pVcW43cFdydFV4QzRfeUIyUVpjSlZ2QzNIU09vRVN1bVo3Ri1jX3BITmJQYWo4VEQ5TVlIZjlERWYyYnJpZGpjTU9NUm1ZRWJHb2hRRGZqMThScDY5REV2VXQtSjYxZGhhcVNIS2Q3OXpjTmlMLUtOVzRvUmNTbThuZmNLemt4Q3RYNjNialM3RU1Xd3F2TTFFUzVmemxV",
+    "related": [
+      [
+        "19-year-old man killed after being shot inside Foot Locker store at College Mall in Bloomington",
+        "WTHR"
+      ],
+      [
+        "Police investigating an active shooter at College Mall near Indiana University",
+        "Fox 59"
+      ],
+      [
+        "No ongoing threat after shooting kills 1 at College Mall in Bloomington, IU police say",
+        "WISH-TV"
+      ],
+      [
+        "Police respond to report of active shooter at Indiana shopping mall, later say no 'imminent threat'",
+        "AP News"
+      ],
+      [
+        "Shooting at Indiana Mall Prompts Evacuation and Large Police Response",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "us_indiana_bloomington_mall_shooting_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 [[쇼핑몰서]] 총격\n1명 사망·고객 대피",
+      "sub": "인디애나주 블루밍턴 매장 안에서 발생했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "미국 쇼핑몰서 총격 1명 사망·고객 대피",
+      "map": {
+        "lat": 39.1670396,
+        "lon": -86.5342881,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n인디애나주 블루밍턴",
+      "video_only": true,
+      "map": {
+        "lat": 39.1670396,
+        "lon": -86.5342881,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "인디애나주 블루밍턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "매장 내부 총격",
+          "d": "블루밍턴 칼리지몰 매장 안에서 총격이 일어나 19세 남성이 숨졌습니다 (WTHR)."
+        },
+        {
+          "t": "대피 및 위협 배제",
+          "d": "쇼핑몰에서 대피가 이뤄졌으며 경찰은 추가 위협은 없다고 밝혔습니다 (AP·뉴욕타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "인디애나 칼리지몰 총격 1명 사망",
+        "쇼핑몰 이용객 대피 조치",
+        "추가 위협 없음 확인"
+      ],
+      "unconfirmed": [
+        "용의자 신원 및 범행 동기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Fox 59",
+        "The New York Times",
+        "WISH-TV",
+        "WTHR",
+        "2026.12.14 10:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 인디애나주 쇼핑몰서 총격…1명 사망\n\n· 인디애나주 블루밍턴 칼리지몰 매장 안에서 총격이 일어나 19세 남성 1명이 숨졌습니다 (WTHR)\n· 쇼핑몰 이용객 대피가 이뤄졌으며, 경찰은 추가 위협은 없다고 밝혔습니다 (AP·뉴욕타임스)\n· 용의자 신원과 범행 동기는 아직 확인되지 않았습니다\n\n출처: AP·뉴욕타임스·WTHR 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 인디애나주의 한 쇼핑몰에서 총격이 발생해 1명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사건은 블루밍턴 칼리지몰 내부 신발 매장에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "쇼핑몰에서 대피가 이뤄졌고 경찰은 추가 위협이 없다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "총격 용의자의 신원과 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[미국 쇼핑몰]]에\n경찰 출동한 이유",
+  "broll": [
+    "police car night",
+    "shopping mall exterior"
+  ],
+  "place_en": "Bloomington, Indiana, USA"
+}
