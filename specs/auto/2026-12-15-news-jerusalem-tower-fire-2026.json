@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-15-news-jerusalem-tower-fire-2026",
+  "topic": "예루살렘 고층빌딩 화재… 구조작업 진행",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 06:17 KST",
+  "source": "BNO News·Haaretz·The Jerusalem Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiVkFVX3lxTFBDYndiWDBGc0lhUWhrM0RfN3FFZUlhcEdLLTloYldIUlNBelRvSG1sSTFOVkFXTlRsYllLd0RpNmQwcUdpQlFmUUNoZlp2dV9pMk03Nkl3",
+    "related": [
+      [
+        "Dozens feared trapped, eight injured in Jerusalem tower fire",
+        "Ynetnews"
+      ],
+      [
+        "First responders rescue 6 people from burning Jerusalem high-rise; unclear how many still trapped",
+        "The Times of Israel"
+      ],
+      [
+        "Firefighters tackle blaze in 20 story residential building in central Jerusalem",
+        "The Jerusalem Post"
+      ],
+      [
+        "Fire breaks out in Jerusalem high-rise, possibly dozens trapped inside",
+        "Haaretz"
+      ],
+      [
+        "4 injured, people trapped in Jerusalem high-rise fire",
+        "BNO News"
+      ]
+    ],
+    "event_key": "jerusalem_tower_fire_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "예루살렘 고층빌딩 화재…\n[[구조작업]] 진행",
+      "sub": "20층 규모 주거용 건물서 불이나",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "4~8명"
+        }
+      ],
+      "alt": "예루살렘 고층빌딩 화재… 구조작업 진행",
+      "map": {
+        "lat": 31.7788472,
+        "lon": 35.2257856,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n예루살렘",
+      "video_only": true,
+      "map": {
+        "lat": 31.7788472,
+        "lon": 35.2257856,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "예루살렘"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "구조 인원",
+          "d": "구조대원들이 화재 현장에서 6명을 구조했습니다 (타임스오브이스라엘)."
+        },
+        {
+          "t": "피해 규모",
+          "d": "부상자는 4명에서 8명으로 보도되고 있습니다 (Ynet뉴스·BNO)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "예루살렘 20층 고층빌딩 화재",
+        "부상자 발생 및 구조"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 수",
+        "갇힌 사람들의 수",
+        "화재 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BNO News",
+        "Haaretz",
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "Ynetnews",
+        "2026.12.15 08:00 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 예루살렘 고층빌딩 화재…구조작업 진행\n\n· 구조대원들이 화재 현장에서 6명을 구조했습니다 (타임스오브이스라엘)\n· 부상자는 매체별로 4명에서 8명으로 집계되고 있습니다 (Ynet뉴스·BNO)\n\n출처: 예루살렘포스트·타임스오브이스라엘·BNO뉴스·Ynet뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "예루살렘의 20층 고층 주거용 빌딩에서 큰불이 났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이스라엘 매체들은 현장에서 구조대원들이 6명을 구조했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "부상자는 4명에서 8명으로 매체별 집계에 차이가 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "건물 안에 아직 몇 명이 갇혀 있는지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "예루살렘 고층빌딩\n대형 [[화재]] 발생",
+  "broll": [
+    "burning high rise building",
+    "fire engine emergency"
+  ],
+  "place_en": "Jerusalem"
+}

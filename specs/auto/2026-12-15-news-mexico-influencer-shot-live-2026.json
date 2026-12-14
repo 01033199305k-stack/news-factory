@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-15-news-mexico-influencer-shot-live-2026",
+  "topic": "멕시코서 인플루언서 생방송 중 피살",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 06:12 KST",
+  "source": "AP News·Reuters·The Independent 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiygFBVV95cUxPLUFfUUh0SDZRb1hEbnVaOW1kRkFGYTJyZUJ5WEE2WjNReG91WC1IT3Z0Y2xpSnBrSEV1WVE4T29IU3ZSSGJ3UlJqU2hlNjdkTExxUFNZNWpHQndOQzNoN3JGWXlVaUQ0SnhWU3Z5ZHRrdHRncEEzVFRlTnFuYmlQN3Zua3h1bTgtOWlQanA3bHp5LVZIOTNmbXJXSEFNcnlONFlnRm9XMTNUMWhnTThsbkVRdTZSbVp1WVVwREpkWS15cW91aHBNOGtn",
+    "related": [
+      [
+        "Social media influencer killed during livestream in Mexico",
+        "AP News"
+      ],
+      [
+        "Mexican influencer shot on livestream in latest attack on content creators",
+        "Reuters"
+      ],
+      [
+        "Mexican social media influencer shot dead during Facebook livestream",
+        "The Independent"
+      ],
+      [
+        "“El Seras” killed while selling caps during a livestream",
+        "SonoraPresente"
+      ],
+      [
+        "Who was Carlos Aguilar? Mexican influencer shot dead while promoting baseball caps",
+        "The Economic Times"
+      ]
+    ],
+    "event_key": "mexico_influencer_shot_live_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "멕시코서 인플루언서\n[[생방송 중]] 피살",
+      "sub": "모자 판매 방송 도중 총격 받아 숨져",
+      "chips": [],
+      "alt": "멕시코서 인플루언서 생방송 중 피살",
+      "map": {
+        "lat": 23.6585116,
+        "lon": -102.0077097,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "멕시코"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "멕시코",
+      "video_only": true,
+      "map": {
+        "lat": 23.6585116,
+        "lon": -102.0077097,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "멕시코"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사건 발생 상황",
+          "d": "페이스북 라이브 스트리밍 방송 도중 총격이 발생했습니다 (AP·로이터)."
+        },
+        {
+          "t": "피해자 정보",
+          "d": "모자를 판매하며 방송을 진행하던 인플루언서가 사망했습니다 (독립 매체)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "멕시코 인플루언서 피살",
+        "생방송 중 범행 발생"
+      ],
+      "unconfirmed": [
+        "범행 동기",
+        "용의자 신원 및 체포 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Reuters",
+        "SonoraPresente",
+        "The Economic Times",
+        "The Independent",
+        "2026.12.15 07:59 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 멕시코서 인플루언서 생방송 중 피살\n\n· 페이스북 라이브 스트리밍 방송 도중 총격이 발생했습니다 (AP·로이터)\n· 모자를 판매하며 방송을 진행하던 인플루언서가 사망했습니다\n\n출처: AP통신·로이터·인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "멕시코에서 소셜미디어 인플루언서가 생방송 도중 총격으로 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 페이스북 라이브 스트리밍으로 모자 판매 방송을 하던 도중 변을 당했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기와 용의자 체포 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "멕시코 인플루언서\n[[생방송 중]] 피살",
+  "broll": [
+    "mobile phone live stream",
+    "street night lights"
+  ],
+  "place_en": "Mexico"
+}
