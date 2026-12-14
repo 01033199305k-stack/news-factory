@@ -66526,5 +66526,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797254613
+  },
+  {
+    "slug": "2026-12-14-news-china-gansu-earthquake-2026",
+    "event_ms": 1797243960000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 중국 간쑤성 규모 5.8 지진, 매체별 집계 차이 있어\n\n· 중국 북서부 간쑤성에서 규모 5.8의 지진이 발생해 사상자가 발생했습니다 (연합뉴스)\n· 매체별로 14명 사망(국제뉴스)부터 최소 62명 사망(연합뉴스TV)까지 집계에 차이가 있습니다\n· G20 현장에 있던 시진핑 주석은 총력 구조를 지시했습니다 (마켓인)\n\n출처: 연합뉴스·연합뉴스TV·마켓인·국제뉴스·뉴시스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "중국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg"
+    ],
+    "done": {
+      "threads": {
+        "id": "18088885652334940",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg7VpwDkT-n",
+        "kind": "carousel",
+        "at": 1797247432
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1797247636
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797254613
+      },
+      "tiktok": {
+        "failed": "createPost: Invalid post: Video could not be read from its URL.",
+        "at": 1797261552
+      }
+    },
+    "attempts": {
+      "instagram": 3,
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797261552
   }
 ]
