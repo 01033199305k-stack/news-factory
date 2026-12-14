@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-14-news-canada-former-pm-paul-martin-dies-88-2026",
+  "topic": "캐나다 폴 마틴 전 총리 향년 88세로 별세",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 10:08 KST",
+  "source": "Al Jazeera·BBC·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFBUYTZmRjA0X2V0ZldXd1VTREdsQmNkeEJ6clZ6OEE4LVBJOWpUX1RxSjd0WTFmcmJoVFdjeWVyVXVWLVlSb3N6Zl9TX25ibnRGcEZoMnJadXo1cWc",
+    "related": [
+      [
+        "Canada's former Prime Minister Paul Martin dies aged 88",
+        "BBC"
+      ],
+      [
+        "Former Canadian Prime Minister Paul Martin dies at 88",
+        "CNN"
+      ],
+      [
+        "Paul Martin, the deficit-slaying Canadian prime minister, dies at 88",
+        "Politico"
+      ],
+      [
+        "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+        "Al Jazeera"
+      ],
+      [
+        "Statement by Prime Minister Carney on the passing of the Right Honourable Paul Martin",
+        "Prime Minister of Canada"
+      ]
+    ],
+    "event_key": "canada_former_pm_paul_martin_dies_88_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "캐나다 [[폴 마틴]] 전 총리\n향년 88세로 별세",
+      "sub": "G20 창설을 주도했던 캐나다의 전 총리가 세상을 떠났습니다",
+      "chips": [
+        {
+          "k": "나이",
+          "v": "88세"
+        }
+      ],
+      "alt": "캐나다 폴 마틴 전 총리 향년 88세로 별세",
+      "map": {
+        "lat": 45.4208777,
+        "lon": -75.6901106,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "캐나다"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "캐나다\n오타와",
+      "video_only": true,
+      "map": {
+        "lat": 45.4208777,
+        "lon": -75.6901106,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "오타와"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "G20 창설 주역",
+          "d": "G20 창설을 주도한 주요 인물로 꼽힙니다 (알자지라)."
+        },
+        {
+          "t": "총리실 애도 성명",
+          "d": "카니 캐나다 총리가 성명을 내고 애도를 표했습니다 (캐나다 총리실)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "폴 마틴 전 총리 별세",
+        "향년 88세"
+      ],
+      "unconfirmed": [
+        "구체적인 사망 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "CNN",
+        "Politico",
+        "Prime Minister of Canada",
+        "2026.12.14 12:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 폴 마틴 전 캐나다 총리가 향년 88세로 별세했습니다.\n\n· 폴 마틴 전 캐나다 총리가 세상을 떠났습니다 (BBC·CNN)\n· G20 창설을 주도한 주요 인물입니다 (알자지라)\n· 카니 캐나다 총리는 성명을 발표하고 애도를 표했습니다 (캐나다 총리실)\n\n출처: BBC·CNN·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "폴 마틴 전 캐나다 총리가 향년 88세로 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "캐나다에서 전해진 소식입니다.",
+      "card": "map"
+    },
+    {
+      "text": "BBC 등은 그가 향년 88세로 세상을 떠났다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "마틴 전 총리는 G20 창설을 주도한 인물로 꼽힙니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 사망 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[G20]] 주도했던\n전 총리의 별세",
+  "broll": [
+    "canada parliament ottawa",
+    "g20 summit room"
+  ],
+  "place_en": "Ottawa, Canada"
+}
