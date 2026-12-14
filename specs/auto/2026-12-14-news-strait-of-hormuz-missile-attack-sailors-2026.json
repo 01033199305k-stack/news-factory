@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-14-news-strait-of-hormuz-missile-attack-sailors-2026",
+  "topic": "오만 인근 해상서 선박 미사일 피격, 인도 선원 2명 실종",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 17:24 KST",
+  "source": "Hindustan Times·NDTV·Firstpost 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitwFBVV95cUxQZkJ4azdJRld5WFozYm85OUpjdGFqR1FlZ2JGNVlocEpZS1BuSWhwcjdwR3B2THhBV1BINTlMcWMzQ3BOZHBQeTUzVkQ1YnQ2X3R1QXFQMGpSUUlBQ2VWYkYxSi1WamtYX1dSUVJkVk1NcXJsRjJ6S3MzM0U3YTk5TWVXaXlMckNTd2lCdXBJSDRNU1lGbUNGV2hPMzVQZ1RGdnc3LTN4YlVlalV0TE1raVNJaFJHOHc",
+    "related": [
+      [
+        "3 Indian Sailors Injured, 2 Missing In Missile Attack On Ship Off Oman Coast",
+        "NDTV"
+      ],
+      [
+        "Two Indian crew members missing after vessel attacked in Strait of Hormuz | India News",
+        "Hindustan Times"
+      ],
+      [
+        "Two Indian seafarers missing after Strait of Hormuz attack; nine rescued",
+        "The New Indian Express"
+      ],
+      [
+        "Dubai-registered ship catches fire off Oman after reported missile strike, 2 Indian sailors missing, 3 inju...",
+        "Firstpost"
+      ],
+      [
+        "Two Indian crew members missing after vessel attacked in Strait of Hormuz",
+        "MillenniumPost"
+      ]
+    ],
+    "event_key": "strait_of_hormuz_missile_attack_sailors_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "오만 인근 해상서 선박 [[미사일]] 피격,\n인도 선원 2명 실종",
+      "sub": "미사일 공격을 받은 선박에서 화재가 발생해 인도 국적 선원들이 부상하고 실종됐습니다.",
+      "chips": [
+        {
+          "k": "실종",
+          "v": "2명"
+        },
+        {
+          "k": "부상",
+          "v": "3명"
+        }
+      ],
+      "alt": "오만 인근 해상서 선박 미사일 피격, 인도 선원 2명 실종",
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "오만"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "오만\n오만만",
+      "video_only": true,
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "오만만"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "선박 화재 발생",
+          "d": "두바이 등록 선박이 오만 인근 해상에서 미사일 타격을 받아 화재가 발생했습니다."
+        },
+        {
+          "t": "선원 구조 상황",
+          "d": "인도 선원 3명이 다치고 9명이 구조되었으며 2명이 실종 상태입니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "오만 인근 해상 선박 미사일 피격",
+        "인도 선원 3명 부상 및 2명 실종",
+        "선박 화재 발생 및 선원 9명 구조"
+      ],
+      "unconfirmed": [
+        "미사일 발사 주체",
+        "정확한 공격 배후 및 동기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Firstpost",
+        "Hindustan Times",
+        "MillenniumPost",
+        "NDTV",
+        "The New Indian Express",
+        "2026.12.14 20:20 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 오만 인근 해상서 선박 미사일 피격, 인도 선원 2명 실종\n\n· 오만 인근 해상에서 두바이 등록 선박이 미사일 공격을 받아 화재가 발생했습니다 (퍼스트포스트)\n· 이 공격으로 인도 국적 선원 3명이 다치고 2명이 실종되었으며 9명은 구조되었습니다 (NDTV·더뉴인디언엑스프레스)\n\n출처: NDTV·힌두스탄타임스·퍼스트포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "오만 인근 해상에서 선박이 미사일 공격을 받아 불이 났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 두바이 등록 선박이 피격되면서 인도 국적 선원 3명이 다치고 2명이 실종됐다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "선원 9명은 구조된 것으로 알려졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 미사일을 발사한 주체와 구체적인 공격 배후는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "오만 인근 해상 선박에\n날아든 [[미사일]]의 정체는?",
+  "broll": [
+    "oil tanker ship sea",
+    "smoke on ocean horizon"
+  ],
+  "place_en": "Strait of Hormuz"
+}

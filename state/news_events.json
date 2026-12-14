@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "north_korea_expels_swiss_diplomat_2026",
-    "topic": "스위스 외교관 추방 사무소 폐쇄 요구",
-    "slug": "2026-11-25-news-north-korea-expels-swiss-diplomat-2026",
-    "cluster": "CBMivwFBVV95cUxNand3aElHTXMxXzh1MHlQcDJCQ0hSdWZVS0tJMkVNVUtmcUNZNDdjMHJPeFo0azFZX1lTTzRUT2p3enFab2JEMzREb0YtaWJ5M1kzZnRrNVY5ZUFSX0RYbmlsaHY5OHVEN3dDckRLekNoMmhDNk96QjdtVUR2U1gzNEIxMXV3d0Fmc2xNMVBHVm1adHBBYk5JTDJLZ0VvUVhQODlzN0dfeW9veWtQZVFxeVdwYUFRM1lnVVBHdG5DOA",
-    "badge": "breaking",
-    "at": 1795604952.3918116,
-    "country": "북한",
-    "category": "국제"
-  },
-  {
-    "event_key": "ukraine_drone_strike_russian_ship_libya_2026",
-    "topic": "리비아서 러 군함 드론 타격 현지 장교 2명 사망",
-    "slug": "2026-11-25-news-ukraine-drone-strike-russian-ship-libya-2026",
-    "cluster": "CBMiowFBVV95cUxPVkpQRElXWjRfb0hUMDRUUmJEYnQxT2hLZ0RZdEhDajBFOVE1Z2s1czNKU0l1XzE2NzRrdmpiWndxRmxSRFoyMHBQZGVoVlBTb2t4VnZrQWQyQTBEWk9jMmxZdGwwRHIxb015TUNKLXptRFN4SDVtNG83S2hmZTJLaWpDdzRGRWJNZzhtcS1HTS1Vd1k3RGRJeS1kRG9CWlE5YmVB",
-    "badge": "breaking",
-    "at": 1795615724.3679829,
-    "country": "리비아",
-    "category": "국제"
-  },
-  {
     "event_key": "israeli_strike_gaza_hamas_security_chief_2026",
     "topic": "이스라엘 가자지구 공습 단행 하마스 고위 관리 사망",
     "slug": "2026-11-25-news-israeli-strike-gaza-hamas-security-chief-2026",
@@ -2998,5 +2978,25 @@
     "at": 1797235698.4073985,
     "country": "러시아",
     "category": "국제"
+  },
+  {
+    "event_key": "strait_of_hormuz_missile_attack_sailors_2026",
+    "topic": "오만 인근 해상서 선박 미사일 피격, 인도 선원 2명 실종",
+    "slug": "2026-12-14-news-strait-of-hormuz-missile-attack-sailors-2026",
+    "cluster": "CBMitwFBVV95cUxQZkJ4azdJRld5WFozYm85OUpjdGFqR1FlZ2JGNVlocEpZS1BuSWhwcjdwR3B2THhBV1BINTlMcWMzQ3BOZHBQeTUzVkQ1YnQ2X3R1QXFQMGpSUUlBQ2VWYkYxSi1WamtYX1dSUVJkVk1NcXJsRjJ6S3MzM0U3YTk5TWVXaXlMckNTd2lCdXBJSDRNU1lGbUNGV2hPMzVQZ1RGdnc3LTN4YlVlalV0TE1raVNJaFJHOHc",
+    "badge": "breaking",
+    "at": 1797247247.7557216,
+    "country": "오만",
+    "category": "사고"
+  },
+  {
+    "event_key": "china_gansu_earthquake_2026",
+    "topic": "중국 간쑤성 규모 5.8 지진, 매체별 집계 차이 있어",
+    "slug": "2026-12-14-news-china-gansu-earthquake-2026",
+    "cluster": "CBMiZ0FVX3lxTE5uYjRyaTJBNmxfTnB3MEVydEVQa2w2bFNyOENfNE9jeUlscks5R1MxWmRFamU0LXlJaUxYVXRLeU53X1pQZzlobXk5Z2FlTWhCWDlObjM2eG5KVmdnd3BrRmx3dUxyb00",
+    "badge": "breaking",
+    "at": 1797247349.6323464,
+    "country": "중국",
+    "category": "재난"
   }
 ]
