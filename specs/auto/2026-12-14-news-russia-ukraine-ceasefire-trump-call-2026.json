@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-14-news-russia-ukraine-ceasefire-trump-call-2026",
+  "topic": "푸틴, 연말연시 휴전 합의 우크라이나와 포로 교환",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 22:30 KST",
+  "source": "BBC·Sky News·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiwwFBVV95cUxNbEtCT0piUVlHM0N6V3luRE1nWjdSS05sMlVnMWV5Z0NVMy0tZjNxcmdNVGU0V29mX3BRMXFvMjllZVMzVlVfTEJDUzVsRHJBYU5mZU9hdUIteEptUDZyT1ZqSjVHMGc1RjJtbDFFVmRHQWU4OXZIR1NibFN6QWlHekt0bU56dE5YalNIUnRTQjZ0SmF2OC1xeGJfMGJ0ZkhhNFRBbHpEY2ktRU96ckVRWGROcXlsa0U0QjlBQUUxbkQ1NEE",
+    "related": [
+      [
+        "Russia releases details of Christmas and New Year ceasefires - but issues warning to Ukraine",
+        "Sky News"
+      ],
+      [
+        "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "BBC"
+      ],
+      [
+        "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+        "The Guardian"
+      ],
+      [
+        "European Council President invites Zelensky to Brussels for talks with EU leaders",
+        "The Kyiv Independent"
+      ],
+      [
+        "Trump confident Putin will 'stop' escalating Ukraine war",
+        "Euronews.com"
+      ]
+    ],
+    "event_key": "russia_ukraine_ceasefire_trump_call_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "푸틴, 연말연시 휴전 합의\n우크라이나와 [[포로 교환]]",
+      "sub": "트럼프와의 통화 이후 휴전과 포로 교환에 동의했습니다",
+      "chips": [
+        {
+          "k": "합의",
+          "v": "휴전·포로 교환"
+        }
+      ],
+      "alt": "푸틴, 연말연시 휴전 합의 우크라이나와 포로 교환",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "휴전 및 포로 교환",
+          "d": "푸틴은 트럼프와의 통화 이후 크리스마스와 새해 휴전 및 포로 교환에 동의했습니다 (The Guardian·BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "연말연시 휴전 합의",
+        "포로 교환 추진"
+      ],
+      "unconfirmed": [
+        "구체적인 휴전 이행 세부 사항"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Euronews.com",
+        "Sky News",
+        "The Guardian",
+        "The Kyiv Independent",
+        "2026.12.14 23:16 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 푸틴, 연말연시 휴전 합의 및 포로 교환 동의\n\n· 푸틴은 트럼프와의 통화 이후 크리스마스와 새해 휴전 및 포로 교환에 동의했습니다 (The Guardian·BBC)\n\n출처: Sky News·BBC·The Guardian·The Kyiv Independent·Euronews.com 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "푸틴은 트럼프와의 통화 이후 연말연시 휴전과 포로 교환에 동의했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "우크라이나와 러시아 모두 트럼프가 지지하는 휴전 방안에 지지를 표명했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 휴전 이행 세부 사항은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 휴전 합의가 평화로 이어질 것으로 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "우크라이나 전쟁\n[[연말휴전]] 합의",
+  "broll": [
+    "peace agreement handshake",
+    "diplomatic meeting room"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-14-news-uk-russia-energy-cyberattack-2026",
+  "topic": "영국 총리, 에너지망 사이버공격 \"러시아가 배후에 있어\"",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 22:05 KST",
+  "source": "CBS News·Sky News·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno",
+    "related": [
+      [
+        "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+        "The New York Times"
+      ],
+      [
+        "UK says Russia ‘almost certainly’ behind energy cyberattack",
+        "CNBC"
+      ],
+      [
+        "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+        "The Guardian"
+      ],
+      [
+        "Russia almost certainly behind cyberattack on energy sector earlier in the year, Britain's prime minister says",
+        "CBS News"
+      ],
+      [
+        "Public punishments and covert tactics: How Burnham could respond to Russian cyber attack",
+        "Sky News"
+      ]
+    ],
+    "event_key": "uk_russia_energy_cyberattack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영국 총리, 에너지망 [[사이버공격]]\n\"러시아가 배후에 있어\"",
+      "sub": "영국 정부는 러시아가 배후라고 거의 확실시된다고 밝혔습니다",
+      "chips": [
+        {
+          "k": "배후",
+          "v": "러시아"
+        },
+        {
+          "k": "대상",
+          "v": "에너지망"
+        }
+      ],
+      "alt": "영국 총리, 에너지망 사이버공격 \"러시아가 배후에 있어\"",
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n런던",
+      "video_only": true,
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "런던"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사이버공격 배후",
+          "d": "영국 총리는 러시아가 에너지 부문 사이버공격의 배후라고 밝혔습니다 (CNBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국 에너지망 사이버공격",
+        "러시아 배후 지목"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 피해 규모와 대응 조치"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "CNBC",
+        "Sky News",
+        "The Guardian",
+        "The New York Times",
+        "2026.12.14 23:16 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영국 총리, 에너지망 사이버공격 배후로 러시아 지목\n\n· 영국 총리는 러시아가 에너지 부문 사이버공격의 배후라고 밝혔습니다 (CNBC)\n\n출처: The New York Times·CNBC·The Guardian·CBS News·Sky News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국 총리는 에너지 부문 사이버공격의 배후로 러시아를 지목했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "영국 정부는 러시아가 공격의 배후에 있다고 거의 확실시된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 피해 규모나 정부의 대응 조치는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 사이버공격 사태를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "영국 에너지망을\n강타한 [[사이버공격]]",
+  "broll": [
+    "server room cyber security",
+    "digital network screen"
+  ],
+  "place_en": "London, United Kingdom"
+}

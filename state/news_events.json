@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "israeli_strike_gaza_hamas_security_chief_2026",
-    "topic": "이스라엘 가자지구 공습 단행 하마스 고위 관리 사망",
-    "slug": "2026-11-25-news-israeli-strike-gaza-hamas-security-chief-2026",
-    "cluster": "CBMioAFBVV95cUxPcjhScXl6TmVkaUZxMzJLaW1XOTN1dEpRY1d2b3llSkdpSU14VWlNekt3dFlac2c2TDUxdngzdy1Mek5xWjdZaWJEZ3BCanhQS2lZT2VjajRibmxkYk5LOHVvV1JMX3NpVEpWOXZRUV9mT1piZWotanZlaUYxSTdiQllJdnZ6cm5XRGtHWGRSV1QtZ1JieS1PYzlXQUVZOG4y0gGmAUFVX3lxTE41SFVvaGJDZThRdmdkWTluZFdUVC1lX19tUldWTW52Z0ZncUZJRnA5akdXbnpvbGJGTW5CR21GM09BUUJTaW5GY0NFZEhsMmJtME1jZ18wNnpMSlhQRGp4WjBZWkdtYlNDUHpRYXVHaXB5UFdFRzFWbDdhaGRfSG1GT1FlVDFENUdkWFZueFFjRkNvanFFcWJRNy1BVjFPNkxnSFU5R2c",
-    "badge": "breaking",
-    "at": 1795628231.3820467,
-    "country": "팔레스타인",
-    "category": "국제"
-  },
-  {
-    "event_key": "sudan_drone_strike_civilian_deaths_2026",
-    "topic": "수단 남동부서 드론 공습 민간인 19명 사망",
-    "slug": "2026-11-26-news-sudan-drone-strike-civilian-deaths-2026",
-    "cluster": "CBMijwFBVV95cUxNNzVfZXlPNmZ0RVVON0VDVWNlQlB5MlBJZXFOSWYxQl9sWGhkcTFKRWV0UTZyQ3NWMl91TElqci0zQmwwcndrVzRjeTNBaU8wdG40SVFpZ3kxZ3JnSGFMVXl6SnUwb3BlU1h6SXpHZ2pDM1NqaTRhcGdDTHAtcVN0d1FmaGFaWk9TRG1ieWxVY9IBlAFBVV95cUxPWGJUMDNxeDdvVzN1VW5wSjdra1NRb3pIZ3J0MG9NLWdFWlFrb0EycGpscmxNTHBzU1g0bXRlbWI4NTdOVlBUMXQtcHVLX0l0VFF3dHJodE4wRzJHQzFPV2Z4N3E1Q1FGRF9Zd2w1MnBYZDRrTTNQV1kxejJiZ1VNdVd5bGxQYmtIel9UNWxNMTA5N09Q",
-    "badge": "breaking",
-    "at": 1795628885.9830887,
-    "country": "수단",
-    "category": "사고"
-  },
-  {
     "event_key": "us_nasdaq_tumbles_ai_tech_selloff_2026",
     "topic": "미국 나스닥 급락 AI 우려에 기술주 폭락",
     "slug": "2026-11-26-news-us-nasdaq-tumbles-ai-tech-selloff-2026",
@@ -2998,5 +2978,25 @@
     "at": 1797247349.6323464,
     "country": "중국",
     "category": "재난"
+  },
+  {
+    "event_key": "uk_russia_energy_cyberattack_2026",
+    "topic": "영국 총리, 에너지망 사이버공격 \"러시아가 배후에 있어\"",
+    "slug": "2026-12-14-news-uk-russia-energy-cyberattack-2026",
+    "cluster": "CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno",
+    "badge": "breaking",
+    "at": 1797257801.336709,
+    "country": "영국",
+    "category": "국제"
+  },
+  {
+    "event_key": "russia_ukraine_ceasefire_trump_call_2026",
+    "topic": "푸틴, 연말연시 휴전 합의 우크라이나와 포로 교환",
+    "slug": "2026-12-14-news-russia-ukraine-ceasefire-trump-call-2026",
+    "cluster": "CBMiwwFBVV95cUxNbEtCT0piUVlHM0N6V3luRE1nWjdSS05sMlVnMWV5Z0NVMy0tZjNxcmdNVGU0V29mX3BRMXFvMjllZVMzVlVfTEJDUzVsRHJBYU5mZU9hdUIteEptUDZyT1ZqSjVHMGc1RjJtbDFFVmRHQWU4OXZIR1NibFN6QWlHekt0bU56dE5YalNIUnRTQjZ0SmF2OC1xeGJfMGJ0ZkhhNFRBbHpEY2ktRU96ckVRWGROcXlsa0U0QjlBQUUxbkQ1NEE",
+    "badge": "breaking",
+    "at": 1797257814.5670693,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]
