@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-14-news-russia-taganrog-ukraine-drone-strike-factory-2026",
+  "topic": "우크라 러 타간로그 공습 러 당국 14명 사망 발표",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.14 14:16 KST",
+  "source": "BBC·EADaily·Kyiv Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinAFBVV95cUxQVHY0SEZ6Szlqd0ZrZTh1TkNJTkZ3R2lpMldTQTBLSTBiOHpEaElhbHRja1gwd3NZd0UxRTRCbGtSeVFHb2JwYk14T1ZEcFVUSVFJMlI4clBvSnY1YWhXc2FDeHFKT3UzeFJEZWphSkkyYnBaX2tuakw3YTRwSXRRaVljS3ZIU2szMzBfeFpnNHlLUVpFYjdkdUlScFY",
+    "related": [
+      [
+        "Large fire reported in Russia's Taganrog amid Ukrainian drone attack",
+        "The Kyiv Independent"
+      ],
+      [
+        "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+        "BBC"
+      ],
+      [
+        "Ukraine hits Russian drone factory; Russia plans to take Zaporizhzhia",
+        "upi"
+      ],
+      [
+        "Aircraft Plant in Russia’s Taganrog Reportedly Struck by Drones, Missiles",
+        "Kyiv Post"
+      ],
+      [
+        "What helped the APU strike at Taganrog?",
+        "EADaily"
+      ]
+    ],
+    "event_key": "russia_taganrog_ukraine_drone_strike_factory_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라 러 타간로그 공습\n러 당국 [[14명 사망]] 발표",
+      "sub": "드론 및 항공기 공장 피격 보도",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "14명"
+        }
+      ],
+      "alt": "우크라 러 타간로그 공습 러 당국 14명 사망 발표",
+      "map": {
+        "lat": 47.215495,
+        "lon": 38.928362,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n타간로그",
+      "video_only": true,
+      "map": {
+        "lat": 47.215495,
+        "lon": 38.928362,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "타간로그"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대형 화재 발생",
+          "d": "우크라이나의 드론 공격 속 타간로그에서 대형 화재가 보고됐습니다 (키이우 인디펜던트)."
+        },
+        {
+          "t": "공장 피격 보고",
+          "d": "드론 및 항공기 공장이 공격받았다는 보도가 나왔습니다 (UPI·키이우 포스트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아 타간로그 피격",
+        "14명 사망 (BBC)"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 수",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "EADaily",
+        "Kyiv Post",
+        "The Kyiv Independent",
+        "upi",
+        "2026.12.14 17:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라 공습으로 러시아 타간로그서 14명 사망\n\n· 러시아 당국은 우크라이나의 타간로그 공습으로 14명이 숨졌다고 밝혔습니다 (BBC)\n· 타간로그에서 대형 화재가 보고됐으며 드론 및 항공기 공장이 피격됐다는 보도가 나왔습니다 (키이우 인디펜던트·UPI·키이우 포스트)\n\n출처: BBC·UPI·키이우 포스트·키이우 인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아 타간로그가 우크라이나의 공격을 받아 14명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 현지 당국을 인용해 사망자 수를 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지에서 대형 화재가 보고됐으며 드론 및 항공기 공장도 피격된 것으로 알려졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "추가 사상자 규모와 구체적인 피해는 아직 집계 중입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "러시아 [[공습]] 피해\n무슨 일?",
+  "broll": [
+    "fire smoke distant",
+    "aircraft hangar"
+  ],
+  "place_en": "Taganrog, Russia"
+}
