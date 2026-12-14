@@ -29,10 +29,20 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/Dg6PKjRCd4U",
         "kind": "carousel",
         "at": 1797210478
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1797213609
+      },
+      "tiktok": {
+        "id": "7718973667987787015",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7718973667987787015",
+        "kind": "video",
+        "at": 1797213735
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
