@@ -1,0 +1,134 @@
+{
+  "slug": "2026-12-15-news-california-supreme-court-death-row-2026",
+  "topic": "미 캘리포니아 대법원, 주지사의 사형수 감형 제동",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 11:36 KST",
+  "source": "CNN·Newsweek·Politico 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiiwFBVV95cUxNWndjOEhxNXhUQVJ5TkJ4ektjWWphVnl5WTJCRk83UG1lUWJPWWllMW83MElDRUlaNW9FSGhZX2UtS3NPTTNfQUNBbWFaa1dXbnp3WWV2SF8zMkFJQmRHcXRFeDdnaGlUTXhnUDhhdGdhd1VKT0V0cDhza1RaaXJDcG1YMDIyZDdLU1RZ",
+    "related": [
+      [
+        "California Supreme Court deals blow to Newsom’s death row commutation push",
+        "Politico"
+      ],
+      [
+        "California High Court Poised to Block Newsom’s Death Row Commutations",
+        "The New York Times"
+      ],
+      [
+        "California Supreme Court indicates governor is 1 vote short in bid to commute death sentences",
+        "CNN"
+      ],
+      [
+        "Did Gavin Newsom’s Death Penalty Plan Get Rejected? What We Know",
+        "Newsweek"
+      ],
+      [
+        "California Supreme Court to take up death row commutations",
+        "KTVU"
+      ]
+    ],
+    "event_key": "california_supreme_court_death_row_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 캘리포니아 대법원,\n주지사의 사형수 [[감형]] 제동",
+      "sub": "재판관 정족수 부족으로 제동이 걸렸습니다",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "사형수 감형"
+        }
+      ],
+      "alt": "미 캘리포니아 대법원, 주지사의 사형수 감형 제동",
+      "map": {
+        "lat": 37.7879363,
+        "lon": -122.4075201,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n샌프란시스코",
+      "video_only": true,
+      "map": {
+        "lat": 37.7879363,
+        "lon": -122.4075201,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "샌프란시스코"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "법원 판단",
+          "d": "미 캘리포니아 대법원이 주지사의 사형수 감형 추진에 제동을 걸었습니다 (CNN)."
+        },
+        {
+          "t": "의결 정족수",
+          "d": "주지사가 1표 부족한 상태라고 대법원이 밝혔습니다 (CNN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사형수 감형 제동 (CNN)"
+      ],
+      "unconfirmed": [
+        "최종 판결 선고일"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "KTVU",
+        "Newsweek",
+        "Politico",
+        "The New York Times",
+        "2026.12.15 14:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 캘리포니아 대법원, 주지사의 사형수 감형 추진 제동\n\n· 캘리포니아 대법원이 주지사의 사형수 감형에 제동을 걸었습니다 (CNN)\n· 대법원은 주지사가 찬성 표 1표가 부족한 상태라고 밝혔습니다 (CNN)\n\n출처: CNN·Politico 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 캘리포니아 대법원이 주지사의 사형수 감형 추진에 제동을 걸었습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "현지 언론은 주지사가 찬성 표 1표가 부족한 상태라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "최종 판결이 언제 내려질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미 캘리포니아에서\n무슨 [[일이]]?",
+  "broll": [
+    "supreme court building",
+    "courtroom interior"
+  ],
+  "place_en": "San Francisco, United States"
+}
