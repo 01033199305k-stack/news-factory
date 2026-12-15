@@ -67635,5 +67635,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797347411
+  },
+  {
+    "slug": "2026-12-15-news-trump-media-merger-tae-technologies-nuclear-fusion-2026",
+    "event_ms": 1797342408000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 트럼프 미디어가 핵융합 개발 기업과의 합병을 추진한다는 보도가 나왔습니다.\n\n· TAE 테크놀로지스와의 합병 논의가 언급됐습니다 (AP·Fox Business)\n· 미디어 기업에서 핵융합 에너지 분야로 사업 다각화 가능성이 제기됩니다 (WSJ·NPR)\n\n여러분은 이번 합병 보도, 어떻게 보십니까?\n\n출처: AP·NPR·WSJ·Fox Business·MSN 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18117492980175172",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg-cGfFIP7a",
+        "kind": "carousel",
+        "at": 1797351477
+      },
+      "youtube": {
+        "id": "frUf2w9-U1w",
+        "permalink": "https://youtube.com/shorts/frUf2w9-U1w",
+        "kind": "shorts",
+        "at": 1797351648
+      },
+      "tiktok": {
+        "id": "7719566618237390087",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7719566618237390087",
+        "kind": "video",
+        "at": 1797351782
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797359092
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797359092
   }
 ]

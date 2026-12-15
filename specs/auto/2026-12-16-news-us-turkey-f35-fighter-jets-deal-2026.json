@@ -1,0 +1,138 @@
+{
+  "slug": "2026-12-16-news-us-turkey-f35-fighter-jets-deal-2026",
+  "topic": "미국, 튀르키예에 F-35 전투기 판매",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 01:49 KST",
+  "source": "Al Jazeera·Bloomberg.com·CBS News 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMingFBVV95cUxOeXM0b25zazJxb0ZxUl8zZmYxS0tZMWFMMDJUS0ZSM0xueVYxdzlMbFgtQWZyTDlqNEpiRnhNaVNQWDdjN2VDZXVYeWE5cnk3RlBERURseFc3UVZ5XzdyZFdGRTI5UnptSE1rdGRNYzBWb2tvRzY2MEVMWXJHUFI5SkdhN09lNjVFSE5TZ2owaHNmSE93eDN2cHk3cmdPZw",
+    "related": [
+      [
+        "Trump says Turkey qualifies for F-35 jets after S-400 pledge",
+        "Reuters"
+      ],
+      [
+        "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+        "Al Jazeera"
+      ],
+      [
+        "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+        "Reuters"
+      ],
+      [
+        "U.S. will sell Turkey F-35 fighter jets, Trump says",
+        "CBS News"
+      ],
+      [
+        "Trump Tells Turkey’s Erdogan F-16, F-35 Jets Are ‘All Set to Go’",
+        "Bloomberg.com"
+      ]
+    ],
+    "event_key": "us_turkey_f35_fighter_jets_deal_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국, 튀르키예에\n[[F-35]] 전투기 판매",
+      "sub": "러시아산 S-400 미사일 방어체계 처분 조건",
+      "chips": [],
+      "alt": "미국, 튀르키예에 F-35 전투기 판매",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "S-400 포기 합의",
+          "d": "트럼프 미국 대통령은 튀르키예가 러시아산 S-400 미사일 방어체계를 처분하기로 합의했다고 밝혔습니다 (로이터)."
+        },
+        {
+          "t": "전투기 판매 성사",
+          "d": "미국은 튀르키예에 대한 F-35 및 F-16 전투기 판매 준비가 완료되었다고 전했습니다 (알자지라·블룸버그)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국의 튀르키예 대상 F-35 판매 발표",
+        "튀르키예의 러시아 S-400 처분 합의"
+      ],
+      "unconfirmed": [
+        "구체적인 전투기 인도 수량 및 세부 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Bloomberg.com",
+        "CBS News",
+        "Reuters",
+        "2026.12.16 03:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국이 튀르키예에 F-35 전투기를 판매하기로 합의했습니다.\n\n· 트럼프 미국 대통령은 튀르키예와의 전투기 거래 준비가 완료됐다고 밝혔습니다 (알자지라·블룸버그)\n· 튀르키예가 기존 도입한 러시아산 S-400 미사일 방어체계를 처분하는 조건입니다 (로이터)\n\n이번 전투기 거래 타결, 어떻게 보십니까?\n\n출처: 로이터·알자지라·CBS·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국이 튀르키예에 F-35 전투기를 판매하기로 합의했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "트럼프 미국 대통령은 튀르키예와의 전투기 거래 준비가 완료됐다고 밝혔습니다.",
+      "card": "map"
+    },
+    {
+      "text": "튀르키예가 러시아산 S-400 미사일 방어체계를 처분하기로 합의한 결과입니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 인도 수량과 세부 일정은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 전투기 거래 타결, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[F-35]] 전투기\n판매 성사된 이유",
+  "broll": [
+    "fighter jet runway",
+    "military aircraft hangar"
+  ],
+  "place_en": "Washington D.C., United States"
+}
