@@ -67009,5 +67009,107 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797290004
+  },
+  {
+    "slug": "2026-12-15-news-mexico-influencer-shot-live-2026",
+    "event_ms": 1797282720000,
+    "category": "총격·테러",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 멕시코서 인플루언서 생방송 중 피살\n\n· 페이스북 라이브 스트리밍 방송 도중 총격이 발생했습니다 (AP·로이터)\n· 모자를 판매하며 방송을 진행하던 인플루언서가 사망했습니다\n\n출처: AP통신·로이터·인디펜던트 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "총격테러",
+      "멕시코"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18132004045657110",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg8lij-Hx9l",
+        "kind": "carousel",
+        "at": 1797289318
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1797289521
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+        "at": 1797289634
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797293202
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797293202
+  },
+  {
+    "slug": "2026-12-15-news-jerusalem-tower-fire-2026",
+    "event_ms": 1797283058000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 예루살렘 고층빌딩 화재…구조작업 진행\n\n· 구조대원들이 화재 현장에서 6명을 구조했습니다 (타임스오브이스라엘)\n· 부상자는 매체별로 4명에서 8명으로 집계되고 있습니다 (Ynet뉴스·BNO)\n\n출처: 예루살렘포스트·타임스오브이스라엘·BNO뉴스·Ynet뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "폭발화재",
+      "이스라엘"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18115521797350028",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg8lnJUH0l2",
+        "kind": "carousel",
+        "at": 1797289356
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1797289521
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+        "at": 1797289746
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797293202
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797293202
   }
 ]
