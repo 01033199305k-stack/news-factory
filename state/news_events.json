@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "saudi_oil_facility_strike_2026",
-    "topic": "사우디 정유시설 피격으로 1명 사망 원유 공급 불안에 유가 급등",
-    "slug": "2026-11-27-news-saudi-oil-facility-strike-2026",
-    "cluster": "CBMiZ0FVX3lxTE1tS2FXVG02amdWMURQN1g3eV9WVDA3UFg5R2F2UWd1ZmZoWGVLZFRyRFA0MXNRbTFjMU8xb08zNTF6MHh2TVRIdUR0QThsT3ZtZHIyc2g2cVVNZ3BpR1dyR3JZQWRFMWM",
-    "badge": "breaking",
-    "at": 1795730798.959505,
-    "country": "사우디아라비아",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "spain_ibiza_diesel_tanker_sinking_2026",
     "topic": "스페인 이비사 해상서 유조선 침몰로 1명 사망",
     "slug": "2026-11-27-news-spain-ibiza-diesel-tanker-sinking-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797318394.1662104,
     "country": "대한민국",
+    "category": "사고"
+  },
+  {
+    "event_key": "us_jfk_airport_planes_collision_2026",
+    "topic": "뉴욕 JFK 공항서 비행기 2대 충돌",
+    "slug": "2026-12-15-news-us-jfk-airport-planes-collision-2026",
+    "cluster": "CBMigwFBVV95cUxNakhTTTA1UDRTYkpGUWgwR3hLUXNEVk5OdUlhMzZjZmpqYUdSU09RXzI5cFRDcllnMGwyUWtKcFRlUzA1VW96bUtRZXlza2NuMWNySWQ1bnM5bnA0cG9rSk9WMzJ1WXdUOWJCNHFBUDIyUmRVeGRVeWtNcFdXbzZqTFZfVQ",
+    "badge": "breaking",
+    "at": 1797329412.0628176,
+    "country": "미국",
     "category": "사고"
   }
 ]

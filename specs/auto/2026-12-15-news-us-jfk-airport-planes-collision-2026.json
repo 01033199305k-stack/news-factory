@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-15-news-us-jfk-airport-planes-collision-2026",
+  "topic": "뉴욕 JFK 공항서 비행기 2대 충돌",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 17:59 KST",
+  "source": "CBS News·NBC News·The New York Times 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxNakhTTTA1UDRTYkpGUWgwR3hLUXNEVk5OdUlhMzZjZmpqYUdSU09RXzI5cFRDcllnMGwyUWtKcFRlUzA1VW96bUtRZXlza2NuMWNySWQ1bnM5bnA0cG9rSk9WMzJ1WXdUOWJCNHFBUDIyUmRVeGRVeWtNcFdXbzZqTFZfVQ",
+    "related": [
+      [
+        "At Least 3 Injured in Plane Collision at J.F.K.",
+        "The New York Times"
+      ],
+      [
+        "Two planes collide on JFK airport tarmac; minor injuries reported",
+        "NBC News"
+      ],
+      [
+        "OFFICIALS: Tails of two planes collide at U.S. airport, 3 people injured",
+        "KCRA"
+      ],
+      [
+        "At Least 2 Injured in Plane Collision at J.F.K.",
+        "The New York Times"
+      ],
+      [
+        "Three people injured after 2 aircraft collide on taxiway at John F. Kennedy airport",
+        "CBS News"
+      ]
+    ],
+    "event_key": "us_jfk_airport_planes_collision_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "뉴욕 JFK 공항서\n[[비행기 2대]] 충돌",
+      "sub": "유도로서 꼬리 부분 부딪혀 3명 부상",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "3명"
+        }
+      ],
+      "alt": "뉴욕 JFK 공항서 비행기 2대 충돌",
+      "map": {
+        "lat": 40.6429479,
+        "lon": -73.7793734,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.6429479,
+        "lon": -73.7793734,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "지상 유도로서 충돌",
+          "d": "공항 유도로에서 비행기 2대의 꼬리 부분이 서로 부딪혔다고 당국과 외신이 밝혔습니다."
+        },
+        {
+          "t": "3명 부상 보고",
+          "d": "이번 충돌로 3명이 다쳤으며(CBS·KCRA), 경상자 발생이 보고됐다고(NBC) 외신들이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "JFK 공항 지상 유도로 충돌",
+        "비행기 2대 꼬리 접촉",
+        "부상 3명 발생"
+      ],
+      "unconfirmed": [
+        "정확한 사고 원인",
+        "한국인 탑승 및 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "KCRA",
+        "NBC News",
+        "The New York Times",
+        "2026.12.15 19:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 뉴욕 JFK 공항서 비행기 2대 충돌, 3명 부상\n\n· 공항 유도로에서 비행기 꼬리 부분이 부딪혔습니다 (CBS·KCRA)\n· 3명이 다쳤으며(CBS·KCRA), 경상자가 보고됐습니다 (NBC)\n\n출처: NYT·NBC·CBS·KCRA 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴욕 JFK 공항에서 비행기 두 대가 지상에서 충돌했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "공항 유도로에서 항공기 꼬리 부분이 서로 부딪혔습니다.",
+      "card": "map"
+    },
+    {
+      "text": "외신들은 이번 사고로 3명이 다쳤으며 경상자가 보고됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 충돌 원인과 한국인 탑승 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "뉴욕 [[JFK공항]]서\n무슨 일이?",
+  "broll": [
+    "airplane taxiway",
+    "airport terminal"
+  ],
+  "place_en": "John F. Kennedy International Airport, New York, USA"
+}
