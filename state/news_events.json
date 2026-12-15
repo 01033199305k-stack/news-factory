@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "north_korea_halts_missile_shipments_russia_2026",
-    "topic": "우크라이나 정보당국 발표 북한, 러시아행 미사일 일시 중단",
-    "slug": "2026-11-27-news-north-korea-halts-missile-shipments-russia-2026",
-    "cluster": "CBMigwFBVV95cUxQUEM2R0dja3hJVDdrQzVtTk1iWmtXUU9rNlRkSldEcXlIWERsMDZBMGNNYkY2ZkdyN0xZWWpyU01GQWFIMVl6OUR2Z3drdTBucEJRLXQ5MWo0TUpMQXRTOGJqXzMwNVNaOUFRTWl3WkdOLUtmMEtZRlJiQkZfYm9WY3dsOA",
-    "badge": "breaking",
-    "at": 1795723692.3468843,
-    "country": "북한",
-    "category": "국제"
-  },
-  {
     "event_key": "saudi_oil_facility_strike_2026",
     "topic": "사우디 정유시설 피격으로 1명 사망 원유 공급 불안에 유가 급등",
     "slug": "2026-11-27-news-saudi-oil-facility-strike-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797314805.107375,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "yeongdeungpo_bus_multi_collision",
+    "topic": "서울 영등포서 시내버스 등 8중 추돌 사고 발생",
+    "slug": "2026-12-15-news-yeongdeungpo-bus-multi-collision",
+    "cluster": "CBMieEFVX3lxTFAwbEpWTmd5bnJTVEYzb3QwZVY5TEptU2g0QjRHZU5OR29QRGNOWWxkNzVSbWFyTVFpOE1XNTZqY1lROU5YeWxqSGJmUUl3Qm9jU1hYMEtCT3JWdXVXS1RVNkhYR1BZSmU2Q2VkZm55WGlfdi1SZVYzd9IBeEFVX3lxTFBTUk9pWGRGMnpRZE5tTnJCU3A5QTRHRmRoenpUUEtzdEYyZWI4cWlsSVAzdnNORFJIRzVQcXdhbXdDTnA2NnJwcW9GSW9MUlpPcWNHZU1KZnBQQzFhYWd4d2F5U3Y3Q3RyWkdXMTdpOEtUbGctcmVYYw",
+    "badge": "breaking",
+    "at": 1797318394.1662104,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]

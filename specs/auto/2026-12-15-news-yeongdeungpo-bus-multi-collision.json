@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-15-news-yeongdeungpo-bus-multi-collision",
+  "topic": "서울 영등포서 시내버스 등 8중 추돌 사고 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 14:57 KST",
+  "source": "MBC 뉴스·YTN·경기일보 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMieEFVX3lxTFAwbEpWTmd5bnJTVEYzb3QwZVY5TEptU2g0QjRHZU5OR29QRGNOWWxkNzVSbWFyTVFpOE1XNTZqY1lROU5YeWxqSGJmUUl3Qm9jU1hYMEtCT3JWdXVXS1RVNkhYR1BZSmU2Q2VkZm55WGlfdi1SZVYzd9IBeEFVX3lxTFBTUk9pWGRGMnpRZE5tTnJCU3A5QTRHRmRoenpUUEtzdEYyZWI4cWlsSVAzdnNORFJIRzVQcXdhbXdDTnA2NnJwcW9GSW9MUlpPcWNHZU1KZnBQQzFhYWd4d2F5U3Y3Q3RyWkdXMTdpOEtUbGctcmVYYw",
+    "related": [
+      [
+        "서울 영등포서 시내버스 등 8중 추돌사고‥1명 심정지·2명 부상",
+        "MBC 뉴스"
+      ],
+      [
+        "[속보]영등포청과시장 인근서 버스 등 8중 추돌…오토바이 운전자 심정지",
+        "경향신문"
+      ],
+      [
+        "영등포시장 인근 시내버스 등 추돌사고...1명 심정지",
+        "YTN"
+      ],
+      [
+        "유리창 깨진 버스",
+        "뉴시스"
+      ],
+      [
+        "[속보] 영등포청과시장 인근 시내버스 등 5중 추돌…1명 심정지",
+        "경기일보"
+      ]
+    ],
+    "event_key": "yeongdeungpo_bus_multi_collision"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "서울 영등포서 시내버스 등\n[[8중 추돌]] 사고 발생",
+      "sub": "오토바이 운전자 등 사상자가 발생했습니다",
+      "chips": [
+        {
+          "k": "추돌 규모",
+          "v": "8중 추돌"
+        },
+        {
+          "k": "부상자",
+          "v": "2명"
+        }
+      ],
+      "alt": "서울 영등포서 시내버스 등 8중 추돌 사고 발생",
+      "map": {
+        "lat": 37.5262,
+        "lon": 126.8959,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n서울 영등포구",
+      "video_only": true,
+      "map": {
+        "lat": 37.5262,
+        "lon": 126.8959,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "서울 영등포구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 장소",
+          "d": "영등포청과시장 인근에서 시내버스를 포함한 다중 추돌 사고가 일어났습니다 (경향신문·MBC)."
+        },
+        {
+          "t": "인명 피해",
+          "d": "오토바이 운전자 1명이 심정지 상태이며 2명이 다쳤습니다 (MBC·경향신문)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "버스 등 8중 추돌사고 발생 (MBC·경향신문)",
+        "1명 심정지 및 2명 부상 (MBC)"
+      ],
+      "unconfirmed": [
+        "정확한 사고 원인",
+        "추가 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "MBC 뉴스",
+        "YTN",
+        "경기일보",
+        "경향신문",
+        "뉴시스",
+        "2026.12.15 16:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 서울 영등포서 시내버스 등 8중 추돌 사고 발생\n\n· 영등포청과시장 인근에서 시내버스를 포함한 다중 추돌 사고가 일어났습니다 (경향신문·MBC)\n· 오토바이 운전자 1명이 심정지 상태이며 2명이 다쳤습니다 (MBC·경향신문)\n\n출처: MBC·경향신문·YTN·뉴시스·경기일보 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "서울 영등포 영등포청과시장 인근에서 시내버스를 포함한 8중 추돌 사고가 일어났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "MBC 등 국내 매체는 이번 사고로 오토바이 운전자 1명이 심정지 상태에 빠지고 2명이 부상했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 원인은 아직 조사 중입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "영등포시장에서\n[[8중 추돌]] 사고",
+  "broll": [
+    "city street traffic accident",
+    "emergency ambulance night"
+  ],
+  "place_en": "Yeongdeungpo-gu, Seoul, South Korea"
+}
