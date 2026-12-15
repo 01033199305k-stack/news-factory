@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "indonesia_mine_flood_2026",
-    "topic": "인니 불법 금광서 침수 사고",
-    "slug": "2026-11-26-news-indonesia-mine-flood-2026",
-    "cluster": "CBMiW0FVX3lxTFBaQkl0UXBneHNlcGtoQlJLdjM4T3VYQUxxbFJXWERXeWJHZHgzNWc2VXkzQzFwb3JxQ1JvN0pjVlB0MUlJNEtTc2xMX2dzd2J5SVlrOHhPemlGXzA",
-    "badge": "breaking",
-    "at": 1795688193.058031,
-    "country": "인도네시아",
-    "category": "재난"
-  },
-  {
     "event_key": "norse_atlantic_suspends_flights_2026",
     "topic": "노스 아틀란틱 항공 전편 운항 중단",
     "slug": "2026-11-26-news-norse-atlantic-suspends-flights-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797296823.4819157,
     "country": "모로코",
     "category": "국제"
+  },
+  {
+    "event_key": "brazil_indigenous_leader_raoni_dies_2026",
+    "topic": "아마존 환경 보호 앞장선 원주민 지도자 별세",
+    "slug": "2026-12-15-news-brazil-indigenous-leader-raoni-dies-2026",
+    "cluster": "CBMitAFBVV95cUxNYVZ1aUxNQzJsSXJ5Z2ZIVmxPYTlOaU1Fa0pDaWl0Q0JZVWpXeFVvYzNfOWdEYjdDZ0pGbXFuNHhFeGZEdGRZUlVRU3VIOTdoMjcyNkNxUjc3NXRSa1E5d002WEVYSEQ0eExmb0N2emN1ZjdCVTVrNmU2c2tycWd1ajJHV1ZhNUZSNVd5Q1RrZURVOEtNVVNvNEJ1LW83MnVraVo2aGJzeHAwdExaYncyX255ZWI",
+    "badge": "breaking",
+    "at": 1797303990.4176548,
+    "country": "브라질",
+    "category": "기타 사건"
   }
 ]

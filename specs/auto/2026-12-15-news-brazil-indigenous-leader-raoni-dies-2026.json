@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-15-news-brazil-indigenous-leader-raoni-dies-2026",
+  "topic": "아마존 환경 보호 앞장선 원주민 지도자 별세",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 10:29 KST",
+  "source": "NPR·Reuters·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitAFBVV95cUxNYVZ1aUxNQzJsSXJ5Z2ZIVmxPYTlOaU1Fa0pDaWl0Q0JZVWpXeFVvYzNfOWdEYjdDZ0pGbXFuNHhFeGZEdGRZUlVRU3VIOTdoMjcyNkNxUjc3NXRSa1E5d002WEVYSEQ0eExmb0N2emN1ZjdCVTVrNmU2c2tycWd1ajJHV1ZhNUZSNVd5Q1RrZURVOEtNVVNvNEJ1LW83MnVraVo2aGJzeHAwdExaYncyX255ZWI",
+    "related": [
+      [
+        "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
+        "The Washington Post"
+      ],
+      [
+        "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+        "The New York Times"
+      ],
+      [
+        "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+        "NPR"
+      ],
+      [
+        "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+        "The Guardian"
+      ],
+      [
+        "Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle",
+        "Reuters"
+      ]
+    ],
+    "event_key": "brazil_indigenous_leader_raoni_dies_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아마존 환경 보호 앞장선\n[[원주민 지도자]] 별세",
+      "sub": "아마존 보호 운동 이끈 추장 향년 94세로 사망",
+      "chips": [
+        {
+          "k": "향년",
+          "v": "94세"
+        },
+        {
+          "k": "대상",
+          "v": "원주민 지도자"
+        }
+      ],
+      "alt": "아마존 환경 보호 앞장선 원주민 지도자 별세",
+      "map": {
+        "lat": -10.3333333,
+        "lon": -53.2,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "브라질"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "브라질",
+      "video_only": true,
+      "map": {
+        "lat": -10.3333333,
+        "lon": -53.2,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "브라질"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "아마존 보호",
+          "d": "아마존 열대우림 보호와 원주민 권리 옹호에 앞장섰다고 워싱턴포스트 등이 보도했습니다."
+        },
+        {
+          "t": "투병 생활",
+          "d": "암 투병 끝에 향년 94세를 일기로 사망했습니다 (로이터·NPR)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "아마존 원주민 지도자 라오니 추장 사망",
+        "향년 94세"
+      ],
+      "unconfirmed": [
+        "장례 절차 및 추후 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "NPR",
+        "Reuters",
+        "The Guardian",
+        "The New York Times",
+        "The Washington Post",
+        "2026.12.15 12:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아마존 환경 보호 앞장선 원주민 지도자 별세\n\n· 아마존 열대우림 보호와 원주민 권리 옹호에 앞장섰습니다 (워싱턴포스트·뉴욕타임스)\n· 암 투병 끝에 향년 94세를 일기로 사망했습니다 (로이터·NPR)\n\n출처: 워싱턴포스트·뉴욕타임스·NPR·가디언·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아마존 열대우림 보호에 앞장섰던 원주민 지도자가 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신들은 라오니 추장이 암 투병 끝에 향년 94세를 일기로 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "고인은 아마존 환경 보호 운동을 전 세계로 알리고 원주민 권리를 지켜왔습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "아마존 지킨\n[[원주민 추장]]의 별세",
+  "broll": [
+    "amazon rainforest aerial",
+    "indigenous leader portrait"
+  ],
+  "place_en": "Brazil"
+}
