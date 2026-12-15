@@ -67582,5 +67582,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797335141
+  },
+  {
+    "slug": "2026-12-15-news-india-west-bengal-coal-mine-explosion-trapped-2026",
+    "event_ms": 1797340920000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 인도 탄광 폭발로 최소 50명 매몰\n\n· 인도 웨스트벵골주 탄광에서 폭발 사고 발생 (가디언·BBC)\n· 40시간 넘도록 매몰자들과 연락 닿지 않아 (로이터)\n\n출처: 가디언·BBC·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "폭발화재",
+      "인도"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18067390121532718",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg-Nr_Fls_7",
+        "kind": "carousel",
+        "at": 1797343923
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1797344066
+      },
+      "tiktok": {
+        "id": "6b214b43505406223651f22a",
+        "permalink": "",
+        "kind": "video",
+        "at": 1797344269
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797347411
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797347411
   }
 ]
