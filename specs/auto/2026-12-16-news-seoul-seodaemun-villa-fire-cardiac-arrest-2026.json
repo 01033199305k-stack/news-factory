@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-16-news-seoul-seodaemun-villa-fire-cardiac-arrest-2026",
+  "topic": "서울 서대문 빌라 화재 20대 여성 2명 심정지",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 05:52 KST",
+  "source": "KBS 뉴스·MBC 뉴스·경향신문 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiekFVX3lxTE9ONnJvY0JmWnRYNk1QVDhySVBkTG4zNUxiYzI2VjcxTDZDek5HR1pwQjZVbjhFWVBjdlc0MkgyZG1HRU1rN0JoVm1NZm10UHZhUjgzaHdnQ1dHVmtuZTJ2SWl0NDdQckxoYWJJODZvUFI4MTdSSVBfRHRn0gF6QVVfeXFMTVZEUEZQS2lVck8zSnI5SnlmVkkySlE0dWVYeWxwbUloeGh5Rk83czNZT2ZNQkszUjFUYjFhdDBiMmJGaS0xT2QzZnh5dmNqX0IzNTFzOHhZVlNZcUlFcG1FdmxabDFERldxQ1lNVVRZVldZRTdVRmtkRnc",
+    "related": [
+      [
+        "한성숙 국무총리, 서울 서대문구 주택화재 관련 긴급지시",
+        "MBC 뉴스"
+      ],
+      [
+        "[속보]서울 남가좌동 빌라에 새벽 화재…20대女 2명 심정지",
+        "동아일보"
+      ],
+      [
+        "서울 서대문구 빌라서 불…2명 심정지",
+        "KBS 뉴스"
+      ],
+      [
+        "한준호, 서대문 주택 화재에 인명구조·진화 총력 긴급 지시",
+        "연합뉴스"
+      ],
+      [
+        "새벽 서울 서대문 빌라에서 화재 …20대 여성 2명 심정지",
+        "경향신문"
+      ]
+    ],
+    "event_key": "seoul_seodaemun_villa_fire_cardiac_arrest_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "서울 서대문 빌라 [[화재]]\n20대 여성 2명 심정지",
+      "sub": "국무총리는 인명 구조와 진화에 총력을 다하라고 지시했습니다",
+      "chips": [
+        {
+          "k": "심정지",
+          "v": "2명"
+        }
+      ],
+      "alt": "서울 서대문 빌라 화재 20대 여성 2명 심정지",
+      "map": {
+        "lat": 37.5790747,
+        "lon": 126.9367861,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n서울 서대문구",
+      "video_only": true,
+      "map": {
+        "lat": 37.5790747,
+        "lon": 126.9367861,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "서울 서대문구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "새벽 시간대 불",
+          "d": "서울 서대문구 남가좌동의 빌라에서 불이 났습니다 (동아일보·경향신문)."
+        },
+        {
+          "t": "국무총리 긴급 지시",
+          "d": "국무총리는 인명 구조와 진화에 총력을 다하라고 긴급 지시를 내렸습니다 (MBC·연합뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "20대 여성 2명 심정지 (동아일보·경향신문)",
+        "국무총리 긴급 지시 (MBC·연합뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 화재 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "경향신문",
+        "동아일보",
+        "연합뉴스",
+        "2026.12.16 08:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 서울 서대문구 빌라에서 불이 나 20대 여성 2명이 심정지 상태가 되었습니다 (동아일보·KBS).\n\n· 새벽 남가좌동 빌라에서 화재가 발생했습니다 (동아일보·경향신문).\n· 국무총리는 인명 구조와 진화에 총력을 다하라고 긴급 지시했습니다 (MBC·연합뉴스).\n\n출처: MBC·동아일보·KBS·연합뉴스·경향신문 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "서울 서대문구의 한 빌라에서 불이 나 20대 여성 2명이 심정지 상태가 되었습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "새벽 남가좌동 빌라에서 화재가 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "국무총리는 인명 구조와 진화에 총력을 다하라고 긴급 지시했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 원인은 아직 알려지지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "서울 [[서대문]] 빌라\n화재 발생",
+  "broll": [
+    "fire truck night",
+    "ambulance night"
+  ],
+  "place_en": "Seodaemun-gu, Seoul, South Korea"
+}

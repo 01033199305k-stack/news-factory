@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "china_stocks_surge_beijing_support_2026",
-    "topic": "중국 증시 급등 시장 지원책 발표",
-    "slug": "2026-11-27-news-china-stocks-surge-beijing-support-2026",
-    "cluster": "CBMioAFBVV95cUxPLWxqTUV2X2RZam8zVGVSY2ZFTzRLQkxKYjdBUVJvR1dIOVlaczllTWRmay1FM3pMOHk5SlBjYkhxaDZ4YmJXbWM3NFpSRDBuWWs3T05QS2hZU2FoVzluTzJTMVFjQmhVS3B3a3ZQSXlOc0JKLV92RHZiNFZoNUlXUW5MMk1ncnpDXzVsMnhpTGx4OWpOVnpCNjlWRlJCa1Bp",
-    "badge": "brief",
-    "at": 1795774499.2049909,
-    "country": "중국",
-    "category": "경제·과학"
-  },
-  {
-    "event_key": "costa_rica_denies_entry_un_rapporteur_albanese_2026",
-    "topic": "코스타리카, UN 보고관 입국 거부 조치",
-    "slug": "2026-11-27-news-costa-rica-denies-entry-un-rapporteur-albanese-2026",
-    "cluster": "CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn",
-    "badge": "breaking",
-    "at": 1795777783.4124444,
-    "country": "코스타리카",
-    "category": "국제"
-  },
-  {
     "event_key": "us_stocks_ai_tech_rebound_2026",
     "topic": "미국 증시 반등 기술주 상승세",
     "slug": "2026-11-27-news-us-stocks-ai-tech-rebound-2026",
@@ -2998,5 +2978,25 @@
     "at": 1797372392.3852093,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "us_dow_jones_erases_2026_gains_800p_drop_2026",
+    "topic": "미 증시 다우지수 800p 폭락 2026년 상승분 반납",
+    "slug": "2026-12-16-news-us-dow-jones-erases-2026-gains-800p-drop-2026",
+    "cluster": "CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ",
+    "badge": "breaking",
+    "at": 1797376029.0473576,
+    "country": "미국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "seoul_seodaemun_villa_fire_cardiac_arrest_2026",
+    "topic": "서울 서대문 빌라 화재 20대 여성 2명 심정지",
+    "slug": "2026-12-16-news-seoul-seodaemun-villa-fire-cardiac-arrest-2026",
+    "cluster": "CBMiekFVX3lxTE9ONnJvY0JmWnRYNk1QVDhySVBkTG4zNUxiYzI2VjcxTDZDek5HR1pwQjZVbjhFWVBjdlc0MkgyZG1HRU1rN0JoVm1NZm10UHZhUjgzaHdnQ1dHVmtuZTJ2SWl0NDdQckxoYWJJODZvUFI4MTdSSVBfRHRn0gF6QVVfeXFMTVZEUEZQS2lVck8zSnI5SnlmVkkySlE0dWVYeWxwbUloeGh5Rk83czNZT2ZNQkszUjFUYjFhdDBiMmJGaS0xT2QzZnh5dmNqX0IzNTFzOHhZVlNZcUlFcG1FdmxabDFERldxQ1lNVVRZVldZRTdVRmtkRnc",
+    "badge": "breaking",
+    "at": 1797376044.4821103,
+    "country": "대한민국",
+    "category": "폭발·화재"
   }
 ]

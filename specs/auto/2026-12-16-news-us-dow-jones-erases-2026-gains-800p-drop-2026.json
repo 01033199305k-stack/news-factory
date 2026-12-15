@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-16-news-us-dow-jones-erases-2026-gains-800p-drop-2026",
+  "topic": "미 증시 다우지수 800p 폭락 2026년 상승분 반납",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 06:21 KST",
+  "source": "AP News·CNN·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ",
+    "related": [
+      [
+        "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
+        "CNBC"
+      ],
+      [
+        "The Dow just wiped out its 2026 gains",
+        "CNN"
+      ],
+      [
+        "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets",
+        "Yahoo Finance"
+      ],
+      [
+        "Stocks fall again on Wall Street as Big Tech remains unsteady",
+        "AP News"
+      ],
+      [
+        "Stock Market Today: Dow Erases 2026 Gains — Live Updates",
+        "WSJ"
+      ]
+    ],
+    "event_key": "us_dow_jones_erases_2026_gains_800p_drop_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 증시 [[다우지수]] 800p 폭락\n2026년 상승분 반납",
+      "sub": "엔비디아 급락과 연준 금리 불확실성에 증시가 폭락했습니다",
+      "chips": [
+        {
+          "k": "다우지수",
+          "v": "-800p"
+        }
+      ],
+      "alt": "미 증시 다우지수 800p 폭락 2026년 상승분 반납",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기술주 약세 주도",
+          "d": "엔비디아 주가가 하락하며 S&P 500과 나스닥 지수가 일제히 하락했습니다 (야후 파이낸스)."
+        },
+        {
+          "t": "금리 우려 지속",
+          "d": "연준에 대한 우려가 시장을 뒤흔들었습니다 (야후 파이낸스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "다우지수 약 800p 급락 (CNBC)",
+        "2026년 주가 상승분 소멸 (CNN·WSJ)"
+      ],
+      "unconfirmed": [
+        "향후 연준 금리 결정 방향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNBC",
+        "CNN",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.16 08:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 다우지수가 800포인트 가까이 급락하며 2026년 상승분을 모두 반납했습니다 (CNBC·CNN).\n\n· 엔비디아 등 주요 기술주 약세와 연준 금리 우려가 증시를 눌렀습니다 (야후 파이낸스).\n· S&P 500과 나스닥 지수도 일제히 하락세를 보였습니다 (야후 파이낸스·AP).\n\n이번 미국 증시 하락세, 어떻게 보십니까?\n\n출처: CNBC·CNN·야후 파이낸스·AP·WSJ 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴욕증시의 다우지수가 800포인트 가까이 급락하며 2026년 상승분을 모두 반납했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "야후 파이낸스는 엔비디아 주가 하락과 연준 관련 우려가 증시를 눌렀다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "S&P 500과 나스닥 지수도 일제히 약세를 나타냈습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 미 증시 하락세, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미 증시 [[다우지수]]\n800p 폭락 이유",
+  "broll": [
+    "stock exchange screen",
+    "wall street sign"
+  ],
+  "place_en": "New York, USA"
+}
