@@ -67327,5 +67327,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797310762
+  },
+  {
+    "slug": "2026-12-15-news-california-supreme-court-death-row-2026",
+    "event_ms": 1797302160000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미 캘리포니아 대법원, 주지사의 사형수 감형 추진 제동\n\n· 캘리포니아 대법원이 주지사의 사형수 감형에 제동을 걸었습니다 (CNN)\n· 대법원은 주지사가 찬성 표 1표가 부족한 상태라고 밝혔습니다 (CNN)\n\n출처: CNN·Politico 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18148675603594331",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dg9PXHrjsJR",
+        "kind": "carousel",
+        "at": 1797311243
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1797311466
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+        "at": 1797311579
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797315945
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797315945
   }
 ]
