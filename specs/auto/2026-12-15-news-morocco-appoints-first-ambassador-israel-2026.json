@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-15-news-morocco-appoints-first-ambassador-israel-2026",
+  "topic": "모로코, 이스라엘에 첫 대사 공식 임명",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 07:17 KST",
+  "source": "BBC·Bloomberg.com·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFBpSVgyWEdDZk9zOGV5bWRyZ2QxWG8zT0YzcXZVLUFjN3FYWmJVWWFYeWsxSFUzN1FNejhCNEl0X25zTkZ2ZWF2UHpBVnF2T2dfbkNjUmV4WUphblE",
+    "related": [
+      [
+        "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+        "BBC"
+      ],
+      [
+        "Firefighters work to rescue people trapped in Jerusalem high-rise fire; 70-year-old woman seriously hurt",
+        "The Times of Israel"
+      ],
+      [
+        "Morocco appoints first ambassador to Israel to deepen ties",
+        "The Guardian"
+      ],
+      [
+        "Morocco Names First Ambassador to Israel in Latest Boost to Ties",
+        "Bloomberg.com"
+      ],
+      [
+        "King of Morocco announces first appointment of official ambassador to Israel",
+        "The Jerusalem Post"
+      ]
+    ],
+    "event_key": "morocco_appoints_first_ambassador_israel_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "모로코, [[이스라엘]]에\n첫 대사 공식 임명",
+      "sub": "양국 외교 관계 강화를 위한 조치입니다",
+      "chips": [],
+      "alt": "모로코, 이스라엘에 첫 대사 공식 임명",
+      "map": {
+        "lat": 34.0218454,
+        "lon": -6.8408929,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "모로코"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "모로코\n라바트",
+      "video_only": true,
+      "map": {
+        "lat": 34.0218454,
+        "lon": -6.8408929,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "라바트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "첫 공식 대사 임명",
+          "d": "모로코 국왕이 이스라엘 주재 첫 공식 대사 임명을 발표했다고 외신들이 전했습니다."
+        },
+        {
+          "t": "외교 관계 강화",
+          "d": "양국 간 관계를 한층 더 확대하기 위한 조치로 풀이됩니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "모로코 이스라엘 주재 대사 임명",
+        "양국 공식 외교 관계 확대"
+      ],
+      "unconfirmed": [
+        "대사 현지 부임 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Bloomberg.com",
+        "The Guardian",
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "2026.12.15 10:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 모로코가 이스라엘 주재 첫 대사를 공식 임명했습니다.\n\n· 모로코가 이스라엘 주재 첫 대사를 임명했다고 발표했습니다 (BBC·블룸버그·예루살렘포스트)\n· 양국 간 외교 관계를 한층 강화하기 위한 조치입니다 (가디언·블룸버그)\n\n이번 대사 임명이 중동 정세에 어떤 영향을 미칠 것으로 보십니까?\n출처: BBC·가디언·블룸버그·예루살렘포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "모로코가 이스라엘 주재 첫 대사를 공식 임명했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외교 관계 강화를 위한 대사 임명이 발표되었습니다.",
+      "card": "map"
+    },
+    {
+      "text": "외신들은 모로코 국왕이 이스라엘과의 관계 확대를 위해 이번 결정을 내렸다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "새 대사의 현지 부임 일정은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 대사 임명 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[모로코]]가 이스라엘에\n대사를 보낸 이유",
+  "broll": [
+    "embassy building flag",
+    "diplomatic meeting handshake"
+  ],
+  "place_en": "Rabat, Morocco"
+}
