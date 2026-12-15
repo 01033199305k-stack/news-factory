@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "new_zealand_election_final_count",
-    "topic": "뉴질랜드 최종 개표 결과 여당 과반 의석 상실",
-    "slug": "2026-11-27-news-new-zealand-election-final-count",
-    "cluster": "CBMiuwFBVV95cUxPcFJqbEVQNWVCSWlBVEdnUXJlWHgwV3pmUjRGZ254NjNIcGgtSHU0NkVsemlWUnFjZWlJa3BLY01sTDN3djdCS0ZYU2dvcGV0U0I5NUh4MDV2NU5ya0V1WS1BUkJRSGRtNnIxUlRqc3ZFOXBycWJITFh5cnB3WEtsa1B1REFtMDlkMmFYdlBLTEFKSjNvWGZ4SmtEMl9RMzRNbFdCS25kbHF4eVhGeGs5OW1Rb2FGcUhWcVJV",
-    "badge": "brief",
-    "at": 1795745501.7662845,
-    "country": "뉴질랜드",
-    "category": "국제"
-  },
-  {
     "event_key": "ukraine_russia_attack_2026",
     "topic": "우크라이나 전력망 겨냥해 러시아 대규모 공습 임박",
     "slug": "2026-11-27-news-ukraine-russia-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797343873.4893794,
     "country": "인도",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "trump_media_merger_tae_technologies_nuclear_fusion_2026",
+    "topic": "트럼프 미디어 핵융합 기업과 합병 논의",
+    "slug": "2026-12-15-news-trump-media-merger-tae-technologies-nuclear-fusion-2026",
+    "cluster": "CBMilwFBVV95cUxQUzlUNlBEX3lVV2xMekpUZXhsd3BUb2V4b21ubVlpemR6VzlyUV9rMlZsYzVCbmdWZ1Y0ZWVlOHhPQkhfSHQzVlgzWDIwMHU4VVJxZE8xaUR1VzZGdDl6b0RYaVJwck1OTnV2U2V1WndDT3NmNl9yM0tibGxaRVZtUmJDelJXQURjeUpVekExZTRZRmJ0TFc00gGcAUFVX3lxTFBRaXE4dXYySE5kUnVSNmg0YnVWLXFKTFRsMnNOdldyMXdfb0lwcVg1cU9iZ3ZyRUJRc2Rma2RxcEZxUDlmZFRZTkJyUGhvNGVLWG5QUzBHM2tKNE02S1hGY3FaVVdCdEh0SVV4WHUxOXFNcjg3elN4NGVUUFA0b1Aybm12YnVfYkRuOHoxYkl4V3R4UGh2bnE2Q2t1OA",
+    "badge": "breaking",
+    "at": 1797351425.3745482,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
