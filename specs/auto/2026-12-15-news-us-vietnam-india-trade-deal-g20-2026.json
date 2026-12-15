@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-15-news-us-vietnam-india-trade-deal-g20-2026",
+  "topic": "미국, G20서 베트남·인도와 무역 협정 체결",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 13:05 KST",
+  "source": "BBC·Bloomberg·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFBNUEdXaTJ4bWxuVlBFckVzanFucEgxdlRuQTZSMmhWUVg4RTF5QWFvQ1VKNGNnM09GcTBITlBodkpFSHh3ZDFTazhkdG8yVy1NRVRfVlExdXdiODQ",
+    "related": [
+      [
+        "US signs trade deals with Vietnam and India at G20",
+        "BBC"
+      ],
+      [
+        "Trump, Vietnamese President Lam sign trade agreement",
+        "The Hindu"
+      ],
+      [
+        "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods",
+        "Bloomberg"
+      ],
+      [
+        "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade pact",
+        "Reuters"
+      ],
+      [
+        "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light",
+        "Yahoo Finance"
+      ]
+    ],
+    "event_key": "us_vietnam_india_trade_deal_g20_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국, G20서 베트남·인도와\n[[무역 협정]] 체결",
+      "sub": "미국산 상품 관세 인하 합의",
+      "chips": [
+        {
+          "k": "체결",
+          "v": "베트남·인도"
+        }
+      ],
+      "alt": "미국, G20서 베트남·인도와 무역 협정 체결",
+      "map": {
+        "lat": 21.0283334,
+        "lon": 105.854041,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "베트남"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "베트남\n하노이",
+      "video_only": true,
+      "map": {
+        "lat": 21.0283334,
+        "lon": 105.854041,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "하노이"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "관세 인하",
+          "d": "미국산 상품에 대한 관세가 인하됐습니다 (블룸버그·BBC)."
+        },
+        {
+          "t": "보잉 계약",
+          "d": "베트남은 보잉과의 계약 및 트럼프 타워 승인을 발표했습니다 (로이터)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국·베트남·인도 무역 협정 체결",
+        "미국산 상품 관세 인하"
+      ],
+      "unconfirmed": [
+        "이해충돌 여부 및 세부 이행 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Bloomberg",
+        "Reuters",
+        "The Hindu",
+        "Yahoo Finance",
+        "2026.12.15 13:56 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국이 G20 정상회의에서 베트남, 인도와 무역 협정을 체결했습니다\n\n· 미국산 상품에 대한 관세가 인하됐습니다 (블룸버그·BBC)\n· 베트남은 보잉 계약과 트럼프 타워 승인을 발표했습니다 (로이터)\n\n이번 무역 협정 체결에 대해 어떻게 생각하십니까?\n출처: BBC·로이터·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국이 G20 정상회의에서 베트남 및 인도와 새로운 무역 협정을 체결했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 협정으로 미국산 상품에 대한 관세가 인하된다고 블룸버그 통신이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "베트남은 보잉사와의 계약 및 트럼프 타워 건설 승인을 함께 발표했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 이행 일정과 조건은 아직 완전히 공개되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 무역 협정 체결을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국이 G20서 체결한\n[[무역 협정]]의 내용은?",
+  "broll": [
+    "stock exchange screen",
+    "cargo ship sea"
+  ],
+  "place_en": "Hanoi, Vietnam"
+}

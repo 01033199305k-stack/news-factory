@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "iranian_drone_attack_kuwait_italians_2026",
-    "topic": "쿠웨이트서 이란 공격으로 이탈리아인 2명 숨져",
-    "slug": "2026-11-26-news-iranian-drone-attack-kuwait-italians-2026",
-    "cluster": "CBMijAFBVV95cUxQNUdlenhjamNKTzFaUG9EMVdzb0wwbmlNd1dYLU15Q2xDWDVuYVN6cWtrZlUyRTMxeGdKbVMzaXh0SXNRS1RGUUd1bnhIS3dtYXpLTi1BQkJjSm5SaUhWcENBTlRyZ2dlNEFnbUFOWkdxYlBYUC1sN2NUR0pDc2hDNjR3SF91ODVpOHRCUw",
-    "badge": "breaking",
-    "at": 1795709278.6180186,
-    "country": "쿠웨이트",
-    "category": "국제"
-  },
-  {
     "event_key": "congo_ebola_cases_exceed_12000_2026",
     "topic": "콩고 에볼라 확진 1만 2천 건 의료진 대피로 대응 비상",
     "slug": "2026-11-26-news-congo-ebola-cases-exceed-12000-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797307757.1385725,
     "country": "사우디아라비아",
     "category": "국제"
+  },
+  {
+    "event_key": "us_vietnam_india_trade_deal_g20_2026",
+    "topic": "미국, G20서 베트남·인도와 무역 협정 체결",
+    "slug": "2026-12-15-news-us-vietnam-india-trade-deal-g20-2026",
+    "cluster": "CBMiW0FVX3lxTFBNUEdXaTJ4bWxuVlBFckVzanFucEgxdlRuQTZSMmhWUVg4RTF5QWFvQ1VKNGNnM09GcTBITlBodkpFSHh3ZDFTazhkdG8yVy1NRVRfVlExdXdiODQ",
+    "badge": "breaking",
+    "at": 1797310591.4964693,
+    "country": "베트남",
+    "category": "경제·과학"
   }
 ]
