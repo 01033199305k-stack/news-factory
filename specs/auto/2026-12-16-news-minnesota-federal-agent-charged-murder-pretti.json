@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-16-news-minnesota-federal-agent-charged-murder-pretti",
+  "topic": "미 연방 요원, 시위대 총격 살해 혐의 기소 미네소타주 검찰",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 04:50 KST",
+  "source": "BBC·CNN·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijgFBVV95cUxPalZwLTJCV3BLcnU3a25xbE0wZVZTRVNWZ2JQOTlKWGtZbGJ6Z2xIOEVhSldRZllsUm5FZmVzOTFXd3lXTV9ZR0V6c3FmUnBUMmNjXzd1cmZka0tnV3k3Wi0zV1NhLXRESUhNWlU0a1BrREFBdVp3SG44LWI2RFVwdmJRaktFNHNPT2pqaWp3",
+    "related": [
+      [
+        "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+        "The Guardian"
+      ],
+      [
+        "Border Patrol agent charged with murder in killing of Alex Pretti",
+        "5 EYEWITNESS NEWS"
+      ],
+      [
+        "Alex Pretti Was a Nurse and Legal Gun Owner Who Had Protested ICE",
+        "The New York Times"
+      ],
+      [
+        "Federal agent charged in the shooting death of Minnesota protester Alex Pretti",
+        "CNN"
+      ],
+      [
+        "US immigration agent Jesus Ochoa charged with murder over killing of Alex Pretti in Minneapolis",
+        "BBC"
+      ]
+    ],
+    "event_key": "minnesota_federal_agent_charged_murder_pretti"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 연방 요원, [[시위대]] 총격 살해 혐의 기소\n미네소타주 검찰",
+      "sub": "숨진 알렉스 프레티는 간호사이자 총기 소유자였습니다",
+      "chips": [
+        {
+          "k": "혐의",
+          "v": "살인"
+        }
+      ],
+      "alt": "미 연방 요원, 시위대 총격 살해 혐의 기소 미네소타주 검찰",
+      "map": {
+        "lat": 44.9772995,
+        "lon": -93.2654692,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n미니애폴리스",
+      "video_only": true,
+      "map": {
+        "lat": 44.9772995,
+        "lon": -93.2654692,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미니애폴리스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기소된 요원",
+          "d": "국경순찰대 소속 헤수스 오초아가 기소됐습니다 (가디언·BBC)"
+        },
+        {
+          "t": "희생자 신원",
+          "d": "숨진 알렉스 프레티는 간호사이자 ICE 반대 시위에 참여했던 총기 소유자였습니다 (뉴욕 타임스)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "살인 혐의 기소 (가디언·CNN·BBC)",
+        "연방 요원 헤수스 오초아 (BBC)",
+        "희생자 알렉스 프레티 (가디언·CNN·BBC)"
+      ],
+      "unconfirmed": [
+        "정확한 사건 경위 및 동기",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "5 EYEWITNESS NEWS",
+        "BBC",
+        "CNN",
+        "The Guardian",
+        "The New York Times",
+        "2026.12.16 07:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 연방 요원이 시위대를 총격 살해한 혐의로 기소됐습니다\n\n· 국경순찰대 소속 헤수스 오초아가 살인 혐의로 기소됐습니다 (가디언·BBC)\n· 숨진 알렉스 프레티는 간호사이자 ICE 반대 시위에 참여했던 총기 소유자였습니다 (뉴욕 타임스)\n\n출처: 가디언·CNN·BBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 연방 요원이 시위대를 총격 살해한 혐의로 기소됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미네소타주 검찰은 국경순찰대 소속 헤수스 오초아를 살인 혐의로 재판에 넘겼습니다.",
+      "card": "points"
+    },
+    {
+      "text": "뉴욕 타임스는 사망한 알렉스 프레티가 간호사이자 총기 소유자였다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사건 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미 연방 요원이\n[[시위대]]를 살해한 이유",
+  "broll": [
+    "courtroom exterior",
+    "police car street"
+  ],
+  "place_en": "Minneapolis, Minnesota, United States"
+}

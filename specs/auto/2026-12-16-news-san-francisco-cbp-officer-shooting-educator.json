@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-16-news-san-francisco-cbp-officer-shooting-educator",
+  "topic": "샌프란시스코서 비번 요원 총격에 여성 사망 경찰 조사 착수",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 05:39 KST",
+  "source": "CBS News·The Guardian·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilAFBVV95cUxNQ0M4S3pIWEJDNWd1bGNfa1p2aE5hYWc5QWRDeU1hN056ZHlTT1JjRWU3QUVkTjA0TEpfMUZrUEhMWUtTbGdLU1pwcDE3LXhiVG5Na1k0VHJrWWstSnk5UzJGRENpQXdyRkdrVl9jLXNKY3N6X0JaQ1NyelhZbDBoZGlneXZpakg4UWk4cTVmelZQVEtT",
+    "related": [
+      [
+        "San Franciscans demand answers after educator shot dead by off-duty CBP officer",
+        "The Guardian"
+      ],
+      [
+        "Off-duty Border Patrol officer said he feared for his life before fatally shooting woman in SF",
+        "KCRA"
+      ],
+      [
+        "Driver shot by federal agent in San Francisco shouted death threats, video shows",
+        "The Washington Post"
+      ],
+      [
+        "Olivia Kim Quinn San Francisco shooting: Dashcam video shows moments leading to fatal incident",
+        "6abc Philadelphia"
+      ],
+      [
+        "Off-duty border patrol officer fatally shoots paraeducator in San Francisco road rage incident, police say",
+        "CBS News"
+      ]
+    ],
+    "event_key": "san_francisco_cbp_officer_shooting_educator"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "샌프란시스코서 [[비번 요원]] 총격에 여성 사망\n경찰 조사 착수",
+      "sub": "대시보드 영상에 위협적인 발언을 하는 모습이 포착됐습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "샌프란시스코서 비번 요원 총격에 여성 사망 경찰 조사 착수",
+      "map": {
+        "lat": 37.7879363,
+        "lon": -122.4075201,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n샌프란시스코",
+      "video_only": true,
+      "map": {
+        "lat": 37.7879363,
+        "lon": -122.4075201,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "샌프란시스코"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사건 정황",
+          "d": "비번인 국경순찰대 요원이 생명의 위협을 느껴 총을 쐈다고 진술했습니다 (KCRA)"
+        },
+        {
+          "t": "영상 증거",
+          "d": "대시보드 카메라 영상에서 운전자가 죽이겠다고 위협하는 모습이 확인됐습니다 (워싱턴 포스트)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "여성 1명 사망 (가디언·CBS 뉴스)",
+        "국경순찰대 비번 요원 연루 (가디언·CBS 뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 충돌 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "6abc Philadelphia",
+        "CBS News",
+        "KCRA",
+        "The Guardian",
+        "The Washington Post",
+        "2026.12.16 07:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 샌프란시스코 도로에서 비번인 연방 요원의 총격으로 여성이 숨졌습니다\n\n· 비번인 국경순찰대 요원이 생명의 위협을 느껴 총을 쐈다고 진술했습니다 (KCRA)\n· 대시보드 카메라 영상에서 운전자가 위협하는 모습이 포착됐습니다 (워싱턴 포스트)\n\n출처: 가디언·CBS 뉴스·워싱턴 포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "샌프란시스코 도로에서 비번인 연방 요원의 총격으로 여성이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS 뉴스는 국경순찰대 비번 요원이 생명의 위협을 느껴 총을 쐈다고 진술했다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "차량 블랙박스 영상에는 운전자가 위협적인 말을 하는 모습이 담겼습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사건 원인은 아직 조사 중입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "샌프란시스코 도로에서\n무슨 일이?",
+  "broll": [
+    "police lights night",
+    "roadway traffic"
+  ],
+  "place_en": "San Francisco, California, United States"
+}
