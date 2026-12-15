@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "spain_ibiza_diesel_tanker_sinking_2026",
-    "topic": "스페인 이비사 해상서 유조선 침몰로 1명 사망",
-    "slug": "2026-11-27-news-spain-ibiza-diesel-tanker-sinking-2026",
-    "cluster": "CBMiW0FVX3lxTE5WRTRreUNYeDBMMXhrMHE0ejhDOS1iN2hnTlk3SGRMNGhEbjVvZ3JVQnhTRUFqNGdUS3ZaajBmdUpUWDY3MjdrdFFWUzRqUDFESzVMaHFVQ2RNakk",
-    "badge": "breaking",
-    "at": 1795738010.2384968,
-    "country": "스페인",
-    "category": "사고"
-  },
-  {
     "event_key": "new_zealand_election_final_count",
     "topic": "뉴질랜드 최종 개표 결과 여당 과반 의석 상실",
     "slug": "2026-11-27-news-new-zealand-election-final-count",
@@ -2998,5 +2988,15 @@
     "at": 1797329412.0628176,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "india_west_bengal_coal_mine_explosion_trapped_2026",
+    "topic": "인도 탄광 폭발로 50명 이상 매몰",
+    "slug": "2026-12-15-news-india-west-bengal-coal-mine-explosion-trapped-2026",
+    "cluster": "CBMiogFBVV95cUxPNlJlbl84V3BGallUOVloWjZvaEVYSEJCZW5qZXZWNzhORHptSUlHUkdjdVJjR185d0w1ZW9lbVFOWnZ5clNxNC1jcUZ3N21SN2YtWnR1RlVaVnJNNHA2RXZ3OGtHUjZyWGd1dHNzTE94Qll2T0JPZDBkNUEwSm5VMzRTcHlMSUV6aEtJQTdZNl9UZTJFUlZMTEVQYXhRUFJYcFE",
+    "badge": "breaking",
+    "at": 1797343873.4893794,
+    "country": "인도",
+    "category": "폭발·화재"
   }
 ]

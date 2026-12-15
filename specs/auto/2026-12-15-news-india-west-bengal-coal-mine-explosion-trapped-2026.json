@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-15-news-india-west-bengal-coal-mine-explosion-trapped-2026",
+  "topic": "인도 탄광 폭발로 50명 이상 매몰",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.15 22:22 KST",
+  "source": "Al Jazeera·BBC·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiogFBVV95cUxPNlJlbl84V3BGallUOVloWjZvaEVYSEJCZW5qZXZWNzhORHptSUlHUkdjdVJjR185d0w1ZW9lbVFOWnZ5clNxNC1jcUZ3N21SN2YtWnR1RlVaVnJNNHA2RXZ3OGtHUjZyWGd1dHNzTE94Qll2T0JPZDBkNUEwSm5VMzRTcHlMSUV6aEtJQTdZNl9UZTJFUlZMTEVQYXhRUFJYcFE",
+    "related": [
+      [
+        "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+        "The Guardian"
+      ],
+      [
+        "West Bengal: Hope and anguish as Indian miners remain trapped since Sunday",
+        "BBC"
+      ],
+      [
+        "No contact with 50 miners trapped in India coal mine over 40 hours after blast",
+        "Reuters"
+      ],
+      [
+        "India’s latest coal tragedy: Why do its miners keep getting trapped?",
+        "Al Jazeera"
+      ],
+      [
+        "UAE stands in solidarity with India and offers condolences for mine explosion victims",
+        "صوت الإمارات"
+      ]
+    ],
+    "event_key": "india_west_bengal_coal_mine_explosion_trapped_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "인도 탄광 폭발로\n[[50명 이상]] 매몰",
+      "sub": "웨스트벵골주 광산서 40시간 넘게 갇혀 구조 작업 진행",
+      "chips": [
+        {
+          "k": "매몰",
+          "v": "최소 50명"
+        }
+      ],
+      "alt": "인도 탄광 폭발로 50명 이상 매몰",
+      "map": {
+        "lat": 22.9964948,
+        "lon": 87.6855882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "인도"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "인도\n웨스트벵골",
+      "video_only": true,
+      "map": {
+        "lat": 22.9964948,
+        "lon": 87.6855882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "웨스트벵골"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "탄광 폭발 사고",
+          "d": "인도 웨스트벵골주의 한 탄광에서 폭발 사고가 발생했다고 가디언과 BBC가 전했습니다."
+        },
+        {
+          "t": "40시간 이상 고립",
+          "d": "폭발 발생 후 40시간이 넘도록 갇힌 광부들과 연락이 닿지 않고 있다고 로이터가 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "탄광 폭발 발생 (가디언·BBC)",
+        "광부 50명 이상 매몰 (가디언·로이터)"
+      ],
+      "unconfirmed": [
+        "정확한 매몰 인원 및 폭발 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Reuters",
+        "The Guardian",
+        "صوت الإمارات",
+        "2026.12.15 23:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 인도 탄광 폭발로 최소 50명 매몰\n\n· 인도 웨스트벵골주 탄광에서 폭발 사고 발생 (가디언·BBC)\n· 40시간 넘도록 매몰자들과 연락 닿지 않아 (로이터)\n\n출처: 가디언·BBC·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "인도 탄광에서 폭발 사고가 발생해 광부 50명 이상이 갇혔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언과 BBC는 인도 웨스트벵골주 현장으로 구조대가 출동했다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 40시간이 넘도록 매몰된 광부들과 연락이 닿지 않고 있다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 매몰 규모와 폭발 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[탄광]] 폭발 사고\n갇힌 광부들은?",
+  "broll": [
+    "coal mine shaft",
+    "rescue team night"
+  ],
+  "place_en": "West Bengal, India"
+}
