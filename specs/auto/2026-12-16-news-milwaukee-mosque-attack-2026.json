@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-16-news-milwaukee-mosque-attack-2026",
+  "topic": "미국 밀워키 모스크서 총기 난동 발생 1명 사망·1명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 12:12 KST",
+  "source": "AP News·Al Jazeera·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisgFBVV95cUxOMXdRVGU2Ync5QjF5U0xoTW1mbXJQNVRLWWxPaWR0MHNBLUhCeTR6SjJWUUFhMVh1VHg5WG1PQzNyQllTWHFvZnFoNzZqUlFKX2h4MGRPZ1VGRXVDSnF2N1hucFhHNU5HdmIzekNOMFp1b0Y0WUlCcUIyRW5oOGJlX0tFVk1EWU1MVEtmUEhTX1cxUl9EMGIxUFlPdHg3YnpQOEVXM3Z5cHZvR0Jlc1BiZ1lB0gG3AUFVX3lxTFBpeFlFZFFOcHpqUS0xemF5ZmJnZ281NnVNSl85ZFBTQkVhMHlXQjZMak9YZXJqYWducDBYTWhES2JTNGdTWGl5SGgzOWo3X3hTWVhJTGhGa3R1ZWpnSmxUQnJnVXJ6RDhrcm1rMUJJVTVIVXlJY3pxYmZjV1BFemRtWFNac2ZucG9jRjZfZWxiTjNheXhVQTlkSTd6a0JRS1ZqVnRaWDhCUHUyNTVRVE1iVUxfV3ZQSQ",
+    "related": [
+      [
+        "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+        "Al Jazeera"
+      ],
+      [
+        "Piers Morgan: Milwaukee gunman who cited me in mosque attack was ‘sick, delusional loner’",
+        "The Guardian"
+      ],
+      [
+        "He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be",
+        "CNN"
+      ],
+      [
+        "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+        "AP News"
+      ],
+      [
+        "Thousands gather in Milwaukee for funeral of volunteer guard killed in targeted attack on mosque",
+        "TRT World"
+      ]
+    ],
+    "event_key": "milwaukee_mosque_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 밀워키 [[모스크]]서 총기 난동 발생\n1명 사망·1명 부상",
+      "sub": "타깃 공격으로 19세 용의자가 범행을 저질렀습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        },
+        {
+          "k": "부상",
+          "v": "1명"
+        }
+      ],
+      "alt": "미국 밀워키 모스크서 총기 난동 발생 1명 사망·1명 부상",
+      "map": {
+        "lat": 43.0386475,
+        "lon": -87.9090751,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n밀워키",
+      "video_only": true,
+      "map": {
+        "lat": 43.0386475,
+        "lon": -87.9090751,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "밀워키"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "19세 용의자 범행",
+          "d": "19세 남성이 밀워키의 한 모스크에서 표적 공격을 벌여 1명이 숨지고 다른 1명이 다쳤습니다 (AP통신)."
+        },
+        {
+          "t": "자원봉사자 사망",
+          "d": "공격에 맞서다 숨진 희생자는 모스크에서 활동하던 자원봉사 경비원인 것으로 확인됐습니다 (CNN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "밀워키 모스크 총기 난동",
+        "사망 1명",
+        "부상 1명",
+        "19세 용의자 범행"
+      ],
+      "unconfirmed": [
+        "정확한 범행 동기",
+        "추후 공범 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "CNN",
+        "TRT World",
+        "The Guardian",
+        "2026.12.16 14:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 밀워키 모스크서 총기 난동 발생 1명 사망·1명 부상\n\n· 19세 남성이 밀워키의 한 모스크에서 표적 공격을 벌여 1명이 숨지고 다른 1명이 다쳤습니다 (AP통신)\n· 공격에 맞서다 숨진 희생자는 모스크에서 활동하던 자원봉사 경비원인 것으로 확인됐습니다 (CNN)\n\n출처: AP통신·CNN·가디언 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 밀워키의 한 모스크에서 총기 난동이 일어나 1명이 숨지고 1명이 다쳤습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP통신은 19세 남성이 표적 공격을 벌여 사상자가 발생했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "CNN은 공격에 맞서다 숨진 희생자가 모스크의 자원봉사 경비원이라고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 밀워키\n[[모스크]]서 무슨 일이?",
+  "broll": [
+    "police tape street",
+    "ambulance night"
+  ],
+  "place_en": "Milwaukee, United States"
+}

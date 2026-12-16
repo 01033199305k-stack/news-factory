@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-16-news-asian-stocks-fall-fed-rate-hike-ai-2026",
+  "topic": "미국 기준금리 인상 우려와 인공지능 악재에 아시아 증시 일제히 급락",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 11:07 KST",
+  "source": "Bloomberg·Reuters·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ",
+    "related": [
+      [
+        "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+        "Reuters"
+      ],
+      [
+        "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap",
+        "Bloomberg"
+      ],
+      [
+        "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
+        "WSJ"
+      ],
+      [
+        "Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat",
+        "Investing.com"
+      ],
+      [
+        "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+        "KVUE"
+      ]
+    ],
+    "event_key": "asian_stocks_fall_fed_rate_hike_ai_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 기준금리 인상 우려와 [[인공지능]] 악재에\n아시아 증시 일제히 급락",
+      "sub": "월스트리트 기술주 약세 여파가 아시아 시장으로 확산됐습니다.",
+      "chips": [
+        {
+          "k": "증시",
+          "v": "일제 하락"
+        }
+      ],
+      "alt": "미국 기준금리 인상 우려와 인공지능 악재에 아시아 증시 일제히 급락",
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "일본"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "일본\n도쿄",
+      "video_only": true,
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "도쿄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "반도체주 약세",
+          "d": "인공지능 관련 우려가 겹치며 반도체 관련 종목들이 큰 폭으로 하락했습니다 (로이터·블룸버그)."
+        },
+        {
+          "t": "금리 인상 전망",
+          "d": "연방준비제도의 추가 금리 인상 전망이 시장에 부담을 주었습니다 (블룸버그·월스트리트저널)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "아시아 주요 증시 하락",
+        "인공지능 관련주 약세",
+        "미국 금리 인상 우려"
+      ],
+      "unconfirmed": [
+        "증시 하락세의 향후 지속 기간",
+        "중앙은행의 추가 통화정책 방향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg",
+        "Investing.com",
+        "KVUE",
+        "Reuters",
+        "WSJ",
+        "2026.12.16 14:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 기준금리 인상 우려와 인공지능 악재에 아시아 증시 일제히 급락\n\n· 인공지능 관련 우려가 겹치며 반도체 관련 종목들이 큰 폭으로 하락했습니다 (로이터·블룸버그)\n· 연방준비제도의 추가 금리 인상 전망이 시장에 부담을 주었습니다 (블룸버그·월스트리트저널)\n\n여러분은 미국의 추가 금리 인상 가능성이 글로벌 경제에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: 로이터·블룸버그·월스트리트저널 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 기준금리 인상 우려와 인공지능 악재에 아시아 증시가 일제히 급락했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터통신은 인공지능 관련 우려가 겹치며 주요 기술주와 반도체 종목들이 큰 폭으로 내렸다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "블룸버그는 연방준비제도의 추가 금리 인상 전망이 시장에 부담을 주었다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "증시 하락세가 앞으로 얼마나 이어질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 미국의 추가 금리 인상 가능성이 글로벌 경제에 어떤 영향을 미칠 것으로 보십니까?",
+      "card": "ask",
+      "screen": "금리 인상 영향은?"
+    }
+  ],
+  "hook": "아시아 증시가\n[[급락한]] 이유는?",
+  "broll": [
+    "stock exchange screen",
+    "financial market chart"
+  ],
+  "place_en": "Tokyo, Japan"
+}

@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "us_thanksgiving_storm_2026",
-    "topic": "미국 추수감사절 강타한 폭풍 90만 곳 정전 및 교통대란",
-    "slug": "2026-11-28-news-us-thanksgiving-storm-2026",
-    "cluster": "CBMingFBVV95cUxQbUh0VTF0dWZxVUd5OVdTa1lndXlxU0g0WU9CSFk2YXlZWVVza3BvRDRZQ1VNcklVSFFPVG5sQlRERFl4dHNYdEllamsweWRGRkdZMTU4SXFJalM1SkxYaDkwVmRBVzI5Uk51NDdnQ0pyWGNXQkZVMWoyZHZuekFKazVzbUthNkVsR2k2U1hYY2MtZ2c5X05MMngxOFMwUQ",
-    "badge": "breaking",
-    "at": 1795795898.7439635,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
-    "event_key": "kenya_cult_leader_conviction_2026",
-    "topic": "케냐 사이비 종교 지도자 추가 사망자 123명 관련 유죄 선고",
-    "slug": "2026-11-28-news-kenya-cult-leader-conviction-2026",
-    "cluster": "CBMisgFBVV95cUxPNV9xSXN2bGFKNC1zQ3BFWG5UTlJKSlFpRTRaR3U5akZUNFk4VVNLTlVlRmpibVc4UlJVS2MzMkp0Q3pGdm1oN1R1UFZMSkEzWldUQldVU0VLRThFNWlPUUYyOTBfMEhQMEs5ZWZnWUJxdFRFNVpVN3otUGRidXc5alJ1OTE4YmZpcUlzUDl3T1NXNDdFTE1TUU1PSjc4MmVzVU9sWFZNeHl6OXZyVVpncnVn",
-    "badge": "breaking",
-    "at": 1795799289.3356826,
-    "country": "케냐",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "russia_criminalize_ukraine_strike_info",
     "topic": "러시아, 우크라이나 공격 정보 공유 시 처벌하는 법안 추진",
     "slug": "2026-11-28-news-russia-criminalize-ukraine-strike-info",
@@ -2998,5 +2978,25 @@
     "at": 1797390539.2664614,
     "country": "우크라이나",
     "category": "국제"
+  },
+  {
+    "event_key": "asian_stocks_fall_fed_rate_hike_ai_2026",
+    "topic": "미국 기준금리 인상 우려와 인공지능 악재에 아시아 증시 일제히 급락",
+    "slug": "2026-12-16-news-asian-stocks-fall-fed-rate-hike-ai-2026",
+    "cluster": "CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ",
+    "badge": "breaking",
+    "at": 1797397583.655552,
+    "country": "일본",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "milwaukee_mosque_attack_2026",
+    "topic": "미국 밀워키 모스크서 총기 난동 발생 1명 사망·1명 부상",
+    "slug": "2026-12-16-news-milwaukee-mosque-attack-2026",
+    "cluster": "CBMisgFBVV95cUxOMXdRVGU2Ync5QjF5U0xoTW1mbXJQNVRLWWxPaWR0MHNBLUhCeTR6SjJWUUFhMVh1VHg5WG1PQzNyQllTWHFvZnFoNzZqUlFKX2h4MGRPZ1VGRXVDSnF2N1hucFhHNU5HdmIzekNOMFp1b0Y0WUlCcUIyRW5oOGJlX0tFVk1EWU1MVEtmUEhTX1cxUl9EMGIxUFlPdHg3YnpQOEVXM3Z5cHZvR0Jlc1BiZ1lB0gG3AUFVX3lxTFBpeFlFZFFOcHpqUS0xemF5ZmJnZ281NnVNSl85ZFBTQkVhMHlXQjZMak9YZXJqYWducDBYTWhES2JTNGdTWGl5SGgzOWo3X3hTWVhJTGhGa3R1ZWpnSmxUQnJnVXJ6RDhrcm1rMUJJVTVIVXlJY3pxYmZjV1BFemRtWFNac2ZucG9jRjZfZWxiTjNheXhVQTlkSTd6a0JRS1ZqVnRaWDhCUHUyNTVRVE1iVUxfV3ZQSQ",
+    "badge": "breaking",
+    "at": 1797397595.433746,
+    "country": "미국",
+    "category": "총격·테러"
   }
 ]
