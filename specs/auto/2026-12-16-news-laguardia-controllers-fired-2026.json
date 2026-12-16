@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-16-news-laguardia-controllers-fired-2026",
+  "topic": "라가디아 공항 관제사 6명 해고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 13:16 KST",
+  "source": "Reuters·The Guardian·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixAFBVV95cUxNOE1CX2ZwMXI2OWo2S3VtWUdDRWxMSUN5SHBFZVV6dmR3dU9QaEwwZ0VFUFdGeUZObzQxcmd1cXFyRlJYXzNZTnpyQUVoSjdhc25oTFMwZXgtaktUNUs3S3NMRkg5MmU2dGhFR0NaUDMyNlpYWHE4Wml6UWJ1TzBVblVkNE1WR2JaVGhTb1RUQmlXbFlvRGZjVGpiS3NHb210WG5EdTJLMWpDNE1CMHJGdFdWN0pORWtBTmtyWU1BeGlnRUYy",
+    "related": [
+      [
+        "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+        "The Guardian"
+      ],
+      [
+        "LaGuardia crash probe: 6 workers fired for timecard fraud",
+        "ABC7 New York"
+      ],
+      [
+        "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
+        "Reuters"
+      ],
+      [
+        "Six air traffic controllers fired after deadly LaGuardia collision",
+        "PIX11"
+      ],
+      [
+        "2 LaGuardia Controllers Fired for Leaving Early on Night of Deadly Crash",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "laguardia_controllers_fired_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "라가디아 공항 [[관제사]] 6명\n해고",
+      "sub": "치명적 비행기 충돌 사고 당일 조기 퇴근",
+      "chips": [
+        {
+          "k": "해고",
+          "v": "6명"
+        },
+        {
+          "k": "장소",
+          "v": "라가디아 공항"
+        }
+      ],
+      "alt": "라가디아 공항 관제사 6명 해고",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "타임카드 부정",
+          "d": "미국 교통당국은 허위 출퇴근 기록 등 근무 규정 위반을 이유로 들었습니다 (로이터)."
+        },
+        {
+          "t": "사고 연루",
+          "d": "해고된 인원 중 2명은 뉴욕 라가디아 공항의 치명적인 비행기 충돌 사고 당일에 근무를 일찍 마쳤습니다 (가디언·뉴욕타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "관제사 6명 해고",
+        "라가디아 공항 소속",
+        "타임카드 부정 및 조기 퇴근"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "사고와의 직접적 인과관계 조사 결과"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC7 New York",
+        "PIX11",
+        "Reuters",
+        "The Guardian",
+        "The New York Times",
+        "2026.12.16 16:00 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 라가디아 공항 관제사 6명, 해고 (로이터·가디언)\n\n· 치명적인 비행기 충돌 사고 당일에 관제사 2명이 조기 퇴근한 사실이 드러났습니다 (가디언·뉴욕타임스)\n· 당국은 허위 출퇴근 기록 등 타임카드 부정 징계를 내렸습니다 (ABC7 뉴욕)\n\n출처: 로이터·가디언·뉴욕타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 라가디아 공항 관제사 6명이 해고됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 비행기 충돌 사고 당일 조기 퇴근한 관제사 2명이 포함됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "당국은 허위 출퇴근 기록 등 타임카드 부정 행위를 이유로 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 해고 조치와 사고의 직접적인 연관성은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "라가디아 공항\n[[관제사]]들의 해고",
+  "broll": [
+    "airport control tower",
+    "empty control room"
+  ],
+  "place_en": "New York, USA"
+}
