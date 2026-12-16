@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-16-news-russia-ukraine-record-prisoner-swap-2026",
+  "topic": "러·우크라 역대 최대 포로 교환 진행",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 20:55 KST",
+  "source": "BBC·NBC News·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw",
+    "related": [
+      [
+        "Ukraine and Russia begin second day of biggest prisoner swap",
+        "Reuters"
+      ],
+      [
+        "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+        "NBC News"
+      ],
+      [
+        "Russia and Ukraine Swap Record Number of POWs",
+        "The New York Times"
+      ],
+      [
+        "Russia and Ukraine begin largest prisoner exchange of the war",
+        "BBC"
+      ],
+      [
+        "Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv",
+        "DW.com"
+      ]
+    ],
+    "event_key": "russia_ukraine_record_prisoner_swap_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "러·우크라 [[역대 최대]]\n포로 교환 진행",
+      "sub": "개전 이래 최대 규모 포로 교환 이틀째 이어져",
+      "chips": [],
+      "alt": "러·우크라 역대 최대 포로 교환 진행",
+      "map": {
+        "lat": 49.4871968,
+        "lon": 31.2718321,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나",
+      "video_only": true,
+      "map": {
+        "lat": 49.4871968,
+        "lon": 31.2718321,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "우크라이나"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "최대 규모 교환",
+          "d": "러시아와 우크라이나가 개전 이후 가장 큰 규모의 포로 교환을 진행 중입니다."
+        },
+        {
+          "t": "미국 측 감독",
+          "d": "미국 트럼프 측 특사단이 이번 포로 교환을 직접 감독했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러·우크라 역대 최대 포로 교환 진행",
+        "미국 특사단 감독"
+      ],
+      "unconfirmed": [
+        "정확한 포로 교환 전체 인원수"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "DW.com",
+        "NBC News",
+        "Reuters",
+        "The New York Times",
+        "2026.12.16 22:15 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 러시아와 우크라이나가 개전 후 역대 최대 규모의 포로 교환을 진행하고 있습니다.\n\n· 양국은 전쟁 시작 이래 가장 큰 규모의 포로 교환을 이틀째 이어가고 있습니다 (로이터·BBC).\n· 미국 트럼프 측 특사단이 포로 교환 과정을 직접 감독했습니다 (NBC 뉴스).\n\n이번 포로 교환이 향후 평화 협상의 물꼬를 틀 수 있을 것으로 보십니까?\n\n출처: 로이터·NBC 뉴스·뉴욕타임스·BBC·DW 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아와 우크라이나가 전쟁 시작 이후 역대 최대 규모의 포로 교환을 진행하고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 교환은 미국 측 특사의 감독 아래 이틀 연속 이루어졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "전체 교환 인원 등 구체적인 세부 사항은 아직 공개되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 대규모 포로 교환이 종전 협상으로 이어질 수 있을 것으로 보십니까?",
+      "card": "ask",
+      "screen": "협상 계기 될까?"
+    }
+  ],
+  "hook": "[[역대 최대]]\n포로 교환 시작",
+  "broll": [
+    "military bus road",
+    "diplomatic negotiation room"
+  ],
+  "place_en": "Ukraine"
+}
