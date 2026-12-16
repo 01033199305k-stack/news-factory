@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-17-news-iraq-basra-oil-tankers-drone-attack-2026",
+  "topic": "이라크 인근 해상서 유조선 2척 피격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 05:11 KST",
+  "source": "Reuters·Crude Oil Prices Today·Splash247 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijwFBVV95cUxQb3hXYkhLWXlCWVk5a0hTWURJUVdRZnlZZFJ4T2pSVUxLVjZuemhPb3F4VVpxVVRBNE1DQ2ZjNWxlT2ZnVlM3SERLYW9USHVURmhiSUdwYTFMbVlPMDZYdTdEZF9FejczMng4QjRSNDZsYUxRVjJEbGNSemVlWU1zYkUzLUZEZWo1VTlyZ0J4cw",
+    "related": [
+      [
+        "Oil Tankers Face New Threat In Northern Persian Gulf",
+        "TWZ"
+      ],
+      [
+        "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
+        "Reuters"
+      ],
+      [
+        "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
+        "Crude Oil Prices Today | OilPrice.com"
+      ],
+      [
+        "Shipping battered by fresh wave of Middle East attacks",
+        "Splash247"
+      ],
+      [
+        "Unknown Projectile Strikes Vessel East of Saudi Arabia's Ras Al-Khafji, UKMTO Reports",
+        "Yemen Online"
+      ]
+    ],
+    "event_key": "iraq_basra_oil_tankers_drone_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이라크 인근 해상서\n[[유조선 2척]] 피격",
+      "sub": "페르시아만 북부서 드론 공격을 받아 3번째 선박도 표적이 됐습니다",
+      "chips": [
+        {
+          "k": "피격 선박",
+          "v": "2척"
+        }
+      ],
+      "alt": "이라크 인근 해상서 유조선 2척 피격",
+      "map": {
+        "lat": 30.4952371,
+        "lon": 47.8090981,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이라크"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이라크\n바스라",
+      "video_only": true,
+      "map": {
+        "lat": 30.4952371,
+        "lon": 47.8090981,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "바스라"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "드론 피격 발생",
+          "d": "이라크 바스라 항구 인근 페르시아만 북부에서 유조선 2척이 드론 공격을 받았습니다 (로이터)."
+        },
+        {
+          "t": "추가 표적 확인",
+          "d": "공격받은 선박 외에 세 번째 유조선도 외해에서 표적이 된 것으로 파악됐습니다 (로이터)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "유조선 2척 드론 피격",
+        "이라크 바스라 항구 인근 해상"
+      ],
+      "unconfirmed": [
+        "공격 주체 및 배후",
+        "정확한 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Crude Oil Prices Today | OilPrice.com",
+        "Reuters",
+        "Splash247",
+        "TWZ",
+        "Yemen Online",
+        "2026.12.17 07:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이라크 바스라 항구 인근 해상에서 유조선 2척이 드론 공격을 받았습니다.\n\n· 페르시아만 북부 해상에서 유조선 2척이 드론에 피격됐습니다 (로이터)\n· 외해에서 세 번째 유조선도 공격 표적이 된 것으로 전해졌습니다 (로이터)\n· 사우디아라비아 라스 알카프지 동쪽 해상에서도 미상 발사체 타격 보고가 접수됐습니다 (UKMTO)\n\n중동 해역 유조선 드론 공격, 어떻게 생각하십니까?\n출처: 로이터·TWZ·UKMTO 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이라크 바스라 항구 인근 해상에서 유조선 2척이 드론 공격을 받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사건은 페르시아만 북부 해역에서 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 유조선 2척이 드론에 맞았으며 세 번째 선박도 표적이 됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "공격 주체와 정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "중동 해상 운송을 위협하는 이번 공격, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[페르시아만]] 유조선\n드론 피격 사건",
+  "broll": [
+    "oil tanker sea",
+    "drone danger marine"
+  ],
+  "place_en": "Basra, Iraq"
+}

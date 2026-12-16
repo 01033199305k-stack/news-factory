@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "incheon_yeongjongdo_kayak_accident",
-    "topic": "인천 영종도 바다서 카약 전복… 초등학생·아버지 극적 구조",
-    "slug": "2026-11-28-news-incheon-yeongjongdo-kayak-accident",
-    "cluster": "CBMid0FVX3lxTE9jWS13Tmo1elpJeHhZbXBhbmRpODB0bi1hZWNSdEtNRUg2V0FReVhEZlBUX2ZWS2JEVkxHMnBiYVo0c05UZHFrenJCa3otSERtMkVNU2hJM2xjOTVURmd4NDhvVjFUQWNydkNNUUpIUHdSY2tOZEIw0gF3QVVfeXFMT2lyUmM4WUpneGE4dlljQkF3SXUyVE56ejhGMzVoSzJtVG5uTUk0TFpOaU5XVVprRDlHR3NwQWt5UUVGUE4ySE9uVmQ4dFlEVFpxd1NWWV9udnA3Rk5PYmpzSndWQjZJeFJCNXZMWDBadzhIdEhHb2s",
-    "badge": "breaking",
-    "at": 1795845990.8018703,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "russia_putin_unveils_new_nuclear_submarine_2026",
     "topic": "푸틴, 극초음속 무기 탑재 신형 핵잠수함 공개",
     "slug": "2026-11-28-news-russia-putin-unveils-new-nuclear-submarine-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797451620.2951722,
     "country": "아이티",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "iraq_basra_oil_tankers_drone_attack_2026",
+    "topic": "이라크 인근 해상서 유조선 2척 피격",
+    "slug": "2026-12-17-news-iraq-basra-oil-tankers-drone-attack-2026",
+    "cluster": "CBMijwFBVV95cUxQb3hXYkhLWXlCWVk5a0hTWURJUVdRZnlZZFJ4T2pSVUxLVjZuemhPb3F4VVpxVVRBNE1DQ2ZjNWxlT2ZnVlM3SERLYW9USHVURmhiSUdwYTFMbVlPMDZYdTdEZF9FejczMng4QjRSNDZsYUxRVjJEbGNSemVlWU1zYkUzLUZEZWo1VTlyZ0J4cw",
+    "badge": "breaking",
+    "at": 1797458950.5838733,
+    "country": "이라크",
+    "category": "국제"
   }
 ]
