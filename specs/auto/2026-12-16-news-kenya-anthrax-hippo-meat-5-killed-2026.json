@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-16-news-kenya-anthrax-hippo-meat-5-killed-2026",
+  "topic": "케냐서 탄저균 감염 하마 고기 먹고 5명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 22:21 KST",
+  "source": "AP News·BBC·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0",
+    "related": [
+      [
+        "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+        "AP News"
+      ],
+      [
+        "Anthrax outbreak: Five die in Kenya after eating infected hippo meat",
+        "BBC"
+      ],
+      [
+        "12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat",
+        "People.com"
+      ],
+      [
+        "5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya",
+        "DW.com"
+      ],
+      [
+        "At least 4 dead in Kenya after eating anthrax-infected hippo",
+        "NBC News"
+      ]
+    ],
+    "event_key": "kenya_anthrax_hippo_meat_5_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[케냐]]서 탄저균 감염\n하마 고기 먹고 5명 사망",
+      "sub": "오염된 고기를 섭취한 주민 23명이 병원으로 이송됐습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "5명"
+        },
+        {
+          "k": "입원",
+          "v": "23명"
+        }
+      ],
+      "alt": "케냐서 탄저균 감염 하마 고기 먹고 5명 사망",
+      "map": {
+        "lat": -3.1507392,
+        "lon": 39.6750716,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "케냐"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "케냐\n킬리피",
+      "video_only": true,
+      "map": {
+        "lat": -3.1507392,
+        "lon": 39.6750716,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "킬리피"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "탄저균 고기 섭취",
+          "d": "케냐 킬리피 지역 주민들이 탄저균에 오염된 하마 고기를 먹고 사망했습니다 (AP·DW)."
+        },
+        {
+          "t": "12세 어린이 포함",
+          "d": "사망한 5명 가운데 12세 소녀가 포함된 것으로 확인됐습니다 (People)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "탄저균 감염 하마 고기 섭취 (AP·BBC)",
+        "주민 5명 사망·23명 입원 (AP·DW)"
+      ],
+      "unconfirmed": [
+        "감염 고기 유통 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "BBC",
+        "DW.com",
+        "NBC News",
+        "People.com",
+        "2026.12.16 23:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 케냐서 탄저균 감염 하마 고기 먹고 5명 사망\n\n· 케냐 킬리피 지역에서 탄저균에 오염된 하마 고기를 먹고 5명이 숨졌습니다 (AP·DW)\n· 오염된 고기를 섭취한 주민 23명이 병원에 이송됐습니다 (AP)\n· 사망자 가운데 12세 어린이가 포함된 것으로 확인됐습니다 (People)\n\n출처: AP·BBC·People·DW·NBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "케냐에서 탄저균에 감염된 하마 고기를 먹고 5명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "케냐 킬리피 지역에서 발생한 사건으로 5명이 사망했다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "오염된 고기를 섭취한 주민 23명도 병원에 이송됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 감염 고기 유통 경로는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[하마 고기]] 먹은 주민\n사망한 이유",
+  "broll": [
+    "hospital exterior building",
+    "ambulance night road"
+  ],
+  "place_en": "Kilifi, Kenya"
+}
