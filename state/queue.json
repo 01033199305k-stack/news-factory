@@ -29,10 +29,22 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/Dg_0KFNFcId",
         "kind": "carousel",
         "at": 1797397646
+      },
+      "youtube": {
+        "id": "Rr22QZfw22c",
+        "permalink": "https://youtube.com/shorts/Rr22QZfw22c",
+        "kind": "shorts",
+        "at": 1797401160
+      },
+      "tiktok": {
+        "id": "7719779228991966485",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7719779228991966485",
+        "kind": "video",
+        "at": 1797401292
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   },
@@ -66,10 +78,20 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/Dg_0OqLlUZH",
         "kind": "carousel",
         "at": 1797397681
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1797401170
+      },
+      "tiktok": {
+        "id": "7719779780110896404",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7719779780110896404",
+        "kind": "video",
+        "at": 1797401424
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
