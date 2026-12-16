@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-16-news-florida-daycare-raccoon-baby-death-2026",
+  "topic": "미국 플로리다 보육원서 반려 라쿤이 아기 습격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 23:08 KST",
+  "source": "BBC·CNN·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiXkFVX3lxTE9uaUxZN2tmVWtpLTBPa0lwS2ZsRUt6bFdRZW9BOGg1QV9CVjZNMk1ZMjI0bUR3WWtxTk9EaFBmTWFmb0pUYjdpb3pPT2x4UkI5cTFibGtBRS1oSVZCRUE",
+    "related": [
+      [
+        "Florida couple charged after pet raccoon kills baby at nursery",
+        "BBC"
+      ],
+      [
+        "Florida couple charged with manslaughter after pet raccoon kills baby at daycare",
+        "CNN"
+      ],
+      [
+        "Uncaged 20-pound pet raccoon kills baby at unlicensed daycare run by deputy and wife",
+        "The Independent"
+      ],
+      [
+        "Couple running unlicensed daycare arrested after baby fatally mauled by raccoon",
+        "The Guardian"
+      ],
+      [
+        "Nursery’s pet raccoon kills four-month-old baby",
+        "The Telegraph"
+      ]
+    ],
+    "event_key": "florida_daycare_raccoon_baby_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 플로리다 보육원서\n[[반려 라쿤]]이 아기 습격",
+      "sub": "영아가 숨져 부부가 기소됐습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명 (BBC·텔레그래프)"
+        }
+      ],
+      "alt": "미국 플로리다 보육원서 반려 라쿤이 아기 습격",
+      "map": {
+        "lat": 27.7567667,
+        "lon": -81.4639835,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n플로리다",
+      "video_only": true,
+      "map": {
+        "lat": 27.7567667,
+        "lon": -81.4639835,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "플로리다"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "영아 사망",
+          "d": "보육 시설에서 키우던 20파운드 크기의 반려 라쿤이 생후 4개월 아기를 공격해 숨졌습니다 (인디펜던트·텔레그래프)."
+        },
+        {
+          "t": "시설 운영 부부 체포",
+          "d": "보육 시설을 운영하던 부부가 과실치사 혐의로 기소됐습니다 (CNN·가디언)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "생후 4개월 영아 사망 (BBC)",
+        "보육원 운영 부부 과실치사 기소 (CNN)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "라쿤 공격 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "The Guardian",
+        "The Independent",
+        "The Telegraph",
+        "2026.12.17 00:14 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 플로리다주의 한 보육 시설에서 라쿤이 아기를 공격해 사망하는 사고가 발생했습니다.\n\n· 시설에서 키우던 20파운드 무게의 반려 라쿤이 생후 4개월 영아를 습격해 숨지게 했습니다 (인디펜던트·텔레그래프).\n· 보육 시설을 운영해 온 부부는 과실치사 혐의로 기소됐습니다 (CNN·가디언).\n\n출처: BBC·CNN·인디펜던트·가디언·텔레그래프 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 플로리다주의 한 보육원에서 반려 라쿤이 생후 4개월 아기를 습격해 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 무게 20파운드의 라쿤이 영아를 공격했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "시설을 운영하던 부부는 과실치사 혐의로 기소됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 알려지지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[플로리다]] 보육원서\n무슨 일이?",
+  "broll": [
+    "daycare building exterior",
+    "police car lights night"
+  ],
+  "place_en": "Florida, United States"
+}
