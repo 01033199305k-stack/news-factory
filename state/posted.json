@@ -68389,5 +68389,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797434415
+  },
+  {
+    "slug": "2026-12-16-news-kenya-anthrax-hippo-meat-5-killed-2026",
+    "event_ms": 1797427260000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 케냐서 탄저균 감염 하마 고기 먹고 5명 사망\n\n· 케냐 킬리피 지역에서 탄저균에 오염된 하마 고기를 먹고 5명이 숨졌습니다 (AP·DW)\n· 오염된 고기를 섭취한 주민 23명이 병원에 이송됐습니다 (AP)\n· 사망자 가운데 12세 어린이가 포함된 것으로 확인됐습니다 (People)\n\n출처: AP·BBC·People·DW·NBC 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "케냐"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18139500326485815",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhAyQKglVS3",
+        "kind": "carousel",
+        "at": 1797430196
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797430343
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+        "at": 1797430456
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797437919
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797437919
   }
 ]

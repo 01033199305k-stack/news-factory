@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-17-news-israeli-artillery-kills-un-peacekeepers-syria-2026",
+  "topic": "이스라엘군 포격으로 시리아서 UN 평화유지군 2명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 00:14 KST",
+  "source": "AP News·Al Jazeera·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigAFBVV95cUxPMmtmcmxOY0NiSVlUaUVsUkxLcmdEQ1Jfd3pVTEY4Y0NtbFAyeXM0OVNlUm5hNUN0Z2E4clF5N3BLOXVGZjZUR2FJMjNwUWpmM3V0WTZnRE1tX0V6RVBpYS1hNC1Ia0hIdndsSk1rQUdKQ3BJYW1uaWJuaG9VUXJJRg",
+    "related": [
+      [
+        "Israeli artillery fire kills 2 UN peacekeepers in Syria, official says",
+        "CNN"
+      ],
+      [
+        "Israeli military strike kills two UN peacekeepers at a UN facility in Syria, Israeli media reports",
+        "Reuters"
+      ],
+      [
+        "Iran war live: Israeli shelling kills two at UN Syria post",
+        "Al Jazeera"
+      ],
+      [
+        "Israel says one of its artillery shells mistakenly hit a UN facility, and other Mideast news",
+        "AP News"
+      ],
+      [
+        "Supreme Court head Amit meets with retired justices Hayut, Vogelman as potential leaders of Oct. 7 inquiry",
+        "The Times of Israel"
+      ]
+    ],
+    "event_key": "israeli_artillery_kills_un_peacekeepers_syria_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘군 포격으로\n시리아서 UN 평화유지군 [[2명]] 사망",
+      "sub": "이스라엘 측은 실수로 UN 시설을 타격했다고 밝혔습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        },
+        {
+          "k": "대상",
+          "v": "UN 평화유지군"
+        }
+      ],
+      "alt": "이스라엘군 포격으로 시리아서 UN 평화유지군 2명 사망",
+      "map": {
+        "lat": 34.6401861,
+        "lon": 39.0494106,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "시리아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "시리아",
+      "video_only": true,
+      "map": {
+        "lat": 34.6401861,
+        "lon": 39.0494106,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "시리아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "UN 시설 타격",
+          "d": "이스라엘군의 포격이 시리아 내 UN 시설을 실수로 맞혔다고 AP통신 등이 전했습니다."
+        },
+        {
+          "t": "인명 피해",
+          "d": "이번 포격으로 UN 평화유지군 2명이 숨졌다고 CNN과 알자지라 등이 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "UN 평화유지군 2명 사망 (CNN·알자지라·로이터)",
+        "이스라엘군의 실수 타격 인정 (AP)"
+      ],
+      "unconfirmed": [
+        "정확한 오인 포격 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "CNN",
+        "Reuters",
+        "The Times of Israel",
+        "2026.12.17 01:15 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘군 포격으로 시리아서 UN 평화유지군 2명 사망\n\n· 이스라엘군의 포격이 시리아 내 UN 시설을 실수로 맞혔다고 AP통신 등이 전했습니다 (AP)\n· 이번 포격으로 UN 평화유지군 2명이 숨졌다고 CNN과 알자지라 등이 보도했습니다 (CNN·알자지라)\n\n출처: CNN·알자지라·로이터·AP통신·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘군의 포격으로 시리아에서 UN 평화유지군 2명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN 등 외신은 이스라엘 측이 실수로 UN 시설을 타격했다고 시인했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 오인 포격 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "시리아서 UN 시설 타격,\n[[평화유지군]] 사망",
+  "broll": [
+    "military artillery smoke",
+    "damaged UN building"
+  ],
+  "place_en": "Syria"
+}
