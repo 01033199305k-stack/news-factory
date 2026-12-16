@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "libya_russian_ship_attack_2026",
-    "topic": "우크라이나의 리비아 해역 러시아 함정 공격에 국제 사회 반발",
-    "slug": "2026-11-28-news-libya-russian-ship-attack-2026",
-    "cluster": "CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8",
-    "badge": "breaking",
-    "at": 1795817065.9834366,
-    "country": "리비아",
-    "category": "국제"
-  },
-  {
     "event_key": "us_military_disables_ship_iran_blockade_2026",
     "topic": "미군, 이란 항구 해상 봉쇄 시도 상선 무력화 조치",
     "slug": "2026-11-28-news-us-military-disables-ship-iran-blockade-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797404820.3165634,
     "country": "미국",
     "category": "국제"
+  },
+  {
+    "event_key": "pakistan_balochistan_separatist_attack_civilians_2026",
+    "topic": "파키스탄 발루치스탄 민간인 10명 사망",
+    "slug": "2026-12-16-news-pakistan-balochistan-separatist-attack-civilians-2026",
+    "cluster": "CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA",
+    "badge": "breaking",
+    "at": 1797408706.4393146,
+    "country": "파키스탄",
+    "category": "총격·테러"
   }
 ]

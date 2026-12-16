@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-16-news-pakistan-balochistan-separatist-attack-civilians-2026",
+  "topic": "파키스탄 발루치스탄 민간인 10명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 15:09 KST",
+  "source": "Al Jazeera·NDTV·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA",
+    "related": [
+      [
+        "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
+        "Reuters"
+      ],
+      [
+        "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+        "Al Jazeera"
+      ],
+      [
+        "Pakistan army says six militants killed after Balochistan attack leaves 10 civilians dead",
+        "Telegraph India"
+      ],
+      [
+        "BLF claims killing of 53 Pakistani personnel in Pasni clashes",
+        "National Herald"
+      ],
+      [
+        "Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing",
+        "NDTV"
+      ]
+    ],
+    "event_key": "pakistan_balochistan_separatist_attack_civilians_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "파키스탄 [[발루치스탄]]\n민간인 10명 사망",
+      "sub": "분리주의 반군의 도로 습격으로 인명 피해 발생",
+      "chips": [
+        {
+          "k": "민간인 사망",
+          "v": "10명"
+        }
+      ],
+      "alt": "파키스탄 발루치스탄 민간인 10명 사망",
+      "map": {
+        "lat": 28.0,
+        "lon": 66.0,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "파키스탄"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "파키스탄\n발루치스탄",
+      "video_only": true,
+      "map": {
+        "lat": 28.0,
+        "lon": 66.0,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "발루치스탄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "반군 6명 사살 발표",
+          "d": "파키스탄 군 당국은 공격 이후 반군 6명을 사살했다고 밝혔습니다 (텔레그래프 인디아)."
+        },
+        {
+          "t": "고속도로 습격 발생",
+          "d": "발루치스탄 고속도로에서 분리주의 반군이 습격을 감행했습니다 (알자지라)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "민간인 10명 사망 (로이터·알자지라·텔레그래프 인디아)",
+        "파키스탄 군인 1명 사망 (로이터)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 총 사상자 수 집계"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "NDTV",
+        "National Herald",
+        "Reuters",
+        "Telegraph India",
+        "2026.12.16 17:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 파키스탄 발루치스탄서 반군 공격으로 민간인 10명 사망\n\n· 파키스탄 발루치스탄 고속도로에서 분리주의 세력의 공격으로 민간인 10명이 숨졌습니다 (로이터·알자지라)\n· 파키스탄 군 당국은 공격 이후 반군 6명을 사살했다고 밝혔습니다 (텔레그래프 인디아)\n· 반군 측은 수십 명의 군인을 살해했다고 주장했습니다 (NDTV)\n\n출처: 로이터·알자지라·텔레그래프 인디아·NDTV 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "파키스탄 발루치스탄에서 고속도로가 공격받아 민간인 10명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사건은 파키스탄 발루치스탄 일대에서 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "외신들은 민간인 10명이 숨졌고 군 당국이 반군 6명을 사살했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부와 정확한 사상자 수는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[고속도로]] 습격으로\n무슨 일이?",
+  "broll": [
+    "highway desert",
+    "military vehicle road"
+  ],
+  "place_en": "Balochistan, Pakistan"
+}
