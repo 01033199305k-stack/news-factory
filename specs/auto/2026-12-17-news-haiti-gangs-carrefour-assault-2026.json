@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-17-news-haiti-gangs-carrefour-assault-2026",
+  "topic": "아이티 갱단 소탕 작전 중 300명 가까이 숨져",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 02:45 KST",
+  "source": "CNN·The Economist·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilwFBVV95cUxNbFdINEhYU0l4c0lEM2hmX0FxYVVLTXNSSkhFaXJLdThScUtzUWhwNUVtYzRJZFNzZ3pjUTlDR1A3SzhmX1lDRmpOTW1ZbDZUaTVGLVM3ajBvNm41Q2MwSlMyb3c1eWg2bGNFczZETkVEdkFNa3c1aVk5LUJkMUpfaVkyVlhyVl9FYjRmbHU3d1V5X1dZbXVV",
+    "related": [
+      [
+        "Thousands Flee by Sea as Anti-Gang Assault Compounds Crisis in Haitian City",
+        "The New York Times"
+      ],
+      [
+        "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs",
+        "CNN"
+      ],
+      [
+        "Haiti: Türk decries high death toll in operation against gangs and abuses by gangs, says international law must be respected",
+        "ohchr"
+      ],
+      [
+        "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+        "The Guardian"
+      ],
+      [
+        "Seven days on Haiti’s gang-riddled streets",
+        "The Economist"
+      ]
+    ],
+    "event_key": "haiti_gangs_carrefour_assault_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아이티 갱단 소탕 작전 중\n[[300명]] 가까이 숨져",
+      "sub": "카르푸 지역 작전으로 수천 명 대피",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "300명"
+        },
+        {
+          "k": "대피",
+          "v": "수천 명"
+        }
+      ],
+      "alt": "아이티 갱단 소탕 작전 중 300명 가까이 숨져",
+      "map": {
+        "lat": 18.5345373,
+        "lon": -72.4092495,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "아이티"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아이티\n카르푸",
+      "video_only": true,
+      "map": {
+        "lat": 18.5345373,
+        "lon": -72.4092495,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카르푸"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 규모",
+          "d": "안전 작전 과정에서 거의 300명이 사망했다고 가디언이 보도했습니다."
+        },
+        {
+          "t": "주민 대피",
+          "d": "수천 명이 바다를 통해 피신했다고 뉴욕타임스가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망자 거의 300명 (가디언)",
+        "수천 명 대피 (뉴욕타임스·CNN)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 교전 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "The Economist",
+        "The Guardian",
+        "The New York Times",
+        "ohchr",
+        "2026.12.17 05:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아이티 갱단 소탕 작전 중 사망자 거의 300명 발생 (가디언)\n\n· 국제 세력과 갱단 간 교전으로 수도 인근 도시에서 수천 명이 대피 (CNN)\n· 유엔은 갱단 소탕 작전의 높은 사망자와 인권 침해를 규탄 (ohchr)\n\n출처: The New York Times·CNN·ohchr·The Guardian·The Economist 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아이티 갱단 소탕 작전 과정에서 거의 300명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언은 카르푸 지역의 보안 작전으로 이 같은 인명 피해가 발생했다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "뉴욕타임스와 CNN은 수천 명의 주민이 대피했다고 전했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "아이티 갱단 소탕 작전\n[[300명]] 사망?",
+  "broll": [
+    "coastal city street boats",
+    "people fleeing port city"
+  ],
+  "place_en": "Carrefour, Haiti"
+}
