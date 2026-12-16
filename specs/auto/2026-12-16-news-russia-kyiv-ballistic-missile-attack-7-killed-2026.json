@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-16-news-russia-kyiv-ballistic-missile-attack-7-killed-2026",
+  "topic": "러, 키이우 탄도미사일 공습 최소 7명 사망·20명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.16 15:53 KST",
+  "source": "NBC News·Reuters·The Kyiv Independent 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ",
+    "related": [
+      [
+        "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+        "Reuters"
+      ],
+      [
+        "Russians attack Kyiv with ballistic missiles: several people killed and injured",
+        "Українська правда"
+      ],
+      [
+        "Russian missile attack kills seven in Kyiv, Zelenskyy says Moscow hurting peace efforts",
+        "NBC News"
+      ],
+      [
+        "Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway",
+        "The Kyiv Independent"
+      ],
+      [
+        "Russia Ends Two-Day Lull in Kyiv Air Raid Alerts During G20 With Ballistic Strike, Killing Seven",
+        "UNITED24 Media"
+      ]
+    ],
+    "event_key": "russia_kyiv_ballistic_missile_attack_7_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러, 키이우 [[탄도미사일]] 공습\n최소 7명 사망·20명 부상",
+      "sub": "포로 교환 진행 중에 수도 키이우 타격",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "7명"
+        },
+        {
+          "k": "부상",
+          "v": "20명"
+        }
+      ],
+      "alt": "러, 키이우 탄도미사일 공습 최소 7명 사망·20명 부상",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "어린이 부상자 포함",
+          "d": "부상자 20명 가운데 어린이 4명이 포함되어 있다고 키이우 인디펜던트가 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아 탄도미사일 키이우 공습",
+        "사망 7명 (로이터·NBC)",
+        "부상 20명 (키이우 인디펜던트)"
+      ],
+      "unconfirmed": [
+        "추가 인명 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "NBC News",
+        "Reuters",
+        "The Kyiv Independent",
+        "UNITED24 Media",
+        "Українська правда",
+        "2026.12.16 18:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아 공습으로 우크라이나 키이우에서 7명이 숨졌습니다.\n\n· 부상자 20명 중 어린이 4명이 포함됐습니다 (키이우 인디펜던트)\n· 젤렌스키 대통령은 러시아가 평화 노력을 방해한다고 밝혔습니다 (로이터)\n\n출처: 로이터·NBC·키이우 인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아 공습으로 키이우에서 7명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "공습은 우크라이나 수도 키이우에서 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "키이우 인디펜던트는 7명이 숨지고 20명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부와 정확한 피해 규모는 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[키이우]] 향한 공습\n포로 교환 중에?",
+  "broll": [
+    "missile strike destruction",
+    "ambulance siren night"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}
