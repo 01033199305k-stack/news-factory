@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-17-news-us-california-200m-stolen-nvidia-chips-recovered-2026",
+  "topic": "2억 달러 엔비디아 칩 미 캘리포니아서 회수",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 00:37 KST",
+  "source": "NBC News·NDTV·The Times of India 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipAFBVV95cUxQeUJOb2lsS1hfQzBMWnR3NTlrRFF4U25vTWlmSG53LXlQeWMtb0NmZnVFNjd5SURRNWdSY1ZIeVRNVEd6VEFjMDNMNDFkbE1wbXFoN2xIQmU5Zy00T2FFNWFPMFVKSmR3UGh4WXFzOTV5MmJPVmEwektJWHN6M0RpTXR1eXZjWTNDMmk3bUNWUDdfQzZBUmYtQ0VrN1RScFpIdC1MYQ",
+    "related": [
+      [
+        "2 Indians Arrested Over $200 Million Stolen Nvidia Chips In US",
+        "NDTV"
+      ],
+      [
+        "US police chase fleeing truck in California, recover $200 million worth of stolen Nvidia chips",
+        "The Times of India"
+      ],
+      [
+        "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+        "NBC News"
+      ],
+      [
+        "Indian Illegals Captured in California With $200 Million Stolen NVDA Chips",
+        "Rediff.com"
+      ],
+      [
+        "Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle",
+        "Fox Business"
+      ]
+    ],
+    "event_key": "us_california_200m_stolen_nvidia_chips_recovered_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[2억 달러]] 엔비디아 칩\n미 캘리포니아서 회수",
+      "sub": "도주하던 트럭을 추적해 피의자 2명을 체포했습니다",
+      "chips": [
+        {
+          "k": "피해액",
+          "v": "2억 달러"
+        },
+        {
+          "k": "체포",
+          "v": "2명"
+        }
+      ],
+      "alt": "2억 달러 엔비디아 칩 미 캘리포니아서 회수",
+      "map": {
+        "lat": 36.7014631,
+        "lon": -118.755997,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n캘리포니아",
+      "video_only": true,
+      "map": {
+        "lat": 36.7014631,
+        "lon": -118.755997,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "캘리포니아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "트레일러서 회수",
+          "d": "미 경찰은 캘리포니아에서 도주하던 트럭을 추적해 도난당한 반도체를 회수했습니다 (타임스오브인디아·NBC)."
+        },
+        {
+          "t": "국가안보 조사",
+          "d": "미 연방수사국 FBI는 이번 절도 사건과 관련해 국가안보 측면 조사에 착수했습니다 (폭스비즈니스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "2억 달러 상당 반도체 회수 (NBC)",
+        "피의자 2명 체포 (NDTV)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "절도 조직의 전체 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Fox Business",
+        "NBC News",
+        "NDTV",
+        "Rediff.com",
+        "The Times of India",
+        "2026.12.17 03:04 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 경찰이 캘리포니아에서 2억 달러 상당의 훔친 엔비디아 반도체를 회수했습니다.\n\n· 도주하던 트럭을 추적해 피의자 2명을 체포했습니다 (타임스오브인디아·NDTV·폭스비즈니스)\n· 미 연방수사국 FBI는 국가안보 측면에서 이번 절도 사건 조사를 진행하고 있습니다 (폭스비즈니스)\n\n출처: NBC·폭스비즈니스·NDTV·타임스오브인디아 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국에서 2억 달러 상당의 엔비디아 칩이 회수됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "현지 경찰은 캘리포니아에서 도주하는 트럭을 추적했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "NDTV 등은 경찰이 피의자 2명을 체포하고 훔친 반도체를 되찾았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미 연방수사국 FBI는 국가안보 관련 조사를 진행 중입니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "훔친 [[엔비디아]] 칩\n어디서 찾았나",
+  "broll": [
+    "police car night",
+    "semi truck highway"
+  ],
+  "place_en": "California, USA"
+}
