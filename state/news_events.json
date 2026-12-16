@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_stocks_ai_tech_rebound_2026",
-    "topic": "미국 증시 반등 기술주 상승세",
-    "slug": "2026-11-27-news-us-stocks-ai-tech-rebound-2026",
-    "cluster": "CBMinAFBVV95cUxNUWJJc3ROZk0wcEN4cGlsTjNfUmVCcmh6bnZrNXkzVjAwdVMwOC1ZQUM2bUVUMHBSbGVSdEFqNTFIUC1XM3lfYTdaUFNUNWhUdlhVVjNCMEJmaG1LaEEwRDF2TndBbk9fTkRucTJPYkhza0hEMk5tWmV1MHI4YUZ2Z3lIOW01dFJ2SGJHSFJSSUR1ZU9wMThUbDlhNXA",
-    "badge": "brief",
-    "at": 1795792065.6477506,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "us_thanksgiving_storm_2026",
     "topic": "미국 추수감사절 강타한 폭풍 90만 곳 정전 및 교통대란",
     "slug": "2026-11-28-news-us-thanksgiving-storm-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797376044.4821103,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "ukraine_zelenskyy_ready_to_step_down_2026",
+    "topic": "젤렌스키 \"러 전쟁 멈추면 대통령직 사임할 용의\"",
+    "slug": "2026-12-16-news-ukraine-zelenskyy-ready-to-step-down-2026",
+    "cluster": "CBMisgFBVV95cUxNVjhnRFVfS0txUXhtdVBJeWMtaUVlX29jeWpFLVFZQjg2NndQSmk2RlB4cW4xMEJ3ejlyTFFjeEpnMXdxLVFDUGxINXdOb1BEenpCeWRGdlprWnZHU0NTb0hGbHI4Y2wyZjd4Y0FsdmpWY08yLVRZdE9MalVnelpFR0E4SWJhWlliMFRtNE9KTUJha1FqQkdSX2ZZY0xfTWZWT2tGSzdQMHhnYm4yaHk4T3J3",
+    "badge": "brief",
+    "at": 1797390539.2664614,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]
