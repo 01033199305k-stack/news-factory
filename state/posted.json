@@ -69294,5 +69294,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797527550
+  },
+  {
+    "slug": "2026-12-18-news-japan-sdf-private-training-death-arrests",
+    "event_ms": 1797522000000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 일본 자위대 사적 훈련 중 대원 사망…관련자 5명 체포\n\n· 채찍과 전기충격기를 동원한 가혹행위로 20대 장교가 숨졌습니다 (경향신문·마켓인)\n· 현역 대원과 OB 등 5명이 상해 혐의로 체포됐습니다 (Investing.com 한국어)\n· 방위상은 이번 사건에 대해 책임을 회피하지 않겠다고 밝혔습니다 (동아일보)\n\n출처: 조선일보·경향신문·동아일보 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "일본"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18150122818592960",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhDrrdqkZRh",
+        "kind": "carousel",
+        "at": 1797527419
+      },
+      "youtube": {
+        "id": "FT4t2o9P2Jw",
+        "permalink": "https://youtube.com/shorts/FT4t2o9P2Jw",
+        "kind": "shorts",
+        "at": 1797531382
+      },
+      "tiktok": {
+        "id": "7720339912280673542",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7720339912280673542",
+        "kind": "video",
+        "at": 1797531822
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797534797
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797534797
   }
 ]

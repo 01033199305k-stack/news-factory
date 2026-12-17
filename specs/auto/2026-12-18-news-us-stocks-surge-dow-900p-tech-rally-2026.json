@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-18-news-us-stocks-surge-dow-900p-tech-rally-2026",
+  "topic": "미 다우 900p 급등 기술주 타고 증시 랠리",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.18 03:36 KST",
+  "source": "Bloomberg.com·WSJ·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z",
+    "related": [
+      [
+        "Dow surges more than 900 points, S&P 500 gains about 3% as tech rally accelerates: Live updates",
+        "CNBC"
+      ],
+      [
+        "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
+        "Bloomberg.com"
+      ],
+      [
+        "Stock Market Today: Dow, Nasdaq Jump on Tech Optimism — Live Updates",
+        "WSJ"
+      ],
+      [
+        "Stock market today: Nasdaq surges over 3%, Dow and S&P 500 rally as tech stocks gallop higher",
+        "Yahoo Finance"
+      ],
+      [
+        "S&P 500 leaps toward one of its best days of the year as Nvidia and other AI stocks rally again",
+        "WPRI.com"
+      ]
+    ],
+    "event_key": "us_stocks_surge_dow_900p_tech_rally_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 다우 [[900p 급등]]\n기술주 타고 증시 랠리",
+      "sub": "나스닥 3% 넘게 뛰고 엔비디아 등 AI 종목 반등",
+      "chips": [
+        {
+          "k": "다우",
+          "v": "900p↑"
+        },
+        {
+          "k": "S&P500",
+          "v": "약 3%↑"
+        }
+      ],
+      "alt": "미 다우 900p 급등 기술주 타고 증시 랠리",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "나스닥 3% 이상 급등",
+          "d": "기술주 강세에 힘입어 나스닥 지수가 3% 넘게 뛰었습니다 (야후 파이낸스)."
+        },
+        {
+          "t": "AI 낙관론 회복",
+          "d": "엔비디아를 비롯한 인공지능 관련 종목이 급등하며 증시 랠리를 이끌었습니다 (블룸버그·CNBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "다우 지수 900포인트 이상 상승",
+        "S&P 500 약 3% 상승",
+        "기술주 중심 주가 급등"
+      ],
+      "unconfirmed": [
+        "기술주 랠리 지속 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "CNBC",
+        "WPRI.com",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.18 04:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 다우 지수 900포인트 넘게 급등했습니다.\n\n· 인공지능(AI) 관련주 반등에 힘입어 나스닥 지수도 3% 이상 올랐습니다 (야후 파이낸스).\n· S&P 500 지수 역시 3% 안팎 상승하며 상승세를 기록했습니다 (CNBC·WPRI).\n· 엔비디아 등 주요 기술주 주가가 뛰었습니다 (블룸버그).\n\n미국 기술주 중심의 이번 급반등, 어떻게 보십니까?\n출처: CNBC·블룸버그·WSJ·야후 파이낸스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 다우 지수가 900포인트 넘게 급등했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC는 기술주 반등으로 S&P 500과 나스닥도 일제히 3% 안팎 올랐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "엔비디아를 비롯한 인공지능 관련 종목이 급등했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "기술주 중심의 상승세가 이어질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 뉴욕 증시 급반등, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국 증시가\n[[급반등]]한 이유",
+  "broll": [
+    "stock exchange screen",
+    "trading floor"
+  ],
+  "place_en": "New York, United States"
+}

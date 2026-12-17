@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "seoul_gwanak_taxi_hit_and_run",
-    "topic": "서울 관악구서 택시가 행인 치고 도주 연쇄 추돌로 여러 명 부상",
-    "slug": "2026-11-29-news-seoul-gwanak-taxi-hit-and-run",
-    "cluster": "CBMiW0FVX3lxTE5NZWJTdXhZSlF3Nk1aNHFHRXJtRDMtYy1QMVV4eFJ5dzd6cDNNempPc2NXSVpSam1jQU9BbjBwcDYwRDVqOWxPSElCV29XejluVkRZald3U1hlc1k",
-    "badge": "brief",
-    "at": 1795936005.7425532,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "hormuz_strait_oil_tankers_mine_explosion_2026",
     "topic": "호르무즈 해협서 유조선 잇따라 폭발 기뢰 충돌 화재 발생",
     "slug": "2026-11-29-news-hormuz-strait-oil-tankers-mine-explosion-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797531049.957196,
     "country": "이스라엘",
     "category": "국제"
+  },
+  {
+    "event_key": "us_stocks_surge_dow_900p_tech_rally_2026",
+    "topic": "미 다우 900p 급등 기술주 타고 증시 랠리",
+    "slug": "2026-12-18-news-us-stocks-surge-dow-900p-tech-rally-2026",
+    "cluster": "CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z",
+    "badge": "breaking",
+    "at": 1797534606.2166047,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
