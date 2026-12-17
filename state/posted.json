@@ -68813,5 +68813,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797469671
+  },
+  {
+    "slug": "2026-12-17-news-us-pennsylvania-measles-deaths-2026",
+    "event_ms": 1797464825000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 펜실베이니아주에서 홍역으로 2명이 숨져 전국 누적 사망자가 20명으로 늘었습니다.\n\n· 펜실베이니아주 보건당국이 홍역 관련 사망자 2명을 추가로 발표했습니다 (ABC)\n· 이에 따라 펜실베이니아주 내 홍역 사망자는 총 11명으로 집계됐습니다 (CIDRAP)\n· 미국 전국 홍역 사망자는 모두 20명으로 파악됐습니다 (ABC)\n\n출처: ABC·CIDRAP·6abc 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18121785151818785",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhCE5o5gB7f",
+        "kind": "carousel",
+        "at": 1797473532
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1797473666
+      },
+      "tiktok": {
+        "id": "7720090601986804999",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7720090601986804999",
+        "kind": "video",
+        "at": 1797473788
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797480363
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797480363
   }
 ]
