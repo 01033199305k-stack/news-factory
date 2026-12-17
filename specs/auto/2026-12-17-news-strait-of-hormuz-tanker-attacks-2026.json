@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-17-news-strait-of-hormuz-tanker-attacks-2026",
+  "topic": "호르무즈 해협서 유조선 5척 피격 이란, 해상 기뢰 탓으로 돌려",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 11:00 KST",
+  "source": "Al Jazeera·Reuters·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn",
+    "related": [
+      [
+        "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+        "WSJ"
+      ],
+      [
+        "Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh",
+        "Al Jazeera"
+      ],
+      [
+        "Tankers Head Back to Oil-Transfer Hubs Near Hormuz Despite Risks",
+        "Yahoo Finance"
+      ],
+      [
+        "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+        "Reuters"
+      ],
+      [
+        "LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines",
+        "The Detroit News"
+      ]
+    ],
+    "event_key": "strait_of_hormuz_tanker_attacks_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "호르무즈 해협서 [[유조선]] 5척 피격\n이란, 해상 기뢰 탓으로 돌려",
+      "sub": "액화천연가스 운반선도 타격을 입었습니다",
+      "chips": [
+        {
+          "k": "피격",
+          "v": "유조선 5척"
+        }
+      ],
+      "alt": "호르무즈 해협서 유조선 5척 피격 이란, 해상 기뢰 탓으로 돌려",
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n호르무즈 해협",
+      "video_only": true,
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "호르무즈 해협"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기뢰 폭발 주장",
+          "d": "이란 측은 유조선들이 해상 기뢰에 부딪혀 타격을 입었다고 밝혔습니다 (로이터·디트로이트 뉴스)."
+        },
+        {
+          "t": "운송 차질",
+          "d": "가스와 가축 등을 싣고 이동하던 선박들이 공격 대상에 포함됐습니다 (월스트리트저널)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "호르무즈 해협 유조선 5척 피격 (로이터)",
+        "LNG 운반선 피해 발생 (디트로이트 뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 공격 주체 및 배후"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Reuters",
+        "The Detroit News",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.17 12:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 호르무즈 해협서 유조선 5척 피격…이란, 해상 기뢰 탓 주장\n\n· 액화천연가스 운반선도 타격을 입었습니다 (디트로이트 뉴스)\n· 가스와 가축 등을 싣고 이동하던 선박들이 공격 대상에 포함됐습니다 (월스트리트저널)\n\n출처: 월스트리트저널·알자지라·야후 파이낸스·로이터·디트로이트 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "호르무즈 해협에서 유조선 5척이 피격됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 이란 측을 인용해 선박들이 해상 기뢰에 부딪혔다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "액화천연가스 운반선도 공격 대상에 포함됐습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "호르무즈 해협에서\n[[유조선]] 5척이?",
+  "broll": [
+    "oil tanker sea",
+    "cargo ship ocean"
+  ],
+  "place_en": "Strait of Hormuz"
+}

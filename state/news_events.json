@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_laser_weapon_downs_russian_drone_2026",
-    "topic": "레이저 무기로 러시아 드론 첫 요격",
-    "slug": "2026-11-28-news-ukraine-laser-weapon-downs-russian-drone-2026",
-    "cluster": "CBMixAFBVV95cUxPaWpCbWJkWEZhQXY2d2RLYmFJcXoyUWQxbGF1LTk3dThibG5OemRqRktFVm1vVDFtNUl0Tk45Tko4RENWMGJKU2FEUjF4NFdBdUFUS0dWcl9ZSk5aQ1B5d2g3b0VMUElzWnRwOC1lQlhGOXhWYWVhTUhYdzVESVFaSEg2cmpDMGh1QXR1UEk1dUtfd3N6Y0hLNjRvbE0xVlZVWS1YNGI3NnJEcXVWZG5tN3l3VlpkZm9VUUVTY0lkZmY4V2JP",
-    "badge": "brief",
-    "at": 1795867649.7616594,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "myanmar_military_airstrike_wedding_school_2026",
     "topic": "미얀마 군부 공습 행사장서 십수 명 사망",
     "slug": "2026-11-28-news-myanmar-military-airstrike-wedding-school-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797473485.328944,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "strait_of_hormuz_tanker_attacks_2026",
+    "topic": "호르무즈 해협서 유조선 5척 피격 이란, 해상 기뢰 탓으로 돌려",
+    "slug": "2026-12-17-news-strait-of-hormuz-tanker-attacks-2026",
+    "cluster": "CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn",
+    "badge": "breaking",
+    "at": 1797476795.8055732,
+    "country": "이란",
+    "category": "사고"
   }
 ]
