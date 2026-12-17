@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-17-news-russia-strikes-zaporizhzhia-kharkiv-2026",
+  "topic": "러시아군의 우크라이나 공습으로 사망자 8명 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 18:21 KST",
+  "source": "BBC·Reuters·Council, European Union 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ",
+    "related": [
+      [
+        "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+        "Reuters"
+      ],
+      [
+        "More than 20 injured as Russian strikes batter southeastern Ukraine",
+        "ThePrint"
+      ],
+      [
+        "Russian strikes on buses in Zaporizhzhia, Ukraine kill 25, officials say, as Kyiv car bomb kills military chiefs",
+        "BBC"
+      ],
+      [
+        "Russian strikes against Ukraine: Zaporizhzhia",
+        "Council, European Union"
+      ],
+      [
+        "Morning drone strike damages supermarket in Zaporizhzhia, leaving several wounded",
+        "UkrMedia News"
+      ]
+    ],
+    "event_key": "russia_strikes_zaporizhzhia_kharkiv_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러시아군의 [[우크라이나]] 공습으로\n사망자 [[8명]] 발생",
+      "sub": "자포리자와 하르키우 피해",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "8명"
+        }
+      ],
+      "alt": "러시아군의 우크라이나 공습으로 사망자 8명 발생",
+      "map": {
+        "lat": 47.8507859,
+        "lon": 35.1182867,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n자포리자",
+      "video_only": true,
+      "map": {
+        "lat": 47.8507859,
+        "lon": 35.1182867,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "자포리자"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사상자 발생",
+          "d": "로이터 통신은 러시아군의 공습으로 우크라이나 자포리자와 하르키우에서 8명이 숨지고 수십 명이 다쳤다고 전했습니다 (로이터)"
+        },
+        {
+          "t": "추가 피해",
+          "d": "BBC는 자포리자의 버스 공습으로 25명이 숨졌다고 보도했습니다 (BBC)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아군의 우크라이나 공습",
+        "사망자 8명",
+        "부상자 수십 명"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 최종 사상자 집계"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Council, European Union",
+        "Reuters",
+        "ThePrint",
+        "UkrMedia News",
+        "2026.12.17 19:18 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아군 우크라이나 공습으로 8명 사망\n\n· 로이터 통신은 러시아군의 공습으로 자포리자와 하르키우에서 8명이 숨지고 수십 명이 다쳤다고 전했습니다 (로이터)\n· BBC는 자포리자의 버스 공습으로 25명이 숨졌다고 보도했습니다 (BBC)\n\n출처: 로이터·더프린트·BBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아군의 우크라이나 공습으로 8명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 자포리자와 하르키우에서 수십 명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "BBC는 자포리자의 버스 공습으로 25명이 사망했다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 최종 사상자 집계는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "우크라이나 자포리자에서\n무슨 일이?",
+  "broll": [
+    "smoke city damage",
+    "destroyed building street"
+  ],
+  "place_en": "Zaporizhzhia, Ukraine"
+}

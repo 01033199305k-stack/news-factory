@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "gyeongju_yangnam_wildfire_2026",
-    "topic": "경북 경주 양남면서 산불 발생 대응 1단계 발령",
-    "slug": "2026-11-29-news-gyeongju-yangnam-wildfire-2026",
-    "cluster": "CBMid0FVX3lxTE5xSzh4NFBuXzVDSjMxSElwV2ZXSkZjbF9ZTmdiRFhpYnBHVzR0WE1yRk1UWXJfaGVvZUNVTXZrV0NjWFdCM2ZVcUJzdC1lekQ4MFZPQm5PRVFrLU9leUJ4TWNfdVhPN1IzcEF2aVFERU11bUhxTnY40gF3QVVfeXFMT2xqRENnOGM1VDNQdldVUG1aNk9NSnNYZ3ZIS2JFbVlGX2FXY2IwVlh5aUk4REtpV1R3RzROWVpHek1RcnRiRXZPc2p5blZPRXZsS3lUQWFuaEtNUmgxTlB0ZnI5TUN3d1gxRVhBRWlpTW1LdGV4cTg",
-    "badge": "breaking",
-    "at": 1795903674.5042014,
-    "country": "대한민국",
-    "category": "재난"
-  },
-  {
-    "event_key": "us_trump_world_liberty_crypto_crash_2026",
-    "topic": "트럼프 암호화폐 50% 이상 폭락",
-    "slug": "2026-11-29-news-us-trump-world-liberty-crypto-crash-2026",
-    "cluster": "CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ",
-    "badge": "breaking",
-    "at": 1795907218.350008,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "yemen_houthi_saudi_airstrike_clash_2026",
     "topic": "예멘 후티군, 사우디 향해 공습… 사우디 정유시설서 1명 사망",
     "slug": "2026-11-29-news-yemen-houthi-saudi-airstrike-clash-2026",
@@ -2996,6 +2976,26 @@
     "cluster": "CBMixgFBVV95cUxNVDZUbFo2WGhNSzU2eGFOTWpRSm91ME51dkFhMVVvTmluRUNnNk9fQWVGUkw3SjZnMTJoal9laFdDMElmMno4Nmd3b3Q1b1FOWVQ1NUtZc2VxTDFlZU45U0Z2amduejRwTmYzRTdtR0otQzFHRDhsWU0yM2pDZFBSLXRLTVJuTmlNRzV0c01UclZhaHBmbktOV1JLbWo2RThjc1AwME1qaExFcWN4MHJMUHo3QTZxNU5uUV9OZDNrU3A0MnZFakE",
     "badge": "breaking",
     "at": 1797494944.6995852,
+    "country": "우크라이나",
+    "category": "국제"
+  },
+  {
+    "event_key": "philippines_vp_sara_duterte_impeached_2026",
+    "topic": "필리핀 상원, 사라 두테르테 부통령 탄핵안 가결 및 공직 박탈",
+    "slug": "2026-12-17-news-philippines-vp-sara-duterte-impeached-2026",
+    "cluster": "CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw",
+    "badge": "breaking",
+    "at": 1797502625.0159736,
+    "country": "필리핀",
+    "category": "국제"
+  },
+  {
+    "event_key": "russia_strikes_zaporizhzhia_kharkiv_2026",
+    "topic": "러시아군의 우크라이나 공습으로 사망자 8명 발생",
+    "slug": "2026-12-17-news-russia-strikes-zaporizhzhia-kharkiv-2026",
+    "cluster": "CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ",
+    "badge": "breaking",
+    "at": 1797502745.6144173,
     "country": "우크라이나",
     "category": "국제"
   }
