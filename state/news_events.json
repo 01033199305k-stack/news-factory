@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "minneapolis_uber_driver_attacked_dies",
-    "topic": "미네소타서 승객에게 폭행당한 우버 기사 사망",
-    "slug": "2026-11-29-news-minneapolis-uber-driver-attacked-dies",
-    "cluster": "CBMigwFBVV95cUxNS2o2aUZtSnVsZ21VaWVkMTMtLXExWHUyNXNhajZueTJNUFlvZ2JxeEdoTXBENnVIOVZ1aGx3dFJ6Z0R5aFh0VXNYYnJKSXIzTXI2RHJNTVByUGFtUURuUjRGc0lZb3RvRjZ4NDc5VFVKX05aTGtSWmlDNmZKVnJXYWZhOA",
-    "badge": "breaking",
-    "at": 1795918083.293845,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "jeju_strong_wind_damage_airport_cancellation",
     "topic": "제주 강풍에 패널 날려 1명 중상 항공기 결항 잇따라",
     "slug": "2026-11-29-news-jeju-strong-wind-damage-airport-cancellation",
@@ -2998,5 +2988,15 @@
     "at": 1797513219.1868708,
     "country": "지부티",
     "category": "사고"
+  },
+  {
+    "event_key": "ecb_raises_interest_rates_again_2026",
+    "topic": "유럽중앙은행 기준금리 인상",
+    "slug": "2026-12-17-news-ecb-raises-interest-rates-again-2026",
+    "cluster": "CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ",
+    "badge": "breaking",
+    "at": 1797520111.4615493,
+    "country": "독일",
+    "category": "경제·과학"
   }
 ]

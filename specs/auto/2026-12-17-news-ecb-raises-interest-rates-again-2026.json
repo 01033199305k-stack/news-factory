@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-17-news-ecb-raises-interest-rates-again-2026",
+  "topic": "유럽중앙은행 기준금리 인상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 22:11 KST",
+  "source": "Reuters·European Central Bank·Irish Independent 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ",
+    "related": [
+      [
+        "ECB readies hike after pound downed by BoE rate hold",
+        "Reuters"
+      ],
+      [
+        "ECB raises interest rates again amid stubborn inflation",
+        "RTE.ie"
+      ],
+      [
+        "Monetary policy decisions",
+        "European Central Bank"
+      ],
+      [
+        "ECB raises rates for third time with mortgage costs now expected to go up",
+        "Irish Independent"
+      ],
+      [
+        "European Central Bank expected to raise interest rates again",
+        "The Journal"
+      ]
+    ],
+    "event_key": "ecb_raises_interest_rates_again_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "유럽중앙은행\n[[기준금리]] 인상",
+      "sub": "지속되는 인플레이션 우려 속 금리 인상 단행",
+      "chips": [
+        {
+          "k": "통화정책",
+          "v": "금리 인상"
+        }
+      ],
+      "alt": "유럽중앙은행 기준금리 인상",
+      "map": {
+        "lat": 50.1106444,
+        "lon": 8.6820917,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "독일"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "독일\n프랑크푸르트",
+      "video_only": true,
+      "map": {
+        "lat": 50.1106444,
+        "lon": 8.6820917,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "프랑크푸르트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "인플레이션 대응",
+          "d": "유럽중앙은행은 지속되는 인플레이션 속에 기준금리를 다시 인상했습니다 (RTE)."
+        },
+        {
+          "t": "대출 비용 상승",
+          "d": "이번 인상으로 모기지 비용이 오를 것으로 예상됩니다 (Irish Independent)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "유럽중앙은행 기준금리 인상",
+        "지속되는 인플레이션 속 금리 인상"
+      ],
+      "unconfirmed": [
+        "향후 추가 금리 인상 여부",
+        "한국 금융시장에 미칠 영향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "European Central Bank",
+        "Irish Independent",
+        "RTE.ie",
+        "Reuters",
+        "The Journal",
+        "2026.12.18 00:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 유럽중앙은행이 기준금리를 추가 인상했습니다.\n\n· 지속되는 인플레이션 속에 기준금리를 인상했습니다 (RTE)\n· 이번 인상으로 모기지 비용이 오를 것으로 예상됩니다 (Irish Independent)\n\n유럽중앙은행의 기준금리 인상 결정, 어떻게 보십니까?\n\n출처: RTE·Irish Independent·ECB 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "유럽중앙은행이 기준금리를 다시 인상했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "유럽중앙은행은 지속되는 인플레이션 속에 금리 인상을 결정했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "Irish Independent는 이번 조치로 모기지 비용이 오를 것으로 예상된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "향후 추가 금리 인상 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "유럽중앙은행의 이번 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "유럽중앙은행\n[[금리]] 인상 결정",
+  "broll": [
+    "central bank building",
+    "stock exchange screen"
+  ],
+  "place_en": "Frankfurt, Germany"
+}
