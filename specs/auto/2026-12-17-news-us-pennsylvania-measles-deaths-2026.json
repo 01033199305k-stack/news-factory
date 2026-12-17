@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-17-news-us-pennsylvania-measles-deaths-2026",
+  "topic": "미 홍역 사망 2명 추가 전국 누적 20명으로",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 08:47 KST",
+  "source": "ABC News·6abc Philadelphia·CIDRAP 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4",
+    "related": [
+      [
+        "Pennsylvania reports 2 new measles deaths, bringing national total to 20",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "Pennsylvania Department of Health reports 2 new measles-associated deaths",
+        "6abc Philadelphia"
+      ],
+      [
+        "Pennsylvania says 2 more people have died from measles, bringing state total to 11 deaths",
+        "CIDRAP"
+      ],
+      [
+        "Pennsylvania reports 2 more measles-associated deaths | Both in the Susquehanna Valley",
+        "WGAL"
+      ],
+      [
+        "Pa. Department of Health announces 2 more measles-associated deaths; one of Lancaster County resident",
+        "LancasterOnline"
+      ]
+    ],
+    "event_key": "us_pennsylvania_measles_deaths_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 홍역 사망 [[2명]] 추가\n전국 누적 20명으로",
+      "sub": "펜실베이니아주 보건당국 추가 사망자 공식 발표",
+      "chips": [
+        {
+          "k": "추가 사망",
+          "v": "2명"
+        },
+        {
+          "k": "미 전국 누적",
+          "v": "20명"
+        }
+      ],
+      "alt": "미 홍역 사망 2명 추가 전국 누적 20명으로",
+      "map": {
+        "lat": 40.9699889,
+        "lon": -77.7278831,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n펜실베이니아",
+      "video_only": true,
+      "map": {
+        "lat": 40.9699889,
+        "lon": -77.7278831,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "펜실베이니아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "주 누적 11명 사망",
+          "d": "펜실베이니아주 내 홍역 관련 사망자는 모두 11명으로 늘었습니다 (CIDRAP)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "펜실베이니아 홍역 사망 2명 추가 (ABC)",
+        "미 전국 누적 사망 20명 (ABC)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "추가 감염 확산 경로"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "6abc Philadelphia",
+        "ABC News - Breaking News, Latest News and Videos",
+        "CIDRAP",
+        "LancasterOnline",
+        "WGAL",
+        "2026.12.17 11:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 펜실베이니아주에서 홍역으로 2명이 숨져 전국 누적 사망자가 20명으로 늘었습니다.\n\n· 펜실베이니아주 보건당국이 홍역 관련 사망자 2명을 추가로 발표했습니다 (ABC)\n· 이에 따라 펜실베이니아주 내 홍역 사망자는 총 11명으로 집계됐습니다 (CIDRAP)\n· 미국 전국 홍역 사망자는 모두 20명으로 파악됐습니다 (ABC)\n\n출처: ABC·CIDRAP·6abc 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 펜실베이니아주에서 홍역으로 2명이 추가 사망했다고 ABC 보도가 전했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이로써 미국 전역의 홍역 사망자는 모두 20명으로 늘어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "펜실베이니아주에서만 누적 사망자가 11명으로 집계됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[홍역 사망자]] 추가\n미국서 무슨 일이?",
+  "broll": [
+    "hospital hall",
+    "medical sign"
+  ],
+  "place_en": "Pennsylvania, USA"
+}
