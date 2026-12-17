@@ -68703,5 +68703,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797459128
+  },
+  {
+    "slug": "2026-12-17-news-iraq-basra-oil-tankers-drone-attack-2026",
+    "event_ms": 1797451904000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 이라크 바스라 항구 인근 해상에서 유조선 2척이 드론 공격을 받았습니다.\n\n· 페르시아만 북부 해상에서 유조선 2척이 드론에 피격됐습니다 (로이터)\n· 외해에서 세 번째 유조선도 공격 표적이 된 것으로 전해졌습니다 (로이터)\n· 사우디아라비아 라스 알카프지 동쪽 해상에서도 미상 발사체 타격 보고가 접수됐습니다 (UKMTO)\n\n중동 해역 유조선 드론 공격, 어떻게 생각하십니까?\n출처: 로이터·TWZ·UKMTO 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이라크"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18118303832234271",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhBpMIpH1R-",
+        "kind": "carousel",
+        "at": 1797459004
+      },
+      "youtube": {
+        "id": "pcYSmGkCId4",
+        "permalink": "https://youtube.com/shorts/pcYSmGkCId4",
+        "kind": "shorts",
+        "at": 1797462473
+      },
+      "tiktok": {
+        "id": "7720042514962599188",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7720042514962599188",
+        "kind": "video",
+        "at": 1797462606
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797466186
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797466186
   }
 ]
