@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "albania_tirana_protest_clash_2026",
-    "topic": "알바니아 수도서 반정부 시위 경찰과 충돌",
-    "slug": "2026-11-29-news-albania-tirana-protest-clash-2026",
-    "cluster": "CBMimwFBVV95cUxQcEhWdmg3Qk02QTJudW5iazY2X21peHNBNG5rTWw5NjJtR29pQVNPVDJ1NVBmOGFkc0hxRmRvVUNVQlFKWWZqLUx3TkFPM1dXczk0b2xWSm9WMmtpQXdBaTFHNklRQVlNa1NacmRJWGF3dmxGTlhpUmdsT3RDdTFVaWJrWGtmdS1pTTZmQ0c1UUJQRkR0RWVVcTVmaw",
-    "badge": "breaking",
-    "at": 1795885685.7704766,
-    "country": "알바니아",
-    "category": "국제"
-  },
-  {
     "event_key": "uk_dwp_pension_system_cyberattack_2026",
     "topic": "영국 연금 전산망 마비 사이버 공격으로 중단",
     "slug": "2026-11-29-news-uk-dwp-pension-system-cyberattack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797481678.1899328,
     "country": "미국",
     "category": "국제"
+  },
+  {
+    "event_key": "seoul_yaksu_station_car_crash",
+    "topic": "약수역 인도 돌진 사고 보행자 2명 숨져",
+    "slug": "2026-12-17-news-seoul-yaksu-station-car-crash",
+    "cluster": "CBMieEFVX3lxTE41S29WR0xRLWk2bW81UWxiR3AzckFRNjVpVFNQR0dGS2FOQTVoa3Q1OF85Y1ZDUGhDM1pxYnNkM0RiWW5jV1ZidkdDSlNhN21RcjBPazVrTEZHR0lNQ3BPNTVFRkthU1phclpUUmswR2laZnZmYWpOdtIBeEFVX3lxTFBOZmd6TlY4T3QxeWd5cmdMaDdTMzZ3dFdfMWlIR0pnVTZYems1alRXV25FTDN1bWcxdC1IV3JJZzF6NWlVTVpmbHZwQTh5VlM2NjBKMDFodU8tcjdINXBRRG1LOVdaU1BoUnpHWkFEVzNUZk9UekxhaQ",
+    "badge": "breaking",
+    "at": 1797487892.9881177,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]
