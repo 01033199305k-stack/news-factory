@@ -69082,5 +69082,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797503045
+  },
+  {
+    "slug": "2026-12-17-news-russia-strikes-zaporizhzhia-kharkiv-2026",
+    "event_ms": 1797499319000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 러시아군 우크라이나 공습으로 8명 사망\n\n· 로이터 통신은 러시아군의 공습으로 자포리자와 하르키우에서 8명이 숨지고 수십 명이 다쳤다고 전했습니다 (로이터)\n· BBC는 자포리자의 버스 공습으로 25명이 숨졌다고 보도했습니다 (BBC)\n\n출처: 로이터·더프린트·BBC 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "우크라이나"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18020601387003671",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhC8yMdGyDh",
+        "kind": "carousel",
+        "at": 1797502841
+      },
+      "youtube": {
+        "id": "S05bTjEYhCo",
+        "permalink": "https://youtube.com/shorts/S05bTjEYhCo",
+        "kind": "shorts",
+        "at": 1797506561
+      },
+      "tiktok": {
+        "id": "7720231971196062996",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7720231971196062996",
+        "kind": "video",
+        "at": 1797506693
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797509519
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797509519
   }
 ]
