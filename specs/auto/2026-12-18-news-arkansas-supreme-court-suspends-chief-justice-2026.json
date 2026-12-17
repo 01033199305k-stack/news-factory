@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-18-news-arkansas-supreme-court-suspends-chief-justice-2026",
+  "topic": "미 아칸소 대법원장 변호사시험 스캔들로 직무 정지",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.18 06:31 KST",
+  "source": "ABC News·AP News·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMioAFBVV95cUxPdmpoUFZQTUMwTTNNU041ckNJcEpDTGNpLWtYS1p2c3RfclNlZ2hFYTN5ZF8tY1RYUVoydGlFR2ozb3VwZTRmR05xdm1LNDNFeU1KNC1FdmVUckNua2s3ZF9jRTZBTTNqT2dtTDhXVmlnNHpWbG1sMWR2QXRUMW5yZUZ3RS1FeWZnalFzYzZrWFpsTXhHYzAxV0NWUGhMS0hv",
+    "related": [
+      [
+        "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
+        "The New York Times"
+      ],
+      [
+        "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+        "AP News"
+      ],
+      [
+        "Arkansas chief justice faces bipartisan calls to resign over bar exam scandal",
+        "Arkansas Advocate"
+      ],
+      [
+        "Paragould attorney calls bar exam situation unusual: “A case of first impression”",
+        "K8 News | Jonesboro, Arkansas"
+      ],
+      [
+        "Arkansas state bar exam scandal: Former court official pleads not guilty to 82 counts",
+        "ABC News - Breaking News, Latest News and Videos"
+      ]
+    ],
+    "event_key": "arkansas_supreme_court_suspends_chief_justice_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 아칸소 대법원장\n[[변호사시험 스캔들]]로 직무 정지",
+      "sub": "대법원, 회복 불능 피해 사유로 직무 정지 처분",
+      "chips": [
+        {
+          "k": "아칸소 대법원",
+          "v": "대법원장 직무 정지"
+        }
+      ],
+      "alt": "미 아칸소 대법원장 변호사시험 스캔들로 직무 정지",
+      "map": {
+        "lat": 34.7465071,
+        "lon": -92.2896267,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n리틀록",
+      "video_only": true,
+      "map": {
+        "lat": 34.7465071,
+        "lon": -92.2896267,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리틀록"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대법원장 직무 정지",
+          "d": "아칸소 대법원이 회복 불능의 피해를 사유로 대법원장의 직무를 정지했다고 뉴욕타임스가 보도했습니다."
+        },
+        {
+          "t": "변호사시험 스캔들",
+          "d": "이번 조치는 변호사시험 스캔들 파문 속에서 내려졌다고 AP통신이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "아칸소 대법원장 직무 정지",
+        "변호사시험 스캔들 연루"
+      ],
+      "unconfirmed": [
+        "향후 사퇴 여부 및 사법부 파장"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "AP News",
+        "Arkansas Advocate",
+        "K8 News | Jonesboro, Arkansas",
+        "The New York Times",
+        "2026.12.18 08:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 아칸소 대법원장 변호사시험 스캔들로 직무 정지\n\n· 아칸소 대법원이 회복 불능의 피해를 사유로 대법원장의 직무를 정지했습니다 (뉴욕타임스)\n· 이번 조치는 변호사시험 스캔들 파문 속에서 내려졌습니다 (AP통신)\n\n출처: 뉴욕타임스·AP통신·ABC뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 아칸소 대법원이 회복 불능의 피해를 사유로 대법원장의 직무를 정지했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP통신은 이번 조치가 변호사시험 스캔들 파문 속에서 내려졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 최종 징계 처분과 사법부의 향후 대응은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미 아칸소 대법원장이\n갑자기 [[직무 정지]]된 이유는?",
+  "broll": [
+    "courtroom judge gavel",
+    "law court building"
+  ],
+  "place_en": "Little Rock, Arkansas, USA"
+}
