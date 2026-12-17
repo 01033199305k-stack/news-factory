@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-17-news-russia-drones-destroy-ukraine-khortytsia-museum-warships-202",
+  "topic": "러, 우크라 박물관 공습 18세기 군함 3척 파괴",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.17 16:00 KST",
+  "source": "The Guardian·Euromaidan Press·The Maritime Executive 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixgFBVV95cUxNVDZUbFo2WGhNSzU2eGFOTWpRSm91ME51dkFhMVVvTmluRUNnNk9fQWVGUkw3SjZnMTJoal9laFdDMElmMno4Nmd3b3Q1b1FOWVQ1NUtZc2VxTDFlZU45U0Z2amduejRwTmYzRTdtR0otQzFHRDhsWU0yM2pDZFBSLXRLTVJuTmlNRzV0c01UclZhaHBmbktOV1JLbWo2RThjc1AwME1qaExFcWN4MHJMUHo3QTZxNU5uUV9OZDNrU3A0MnZFakE",
+    "related": [
+      [
+        "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+        "The Guardian"
+      ],
+      [
+        "Russian Drones Destroy Historic Cossack Boats at Ukrainian Ship Museum",
+        "The Maritime Executive"
+      ],
+      [
+        "Russia destroys Maritime Museum at Khortytsia National Reserve",
+        "Ukrinform"
+      ],
+      [
+        "Russian strike burns the Khortytsia hangar of centuries-old boats in Zaporizhzhia",
+        "Euromaidan Press"
+      ],
+      [
+        "Russia seeks to erase Ukrainian historical memory – Budanov on destruction of Khortytsia museum",
+        "Українська правда"
+      ]
+    ],
+    "event_key": "russia_drones_destroy_ukraine_khortytsia_museum_warships_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러, 우크라 박물관 공습\n[[18세기 군함 3척]] 파괴",
+      "sub": "자포리자 호르티차 보존구역 내 격납고 드론 피격",
+      "chips": [
+        {
+          "k": "피해 군함",
+          "v": "3척"
+        }
+      ],
+      "alt": "러, 우크라 박물관 공습 18세기 군함 3척 파괴",
+      "map": {
+        "lat": 47.8193603,
+        "lon": 35.1020271,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n자포리자",
+      "video_only": true,
+      "map": {
+        "lat": 47.8193603,
+        "lon": 35.1020271,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "자포리자"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "역사적 군함 소실",
+          "d": "가디언은 러시아의 공격으로 18세기에 제작된 귀중한 군함 3척이 파괴됐다고 전했습니다."
+        },
+        {
+          "t": "박물관 격납고 피해",
+          "d": "유로마이단 프레스와 더 매러타임 익스큐티브 등은 드론 공격 등으로 호르티차 격납고와 선박 박물관이 불탔다고 밝혔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "18세기 역사적 군함 3척 파괴",
+        "호르티차 국립보존구역 내 격납고 피격"
+      ],
+      "unconfirmed": [
+        "현장 인명 피해 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Euromaidan Press",
+        "The Guardian",
+        "The Maritime Executive",
+        "Ukrinform",
+        "Українська правда",
+        "2026.12.17 17:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아 공습으로 우크라이나 박물관의 18세기 군함 3척이 파괴됐습니다.\n\n· 러시아 드론 공격으로 역사적 코사크 선박들이 파괴됐습니다 (더 매러타임 익스큐티브)\n· 18세기에 제작된 귀중한 군함 3척이 파괴됐습니다 (가디언)\n· 공격으로 인한 현장 인명 피해 여부는 전해지지 않았습니다 (외신 종합)\n\n여러분은 문화유적까지 파괴된 이번 공습을 어떻게 보십니까?\n출처: 가디언·더 매러타임 익스큐티브·우크린폼 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아 공습으로 우크라이나 박물관의 18세기 군함 3척이 파괴됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "공격은 우크라이나 자포리자의 호르티차 국립보존구역에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "이번 공격으로 인한 인명 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 문화유적까지 파괴된 이번 공습을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[18세기 군함]]이\n불타버린 이유",
+  "broll": [
+    "museum hangar exterior",
+    "wooden boat historic"
+  ],
+  "place_en": "Khortytsia, Zaporizhzhia, Ukraine"
+}

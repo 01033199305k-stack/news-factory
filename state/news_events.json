@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "uk_dwp_pension_system_cyberattack_2026",
-    "topic": "영국 연금 전산망 마비 사이버 공격으로 중단",
-    "slug": "2026-11-29-news-uk-dwp-pension-system-cyberattack-2026",
-    "cluster": "CBMiW0FVX3lxTE90ZjR6MFNuUzZkWjJ0T3ZoWFk5c254NnBqaFBwUUxaTWtJbTBtZGh5TEY4SjEyZ3hta1d2UUg1b3I2V0RpeVpNeXVpUVNJMFJzQk5JUnpweTN1SEU",
-    "badge": "breaking",
-    "at": 1795899832.1400313,
-    "country": "영국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "gyeongju_yangnam_wildfire_2026",
     "topic": "경북 경주 양남면서 산불 발생 대응 1단계 발령",
     "slug": "2026-11-29-news-gyeongju-yangnam-wildfire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797487892.9881177,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "russia_drones_destroy_ukraine_khortytsia_museum_warships_2026",
+    "topic": "러, 우크라 박물관 공습 18세기 군함 3척 파괴",
+    "slug": "2026-12-17-news-russia-drones-destroy-ukraine-khortytsia-museum-warships-202",
+    "cluster": "CBMixgFBVV95cUxNVDZUbFo2WGhNSzU2eGFOTWpRSm91ME51dkFhMVVvTmluRUNnNk9fQWVGUkw3SjZnMTJoal9laFdDMElmMno4Nmd3b3Q1b1FOWVQ1NUtZc2VxTDFlZU45U0Z2amduejRwTmYzRTdtR0otQzFHRDhsWU0yM2pDZFBSLXRLTVJuTmlNRzV0c01UclZhaHBmbktOV1JLbWo2RThjc1AwME1qaExFcWN4MHJMUHo3QTZxNU5uUV9OZDNrU3A0MnZFakE",
+    "badge": "breaking",
+    "at": 1797494944.6995852,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]
