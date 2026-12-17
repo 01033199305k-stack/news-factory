@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "yemen_houthi_saudi_airstrike_clash_2026",
-    "topic": "예멘 후티군, 사우디 향해 공습… 사우디 정유시설서 1명 사망",
-    "slug": "2026-11-29-news-yemen-houthi-saudi-airstrike-clash-2026",
-    "cluster": "CBMiW0FVX3lxTFBWZWJ6aWFtakxMUEdZUF9zR25iRmJGU283M3JrRU9rcXpBb2FoeXZSQl9qMC1iT19xa2FBV3U4c2N1T0RJdF92cjFBYnJCa25vRnFxa3NyZUNyYU3SAWBBVV95cUxPZkNlRDJkRjZxb0lJLXVKZDhULUhPZi1vOVMwZG1FdjNPSGRhZjVmbm5OdFN4QmpJRGtWU0RUOUgzaU9zVlNPVGJnMU1zaXk1UDJPTTlPLWtRODMzdTdZck8",
-    "badge": "breaking",
-    "at": 1795910782.6121798,
-    "country": "사우디아라비아",
-    "category": "국제"
-  },
-  {
     "event_key": "minneapolis_uber_driver_attacked_dies",
     "topic": "미네소타서 승객에게 폭행당한 우버 기사 사망",
     "slug": "2026-11-29-news-minneapolis-uber-driver-attacked-dies",
@@ -2998,5 +2988,15 @@
     "at": 1797502745.6144173,
     "country": "우크라이나",
     "category": "국제"
+  },
+  {
+    "event_key": "djibouti_saudi_linked_tanker_attack_sunk_2026",
+    "topic": "지부티 인근 해상서 유조선 피격 침몰",
+    "slug": "2026-12-17-news-djibouti-saudi-linked-tanker-attack-sunk-2026",
+    "cluster": "CBMiW0FVX3lxTFBFd1dVZ1B2SWRoekhHVXFSd1JGRzZxUWlJSDBYQ19tMzVKZlA1ZEp5UGtzME1NQVFEckJ5SVRBTVFOeDN2QXJ2YlRseVpGUVJCOU00d2UxZHU4UXc",
+    "badge": "breaking",
+    "at": 1797513219.1868708,
+    "country": "지부티",
+    "category": "사고"
   }
 ]
