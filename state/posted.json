@@ -68866,5 +68866,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797480363
+  },
+  {
+    "slug": "2026-12-17-news-strait-of-hormuz-tanker-attacks-2026",
+    "event_ms": 1797472800000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 호르무즈 해협서 유조선 5척 피격…이란, 해상 기뢰 탓 주장\n\n· 액화천연가스 운반선도 타격을 입었습니다 (디트로이트 뉴스)\n· 가스와 가축 등을 싣고 이동하던 선박들이 공격 대상에 포함됐습니다 (월스트리트저널)\n\n출처: 월스트리트저널·알자지라·야후 파이낸스·로이터·디트로이트 뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18136713392492323",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhCLNs2kQdJ",
+        "kind": "carousel",
+        "at": 1797476841
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797476953
+      },
+      "tiktok": {
+        "id": "7720104727811263750",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7720104727811263750",
+        "kind": "video",
+        "at": 1797477074
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797481892
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797481892
   }
 ]
