@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-18-news-us-trump-fires-deputy-un-ambassador-tammy-bruce-2026",
+  "topic": "트럼프, 주유엔 부대사 태미 브루스 해임",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.18 02:19 KST",
+  "source": "Axios·Reuters·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiuAFBVV95cUxPeUZEeU5ZN2RxNUJXUmZfSHFzMFVXSk1yRmgtRjNZbGhzamZMb2ZWTG1XYlZPNUxIOTducU9MeFB0aS1Na1VKMHJWS3VIRXZmUG5rdUx3VTM1Mk5yeGJaRWNCRENXejl3NXVBQV9BcWlxYzJVU0tkWVk4YzBaSU84akY5OEF4ZTEwVDR6NExYU3JHbTZVUjZHQTFMNG9GTTgzNnZlaDByZ21oSkZFU1NnS3dqQ2ZQMGhT",
+    "related": [
+      [
+        "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
+        "PBS"
+      ],
+      [
+        "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
+        "The Guardian"
+      ],
+      [
+        "Ex-Fox News host vows to ‘tell her story’ after being fired by Trump",
+        "The Independent"
+      ],
+      [
+        "Trump fires deputy UN envoy after reports of friction at US mission",
+        "Reuters"
+      ],
+      [
+        "The deputy UN ambassador giving Trump a \"headache\"",
+        "Axios"
+      ]
+    ],
+    "event_key": "us_trump_fires_deputy_un_ambassador_tammy_bruce_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "트럼프, 주유엔 부대사\n[[태미 브루스]] 해임",
+      "sub": "유엔 미국 대표부 내부 마찰 보고 뒤 직위 해제",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "태미 브루스"
+        }
+      ],
+      "alt": "트럼프, 주유엔 부대사 태미 브루스 해임",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "내부 갈등 보고",
+          "d": "대표부 내부에서 마찰과 불만이 이어졌다는 보도 직후 해임 조치가 이뤄졌습니다 (AP·로이터)."
+        },
+        {
+          "t": "입장 표명 예고",
+          "d": "폭스뉴스 진행자 출신인 브루스 부대사는 해임 후 자신의 입장을 밝히겠다고 말했습니다 (인디펜던트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "태미 브루스 부대사 해임 (AP·로이터)"
+      ],
+      "unconfirmed": [
+        "해임의 구체적인 공식 사유"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Axios",
+        "PBS",
+        "Reuters",
+        "The Guardian",
+        "The Independent",
+        "2026.12.18 05:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 트럼프 미국 대통령이 태미 브루스 주유엔 미국 부대사를 해임했습니다.\n\n· 유엔 미국 대표부 내부 마찰 및 불만 보고 직후 조치 (AP·로이터)\n· 폭스뉴스 진행자 출신인 브루스는 해임 후 입장을 밝히겠다고 표명 (인디펜던트)\n\n트럼프 행정부의 이번 주요 인사 조치에 대해 어떻게 생각하십니까?\n\n출처: AP·로이터·가디언·인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "트럼프 미국 대통령이 태미 브루스 주유엔 미국 부대사를 해임했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 유엔 미국 대표부 내부에서 이어진 갈등이 원인이 됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "해임의 구체적인 공식 사유는 아직 밝혀지지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 주유엔 부대사 해임 소식, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[UN 부대사]]를\n해임한 이유",
+  "broll": [
+    "United Nations headquarters",
+    "White House press room"
+  ],
+  "place_en": "Washington, D.C., United States"
+}

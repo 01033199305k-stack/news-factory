@@ -1,19 +1,19 @@
 [
   {
-    "slug": "2026-12-18-news-us-stocks-surge-dow-900p-tech-rally-2026",
-    "event_ms": 1797532618000,
-    "category": "경제·과학",
+    "slug": "2026-12-18-news-us-trump-fires-deputy-un-ambassador-tammy-bruce-2026",
+    "event_ms": 1797527983000,
+    "category": "국제",
     "images": [
       "01_cover.png",
       "02_points.png",
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 미 다우 지수 900포인트 넘게 급등했습니다.\n\n· 인공지능(AI) 관련주 반등에 힘입어 나스닥 지수도 3% 이상 올랐습니다 (야후 파이낸스).\n· S&P 500 지수 역시 3% 안팎 상승하며 상승세를 기록했습니다 (CNBC·WPRI).\n· 엔비디아 등 주요 기술주 주가가 뛰었습니다 (블룸버그).\n\n미국 기술주 중심의 이번 급반등, 어떻게 보십니까?\n출처: CNBC·블룸버그·WSJ·야후 파이낸스 보도 종합",
+    "text": "[속보] 트럼프 미국 대통령이 태미 브루스 주유엔 미국 부대사를 해임했습니다.\n\n· 유엔 미국 대표부 내부 마찰 및 불만 보고 직후 조치 (AP·로이터)\n· 폭스뉴스 진행자 출신인 브루스는 해임 후 입장을 밝히겠다고 표명 (인디펜던트)\n\n트럼프 행정부의 이번 주요 인사 조치에 대해 어떻게 생각하십니까?\n\n출처: AP·로이터·가디언·인디펜던트 보도 종합",
     "topic_tag": "해외사건사고",
     "hashtags": [
       "해외사건사고",
-      "경제과학",
+      "국제",
       "미국"
     ],
     "uploaded": [
@@ -25,18 +25,26 @@
     ],
     "done": {
       "threads": {
-        "id": "18163893811517285",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DhD5fapn0mo",
+        "id": "17982287466156919",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhEAl2IIEmD",
         "kind": "carousel",
-        "at": 1797534659
+        "at": 1797538382
       },
-      "instagram": {
-        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
-        "at": 1797536352
+      "youtube": {
+        "id": "lr46hnat9nE",
+        "permalink": "https://youtube.com/shorts/lr46hnat9nE",
+        "kind": "shorts",
+        "at": 1797538641
+      },
+      "tiktok": {
+        "id": "7720370288390933768",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7720370288390933768",
+        "kind": "video",
+        "at": 1797538905
       }
     },
     "attempts": {
-      "instagram": 3
+      "instagram": 1
     },
     "video": "video.mp4"
   }
