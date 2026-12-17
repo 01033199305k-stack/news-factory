@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "jeju_strong_wind_damage_airport_cancellation",
-    "topic": "제주 강풍에 패널 날려 1명 중상 항공기 결항 잇따라",
-    "slug": "2026-11-29-news-jeju-strong-wind-damage-airport-cancellation",
-    "cluster": "CBMiZ0FVX3lxTFBwYzRtZTRkQnFCZlYyRXJTSUFIbVNxMmdLWHp0UEo1eFFtUlo3dE9mMXhhbXpMUFJFQjZrLW1JU2dpWnRmVUVQWjRVY0NkejYzbklhbXV3UXhad2dDQTlma2k1d2kybm8",
-    "badge": "breaking",
-    "at": 1795918094.8119817,
-    "country": "대한민국",
-    "category": "재난"
-  },
-  {
     "event_key": "iowa_detonation_epa_water_test",
     "topic": "아이오와 폭발 현장 인근 수돗물 납 검출 안 됨",
     "slug": "2026-11-29-news-iowa-detonation-epa-water-test",
@@ -2998,5 +2988,15 @@
     "at": 1797520111.4615493,
     "country": "독일",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "japan_sdf_private_training_death_arrests",
+    "topic": "일본 자위대 사적 훈련 사망 관련 대원 5명 체포",
+    "slug": "2026-12-18-news-japan-sdf-private-training-death-arrests",
+    "cluster": "CBMingFBVV95cUxPMFZlWGtjMDdnM3ZDcFdDdHBzNEhIQy1kbG9vU3NLSk14bV9PN0hJZ1NFbExlSmJFbk1hX3NFemZxMjdOZ1dBNDhSN0o2OHhJVFJ1TFoxUjZHZ2ZEd0U5S0RCZFFPYmFPS3oxamM3MllPQmtPeFpOLWZ0N3EtaFNVRlBoT2d2aTZNTmRUQXE2NUR0RzV6Mnh5WXZjZnRpUQ",
+    "badge": "breaking",
+    "at": 1797527367.0825806,
+    "country": "일본",
+    "category": "사고"
   }
 ]
