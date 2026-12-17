@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "iowa_detonation_epa_water_test",
-    "topic": "아이오와 폭발 현장 인근 수돗물 납 검출 안 됨",
-    "slug": "2026-11-29-news-iowa-detonation-epa-water-test",
-    "cluster": "CBMi8gFBVV95cUxPUlhjM2hTRG5rbGN4OWppcm9NQUJEeERyS21ZaXdVaUhUNzBYdmFCN1ppUS1ScHRqVm5SbGlObzNjdXk5WGduZ1dBZDJFbVUtWkEyQmxZM0k0SDI4OENDbENZVkxUZDVyckxockVhQUIxRnhsenQ0UDFnajlxb2hyWjE2ZmREWExNSmRmQ1VsWnhidUFvTGN3SDJjTFlvQldYMThOZUgzN0FiR3k2MjFWRTFha2ItdTRmVklWUThzSGZpMHBKWE5PWmNaem9nUWhxTzFsYW5ZY0lkclBjYXNXVVJIaVJleldxUTZLOTFLT1hNZw",
-    "badge": "breaking",
-    "at": 1795918761.2394378,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
-    "event_key": "us_la_offshore_earthquake_2026",
-    "topic": "미국 LA 인근 해상에서 12년 만의 최대 지진",
-    "slug": "2026-11-29-news-us-la-offshore-earthquake-2026",
-    "cluster": "CBMic0FVX3lxTE9MTmNJWm01Y3Z0SWZFMTNJbGllSWpfeDNmOHJ0SXVWSktVMDQxQWxReE41REVnZXZyWHpyd3I1TEtldUpIc2hKWEJwVVdOZmswTUg2RVZsTEFMajd2X29xWHlzcWVnaklaZ1JlTTdMOXAtRFXSAWZBVV95cUxNemFnYUN3VWJEcmlFbWlLTXpDX2VqdnpUZm4waEFuNzN3YkpCREd4Z2xoVU40TFRJZE9BVm5iTEhCajQwRGZ0T2pVU0h2c0M1YXFaekFTcFQtYUUxZ3dyUTVFRmdwYVE",
-    "badge": "breaking",
-    "at": 1795921588.364973,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "seoul_gwanak_taxi_hit_and_run",
     "topic": "서울 관악구서 택시가 행인 치고 도주 연쇄 추돌로 여러 명 부상",
     "slug": "2026-11-29-news-seoul-gwanak-taxi-hit-and-run",
@@ -2998,5 +2978,25 @@
     "at": 1797527367.0825806,
     "country": "일본",
     "category": "사고"
+  },
+  {
+    "event_key": "eu_22nd_russia_sanctions_package_adopted_2026",
+    "topic": "EU, 22번째 대러 제재 채택 가상자산·스포츠 참가 전면 제한",
+    "slug": "2026-12-18-news-eu-22nd-russia-sanctions-package-adopted-2026",
+    "cluster": "CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc",
+    "badge": "breaking",
+    "at": 1797530893.8604658,
+    "country": "벨기에",
+    "category": "국제"
+  },
+  {
+    "event_key": "israel_approves_west_bank_settlement_units_2026",
+    "topic": "이스라엘, 서안지구에 정착촌 3천 채 승인",
+    "slug": "2026-12-18-news-israel-approves-west-bank-settlement-units-2026",
+    "cluster": "CBMiW0FVX3lxTE5wQ0NKYU5fZG9zSUtGcFBjanhYUTJ6dzNMYklWaG1CSHRFNGZLM0hvZFdQSHJic2FvMXpPVFh0RUdvTE1EUnctc3FwbmptRVJlR0wxMXQtZnpfVlE",
+    "badge": "breaking",
+    "at": 1797531049.957196,
+    "country": "이스라엘",
+    "category": "국제"
   }
 ]

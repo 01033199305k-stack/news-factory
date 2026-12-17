@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-18-news-israel-approves-west-bank-settlement-units-2026",
+  "topic": "이스라엘, 서안지구에 정착촌 3천 채 승인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.18 00:55 KST",
+  "source": "Al Jazeera·BBC·Financial Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5wQ0NKYU5fZG9zSUtGcFBjanhYUTJ6dzNMYklWaG1CSHRFNGZLM0hvZFdQSHJic2FvMXpPVFh0RUdvTE1EUnctc3FwbmptRVJlR0wxMXQtZnpfVlE",
+    "related": [
+      [
+        "Israel's new government condemned for advancing plans for 3,000 settler homes",
+        "BBC"
+      ],
+      [
+        "New Israeli government presses ahead with air strikes and settlements",
+        "Financial Times"
+      ],
+      [
+        "Israel approves new settlement expansion in occupied West Bank",
+        "The Guardian"
+      ],
+      [
+        "The Higher Planning Council approved the advancement of 3,104 housing units in the settlements",
+        "שלום עכשיו"
+      ],
+      [
+        "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "israel_approves_west_bank_settlement_units_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘, 서안지구에\n[[정착촌 3천 채]] 승인",
+      "sub": "팔레스타인 점령지 내 주택 건설 계획이 승인됐습니다",
+      "chips": [
+        {
+          "k": "규모",
+          "v": "3,104채"
+        }
+      ],
+      "alt": "이스라엘, 서안지구에 정착촌 3천 채 승인",
+      "map": {
+        "lat": 44.9719278,
+        "lon": -93.2463486,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n서안지구",
+      "video_only": true,
+      "map": {
+        "lat": 44.9719278,
+        "lon": -93.2463486,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "서안지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "고위기획위 통과",
+          "d": "이스라엘 고위기획위원회가 요르단강 서안지구 내 3,104채 규모의 주택 건설 추진을 승인했습니다 (피스나우·알자지라)."
+        },
+        {
+          "t": "신임 내각 정책",
+          "d": "BBC와 파이낸셜타임스는 새로 출범한 이스라엘 정부가 정착촌 확장을 강행해 비판이 일고 있다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "서안지구 정착촌 3,104채 건설 계획 승인 (피스나우)"
+      ],
+      "unconfirmed": [
+        "구체적인 착공 시점",
+        "국제사회의 제재 또는 공식 대응 수위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Financial Times",
+        "The Guardian",
+        "שלום עכשיו",
+        "2026.12.18 03:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘 새 정부가 요르단강 서안지구에 정착촌 3,104채 건설을 승인했습니다.\n\n· 이스라엘 고위기획위원회가 서안지구 주택 신규 추진안을 가결했습니다 (피스나우·알자지라).\n· 새 내각이 정착촌 확장을 추진하면서 비판이 이어지고 있습니다 (BBC·파이낸셜타임스).\n\n이번 정착촌 건설 추진 결정, 어떻게 보십니까?\n출처: BBC·파이낸셜타임스·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘 새 정부가 요르단강 서안지구에 정착촌 3,104채 건설을 승인했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 새로 출범한 내각이 정착촌 확장을 추진하며 반발을 사고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "실제 착공 일정과 국제사회의 구체적인 대응 수위는 아직 알려지지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 승인 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "서안지구에 새로 지을\n[[정착촌]] 계획",
+  "broll": [
+    "construction site aerial",
+    "west bank landscape"
+  ],
+  "place_en": "West Bank"
+}
