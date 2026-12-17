@@ -69188,5 +69188,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797514326
+  },
+  {
+    "slug": "2026-12-17-news-djibouti-saudi-linked-tanker-attack-sunk-2026",
+    "event_ms": 1797506577000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 지부티 인근 해상서 유조선 피격 침몰\n\n· 아프리카 지부티 인근 해상에서 유조선 1척이 공격을 받고 침몰 (알자지라·로이즈리스트)\n· 선원 4명(로이즈리스트) 또는 7명(AP·BBC) 실종\n· 피격 원인 및 공격 주체 미확인 (AP)\n\n출처: BBC·알자지라·AP 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "지부티"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18120079550113418",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhDQtirEQxk",
+        "kind": "carousel",
+        "at": 1797513280
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797513511
+      },
+      "tiktok": {
+        "id": "7720261824435850516",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7720261824435850516",
+        "kind": "video",
+        "at": 1797513633
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797516693
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797516693
   }
 ]
