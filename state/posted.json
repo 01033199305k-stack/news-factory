@@ -69569,5 +69569,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797545215
+  },
+  {
+    "slug": "2026-12-18-news-ukraine-strikes-russian-rocket-fuel-plant-morozov-2026",
+    "event_ms": 1797531702000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 우크라이나가 러시아의 화약 공장을 공습해 미사일 생산에 차질을 주었다고 밝혔습니다.\n\n· 우크라이나군 총참모부는 모로조프 공장 등을 타격해 이스칸데르 미사일 250기 분량 등에 차질을 주었다고 전했습니다 (키이우 인디펜던트·우크라인스카 프라우다)\n· 이번 공습으로 최소 5명이 다친 것으로 전해졌습니다 (인디펜던트)\n· 우크라이나 매체는 사거리 2,185km 기록을 세우며 공격했다고 보도했습니다 (유나이티드24)\n\n이번 공습이 향후 전황에 미칠 영향에 대해 어떻게 생각하십니까?\n\n출처: 키이우 인디펜던트·우크라인스카 프라우다·인디펜던트·유나이티드24 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "러시아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18114879095224211",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhEG3cJjpqe",
+        "kind": "carousel",
+        "at": 1797541672
+      },
+      "youtube": {
+        "id": "RZIDdLm8Da0",
+        "permalink": "https://youtube.com/shorts/RZIDdLm8Da0",
+        "kind": "shorts",
+        "at": 1797541840
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+        "at": 1797541963
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797547930
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797547930
   }
 ]
