@@ -28,10 +28,15 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DhC8tlxG3Xs",
         "kind": "carousel",
         "at": 1797502792
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1797506179
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2,
+      "tiktok": 1
     },
     "video": "video.mp4"
   },
@@ -65,10 +70,22 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DhC8yMdGyDh",
         "kind": "carousel",
         "at": 1797502841
+      },
+      "youtube": {
+        "id": "S05bTjEYhCo",
+        "permalink": "https://youtube.com/shorts/S05bTjEYhCo",
+        "kind": "shorts",
+        "at": 1797506561
+      },
+      "tiktok": {
+        "id": "7720231971196062996",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7720231971196062996",
+        "kind": "video",
+        "at": 1797506693
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
