@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-18-news-uk-abolish-house-of-lords-2026",
+  "topic": "영국, 상원 폐지 추진 2030년 이전 선출직 상원로",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.18 07:44 KST",
+  "source": "AP News·Bloomberg.com·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijwFBVV95cUxPZHlicXMzb0lRcExQU2JMNXoyV21FbHZlUWUxY0QwS1c4NVhpM09Zd0dsUDJYakhLcU5nOTJpQ2VqWk9DdXN6allBZTZDUWZmOFJta0E3Z0lxUnN5aVhMeGFJSjhTNTc4Ni0xT3diN3ROTjhVcVA3bTNIUmlRZGJwWTR5SnNVT05mZC1VTjJFWQ",
+    "related": [
+      [
+        "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+        "The New York Times"
+      ],
+      [
+        "Even the King Isn’t Sure About Andy Burnham’s Plan for Britain",
+        "Bloomberg.com"
+      ],
+      [
+        "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+        "PBS"
+      ],
+      [
+        "The UK wants to abolish the House of Lords after 700 years. Here’s what that means",
+        "AP News"
+      ],
+      [
+        "What Is the House of Lords and What Does It Do?",
+        "WSJ"
+      ]
+    ],
+    "event_key": "uk_abolish_house_of_lords_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "영국, 상원 폐지 추진\n2030년 이전 [[선출직 상원]]로",
+      "sub": "앤디 번햄 영국의장 상원 폐지 및 선출직 상원 교체 공약 발표",
+      "chips": [
+        {
+          "k": "목표 시기",
+          "v": "2030년 이전"
+        }
+      ],
+      "alt": "영국, 상원 폐지 추진 2030년 이전 선출직 상원로",
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n런던",
+      "video_only": true,
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "런던"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "상원 폐지 계획",
+          "d": "앤디 번햄은 임명직으로 구성된 상원을 폐지하겠다고 밝혔습니다 (PBS)."
+        },
+        {
+          "t": "대안 체제",
+          "d": "폐지된 상원의 자리는 선출직 상원으로 교체할 계획이라고 전했습니다 (뉴욕 타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "임명직 상원 폐지",
+        "선출직 상원 도입",
+        "2030년 이전 추진"
+      ],
+      "unconfirmed": [
+        "영국 왕실의 공식 입장",
+        "구체적인 입법 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Bloomberg.com",
+        "PBS",
+        "The New York Times",
+        "WSJ",
+        "2026.12.18 10:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 영국에서 상원 폐지 추진이 제기되었습니다.\n\n· 앤디 번햄은 2030년 이전까지 임명직 상원을 없애겠다고 밝혔습니다 (PBS)\n· 폐지된 자리에는 선출직 상원으로 구성된 새로운 의회를 세울 계획입니다 (뉴욕 타임스)\n\n여러분은 영국의 상원 폐지 추진, 어떻게 보십니까?\n출처: AP 통신·뉴욕 타임스·PBS 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국에서 상원을 폐지하기로 했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "PBS는 앤디 번햄이 2030년 이전까지 상원을 없앨 것이라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "빈자리는 선출직 상원으로 채워질 예정입니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 입법 일정과 왕실의 최종 입장은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "영국이 700년 만에\n[[상원]]을 없앤다?",
+  "broll": [
+    "parliament building london",
+    "historic government hall"
+  ],
+  "place_en": "London, United Kingdom"
+}

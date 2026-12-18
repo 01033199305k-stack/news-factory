@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "pakistan_sends_troops_saudi_arabia_defense_2026",
-    "topic": "파키스탄, 사우디에 병력 파견 결정",
-    "slug": "2026-11-29-news-pakistan-sends-troops-saudi-arabia-defense-2026",
-    "cluster": "CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ",
-    "badge": "breaking",
-    "at": 1795943731.0597522,
-    "country": "파키스탄",
-    "category": "국제"
-  },
-  {
     "event_key": "iran_used_starlink_us_soldiers_attack_2026",
     "topic": "이란, 미군 공격에 스타링크 이용 보도",
     "slug": "2026-11-29-news-iran-used-starlink-us-soldiers-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797548866.4389348,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "uk_abolish_house_of_lords_2026",
+    "topic": "영국, 상원 폐지 추진 2030년 이전 선출직 상원로",
+    "slug": "2026-12-18-news-uk-abolish-house-of-lords-2026",
+    "cluster": "CBMijwFBVV95cUxPZHlicXMzb0lRcExQU2JMNXoyV21FbHZlUWUxY0QwS1c4NVhpM09Zd0dsUDJYakhLcU5nOTJpQ2VqWk9DdXN6allBZTZDUWZmOFJta0E3Z0lxUnN5aVhMeGFJSjhTNTc4Ni0xT3diN3ROTjhVcVA3bTNIUmlRZGJwWTR5SnNVT05mZC1VTjJFWQ",
+    "badge": "brief",
+    "at": 1797556020.706525,
+    "country": "영국",
+    "category": "국제"
   }
 ]
