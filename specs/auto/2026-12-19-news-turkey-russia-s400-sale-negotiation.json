@@ -1,0 +1,128 @@
+{
+  "slug": "2026-12-19-news-turkey-russia-s400-sale-negotiation",
+  "topic": "튀르키예, 러시아제 S-400 인도네시아에 매각 추진",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.19 04:44 KST",
+  "source": "Reuters·The Hindu·Daily Sabah 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn",
+    "related": [
+      [
+        "Turkey wants to dispose of Russian S-400s, defence minister says",
+        "Reuters"
+      ],
+      [
+        "Turkey’s Erdogan says in talks with Indonesia, Russia over S-400 missile systems",
+        "ThePrint"
+      ],
+      [
+        "Greek lobby in US seeks to block Türkiye's return to F-35 program | Daily Sabah",
+        "Daily Sabah"
+      ],
+      [
+        "Trump says Turkey will receive F-35 warplanes ‘quickly’",
+        "The Hindu"
+      ],
+      [
+        "Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s",
+        "Middle East Eye"
+      ]
+    ],
+    "event_key": "turkey_russia_s400_sale_negotiation"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "튀르키예, 러시아제 [[S-400]]\n인도네시아에 매각 추진",
+      "sub": "미국 F-35 도입 위해 러시아제 무기 처분 추진",
+      "chips": [],
+      "alt": "튀르키예, 러시아제 S-400 인도네시아에 매각 추진",
+      "map": {
+        "lat": 39.9207759,
+        "lon": 32.8540497,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "튀르키예"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "튀르키예\n앙카라",
+      "video_only": true,
+      "map": {
+        "lat": 39.9207759,
+        "lon": 32.8540497,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "앙카라"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "매각 배경",
+          "d": "미국산 F-35 전투기 도입을 위한 목적의 매각 (미들이스트아이)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "튀르키예 S-400 처분 의사 확인",
+        "인도네시아 등과 매각 협상 중"
+      ],
+      "unconfirmed": [
+        "F-35 도입 최종 합의 여부",
+        "러시아 측의 동의 범위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Daily Sabah",
+        "Middle East Eye",
+        "Reuters",
+        "The Hindu",
+        "ThePrint",
+        "2026.12.19 06:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 튀르키예가 러시아제 S-400 미사일 시스템을 인도네시아에 매각하는 방안을 추진 중입니다.\n\n· 튀르키예 국방장관은 러시아제 무기 처분을 원한다고 밝혔습니다 (로이터).\n· 이는 미국산 F-35 전투기 프로그램 복귀와 관련이 있습니다 (미들이스트아이).\n\n무기 체계 변경을 둘러싼 이번 움직임, 어떻게 보십니까?\n\n출처: 로이터·데일리사바·더힌두·미들이스트아이 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "튀르키예가 러시아제 S-400 미사일 시스템을 인도네시아에 매각하는 방안을 추진합니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 튀르키예가 미국산 F-35 전투기 도입을 위해 러시아제 무기를 처분하는 것으로 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 이번 무기 체계 변경 시도, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "어떻게 보십니까?"
+    }
+  ],
+  "hook": "러시아제 [[S-400]]\n튀르키예가 파는 이유",
+  "broll": [
+    "missile system",
+    "fighter jet"
+  ],
+  "place_en": "Ankara, Turkey"
+}

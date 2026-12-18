@@ -1,0 +1,128 @@
+{
+  "slug": "2026-12-19-news-ukraine-ambassador-uk-zaluzhnyi-resigns",
+  "topic": "잘루즈니 주영 우크라 대사 전격 사임",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.19 03:07 KST",
+  "source": "Bloomberg.com·Financial Times·Kyiv Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihwFBVV95cUxPS0FGb2JLRFJBbG1SZ0kxcnduSE84cmdQSkZoVTJoWF94Wm5vNW14UmFiRHJJN1Vibl8tenA4VTc3MXR5VUVmSnBRbEdrVUk0MTUxMWdEZG43cFVLb2dNMEZ6VjB2SlVsX3ZGSlgtX3ROeldkQmo1Y05PaEZISXd4Q3pCaW1GN1U",
+    "related": [
+      [
+        "Ukraine's ambassador to UK Valerii Zaluzhnyi resigns",
+        "The Kyiv Independent"
+      ],
+      [
+        "Ukraine’s ambassador to UK resigns from high-profile post",
+        "Financial Times"
+      ],
+      [
+        "Zelenskyy’s Political Rival Quits as UK Envoy in Surprise Move",
+        "Bloomberg.com"
+      ],
+      [
+        "Zaluzhnyi Submits Resignation, Leaving Final Decision to Zelensky",
+        "Kyiv Post"
+      ],
+      [
+        "Zaluzhnyi resigns as Ukraine's ambassador to UK",
+        "Українська правда"
+      ]
+    ],
+    "event_key": "ukraine_ambassador_uk_zaluzhnyi_resigns"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "잘루즈니 주영 우크라 대사\n전격 [[사임]]",
+      "sub": "젤렌스키 대통령의 정치적 라이벌로 꼽혀",
+      "chips": [],
+      "alt": "잘루즈니 주영 우크라 대사 전격 사임",
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n런던",
+      "video_only": true,
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "런던"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사임 배경",
+          "d": "젤렌스키 대통령의 정치적 라이벌로 알려진 인물의 갑작스러운 사임 발표입니다 (블룸버그)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "발레리 잘루즈니 대사 사임 제출",
+        "대통령 승인 절차 진행 중"
+      ],
+      "unconfirmed": [
+        "사임 구체적 사유",
+        "후임자 결정 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "Financial Times",
+        "Kyiv Post",
+        "The Kyiv Independent",
+        "Українська правда",
+        "2026.12.19 06:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 발레리 잘루즈니 주영 우크라이나 대사가 사임했습니다.\n\n· 잘루즈니 대사는 사임서를 제출했으며 최종 승인권은 젤렌스키 대통령에게 있습니다 (키이우포스트).\n· 잘루즈니는 그간 젤렌스키 대통령의 정치적 경쟁자로 거론되어 왔습니다 (블룸버그).\n\n이번 사임이 우크라이나 정국에 미칠 영향, 어떻게 보십니까?\n\n출처: 키이우인디펜던트·FT·블룸버그·키이우포스트·우크라인스카 프라우다 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "발레리 잘루즈니 주영 우크라이나 대사가 전격 사임했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "블룸버그 등 외신들은 잘루즈니 대사가 젤렌스키 대통령의 정치적 라이벌로 꼽혀왔다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 이번 잘루즈니 대사의 사임, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "어떻게 보십니까?"
+    }
+  ],
+  "hook": "주영 [[우크라 대사]]\n갑자기 사임?",
+  "broll": [
+    "ukraine flag",
+    "embassy"
+  ],
+  "place_en": "London, UK"
+}
