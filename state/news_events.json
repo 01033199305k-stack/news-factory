@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "southern_california_major_storm_flood_2026",
-    "topic": "미 캘리포니아 남부 홍수 위기 직면",
-    "slug": "2026-11-30-news-southern-california-major-storm-flood-2026",
-    "cluster": "CBMi0gFBVV95cUxNenVsUkU1b0NCUnQzMG1xeDNUUXRvempfc3RObUJVYzdkTHlRaVR0aFduY3oyU25kcXpZd3Z2LXVSeGZUdFlVeS05LVJveDFzMWE3cnJiNjk3cjJvaWRpajFrZTRCY2lkejViOE9BX2YyZTBicFhUaXBPYkt0dllLODNoeHdKaldHYktMaHJ6Yi1heHJBOGhoNG5jZ2E4Qkw0LWw4WkdtdW1DMDJDRm5mbmxmS3F6UFEwUHAydlBaUy1rM1owV0tuOEYyWnRMWDB4OFE",
-    "badge": "breaking",
-    "at": 1796000840.0852656,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "sejong_middle_school_knife_attack_2026",
     "topic": "세종시 중학교 행정실서 흉기 난동 교직원 등 다수 부상 발생",
     "slug": "2026-11-30-news-sejong-middle-school-knife-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797610248.0471964,
     "country": "우크라이나",
     "category": "국제"
+  },
+  {
+    "event_key": "ohio_measles_outbreak_death_2026",
+    "topic": "미국 오하이오주서 첫 홍역 사망자 발생 확진 사례 1,100% 급증",
+    "slug": "2026-12-19-news-ohio-measles-outbreak-death-2026",
+    "cluster": "CBMimgFBVV95cUxPbXdWMmFzeTBMWk82Sm81MmY2Qk9DRjJIcEg4RUJQV2tLY0RJZFZDTHNmdElPc284RUZpV0JsUGZPRUxWaUdoelY0VEZkWHBjRTY5c2dNbk92V0p3YkhfclVmTnhQc0ZRc0VBV29VNkROaUdhb0h4ZDRQSzI1aFg0bHh0NkdFX3lwVzdabDVERG1xaWJla3pkYjdR0gGfAUFVX3lxTE4xQnZ4YUJOYkllYW9lV3ctWU1vUEFqQzJjcVdHNnRnZUkwU1RmdkNNY3dqS3ViZ2ZsWG82X1k4ZG9rdmxieHRSU2l3cHI5bHp1ZWNVTElsNVJYVVZHbnVrZG5fcjBCVjBQdHJUbDQ3NGwzSEtDT21sbGxvTEg1MHJOaDgybDJ6Zi1ScUxDcE10VzliSUdrUXVXRjZtU1NGaw",
+    "badge": "breaking",
+    "at": 1797617526.7897444,
+    "country": "미국",
+    "category": "재난"
   }
 ]
