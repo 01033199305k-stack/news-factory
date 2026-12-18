@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-18-news-italy-lampedusa-migrant-boat-sinks-14-killed-2026",
+  "topic": "이탈리아 람페두사 해역서 이주민 배 난파로 14명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.18 17:06 KST",
+  "source": "Daily Express·Philenews·The New Arab 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiekFVX3lxTE5zUl8xTGhITVNGYk50MndHbXVLZ2oxMkJsTkdOelZhRU9pQmxTQ3F1MU9HRXVsWnFvQUl3Ul9raXAtbkpQejdkX2hWSXlBZXIwTENTUDlfWlFDdjR6MThJTjZTQndld3RsU21oeUl4SFJQNjNIYVRieXBR",
+    "related": [
+      [
+        "At least 14 killed after migrant boat smashes into rocks & sinks off coast of Italy as rescuers scour sea for survivors",
+        "The Sun"
+      ],
+      [
+        "14 migrants drown in Italy's Lampedusa shipwreck, 32 survivors",
+        "The New Arab"
+      ],
+      [
+        "Migrant rubber dinghy crashes into a cliff on Lampedusa; four dead",
+        "la Repubblica"
+      ],
+      [
+        "Horror as migrant boat sinks killing at least 14 including children",
+        "Daily Express"
+      ],
+      [
+        "Ten migrants die as dinghy hits rocks off Italy’s Lampedusa",
+        "Philenews"
+      ]
+    ],
+    "event_key": "italy_lampedusa_migrant_boat_sinks_14_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이탈리아 람페두사 해역서\n이주민 배 난파로 [[14명 사망]]",
+      "sub": "생존자 32명 구조 속 수색 작업 이어져",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "14명"
+        },
+        {
+          "k": "생존",
+          "v": "32명"
+        }
+      ],
+      "alt": "이탈리아 람페두사 해역서 이주민 배 난파로 14명 사망",
+      "map": {
+        "lat": 35.5111342,
+        "lon": 12.5962914,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "이탈리아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이탈리아\n람페두사",
+      "video_only": true,
+      "map": {
+        "lat": 35.5111342,
+        "lon": 12.5962914,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "람페두사"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 정황",
+          "d": "이주민을 태운 고무보트가 암초에 부딪히며 침몰했습니다 (더 선·라 레푸블리카)."
+        },
+        {
+          "t": "사상자",
+          "d": "어린이를 포함해 최소 14명이 숨졌고 32명이 구조됐습니다 (더 선·뉴 아랍·데일리 익스프레스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 14명 (더 선·뉴 아랍·데일리 익스프레스)",
+        "생존자 32명 (뉴 아랍)",
+        "이탈리아 람페두사 해역 사고 (뉴 아랍·라 레푸블리카·필리뉴스)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 탑승 인원 및 실종자 수"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Daily Express",
+        "Philenews",
+        "The New Arab",
+        "The Sun",
+        "la Repubblica",
+        "2026.12.18 19:03 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이탈리아 람페두사 해역서 이주민 배 난파로 최소 14명 사망 (더 선·뉴 아랍)\n\n· 이주민을 태운 고무보트가 해안 암초에 부딪히며 침몰했습니다 (라 레푸블리카)\n· 어린이를 포함해 숨진 이들이 다수 발생했고 생존자 32명이 구조됐습니다 (데일리 익스프레스·뉴 아랍)\n\n출처: 더 선·뉴 아랍·라 레푸블리카·데일리 익스프레스·필리뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이탈리아 람페두사 해역에서 이주민 배가 난파해 14명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "고무보트가 해안 암초와 충돌하면서 침몰한 것으로 전해졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "어린이를 포함한 인명 피해가 발생했고 생존자 32명이 구조됐습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "이탈리아 해역에서\n벌어진 [[해상 난파]] 사고",
+  "broll": [
+    "sea rescue coast",
+    "waves rocky shore"
+  ],
+  "place_en": "Lampedusa, Italy"
+}
