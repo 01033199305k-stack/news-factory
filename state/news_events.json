@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "greece_crete_migrant_influx_2026",
-    "topic": "그리스 크레타섬 해상에 이주민 1,700명 이상 구조",
-    "slug": "2026-11-30-news-greece-crete-migrant-influx-2026",
-    "cluster": "CBMiugFBVV95cUxPZjFoNFlYVXRyMHA2czI5aWZzdUZmTE1jb24yTGtFUDdBQnhhVHVRd1A2c3FhOE56ODZLNEg0T0dpeDZ0TkpXNEJzQnhzSWhaazlMdGlEcTU3WWhZMXJFYmROV1VTM0FjWVBBX2N2dzhFQmI5OUJZdUR0MS1SN3lzUFNpdldXWXF5RkRxa1R5cVNPWllFdzdwZ1gxTUlJVUloRWFHMzY3dzdCb0diNEpRa1B3N0hiS192N1E",
-    "badge": "breaking",
-    "at": 1795980208.4600148,
-    "country": "그리스",
-    "category": "사고"
-  },
-  {
     "event_key": "israel_gaza_peace_force_2026",
     "topic": "이스라엘, 가자지구 내 국제 평화유지군 주둔 수용",
     "slug": "2026-11-30-news-israel-gaza-peace-force-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797595754.8165834,
     "country": "북한",
     "category": "국제"
+  },
+  {
+    "event_key": "pakistan_reko_diq_mine_militant_attack_2026",
+    "topic": "파키스탄 광산 피격 현장 인력 전원 대피",
+    "slug": "2026-12-18-news-pakistan-reko-diq-mine-militant-attack-2026",
+    "cluster": "CBMizwFBVV95cUxQNUNXcE1QVzN5WmpoNW1xVDBwc2pNNWVKZDR2TUFPZEswOFZ5MHlOSGNucWJWcnNwNkVlQWFIRW1Qd25YekdsRkpkVVZHeU1jZlduZDdob0VvU3FzWnN3ZE1VTVZ6R01xQlVsbHAyNHZsOVhqaXRHTmJLSkh4N1pTdkY5UzBMenYwM3VzY1pnd2FTLU1HUnFJa3c0a18tQm1mOG9ZQ0hSSnNTOHEzWWhkN3I0cWRKay1Bd3huX0JXNDAyYmZYUGMxOUhOMWRvX03SAdQBQVVfeXFMTnRSS0x5cF9mR2hXWE5aLUhnM3lqeGtCOG9QZzVPLTRxZk9OOHY2Zk1vcFFsOHlsTHRoak81dzJjNkpIb1BCbzVQcUhoUS1OdEJyRy1lOW1DN1BPOF80Y1VOS3dJMXU0WVFIRWdDQmx5aUQ0dXJMc3FfUWVlNnhqcDhwOEc0eUFWdnRXZVpfTVh0Y3d2aDZQV0NjZWdjd09CN2VBNGhqdkc1b25SZ2JiV2pXMFdPNmtjLWFRODgwLTFFRlRjS2lpaWViV3RuczVRekdDWGg",
+    "badge": "breaking",
+    "at": 1797603264.2727478,
+    "country": "파키스탄",
+    "category": "총격·테러"
   }
 ]
