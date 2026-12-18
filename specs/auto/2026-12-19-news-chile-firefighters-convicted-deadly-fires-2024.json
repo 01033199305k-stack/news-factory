@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-19-news-chile-firefighters-convicted-deadly-fires-2024",
+  "topic": "칠레서 대형 산불 낸 소방관 최고 38년형 선고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.19 06:18 KST",
+  "source": "BBC·The New York Times·BeritaJejaring.co.id 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiXkFVX3lxTFBHMzBWbkpkU0sxSVRjYWlzbThSN1IzaWd6cG5rUVdpUXh5dFFzOWFtZHo1UnV6cHNJYWVhRnNfMHJpaE5qM0c5N09uT3poZ1lZcEZYLU5BZEhiai1DdUE",
+    "related": [
+      [
+        "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+        "BBC"
+      ],
+      [
+        "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+        "The New York Times"
+      ],
+      [
+        "Chile Convicts Seven Firefighters Over Deadly 2024 Wildfire",
+        "Limapagi"
+      ],
+      [
+        "7 Chile firefighters given terms of up to 38 years for starting deadly fires",
+        "Macau Business"
+      ],
+      [
+        "Chilean Firefighters Face Convictions for Deadly 2024 Wildfire",
+        "BeritaJejaring.co.id"
+      ]
+    ],
+    "event_key": "chile_firefighters_convicted_deadly_fires_2024"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "칠레서 대형 산불 낸 소방관\n최고 [[38년]]형 선고",
+      "sub": "소방관 7명 유죄 판결",
+      "chips": [
+        {
+          "k": "형량",
+          "v": "최고 38년"
+        },
+        {
+          "k": "처벌",
+          "v": "소방관 7명"
+        }
+      ],
+      "alt": "칠레서 대형 산불 낸 소방관 최고 38년형 선고",
+      "map": {
+        "lat": -33.4376995,
+        "lon": -70.6510671,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "칠레"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "칠레\n산티아고",
+      "video_only": true,
+      "map": {
+        "lat": -33.4376995,
+        "lon": -70.6510671,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "산티아고"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "산불 방화",
+          "d": "칠레에서 발생한 대형 산불과 관련해 소방관들에게 중형이 선고되었습니다 (BBC)."
+        },
+        {
+          "t": "유죄 판결",
+          "d": "소방관과 임업 노동자 등 7명이 유죄 판결을 받았습니다 (BBC·뉴욕타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "소방관 7명 유죄",
+        "최고 징역 38년형 선고",
+        "2024년 대형 산불 연루"
+      ],
+      "unconfirmed": [
+        "정확한 범행 동기",
+        "추가 연루자 존재 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "BeritaJejaring.co.id",
+        "Limapagi",
+        "Macau Business",
+        "The New York Times",
+        "2026.12.19 07:50 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 칠레서 대형 산불 낸 소방관 최고 38년형 선고\n\n· 2024년 발생한 대형 산불과 관련해 소방관들에게 중형이 선고됐습니다 (BBC)\n· 소방관과 임업 노동자 등 7명이 유죄 판결을 받았습니다 (BBC·뉴욕타임스)\n\n출처: BBC·뉴욕타임스·마카오 비즈니스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "칠레에서 대형 산불을 낸 소방관들에게 최고 38년형이 선고됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC 등 외신은 2024년 발생한 치명적인 산불과 관련해 소방관 7명이 유죄 판결을 받았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "칠레 산불을 낸\n소방관들의 [[최후]]",
+  "broll": [
+    "forest fire smoke",
+    "courtroom judge gavel"
+  ],
+  "place_en": "Santiago, Chile"
+}
