@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-18-news-ukraine-attack-crimean-bridge-rail-suspended-2026",
+  "topic": "우크라, 크림대교 또 공습 철도 운행 중단",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.18 14:32 KST",
+  "source": "Bloomberg.com·Reuters·The Kyiv Independent 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiZEFVX3lxTE1jblJHSUUyOXB0WndVdlpLd2VrTlRyRFRUY0djZlphb3IzTHNMZ1dJN3VPTEdRbGhfMjI5SjR4ME5TTjFrUXRVVkQ5MjBZckMyYVV3aXRHZ25rVHdGYS10b0VOejbSAXBBVV95cUxNczBOQ2d2eG40RnBLYUxQbUVDakJTcEdsZDFVUml3dlJsVXVwZFVlZjdrbXE5dzlTMGNjWTM2b3V4UnJMTDdud3BGZjJMSEItcTB3ai1sNG5rY09SNUlCcG5kaXZqQjdJS0Q5aWw1TWVf",
+    "related": [
+      [
+        "Train services across Crimean Bridge suspended",
+        "Українська правда"
+      ],
+      [
+        "Ukraine attacks Crimean Bridge, Moscow-installed official says",
+        "Reuters"
+      ],
+      [
+        "Missiles and drones attack Crimean Bridge again: explosions heard – video",
+        "Українська правда"
+      ],
+      [
+        "Railway traffic suspended on Crimean Bridge as Ukraine reportedly targets key crossing again",
+        "The Kyiv Independent"
+      ],
+      [
+        "Ukraine Hits Russian Bridge to Occupied Crimea Before Ceasefire",
+        "Bloomberg.com"
+      ]
+    ],
+    "event_key": "ukraine_attack_crimean_bridge_rail_suspended_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라, [[크림대교]] 또 공습\n철도 운행 중단",
+      "sub": "미사일과 드론 공격에 열차 운행이 멈췄습니다",
+      "chips": [
+        {
+          "k": "운행 상태",
+          "v": "중단"
+        }
+      ],
+      "alt": "우크라, 크림대교 또 공습 철도 운행 중단",
+      "map": {
+        "lat": 45.2786281,
+        "lon": 36.5392518,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n크림대교",
+      "video_only": true,
+      "map": {
+        "lat": 45.2786281,
+        "lon": 36.5392518,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "크림대교"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "크림대교 타격",
+          "d": "우크라이나가 미사일과 드론을 동원해 크림대교를 다시 공격했다고 주요 외신이 전했습니다."
+        },
+        {
+          "t": "철도 통행 차단",
+          "d": "공격으로 크림대교를 지나는 열차 운행이 중단된 것으로 확인됐습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "크림대교 공습 (로이터)",
+        "철도 운행 중단 (키이우 인디펜던트)"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모",
+        "인명 피해 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "Reuters",
+        "The Kyiv Independent",
+        "Українська правда",
+        "2026.12.18 17:14 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라, 미사일·드론으로 크림대교 또 공습\n\n· 크림반도 잇는 주요 거점 피격 (로이터)\n· 크림대교 철도 운행 중단 (키이우 인디펜던트·우크라인스카 프라우다)\n\n계속되는 주요 거점 공습, 이번 상황을 어떻게 보십니까?\n\n출처: 로이터·우크라인스카 프라우다·키이우 인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나가 크림대교를 미사일과 드론으로 다시 공격했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "크림반도를 잇는 주요 거점이 피격됐습니다.",
+      "card": "map"
+    },
+    {
+      "text": "외신들은 크림대교의 철도 운행이 중단됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 파손 규모와 인명 피해 여부는 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 공습 소식, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[크림대교]] 또 피격\n무슨 일이?",
+  "broll": [
+    "railway track train",
+    "bridge traffic night"
+  ],
+  "place_en": "Crimean Bridge, Crimea"
+}
