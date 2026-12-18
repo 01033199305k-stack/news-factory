@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_hits_russian_drone_unit_fuel_depot_2026",
-    "topic": "우크라이나군, 자포리자서 러시아 드론 부대 기지 타격",
-    "slug": "2026-11-30-news-ukraine-hits-russian-drone-unit-fuel-depot-2026",
-    "cluster": "CBMixgFBVV95cUxQdG9KNWpxczBYeFhxTnZlaE1LdVhGQjZIdURRYzJCeThIemd3a2dUd25jc2ZzUkgwNmJEdzFRZW00YmZNaDI3UloxWkYxZFZnZmoxcHBDSEVWOFczZ2ZNaVNsaElwMmRFd2ZCbzJwbXlVYUw1ZXUxdDJjT2Y3bXYyeGVuWWVfeVQwalhOeGFzeUpReDlWX0FsU3FVMURlckh0dV9HVm5LUFIydnlVcFZOLUNLdGZwNE00a3JFb3lRR1pyRERtYVE",
-    "badge": "breaking",
-    "at": 1796022463.408014,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "estonia_closes_russia_border_crossings_2026",
     "topic": "에스토니아, 러시아 국경 전면 봉쇄 결정",
     "slug": "2026-11-30-news-estonia-closes-russia-border-crossings-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797628302.3205466,
     "country": "튀르키예",
     "category": "국제"
+  },
+  {
+    "event_key": "luigi_mangione_sentenced_2026",
+    "topic": "유나이티드헬스케어 CEO 살해범 징역 35년 이상 선고",
+    "slug": "2026-12-19-news-luigi-mangione-sentenced-2026",
+    "cluster": "CBMiiwFBVV95cUxQcnplc0NUUFFza0xlTTVISkQwaG05OGNhTVE5bzJ6ZGhFX0VEQ19DaFFoTzFzRFpXdDBURzYtaFY5U2FrV1dJdFlwOS1ObF9GUkp4UlpLZlU3Tkx2VkN4T192RlVma3Y1cFFUNW90LUdCMnEwVm9fdlBMTUJCZXBTaXBlUFd0bkx4ZVFZ",
+    "badge": "breaking",
+    "at": 1797631701.160112,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]

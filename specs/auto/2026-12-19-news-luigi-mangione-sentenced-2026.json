@@ -1,0 +1,127 @@
+{
+  "slug": "2026-12-19-news-luigi-mangione-sentenced-2026",
+  "topic": "유나이티드헬스케어 CEO 살해범 징역 35년 이상 선고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.19 07:00 KST",
+  "source": "AP News·Axios·Fox News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiiwFBVV95cUxQcnplc0NUUFFza0xlTTVISkQwaG05OGNhTVE5bzJ6ZGhFX0VEQ19DaFFoTzFzRFpXdDBURzYtaFY5U2FrV1dJdFlwOS1ObF9GUkp4UlpLZlU3Tkx2VkN4T192RlVma3Y1cFFUNW90LUdCMnEwVm9fdlBMTUJCZXBTaXBlUFd0bkx4ZVFZ",
+    "related": [
+      [
+        "Live Updates: Luigi Mangione to Be Sentenced for Stalking in UnitedHealthcare CEO Killing",
+        "The New York Times"
+      ],
+      [
+        "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
+        "Axios"
+      ],
+      [
+        "Live updates: Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+        "AP News"
+      ],
+      [
+        "Luigi Mangione's sentencing hearing: Ivy League assassin learns fate in slaying of healthcare CEO",
+        "Fox News"
+      ],
+      [
+        "Luigi Mangione Asks for Tissue as He Speaks Before Being Sentenced, Says ‘I Was Weak’",
+        "People.com"
+      ]
+    ],
+    "event_key": "luigi_mangione_sentenced_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "유나이티드헬스케어 [[CEO 살해]]범\n징역 35년 이상 선고",
+      "sub": "미 법원, 살해 혐의로 기소된 피고인에게 중형 선고",
+      "chips": [
+        {
+          "k": "징역",
+          "v": "35년 이상"
+        }
+      ],
+      "alt": "유나이티드헬스케어 CEO 살해범 징역 35년 이상 선고",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "재판 선고",
+          "d": "미국 법원이 유나이티드헬스케어 최고경영자 살해 혐의로 기소된 피고인에게 징역 35년 이상을 선고했습니다 (AP·Axios)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "징역 35년 이상 선고 (AP·Axios)",
+        "유나이티드헬스케어 CEO 살해 사건"
+      ],
+      "unconfirmed": [
+        "추가 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Axios",
+        "Fox News",
+        "People.com",
+        "The New York Times",
+        "2026.12.19 07:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 유나이티드헬스케어 CEO 살해범 징역 35년 이상 선고 (AP·Axios)\n\n· 미국 법원이 유나이티드헬스케어 최고경영자 살해 혐의로 기소된 피고인에게 중형을 선고했습니다 (AP·Axios)\n\n출처: AP·Axios·The New York Times 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "유나이티드헬스케어 최고경영자를 살해한 범인에게 징역 35년 이상이 선고됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 미 법원이 해당 사건으로 기소된 피고인에게 중형을 선고했다고 전했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "미국 [[헬스케어]] CEO\n살해범의 결말은?",
+  "broll": [
+    "courtroom judge gavel",
+    "prison building exterior"
+  ],
+  "place_en": "New York, USA"
+}
