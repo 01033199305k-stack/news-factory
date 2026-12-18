@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-19-news-peru-andes-landslide-2026",
+  "topic": "페루 안데스 산맥서 산사태 최소 21명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.19 02:01 KST",
+  "source": "Al Jazeera·BBC·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5YUzF0UzRKekM1VHprbXpvc00tTHFtWVZJZTV0eTEwSFNlVWtxbGtIWDAwYUt3Qm1SQTJHdEVIeHJxX1d3UHlZMVhVYWI1UjhxOEtVLUZhOHhrVEk",
+    "related": [
+      [
+        "At least 21 killed by mudslide in Peruvian Andes",
+        "BBC"
+      ],
+      [
+        "Death toll rises to 21 in Peru's Andes landslide",
+        "Reuters"
+      ],
+      [
+        "Landslide in Peru's Andes kills at least 19, more than a dozen still missing",
+        "DW.com"
+      ],
+      [
+        "Landslide in Peru’s Andean region kills at least 13",
+        "Al Jazeera"
+      ],
+      [
+        "Heavy rains trigger landslide in Peru's Andes, killing at least 19",
+        "The Detroit News"
+      ]
+    ],
+    "event_key": "peru_andes_landslide_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "페루 안데스 산맥서 [[산사태]]\n최소 21명 사망",
+      "sub": "폭우로 인해 발생한 산사태로 12명 이상의 실종자 발생",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "21명"
+        }
+      ],
+      "alt": "페루 안데스 산맥서 산사태 최소 21명 사망",
+      "map": {
+        "lat": -12.042622,
+        "lon": -75.1899082,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "페루"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "페루\n안데스 산맥",
+      "video_only": true,
+      "map": {
+        "lat": -12.042622,
+        "lon": -75.1899082,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "안데스 산맥"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "실종자 다수",
+          "d": "산사태로 12명 이상의 실종자가 발생했습니다 (DW)."
+        },
+        {
+          "t": "원인",
+          "d": "폭우가 산사태의 원인으로 파악됩니다 (The Detroit News 등)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "최소 21명 사망",
+        "폭우로 인한 산사태"
+      ],
+      "unconfirmed": [
+        "정확한 실종자 수",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "DW.com",
+        "Reuters",
+        "The Detroit News",
+        "2026.12.19 04:02 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 페루 안데스 산맥에서 산사태가 발생해 최소 21명이 숨졌습니다 (BBC·로이터).\n\n· 폭우로 산사태가 발생했습니다 (The Detroit News).\n· 현재 12명 이상이 실종된 상태입니다 (DW).\n\n출처: BBC·로이터·DW·알자지라·The Detroit News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "페루 안데스 산맥에서 산사태가 발생해 최소 21명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "폭우가 원인이 되어 산사태가 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "현재 12명 이상의 실종자가 발생했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 실종자 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "한국인 피해 여부 확인 중"
+    }
+  ],
+  "hook": "페루 [[안데스]] 산맥에\n무슨 일이?",
+  "broll": [
+    "landslide debris",
+    "mountain rain"
+  ],
+  "place_en": "Andes, Peru"
+}

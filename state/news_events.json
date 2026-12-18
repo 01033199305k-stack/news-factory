@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "sejong_middle_school_knife_attack_2026",
-    "topic": "세종시 중학교 행정실서 흉기 난동 교직원 등 다수 부상 발생",
-    "slug": "2026-11-30-news-sejong-middle-school-knife-attack-2026",
-    "cluster": "CBMiWkFVX3lxTE1Pby1iMnlacGRaV1JWNjRTdUdXVVZFSzhfSUlQSXpQVlJXMjZMN2dzNlJCZ19JUnMxUmFKVXl6NkFsbldLMDhTY040UXVSalJmT0lGT0NvVWt6dw",
-    "badge": "breaking",
-    "at": 1796008125.8361773,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "north_korea_kim_jong_un_visit_china_2026",
     "topic": "북한 김정은 국무위원장 중국 방문",
     "slug": "2026-11-30-news-north-korea-kim-jong-un-visit-china-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797617526.7897444,
     "country": "미국",
+    "category": "재난"
+  },
+  {
+    "event_key": "peru_andes_landslide_2026",
+    "topic": "페루 안데스 산맥서 산사태 최소 21명 사망",
+    "slug": "2026-12-19-news-peru-andes-landslide-2026",
+    "cluster": "CBMiW0FVX3lxTE5YUzF0UzRKekM1VHprbXpvc00tTHFtWVZJZTV0eTEwSFNlVWtxbGtIWDAwYUt3Qm1SQTJHdEVIeHJxX1d3UHlZMVhVYWI1UjhxOEtVLUZhOHhrVEk",
+    "badge": "breaking",
+    "at": 1797620566.0430613,
+    "country": "페루",
     "category": "재난"
   }
 ]
