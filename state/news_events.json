@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "spain_snap_election_2026",
-    "topic": "스페인 조기 총선 실시 투표율 역대 최고 기록",
-    "slug": "2026-11-30-news-spain-snap-election-2026",
-    "cluster": "CBMiVkFVX3lxTE1RN1NUbkZoRFFZNUFuNVpUY2ZRZ1gzNDgyZzB0WGlBWk9od3M4UDNvQWh3eVd6MFZoY1docWc1b1NfNGVQQWVKSVFpYWV6QW9nZjFPY3lR",
-    "badge": "breaking",
-    "at": 1795968413.063157,
-    "country": "스페인",
-    "category": "국제"
-  },
-  {
     "event_key": "mike_love_beach_boys_death_2026",
     "topic": "비치 보이스 공동 창립자 마이크 러브 별세",
     "slug": "2026-11-29-news-mike-love-beach-boys-death-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797570446.4133482,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "india_coal_mine_explosion_2026",
+    "topic": "인도 탄광서 대형 폭발 수십 명 사망",
+    "slug": "2026-12-18-news-india-coal-mine-explosion-2026",
+    "cluster": "CBMiugFBVV95cUxPRVdJaU5LMndGcDNBSnhDa09fREg2dHVpMnNYazMtaTFXSGJ2QVBDUHpEWkFxNHhybV85OUY1WWI5T1d1M3dCVFlTZXV1T21FMmNJQndORE5XMWRrajQ0OG56VUJjZURZRUNYZU80SlFtUnRxV1lOZ2ZjaDc1QkZ3aVd1WmVORnM4ZmVQSlVpbTAxNEFkQ3dUWXRjZXJUX1dJTXhITjJ4WjhYZ3BUdFlMZzlOS3hYZ1BOLXc",
+    "badge": "breaking",
+    "at": 1797577745.556693,
+    "country": "인도",
+    "category": "폭발·화재"
   }
 ]

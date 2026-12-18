@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-18-news-india-coal-mine-explosion-2026",
+  "topic": "인도 탄광서 대형 폭발 수십 명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.18 14:33 KST",
+  "source": "Al Jazeera·Bloomberg.com·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiugFBVV95cUxPRVdJaU5LMndGcDNBSnhDa09fREg2dHVpMnNYazMtaTFXSGJ2QVBDUHpEWkFxNHhybV85OUY1WWI5T1d1M3dCVFlTZXV1T21FMmNJQndORE5XMWRrajQ0OG56VUJjZURZRUNYZU80SlFtUnRxV1lOZ2ZjaDc1QkZ3aVd1WmVORnM4ZmVQSlVpbTAxNEFkQ3dUWXRjZXJUX1dJTXhITjJ4WjhYZ3BUdFlMZzlOS3hYZ1BOLXc",
+    "related": [
+      [
+        "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+        "The Guardian"
+      ],
+      [
+        "Death toll from India coal mine explosion rises to 42",
+        "Al Jazeera"
+      ],
+      [
+        "Hope fades for missing workers after India coal mine blast kills 42: ‘He went down every day to earn £4’",
+        "The Independent"
+      ],
+      [
+        "India Coal Mine Rescuers Fear Fresh Blasts As Workers Remain Trapped",
+        "Bloomberg.com"
+      ],
+      [
+        "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
+        "The Hindu"
+      ]
+    ],
+    "event_key": "india_coal_mine_explosion_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "인도 탄광서 [[대형 폭발]]\n수십 명 사망",
+      "sub": "독성 가스로 구조 작업 차질 매몰자 수색 난항",
+      "chips": [],
+      "alt": "인도 탄광서 대형 폭발 수십 명 사망",
+      "map": {
+        "lat": 22.9964948,
+        "lon": 87.6855882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "인도"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "인도\n서벵골",
+      "video_only": true,
+      "map": {
+        "lat": 22.9964948,
+        "lon": 87.6855882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "서벵골"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "탄광 내부 폭발 발생",
+          "d": "인도 탄광 내부에서 폭발이 일어나 다수의 작업자가 숨지거나 갇혔습니다."
+        },
+        {
+          "t": "독성 가스로 구조 난항",
+          "d": "탄광 안에 독성 가스가 가득 차 구조대가 진입에 어려움을 겪고 있다고 가디언은 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "인도 탄광 폭발 사고",
+        "구조 작업 진행 중"
+      ],
+      "unconfirmed": [
+        "사망자 수 매체별 집계 차이 있음 (36~42명)",
+        "폭발 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Bloomberg.com",
+        "The Guardian",
+        "The Hindu",
+        "The Independent",
+        "2026.12.18 16:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 인도 탄광에서 폭발이 일어나 수십 명이 숨지고 다수가 매몰됐습니다.\n\n· 탄광 내부에서 폭발이 발생해 최소 36명 이상이 사망한 것으로 전해졌습니다 (힌두)\n· 광산 내부에 독성 가스가 퍼져 구조 작업에 어려움을 겪고 있습니다 (가디언)\n\n출처: 가디언·알자지라·힌두·인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "인도의 한 탄광에서 대형 폭발이 일어났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언은 탄광 내부에 독성 가스가 퍼져 구조대 진입이 어렵다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "매체별 사망자 수 집계 차이가 있는 가운데 정확한 폭발 원인은 조사 중입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "인도 탄광서 [[폭발]]\n무슨 일이?",
+  "broll": [
+    "coal mine entrance",
+    "rescue workers night"
+  ],
+  "place_en": "West Bengal, India"
+}
