@@ -1,50 +1,5 @@
 [
   {
-    "slug": "2026-12-19-news-ohio-measles-outbreak-death-2026",
-    "event_ms": 1797614276000,
-    "category": "재난",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 미국 오하이오주서 첫 홍역 사망자 발생, 확진 사례 1,100% 급증 (The Columbus Dispatch)\n\n· 백신 미접종 아동의 등교 제한 규정을 완화하는 결의안이 추진되고 있습니다 (ABC News)\n· 확산세가 이어지면서 현지 연구소의 항체 검사 수요가 크게 늘었습니다 (WSYX)\n\n출처: The Columbus Dispatch·ABC News·WSYX 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "재난",
-      "미국"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18141119836739771",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DhGXo-mG7sp",
-        "kind": "carousel",
-        "at": 1797617575
-      },
-      "youtube": {
-        "skipped": "유튜브는 국제·경제 소식만 (재난)",
-        "at": 1797617687
-      },
-      "tiktok": {
-        "skipped": "틱톡 하루 한도: The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-        "at": 1797617800
-      }
-    },
-    "attempts": {
-      "instagram": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-12-19-news-peru-andes-landslide-2026",
     "event_ms": 1797613286000,
     "category": "재난",
@@ -87,7 +42,7 @@
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
