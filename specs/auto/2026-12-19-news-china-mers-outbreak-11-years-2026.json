@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-19-news-china-mers-outbreak-11-years-2026",
+  "topic": "중국서 11년 만에 메르스 확진 1명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.19 11:09 KST",
+  "source": "MBC 뉴스·동아일보·마켓인 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMidkFVX3lxTFBMNXk3UUp4T3ZCeVlYTnRpTXE0WkRFUy1WcWpvYTN3RU1QcklsaElHd2NQYnV2TndaSV9LeWtNVGVSMFZ4QXVzcExUX0VQNlFYU2JGeWVHVmczSjVEcEQyRGdEQnF3Y0pabU5CR1lSeTZMcnYyaVHSAXZBVV95cUxNSTROWDFSUmM1Q2htS1Y1SWtTb0FnZFRrUW9qN2tBb3FnWEo3akxEUzNJS1BLS2ROOG9fVzRhTk5xakVfdFhsLVN3ak9pS3kzaHlBakdNYUhNX3Iwak9VSjhzeFFGcWJBWm1TZ2VQZ0Y5azVBYW93",
+    "related": [
+      [
+        "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망",
+        "MBC 뉴스"
+      ],
+      [
+        "원인불명 폐렴 3명, 알고 보니 메르스…中서 11년 만에 확진·1명 사망",
+        "마켓인"
+      ],
+      [
+        "중국서 11년 만에 메르스 확진…3명 감염·1명 사망",
+        "연합뉴스"
+      ],
+      [
+        "중국서 원인불명 폐렴 환자 3명, 알고 보니 메르스…1명 사망",
+        "매일경제"
+      ],
+      [
+        "중국서 11년 만에 메르스 확진자 발생…3명 감명·1명 사망",
+        "동아일보"
+      ]
+    ],
+    "event_key": "china_mers_outbreak_11_years_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "중국서 11년 만에\n[[메르스 확진]] 1명 사망",
+      "sub": "원인불명 폐렴 환자 3명 중 1명 숨져",
+      "chips": [
+        {
+          "k": "확진",
+          "v": "3명"
+        },
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "중국서 11년 만에 메르스 확진 1명 사망",
+      "map": {
+        "lat": 34.5412252,
+        "lon": 108.9237067,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "중국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중국",
+      "video_only": true,
+      "map": {
+        "lat": 34.5412252,
+        "lon": 108.9237067,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "중국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "원인불명 폐렴 판명",
+          "d": "원인불명 폐렴 증세를 보인 환자 3명이 메르스로 확인됐습니다 (매일경제·마켓인)."
+        },
+        {
+          "t": "11년 만의 발생",
+          "d": "중국 내에서 메르스 확진자가 나온 것은 11년 만입니다 (MBC·연합뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "중국 내 메르스 확진 3명 (연합뉴스·MBC)",
+        "확진자 중 1명 사망 (연합뉴스·동아일보)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "초기 감염 경로 및 추가 접촉자 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "MBC 뉴스",
+        "동아일보",
+        "마켓인",
+        "매일경제",
+        "연합뉴스",
+        "2026.12.19 12:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 중국에서 11년 만에 메르스 확진자 3명이 발생해 1명이 숨졌습니다.\n\n· 원인불명 폐렴 증세를 보이던 환자들을 검사한 결과 메르스로 판명됐습니다 (매일경제)\n· 중국 내 메르스 감염 사례가 확인된 것은 11년 만입니다 (연합뉴스)\n\n출처: MBC·연합뉴스·매일경제 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "중국에서 11년 만에 메르스 확진자 3명이 나와 1명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "중국 현지에서 원인불명 폐렴 환자를 조사하던 중 확인됐다고 연합뉴스가 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "구체적인 감염 경로와 추가 확산 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[11년 만에]]\n중국서 발생한 병",
+  "broll": [
+    "hospital ward interior",
+    "medical laboratory microscope"
+  ],
+  "place_en": "China"
+}

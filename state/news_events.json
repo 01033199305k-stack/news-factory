@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "south_africa_hippo_attack_russian_tourist",
-    "topic": "남아공 휴양지서 하마 습격으로 러시아 여성 관광객 사망",
-    "slug": "2026-11-30-news-south-africa-hippo-attack-russian-tourist",
-    "cluster": "CBMiW0FVX3lxTE1IM1ZQUWVOWE43bE4xd09pSFVrQXc2T0xrVUN0X2hoaW1zTDUydG83NGdHMVlqVDBjZ25LVl9rdjd0WEJRS0p1dkIyWDgxYVZTMERETV9uSE1kV0U",
-    "badge": "breaking",
-    "at": 1796048033.559259,
-    "country": "남아프리카공화국",
-    "category": "기타 사건"
-  },
-  {
-    "event_key": "iran_energy_crisis_power_cuts_2026",
-    "topic": "에너지 위기 맞은 이란 전력 공급 제한 추진",
-    "slug": "2026-11-30-news-iran-energy-crisis-power-cuts-2026",
-    "cluster": "CBMiggJBVV95cUxNc1d2QTB2NlNWWkpHU0w2TTBvMXlwN3NtZGNTODJ2cTc5VU8yc3dZNGg0bnFpQzIxN0NEc1BxazNrREMwZkpJY0pSUFRwZXU3Uzd5eEtvM01GWkZLUGhKd182MmppRXludmw3ODNTZEI2U0pZN1czaFRkVXJIN2xGYmFIV2tRZUVBd2ZuS3lMaW9hbFhid0lZOGJPY1p1dlVWWGFnb2hmUW5tUUpiWWpkR2VKaTh3dHFsNXU4aE9qZ19sRktULUtzV1prQjVOSmczeW1Id01Da2pORmg1ekdNZ0xvZVJvcHZfekxXQy1ZbVMxQS1tZVpTclNpbklTSlJrLWfSAYgCQVVfeXFMTkEtdjRmdnVvSElfQ2U4WVpqMHlPVzA0c3BsbFY2M21EcFhvTmpXaFJQLVdQYVc5T0h6T19HUFhKLUhhRGJ5eThDNkFkaXc2cXVCcVREcFpBUEdnUzVsRHVjNVZ2YWdvck1JMUc4c0E5NVdOT1h1OWkxNmVORURNa1NFX2lBbkhXN2VQY2JLSTNtR09KRUl1OXIzblRvR3c0eVh3QW1fZUdrNURfc1BfT2R6c21ZX0JqYVFZWDlydVNLTHVZSlllM1R0YWJENDFWd1RST3p5SDRyZUJrbGp5Skk0SUx0M0g5bXlaZDRrandkanRCUWZkOVdqdWV0SlJsNS1MaHlNcXlI",
-    "badge": "breaking",
-    "at": 1796048059.7993696,
-    "country": "이란",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "germany_trier_christmas_market_threat_2026",
     "topic": "독일 트리어 크리스마스 시장 안전 위협으로 폐쇄",
     "slug": "2026-12-01-news-germany-trier-christmas-market-threat-2026",
@@ -2998,5 +2978,25 @@
     "at": 1797646232.6494942,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "us_sanctions_iran_oil_trade_india_china_2026",
+    "topic": "미, 이란산 석유 거래 망 겨냥 인도·중국 등 제재 공식 발표",
+    "slug": "2026-12-19-news-us-sanctions-iran-oil-trade-india-china-2026",
+    "cluster": "CBMigAJBVV95cUxOSmtJSWJRUmVXU2Q3TERKSThaS0o1UTBXZnZvTEFRSS1DUVQ1a1ZqYW85U3pKSjRCaEY3UzF4SzVCblBfU0NTSWt6TTI1SzVudFdoT0VTLWlObENYRmFqUmlhbTFMWTB6TkVZUTVYVWYyMUpiOGN1UGtndXM2Tm8wUlFSTktoWkRTeHphdEt5Q1J5TjFuOUpwTUNUUS1kRDkwWE9WcmdXNWRmVEc4X2NfbEkzSS15LVdhX010UHF6c1B6RmRySVh1aWdWbmVLUGUyTDFDMXNVd1cyQ0RvUUZPRGY1T1l0bHpQN0hGQ09ERW1aM0V5aDdOaHJSQ1dnemRV",
+    "badge": "breaking",
+    "at": 1797649617.9837282,
+    "country": "미국",
+    "category": "국제"
+  },
+  {
+    "event_key": "china_mers_outbreak_11_years_2026",
+    "topic": "중국서 11년 만에 메르스 확진 1명 사망",
+    "slug": "2026-12-19-news-china-mers-outbreak-11-years-2026",
+    "cluster": "CBMidkFVX3lxTFBMNXk3UUp4T3ZCeVlYTnRpTXE0WkRFUy1WcWpvYTN3RU1QcklsaElHd2NQYnV2TndaSV9LeWtNVGVSMFZ4QXVzcExUX0VQNlFYU2JGeWVHVmczSjVEcEQyRGdEQnF3Y0pabU5CR1lSeTZMcnYyaVHSAXZBVV95cUxNSTROWDFSUmM1Q2htS1Y1SWtTb0FnZFRrUW9qN2tBb3FnWEo3akxEUzNJS1BLS2ROOG9fVzRhTk5xakVfdFhsLVN3ak9pS3kzaHlBakdNYUhNX3Iwak9VSjhzeFFGcWJBWm1TZ2VQZ0Y5azVBYW93",
+    "badge": "breaking",
+    "at": 1797649627.842298,
+    "country": "중국",
+    "category": "기타 사건"
   }
 ]
