@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "uk_dwp_cyber_attack_ai_2026",
-    "topic": "영국 연금청, 해킹으로 서비스 중단",
-    "slug": "2026-12-01-news-uk-dwp-cyber-attack-ai-2026",
-    "cluster": "CBMiW0FVX3lxTE9oWkRXWnI0RUk5cnBUQWU2SzFMVlBKX1l1YjR4ZjBjVlVBVm04RF82M1BpUUVnNFFNdVowanF0X3V3R3dPdW05SEctNjVVN182QjlIUG51WVdHSUU",
-    "badge": "breaking",
-    "at": 1796072815.228017,
-    "country": "영국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "gangneung_wildfire_stage_2_2026",
     "topic": "강원 강릉시 성산면서 산불 발생",
     "slug": "2026-12-01-news-gangneung-wildfire-stage-2-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797678612.4936757,
     "country": "미국",
     "category": "국제"
+  },
+  {
+    "event_key": "hormuz_strait_oil_tankers_attacked_2026",
+    "topic": "호르무즈 해협서 유조선 등 선박 8척 피격 이란의 드론·미사일 공격 보도",
+    "slug": "2026-12-19-news-hormuz-strait-oil-tankers-attacked-2026",
+    "cluster": "CBMisAFBVV95cUxPNFNWQ21ETWNJeG55MmdvS3hiaVhfdjZ4Tm1hc3NVTEF5eTJMU1piZl9RSUlhMkx2cVZnRWZwVlFSX1FlcUczMThWNGFvc0VLTHdkamdDUzBpeWw4dW83Xy12RmVQd1Z5RjZfeTJnMllyc3N0Y3RFQ3pjOVZPdDBJdEpVblFSQnVoQllEdTZNamF2dkpJQ2FyNXlhWWdieVRTYVRXdHJQNjA4VGZRdG53N9IBtgFBVV95cUxNT1ZWZlItVUVfNzBDU0tIZFI0Z3lzZFZQbTVnNUF3Ql9BZ3EybU5oRWNjc2xLZnFNcW1jaWhRcFdFWkxKTThDM1BJZUg3d1VzVTJKZUwxSkN0WU5XMzZiUUIzZzlpWVFvNHF0bWMtZjNRd3VlcUM1d0VmeWt2N3pYaXV2cHN0WEl5TGVmOHpERFRvcWkwWnhtUWtlZTZoUk5kTjVVa0dpZmhsaXh0dlNSNS1EWThFUQ",
+    "badge": "breaking",
+    "at": 1797693581.3582947,
+    "country": "중동",
+    "category": "사고"
   }
 ]
