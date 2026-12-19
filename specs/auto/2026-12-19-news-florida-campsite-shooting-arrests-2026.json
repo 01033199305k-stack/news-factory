@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-19-news-florida-campsite-shooting-arrests-2026",
+  "topic": "플로리다 캠프장 총격 사건 용의자 3명 체포",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.19 09:28 KST",
+  "source": "CBS News·The Washington Post·NewsNation 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiggFBVV95cUxOemZ0LWlWRlJrQnQtTnF0dmlYbnZmUVB4WXV2YUUzZUx3RVUteWUtREsybjFIX21YQ25rcXprT19YVGdpTFF5RXZrdDBXaHB1c000SkFzSmNzTHRJTHVwNHF5S2p0UWFwLThwdlFGUnFyNF9CTUxGb0xzbUtwTkRtM19R",
+    "related": [
+      [
+        "3 arrested in deadly Florida campsite shooting days after officials said no charges would be filed",
+        "CBS News"
+      ],
+      [
+        "Florida officials to revisit decision not to file charges in death of camper",
+        "The Washington Post"
+      ],
+      [
+        "4 charged in fatal shooting of Florida politician’s son, authorities say",
+        "NewsNation"
+      ],
+      [
+        "3 arrested, 1 wanted in fatal shooting of Carey Vinson along Blackwater River",
+        "WEAR-TV"
+      ],
+      [
+        "Carey Vinson shooting 'clear-cut' negligence case, gun rights attorney says",
+        "Pensacola News Journal"
+      ]
+    ],
+    "event_key": "florida_campsite_shooting_arrests_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "플로리다 캠프장 총격 사건\n용의자 [[3명]] 체포",
+      "sub": "당국이 기소하지 않겠다던 결정을 번복했습니다",
+      "chips": [
+        {
+          "k": "체포",
+          "v": "3명"
+        }
+      ],
+      "alt": "플로리다 캠프장 총격 사건 용의자 3명 체포",
+      "map": {
+        "lat": 27.7567667,
+        "lon": -81.4639835,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n플로리다",
+      "video_only": true,
+      "map": {
+        "lat": 27.7567667,
+        "lon": -81.4639835,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "플로리다"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기소 결정 번복",
+          "d": "당국이 기소하지 않겠다고 한 지 며칠 만에 입장을 바꿨습니다 (CBS News·워싱턴 포스트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "용의자 3명 체포 (CBS News)",
+        "플로리다 캠프장 총격 사건 (CBS News)"
+      ],
+      "unconfirmed": [
+        "정확한 범행 동기",
+        "한국인 피해 여부",
+        "추가 용의자 수배 상황"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "NewsNation",
+        "Pensacola News Journal",
+        "The Washington Post",
+        "WEAR-TV",
+        "2026.12.19 09:39 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 플로리다 캠프장 총격 사건 용의자 3명 체포 (CBS News)\n\n· 당국이 기소하지 않겠다던 결정을 번복했습니다 (워싱턴 포스트)\n\n출처: CBS News·워싱턴 포스트·뉴스내이션 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 플로리다주의 한 캠프장에서 발생한 총격 사건과 관련해 용의자 3명이 체포됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS 뉴스는 당국이 기소하지 않겠다고 밝혔던 결정을 번복하고 재검토에 나섰다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "플로리다 캠프장서\n총격 사건 용의자 [[3명]] 체포",
+  "broll": [
+    "police tape night",
+    "campground tents"
+  ],
+  "place_en": "Florida, USA"
+}

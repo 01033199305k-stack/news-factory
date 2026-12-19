@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "incheon_daechojido_vessel_collision_2026",
-    "topic": "인천 대초지도 해상서 선박 충돌 후 실종",
-    "slug": "2026-11-30-news-incheon-daechojido-vessel-collision-2026",
-    "cluster": "CBMid0FVX3lxTE9XVFREdXh2bWMtcnZUUVF6c0EtaU5rNmNaNzRCWW82ZWJyZDk5UWc1TUlEN2lvNFZOaVBtOGhMaGd4M0lLS1h3UWNUYlV0QXl6MlJaODJTa295MkNvTVlURXlrSFNWLU1UY2VxWWRHdHZDUTJBaHJR0gF3QVVfeXFMT3VpRl9lSFZoZXRzN0FhNGVmVFB1VWNIbEhZeVZIbjVZbjh6aV9TSVlSQTZQQVl0RXV0OWNkN0lJaC1FcFNlZnRWdWxDVWYxOWdpSmN5cnI1WmVGNl9Id01BNmh0XzRzbnhUS2laR2V5TmNZeHVucmM",
-    "badge": "breaking",
-    "at": 1796033898.70444,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "duterte_icc_trial_pleads_not_guilty_2026",
     "topic": "두테르테 전 대통령 ICC 재판서 무죄 주장",
     "slug": "2026-11-30-news-duterte-icc-trial-pleads-not-guilty-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797634231.4259403,
     "country": "칠레",
     "category": "사고"
+  },
+  {
+    "event_key": "florida_campsite_shooting_arrests_2026",
+    "topic": "플로리다 캠프장 총격 사건 용의자 3명 체포",
+    "slug": "2026-12-19-news-florida-campsite-shooting-arrests-2026",
+    "cluster": "CBMiggFBVV95cUxOemZ0LWlWRlJrQnQtTnF0dmlYbnZmUVB4WXV2YUUzZUx3RVUteWUtREsybjFIX21YQ25rcXprT19YVGdpTFF5RXZrdDBXaHB1c000SkFzSmNzTHRJTHVwNHF5S2p0UWFwLThwdlFGUnFyNF9CTUxGb0xzbUtwTkRtM19R",
+    "badge": "breaking",
+    "at": 1797640770.4141688,
+    "country": "미국",
+    "category": "총격·테러"
   }
 ]
