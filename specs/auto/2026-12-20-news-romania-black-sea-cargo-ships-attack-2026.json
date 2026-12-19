@@ -1,0 +1,150 @@
+{
+  "slug": "2026-12-20-news-romania-black-sea-cargo-ships-attack-2026",
+  "topic": "루마니아 영해서 화물선 피격 루마니아, 러시아 공격 지목",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 02:22 KST",
+  "source": "BBC·The Telegraph·Euronews.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk",
+    "related": [
+      [
+        "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "BBC"
+      ],
+      [
+        "F-16 shoots down Russian drones after attack on cargo ships in Nato waters",
+        "The Telegraph"
+      ],
+      [
+        "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+        "Euronews.com"
+      ],
+      [
+        "Master missing from burning Greek tanker that was hit by projectile in Black Sea",
+        "TradeWinds News"
+      ],
+      [
+        "Romanian pilots shoot down drone over Black Sea",
+        "Українська правда"
+      ]
+    ],
+    "event_key": "romania_black_sea_cargo_ships_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "루마니아 영해서 화물선 피격\n루마니아, 러시아 공격 지목",
+      "sub": "루마니아 F-16 전투기가 러시아 드론 격추",
+      "chips": [
+        {
+          "k": "피격",
+          "v": "화물선 3척"
+        }
+      ],
+      "alt": "루마니아 영해서 화물선 피격 루마니아, 러시아 공격 지목",
+      "map": {
+        "lat": 43.872824,
+        "lon": 33.9938077,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "루마니아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "루마니아\n흑해",
+      "video_only": true,
+      "map": {
+        "lat": 43.872824,
+        "lon": 33.9938077,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "흑해"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "드론 격추",
+          "d": "루마니아 F-16 전투기가 화물선 공격 후 러시아 드론을 격추했습니다 (The Telegraph·우크라인스카 프라우다)."
+        },
+        {
+          "t": "선원 실종",
+          "d": "피격된 그리스 유조선에서 선장 1명이 실종됐습니다 (TradeWinds News)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "루마니아 영해 화물선 3척 피격",
+        "루마니아 F-16 전투기의 러시아 드론 격추",
+        "그리스 유조선 선장 실종"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모와 인명 구조 상황",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Euronews.com",
+        "The Telegraph",
+        "TradeWinds News",
+        "Українська правда",
+        "2026.12.20 04:13 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 루마니아 영해서 화물선 3척 피격…루마니아, 러시아 공격 지목\n\n· 루마니아 F-16 전투기가 화물선 공격 후 러시아 드론을 격추했습니다 (The Telegraph·우크라인스카 프라우다)\n· 피격된 그리스 유조선에서 선장 1명이 실종됐습니다 (TradeWinds News)\n\n여러분은 흑해에서의 이번 충돌이 확전으로 이어질 것으로 보십니까?\n\n출처: BBC·The Telegraph·Euronews.com 외 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "루마니아 영해에서 화물선 3척이 피격됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC 등은 루마니아 당국이 이번 공격의 배후로 러시아를 지목했다고 보도했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "루마니아 F-16 전투기가 화물선 공격 후 러시아 드론을 격추했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "피격된 그리스 유조선에서는 선장 1명이 실종됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 흑해에서의 이번 충돌이 확전으로 이어질 것으로 보십니까?",
+      "card": "ask",
+      "screen": "확전 가능성"
+    }
+  ],
+  "hook": "루마니아 영해서\n[[화물선]] 피격",
+  "broll": [
+    "cargo ship sea",
+    "fighter jet sky"
+  ],
+  "place_en": "Black Sea"
+}

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "fort_hood_shooter_execution_pause_2026",
-    "topic": "포트 후드 총격범 처형 법원 명령으로 연기",
-    "slug": "2026-12-01-news-fort-hood-shooter-execution-pause-2026",
-    "cluster": "CBMiW0FVX3lxTE8xY1ZDV2FWWG93VHR4U3VfSEZHQ2w2djRXUlJjc2REY1hUMDAwQ1diLU02bkF6dFliLXhhWUh6UGF5SlI0OF9MTFYxRHJUT0VZREVvdUNJSlBpRVk",
-    "badge": "breaking",
-    "at": 1796083594.4175255,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "ansan_multifamily_house_arson_2026",
     "topic": "안산 다세대주택서 방화 주민 6명 연기 흡입",
     "slug": "2026-12-01-news-ansan-multifamily-house-arson-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797703871.1969042,
     "country": "세르비아",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "romania_black_sea_cargo_ships_attack_2026",
+    "topic": "루마니아 영해서 화물선 피격 루마니아, 러시아 공격 지목",
+    "slug": "2026-12-20-news-romania-black-sea-cargo-ships-attack-2026",
+    "cluster": "CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk",
+    "badge": "breaking",
+    "at": 1797707648.5793266,
+    "country": "루마니아",
+    "category": "국제"
   }
 ]
