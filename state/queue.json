@@ -1,20 +1,20 @@
 [
   {
-    "slug": "2026-12-19-news-florida-campsite-shooting-arrests-2026",
-    "event_ms": 1797640107000,
-    "category": "총격·테러",
+    "slug": "2026-12-19-news-daejeon-hotel-fire-2026",
+    "event_ms": 1797643260000,
+    "category": "폭발·화재",
     "images": [
       "01_cover.png",
       "02_points.png",
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 플로리다 캠프장 총격 사건 용의자 3명 체포 (CBS News)\n\n· 당국이 기소하지 않겠다던 결정을 번복했습니다 (워싱턴 포스트)\n\n출처: CBS News·워싱턴 포스트·뉴스내이션 보도 종합",
-    "topic_tag": "해외사건사고",
+    "text": "[속보] 대전 숙박시설 화재로 1명 심정지·수십 명 부상\n\n· 대전 중리동의 6층 규모 숙박시설에서 불이 났습니다 (KBS·SBS)\n· 1명이 심정지 상태이며 5명이 중상을 입었습니다 (SBS)\n· 부상자 및 환자 수에 대해 매체별 집계 차이가 있습니다 (KBS·연합뉴스)\n· 한 총리는 인명 구조에 최선을 다하라고 긴급 지시했습니다 (MBC·서울신문)\n\n출처: KBS·연합뉴스·SBS·MBC·서울신문 보도 종합",
+    "topic_tag": "사건사고",
     "hashtags": [
-      "해외사건사고",
-      "총격테러",
-      "미국"
+      "사건사고",
+      "폭발화재",
+      "대한민국"
     ],
     "uploaded": [
       "01_cover.jpg",
@@ -25,24 +25,14 @@
     ],
     "done": {
       "threads": {
-        "id": "18081792722461728",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DhHD-YrG6mE",
+        "id": "17997154173065196",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhHOYxzDCWK",
         "kind": "carousel",
-        "at": 1797640819
-      },
-      "youtube": {
-        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
-        "at": 1797640924
-      },
-      "tiktok": {
-        "id": "7720808930380647700",
-        "permalink": "https://tiktok.com/@jigeum.segye/video/7720808930380647700",
-        "kind": "video",
-        "at": 1797641046
+        "at": 1797646277
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 1
     },
     "video": "video.mp4"
   }
