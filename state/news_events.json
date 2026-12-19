@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ansan_multifamily_house_arson_2026",
-    "topic": "안산 다세대주택서 방화 주민 6명 연기 흡입",
-    "slug": "2026-12-01-news-ansan-multifamily-house-arson-2026",
-    "cluster": "CBMidkFVX3lxTE1ObzFTNm5aQ0YyUnNXMlUwcVNRRFRHVzJUeXlIaE5tMHRITGpQbkJxYWo1Q09DUVdOYnRzMklpYnBiTnVpbWF1Nksxd2FVSm1NcDg3SHJxR0JvM0pGTUdfQVJqVlhxUGxiSUtrT1JwMjl6NUthanc",
-    "badge": "breaking",
-    "at": 1796090815.421404,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "anthropic_quantum_encryption_weakness_2026",
     "topic": "앤스로픽, 양자 암호화 표준의 취약점 발견",
     "slug": "2026-12-01-news-anthropic-quantum-encryption-weakness-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797707648.5793266,
     "country": "루마니아",
+    "category": "국제"
+  },
+  {
+    "event_key": "syria_israel_strike_un_peacekeepers_killed_2026",
+    "topic": "시리아서 유엔 평화유지군 4명 사망 이스라엘 포격",
+    "slug": "2026-12-20-news-syria-israel-strike-un-peacekeepers-killed-2026",
+    "cluster": "CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh",
+    "badge": "breaking",
+    "at": 1797711851.882648,
+    "country": "시리아",
     "category": "국제"
   }
 ]

@@ -71007,5 +71007,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797707857
+  },
+  {
+    "slug": "2026-12-20-news-romania-black-sea-cargo-ships-attack-2026",
+    "event_ms": 1797700960000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 루마니아 영해서 화물선 3척 피격…루마니아, 러시아 공격 지목\n\n· 루마니아 F-16 전투기가 화물선 공격 후 러시아 드론을 격추했습니다 (The Telegraph·우크라인스카 프라우다)\n· 피격된 그리스 유조선에서 선장 1명이 실종됐습니다 (TradeWinds News)\n\n여러분은 흑해에서의 이번 충돌이 확전으로 이어질 것으로 보십니까?\n\n출처: BBC·The Telegraph·Euronews.com 외 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "루마니아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18137858416800898",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhJDh-_FIRY",
+        "kind": "carousel",
+        "at": 1797707695
+      },
+      "youtube": {
+        "id": "5rFEEmwB8Eg",
+        "permalink": "https://youtube.com/shorts/5rFEEmwB8Eg",
+        "kind": "shorts",
+        "at": 1797710916
+      },
+      "tiktok": {
+        "id": "7721109515382312210",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721109515382312210",
+        "kind": "video",
+        "at": 1797711047
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797712056
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797712056
   }
 ]
