@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-20-news-serbia-explosives-factory-deadly-blast-2026",
+  "topic": "세르비아 무기 공장 연쇄 폭발로 참사",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 02:12 KST",
+  "source": "Al Jazeera·The Economist·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg",
+    "related": [
+      [
+        "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+        "The New York Times"
+      ],
+      [
+        "Sabotage or no, the explosion in Serbia is all about Russia",
+        "The Economist"
+      ],
+      [
+        "After Serbian explosives plant blast, Europe rushes to expand TNT production",
+        "Defense News"
+      ],
+      [
+        "Serbian plant exploded days before export to firm arming Ukraine",
+        "The Times"
+      ],
+      [
+        "Serbia raises death toll from arms factory explosions to 16 people",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "serbia_explosives_factory_deadly_blast_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "세르비아 [[무기 공장]]\n연쇄 폭발로 참사",
+      "sub": "미국은 러시아 스파이를 배후로 지목했고 우크라이나 무장 업체 수출 직전이었습니다.",
+      "chips": [
+        {
+          "k": "사고",
+          "v": "화약공장 폭발"
+        }
+      ],
+      "alt": "세르비아 무기 공장 연쇄 폭발로 참사",
+      "map": {
+        "lat": 44.1534121,
+        "lon": 20.55144,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "세르비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "세르비아",
+      "video_only": true,
+      "map": {
+        "lat": 44.1534121,
+        "lon": 20.55144,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "세르비아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 16명 집계",
+          "d": "알자지라는 공장 폭발로 인한 사망자가 16명으로 늘어났다고 보도했습니다."
+        },
+        {
+          "t": "러시아 배후 의혹",
+          "d": "뉴욕타임스는 미국 당국이 폭발의 배후로 러시아 스파이를 지목했다고 전했습니다."
+        },
+        {
+          "t": "우크라이나 무장 업체 수출 직전",
+          "d": "더타임스는 우크라이나를 무장시키는 업체로 수출하기 며칠 전 사고가 났다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "세르비아 폭발물 공장 폭발 발생",
+        "우크라이나 무장 업체로의 수출 직전 사고"
+      ],
+      "unconfirmed": [
+        "정확한 사망자 수 집계 (알자지라 16명 보도)",
+        "폭발 원인 및 러시아 개입 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Defense News",
+        "The Economist",
+        "The New York Times",
+        "The Times",
+        "2026.12.20 03:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 세르비아 폭발물 공장에서 폭발이 발생해 16명이 숨졌습니다.\n\n· 알자지라는 이번 공장 폭발 사고의 사망자가 16명으로 늘어났다고 보도했습니다.\n· 뉴욕타임스는 미국 당국이 사건 배후로 러시아 스파이를 지목하고 있다고 전했습니다.\n· 더타임스는 우크라이나를 무장시키는 업체로 수출하기 며칠 전 폭발이 발생했다고 밝혔습니다.\n· 디펜스뉴스는 이번 사고 이후 유럽이 TNT 생산 확대를 서두르고 있다고 전했습니다.\n\n출처: 알자지라·뉴욕타임스·더타임스·디펜스뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "세르비아 무기 공장에서 폭발이 일어났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라는 이번 폭발로 16명이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미국은 배후로 러시아 스파이를 지목한 것으로 전해졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "해당 공장은 우크라이나를 무장시키는 업체로 수출하기 며칠 전 폭발했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "[[무기 공장]] 폭발,\n배후에 러시아가?",
+  "broll": [
+    "industrial plant",
+    "factory exterior"
+  ],
+  "place_en": "Serbia"
+}

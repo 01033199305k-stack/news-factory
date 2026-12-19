@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "gangneung_wildfire_stage_2_2026",
-    "topic": "강원 강릉시 성산면서 산불 발생",
-    "slug": "2026-12-01-news-gangneung-wildfire-stage-2-2026",
-    "cluster": "CBMid0FVX3lxTE1BQ09nVHpMbGxfaVVSdndNQU9heDNlc0NIRndDeFgzemhxejc1bGw1dmNRY1RhQXBlY1F4c2xnbjhTZDdJcHpoWUhoenRHczNxRkR1MU44TnVWQjd1WkU3VkFJc0NBLWprWWJpRE1QclJ4Tko0RGU00gF3QVVfeXFMTlZiYXJMSnpTRGRXT0Q0LXp3blM4c25lVDNxd0hhVDRhT2pFcWItMFlwcjlpNmxRallKMmRtZ0xrcFpSTWNraTYxYkpkTnJxSmUwSmdyaFFfWUV5TlFscUE3QnRWRm1WemFyeDlzc0VKelpFQ2psWWs",
-    "badge": "breaking",
-    "at": 1796072827.1179774,
-    "country": "대한민국",
-    "category": "재난"
-  },
-  {
     "event_key": "fort_hood_shooter_execution_pause_2026",
     "topic": "포트 후드 총격범 처형 법원 명령으로 연기",
     "slug": "2026-12-01-news-fort-hood-shooter-execution-pause-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797693581.3582947,
     "country": "중동",
     "category": "사고"
+  },
+  {
+    "event_key": "serbia_explosives_factory_deadly_blast_2026",
+    "topic": "세르비아 무기 공장 연쇄 폭발로 참사",
+    "slug": "2026-12-20-news-serbia-explosives-factory-deadly-blast-2026",
+    "cluster": "CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg",
+    "badge": "breaking",
+    "at": 1797703871.1969042,
+    "country": "세르비아",
+    "category": "폭발·화재"
   }
 ]
