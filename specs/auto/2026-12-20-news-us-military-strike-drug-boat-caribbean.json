@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-20-news-us-military-strike-drug-boat-caribbean",
+  "topic": "미군 마약 의심 선박 타격 매체별 보도 차이 (AP·NBC)",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 04:26 KST",
+  "source": "AP News·Bloomberg.com·CBS News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMie0FVX3lxTE1sRFI2SUZodHBHVVRodF9vbERpRno0dDhvdG52VzZVZlo1cUxVdnYyYWJRYThINmdQcjMyQ3k5TUJETF80ckp3dTdfVXRhSUxvenlqWmdod2tpaEV1SGtQWGxzc01WS2x1TjBlMkpZQXRIZy1zSjRFS0hWQQ",
+    "related": [
+      [
+        "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+        "CBS News"
+      ],
+      [
+        "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
+        "NBC News"
+      ],
+      [
+        "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
+        "AP News"
+      ],
+      [
+        "US military says strike killed three in Caribbean",
+        "Reuters"
+      ],
+      [
+        "Three People Survive US Strike on Suspected Drug-Smuggling Boat",
+        "Bloomberg.com"
+      ]
+    ],
+    "event_key": "us_military_strike_drug_boat_caribbean"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미군 [[마약 의심 선박]] 타격\n매체별 보도 차이 [[(AP·NBC)]]",
+      "sub": "미국 군사 작전으로 마약 의심 선박 타격",
+      "chips": [
+        {
+          "k": "부서",
+          "v": "미군"
+        }
+      ],
+      "alt": "미군 마약 의심 선박 타격 매체별 보도 차이 (AP·NBC)",
+      "map": {
+        "lat": 15.0000001,
+        "lon": -75.0000001,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n카리브해",
+      "video_only": true,
+      "map": {
+        "lat": 15.0000001,
+        "lon": -75.0000001,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카리브해"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "생존자 3명",
+          "d": "CBS 및 NBC 등은 미군 공습 후 3명이 구조되거나 생존했다고 전했습니다."
+        },
+        {
+          "t": "사망자 3명",
+          "d": "AP 통신과 로이터는 이번 군사 작전으로 3명이 숨졌다고 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미군 마약 의심 선박 공습",
+        "카리브해 및 동태평양 인근"
+      ],
+      "unconfirmed": [
+        "사상자 관련 매체별 집계 차이 있음 (3명 사망 또는 생존 보도)",
+        "한국인 피해 여부",
+        "정확한 작전 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Bloomberg.com",
+        "CBS News",
+        "NBC News",
+        "Reuters",
+        "2026.12.20 07:19 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미군, 마약 의심 선박 공습…매체별 보도 차이 있어 (AP·NBC)\n\n· AP 통신 등은 이번 공습으로 3명이 숨졌다고 보도했습니다 (AP·로이터)\n· NBC와 CBS는 선박에서 3명이 구조되거나 생존했다고 전했습니다 (NBC·CBS)\n\n출처: AP·NBC·로이터·CBS·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미군이 마약 밀수 의심 선박을 상대로 군사 작전을 벌였습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 카리브해 인근에서 공습으로 3명이 숨졌다고 전했습니다.",
+      "card": "points",
+      "screen": "3명 사망 보도"
+    },
+    {
+      "text": "반면 NBC 등은 동태평양 인근에서 3명이 생존하거나 구조됐다고 전해 매체별 보도에 차이가 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사상자 규모와 작전 배경은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미군이 타격한\n[[마약 의심 선박]]에선?",
+  "broll": [
+    "military ship ocean",
+    "sea patrol night"
+  ],
+  "place_en": "Caribbean Sea"
+}

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "anthropic_quantum_encryption_weakness_2026",
-    "topic": "앤스로픽, 양자 암호화 표준의 취약점 발견",
-    "slug": "2026-12-01-news-anthropic-quantum-encryption-weakness-2026",
-    "cluster": "CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA",
-    "badge": "breaking",
-    "at": 1796092125.4373252,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "tokyo_station_push_murder_2026",
     "topic": "일본 전철역서 20대 중국인이 여성을 선로로 밀쳐 숨지게 해",
     "slug": "2026-12-01-news-tokyo-station-push-murder-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797711851.882648,
     "country": "시리아",
     "category": "국제"
+  },
+  {
+    "event_key": "us_military_strike_drug_boat_caribbean",
+    "topic": "미군 마약 의심 선박 타격 매체별 보도 차이 (AP·NBC)",
+    "slug": "2026-12-20-news-us-military-strike-drug-boat-caribbean",
+    "cluster": "CBMie0FVX3lxTE1sRFI2SUZodHBHVVRodF9vbERpRno0dDhvdG52VzZVZlo1cUxVdnYyYWJRYThINmdQcjMyQ3k5TUJETF80ckp3dTdfVXRhSUxvenlqWmdod2tpaEV1SGtQWGxzc01WS2x1TjBlMkpZQXRIZy1zSjRFS0hWQQ",
+    "badge": "breaking",
+    "at": 1797718782.666814,
+    "country": "미국",
+    "category": "사고"
   }
 ]
