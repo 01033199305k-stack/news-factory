@@ -70901,5 +70901,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797685877
+  },
+  {
+    "slug": "2026-12-19-news-hormuz-strait-oil-tankers-attacked-2026",
+    "event_ms": 1797687127000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 호르무즈 해협서 유조선 등 선박 8척 피격 (FXEmpire·퍼스트포스트)\n\n· 하루 동안 선박 8척이 드론과 미사일에 타격당했다고 외신들이 보도했습니다 (FXEmpire·퍼스트포스트)\n· 타격받은 싱가포르 선적 유조선의 인도인 선원 15명은 무사한 것으로 확인됐습니다 (더 힌두)\n· 해협 내 선박 공격은 기뢰가 아닌 드론과 미사일에 의한 것으로 분석됐습니다 (더 뉴 인디언 익스프레스)\n\n출처: FXEmpire·퍼스트포스트·더 힌두·더 뉴 인디언 익스프레스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "중동"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18239388226322682",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhIos0bFrTH",
+        "kind": "carousel",
+        "at": 1797693627
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797693741
+      },
+      "tiktok": {
+        "id": "7721035841996475654",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721035841996475654",
+        "kind": "video",
+        "at": 1797693863
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797700048
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797700048
   }
 ]
