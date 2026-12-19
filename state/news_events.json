@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "germany_trier_christmas_market_threat_2026",
-    "topic": "독일 트리어 크리스마스 시장 안전 위협으로 폐쇄",
-    "slug": "2026-12-01-news-germany-trier-christmas-market-threat-2026",
-    "cluster": "CBMijgFBVV95cUxQUG9uRU9WeS00d2N3N3JlOFdJaTVvZlNTYktWX240NVMyTTY0V00xVUZEVWRnVktjNHNGV2UwVll1M2pwc0hLd2YwV3hQZEVoWnJTOEhWRVptZGZNSGpBRDNySVBPZnZUN0dxRnB6LUg4aUZoUWxCOVZjNDdUcjlyWWEyamhjcUxjU0hEdEx3",
-    "badge": "breaking",
-    "at": 1796062013.3284903,
-    "country": "독일",
-    "category": "총격·테러"
-  },
-  {
     "event_key": "lebanon_arrests_syrian_general_ghouta",
     "topic": "레바논, 2013년 화학무기 공격 연루 시리아 전직 장군 체포",
     "slug": "2026-12-01-news-lebanon-arrests-syrian-general-ghouta",
@@ -2998,5 +2988,15 @@
     "at": 1797649627.842298,
     "country": "중국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "japan_record_defence_spending_approved_2026",
+    "topic": "일본, 역대 최대 방위비 예산 승인",
+    "slug": "2026-12-19-news-japan-record-defence-spending-approved-2026",
+    "cluster": "CBMiW0FVX3lxTFBBVnhyVEJjVE1takwwanc1NDNpeTA0RjVEMC16eWtTcXBraW90RzRWYjZtZENDa0R5bnd6N0xhM3F2dkFtcGpHUU9kdG1EbFpVbWV3d2lGa0JFZUU",
+    "badge": "brief",
+    "at": 1797667850.1320212,
+    "country": "일본",
+    "category": "국제"
   }
 ]

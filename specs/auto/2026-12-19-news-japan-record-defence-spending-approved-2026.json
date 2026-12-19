@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-19-news-japan-record-defence-spending-approved-2026",
+  "topic": "일본, 역대 최대 방위비 예산 승인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.19 12:10 KST",
+  "source": "BBC·The Economist·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFBBVnhyVEJjVE1takwwanc1NDNpeTA0RjVEMC16eWtTcXBraW90RzRWYjZtZENDa0R5bnd6N0xhM3F2dkFtcGpHUU9kdG1EbFpVbWV3d2lGa0JFZUU",
+    "related": [
+      [
+        "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+        "BBC"
+      ],
+      [
+        "The holiday islands bracing for war with China",
+        "The Telegraph"
+      ],
+      [
+        "Japan’s prime minister produces a feeble defence budget",
+        "The Economist"
+      ],
+      [
+        "A-bomb survivors demand Japan uphold nonnuclear policy after strategy review",
+        "Japan Today"
+      ],
+      [
+        "Japan announces record defence spending as it tells citizens to prepare for conflict",
+        "The Guardian"
+      ]
+    ],
+    "event_key": "japan_record_defence_spending_approved_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "일본, [[역대 최대]] 방위비\n예산 승인",
+      "sub": "강한 위기의식 대응… 충돌 대비 주문도",
+      "chips": [
+        {
+          "k": "결정",
+          "v": "방위비 증액"
+        }
+      ],
+      "alt": "일본, 역대 최대 방위비 예산 승인",
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "일본"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "일본\n도쿄",
+      "video_only": true,
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "도쿄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "위기의식 배경",
+          "d": "일본 정부는 강한 위기의식을 이유로 대규모 방위비 증액안을 승인했습니다 (BBC)."
+        },
+        {
+          "t": "충돌 대비 촉구",
+          "d": "가디언은 일본 당국이 시민들에게 분쟁에 대비하라고 주문했다고 전했습니다 (가디언)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "역대 최대 방위비 예산 승인",
+        "위기의식에 따른 방위비 예산 증액"
+      ],
+      "unconfirmed": [
+        "항목별 최종 배정 규모",
+        "비핵 정책 유지 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Japan Today",
+        "The Economist",
+        "The Guardian",
+        "The Telegraph",
+        "2026.12.19 17:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 일본 정부가 강한 위기의식을 이유로 역대 최대 규모의 방위비 예산을 승인했습니다.\n\n· BBC는 일본 정부가 위기의식에 대응해 대규모 방위비 증액안을 승인했다고 보도했습니다 (BBC).\n· 가디언은 일본 당국이 시민들에게 분쟁에 대비할 것을 당부했다고 전했습니다 (가디언).\n· 원폭 생존자들은 비핵 정책 준수를 요구하고 있습니다 (재팬투데이).\n\n일본의 역대급 방위비 증액 결정, 여러분은 어떻게 보십니까?\n출처: BBC·가디언·재팬투데이 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "일본 정부가 역대 최대 규모의 방위비 증액안을 승인했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 당국이 강한 위기의식에 대응해 대규모 방위비 확충을 승인했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "가디언은 정부가 시민들에게 분쟁에 대비할 것을 주문했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "원폭 생존자들의 비핵 정책 준수 요구 등 향후 세부 방침은 지켜봐야 합니다.",
+      "card": "check"
+    },
+    {
+      "text": "일본의 대규모 방위비 증액, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[일본]] 역대급 방위비\n배경은?",
+  "broll": [
+    "military jet runway",
+    "parliament building exterior"
+  ],
+  "place_en": "Tokyo, Japan"
+}
