@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "lebanon_arrests_syrian_general_ghouta",
-    "topic": "레바논, 2013년 화학무기 공격 연루 시리아 전직 장군 체포",
-    "slug": "2026-12-01-news-lebanon-arrests-syrian-general-ghouta",
-    "cluster": "CBMiswFBVV95cUxNSDV4YVVaaHM5WnRTb2kwZzJMTmVfR05qSXFNZlV0akUxdkJfNGd2djU3OHI5MzkzREZSaHJkWi1faDI3WGM0UTctamNzZ2dydmJCYVUzSTRLbU5jd09ySndkQTFsaUFmcXpLbHN5TlF1S3FhWXZfUWpkRTB0NHBCbU5XQ0VTUGZMTW9udGQyb3NONEhFUWJBUjBzU3diTzZkVVFLTHhWZnVzZEJ5Sm1KWC1Na9IBuAFBVV95cUxQeGR0MVNESllRdWNUY3VqbUZtVHU4VXMtaVpTakZVWGhfd0NGQUpEblJVVkhGTXQ1X3RneGhzZ2xEbVdJbkpqa1dIYWE5QmlZSVh5ZnA4MDZsdU9UQ0E1NzVHc1hVS19VS2F6SDBTai1FSC1NdWxoNjFoY0Y5MWhWRks3SVJHWFRIcmZxajZNRXpSV1dSZEtqUzRiVXNUNmYtQ0ZhUTJDdnc3bTFKTWdWbEF3MExNNVBR",
-    "badge": "breaking",
-    "at": 1796069357.391382,
-    "country": "레바논",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "uk_dwp_cyber_attack_ai_2026",
     "topic": "영국 연금청, 해킹으로 서비스 중단",
     "slug": "2026-12-01-news-uk-dwp-cyber-attack-ai-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1797667850.1320212,
     "country": "일본",
+    "category": "국제"
+  },
+  {
+    "event_key": "trump_threatens_us_troops_pullout_south_korea_2026",
+    "topic": "트럼프, 무역적자 거론 주한미군 철수 위협",
+    "slug": "2026-12-19-news-trump-threatens-us-troops-pullout-south-korea-2026",
+    "cluster": "CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ",
+    "badge": "brief",
+    "at": 1797678612.4936757,
+    "country": "미국",
     "category": "국제"
   }
 ]
