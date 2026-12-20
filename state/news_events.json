@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "israel_government_coalition_eisenkot",
-    "topic": "이스라엘 야권, 네타냐후 축출 위한 연립 정부 구성 합의 임박",
-    "slug": "2026-12-02-news-israel-government-coalition-eisenkot",
-    "cluster": "CBMisgFBVV95cUxOUWdiWVd0SElObS1Bd2ZPOTRraTNHX3ZpYkV3YXU1Tmx4OHdIRFpIQWZVcGtaVUdPR0ZoZXllZ3RERWFOMWVsMXd4c2VTSDFNTzd5cEh2emRtTTRHc3JObFNSSmFaTlozNjJyWlg2aVhQN2JvUVc3bGd1U0pTRnU1RG5IN2EzUXZ0aVNYRjlMTDJ2eEhHSWJITVBoMFpoaGo3RDZNazFHWmM0UlVmTW80RUZ30gG3AUFVX3lxTE9pR21sT05HSjk4RWZyWFJILWpGWjJ2YXNuNWl4b2I1LUg3RjdMZjlYQzNzcmFNaUZrVWJER0VSSy1PV3dhVnB3Zk53b2JESW1MWFRRM0xLQW9pamN2S0NzZ2NPNE9fQjlLN2IyY1I4NWV2Y2V3cW0tMzVLZG9kQlhCRWZhQXl0M2o2NGxIZVFoRG5YQ2xXYzNmOVpzNjNQNFlTeXhJOUV6QmVfVm8zejEwaVhKb05kVQ",
-    "badge": "brief",
-    "at": 1796144903.2040315,
-    "country": "이스라엘",
-    "category": "국제"
-  },
-  {
     "event_key": "uk_ambassador_residence_kyiv_attack_2026",
     "topic": "러시아 공습에 우크라이나 주재 영국 대사관저 파손",
     "slug": "2026-12-02-news-uk-ambassador-residence-kyiv-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797773827.5073557,
     "country": "이란",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "iran_gas_crisis_government_shutdown_2026",
+    "topic": "가스 난에 이란 정부 화요일 정부 셧다운",
+    "slug": "2026-12-20-news-iran-gas-crisis-government-shutdown-2026",
+    "cluster": "CBMimAFBVV95cUxQNjNET3gzbkZ4QVVuQlVlWGZXQnFBR3JxSHBBXzhaeF96U1VEa0R1aERtTDkxR2hpZm5pZjdKU0hSb3Vqc3V2N2xYU0FRNnlfNTh4d2V5dWc5bTE4OW56TmQtRjRLSGM4M3hGb3VmY2Z2dzllSndYOFMzckFCN3dPZDk3LS1sX290VlJwam00b0lQUGhXZDg0OdIBngFBVV95cUxOeUl2V0p4YVkzWi16RGNDblZRMkNJZjVzVkZzaEh5TmNVMlptN1ZmT2NYejl5Qkljcmhid3E2WTVvcjVjeERwaml2QUlBOUFNalMyRVN1T1hXeVNuT09CcktyUDU5ZU5ER0t2YU9LdEZ3UTN2d1MyRHBrTmI0S1NGNDRiOG4yendjMXpmVHpnQ0o5czA4WFVxOHJCNVN0QQ",
+    "badge": "breaking",
+    "at": 1797779515.8850453,
+    "country": "이란",
+    "category": "경제·과학"
   }
 ]
