@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "tokyo_station_push_murder_2026",
-    "topic": "일본 전철역서 20대 중국인이 여성을 선로로 밀쳐 숨지게 해",
-    "slug": "2026-12-01-news-tokyo-station-push-murder-2026",
-    "cluster": "CBMiZ0FVX3lxTE9oeVh6R0FwSjRUUWUtM29HOEJZczk3Y2dpMEVyLWJGYndQdG5BeVQ3RUhEbllHdVNHRkp3MmxBdDVMR21wMkNXRGxrWXFfUEQzdzBLUGdrV09aM3FScmNCUHRVdERxM0E",
-    "badge": "breaking",
-    "at": 1796092138.2230957,
-    "country": "일본",
-    "category": "사고"
-  },
-  {
     "event_key": "google_authenticator_ios_crash_2026",
     "topic": "구글 인증기 앱 업데이트 후 iOS 27 이용자 접속 오류 발생",
     "slug": "2026-12-01-news-google-authenticator-ios-crash-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797718782.666814,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "israel_tel_aviv_protest_2026",
+    "topic": "이스라엘 텔아비브서 대규모 반정부 시위 경찰관 29명 부상",
+    "slug": "2026-12-20-news-israel-tel-aviv-protest-2026",
+    "cluster": "CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w",
+    "badge": "breaking",
+    "at": 1797725331.494042,
+    "country": "이스라엘",
+    "category": "국제"
   }
 ]

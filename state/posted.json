@@ -71117,5 +71117,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797717128
+  },
+  {
+    "slug": "2026-12-20-news-us-military-strike-drug-boat-caribbean",
+    "event_ms": 1797708374000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미군, 마약 의심 선박 공습…매체별 보도 차이 있어 (AP·NBC)\n\n· AP 통신 등은 이번 공습으로 3명이 숨졌다고 보도했습니다 (AP·로이터)\n· NBC와 CBS는 선박에서 3명이 구조되거나 생존했다고 전했습니다 (NBC·CBS)\n\n출처: AP·NBC·로이터·CBS·블룸버그 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18089244449710069",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhJYxnuHygz",
+        "kind": "carousel",
+        "at": 1797718834
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797718958
+      },
+      "tiktok": {
+        "id": "7721144060001438984",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721144060001438984",
+        "kind": "video",
+        "at": 1797719079
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797725495
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797725495
   }
 ]
