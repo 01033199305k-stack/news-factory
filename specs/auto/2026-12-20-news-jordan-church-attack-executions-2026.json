@@ -1,0 +1,131 @@
+{
+  "slug": "2026-12-20-news-jordan-church-attack-executions-2026",
+  "topic": "요르단, 교회 테러 주범 등 사형 집행 완료",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 13:03 KST",
+  "source": "Al Jazeera·Reuters·The Times of Israel 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn",
+    "related": [
+      [
+        "Jordan executes three men over deadly church attack, state media says",
+        "Reuters"
+      ],
+      [
+        "Jordan hangs nine convicted of terrorism offenses",
+        "The Times of Israel"
+      ],
+      [
+        "Jordan to execute three men for deadly church attack, state media say",
+        "Al Jazeera"
+      ],
+      [
+        "Al-Momani: Executing the death sentences against terrorists who threatened the security of the nation and its citizens sends a clear message that the blood of martyrs will not go in vain",
+        "موقع عمان نت"
+      ],
+      [
+        "Jordan carries out death sentences for three convicted in Karak church attack",
+        "جريدة القدس"
+      ]
+    ],
+    "event_key": "jordan_church_attack_executions_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "요르단, [[교회 테러]] 주범 등\n사형 집행 완료",
+      "sub": "국영 매체 통해 사형 집행 사실 발표",
+      "chips": [
+        {
+          "k": "처형",
+          "v": "3명 이상"
+        }
+      ],
+      "alt": "요르단, 교회 테러 주범 등 사형 집행 완료",
+      "map": {
+        "lat": 31.9515694,
+        "lon": 35.9239625,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "요르단"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "요르단\n암만",
+      "video_only": true,
+      "map": {
+        "lat": 31.9515694,
+        "lon": 35.9239625,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "암만"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대상자",
+          "d": "교회 테러 사건 등으로 유죄를 선고받은 인원들을 대상으로 집행됐습니다 (로이터·알자지라)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "교회 테러범 사형 집행 (로이터·알자지라)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 집행 일시 및 장소"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Reuters",
+        "The Times of Israel",
+        "جريدة القدس",
+        "موقع عمان نت",
+        "2026.12.20 14:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 요르단, 교회 테러 주범 등 사형 집행 완료\n\n· 교회 테러 사건 등으로 유죄를 선고받은 인원들을 대상으로 집행됐습니다 (로이터·알자지라)\n\n출처: 로이터·알자지라·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "요르단에서 교회 테러 사건 등으로 유죄를 선고받은 이들에 대한 사형이 집행됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 테러 혐의로 유죄 판결을 받은 인물들의 형이 집행됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 집행 장소와 추가 대상자 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "요르단에서\n[[사형]] 집행된 이유는?",
+  "broll": [
+    "court building exterior",
+    "police station gate"
+  ],
+  "place_en": "Amman, Jordan"
+}
