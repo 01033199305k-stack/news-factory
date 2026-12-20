@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-21-news-gaza-winter-baby-deaths-2026",
+  "topic": "가자지구에서 한파로 영유아 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.21 03:07 KST",
+  "source": "AP News·Al Jazeera·HuffPost 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv",
+    "related": [
+      [
+        "A baby dies of hypothermia in Gaza, and other Mideast news",
+        "AP News"
+      ],
+      [
+        "Fourth baby dies from severe cold in Gaza",
+        "Al Jazeera"
+      ],
+      [
+        "Winter storms deepen suffering of displaced Palestinians in Gaza",
+        "Vatican News"
+      ],
+      [
+        "Humanitarian Situation Report | 17 December 2026 | United Nations Office for the Coordination of Humanitarian Affairs",
+        "www.ochaopt.org"
+      ],
+      [
+        "Gaza Is Trying To Survive The Winter. Decimated Infrastructure Makes It Nearly Impossible.",
+        "HuffPost"
+      ]
+    ],
+    "event_key": "gaza_winter_baby_deaths_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "가자지구에서 한파로 영유아 사망",
+      "sub": "혹한 속 인프라가 무너져 겨울나기에 어려움을 겪고 있습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "영유아"
+        }
+      ],
+      "alt": "가자지구에서 한파로 영유아 사망",
+      "map": {
+        "lat": -23.328398,
+        "lon": 32.8066057,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "팔레스타인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "팔레스타인\n가자지구",
+      "video_only": true,
+      "map": {
+        "lat": -23.328398,
+        "lon": 32.8066057,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "가자지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "혹한 피해",
+          "d": "겨울 폭풍이 겹치면서 고통이 가중되고 있다고 외신 등이 보도했습니다."
+        },
+        {
+          "t": "인프라 파괴",
+          "d": "기반시설이 파괴되어 겨울나기가 거의 불가능한 상태라고 유엔 기구가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영유아 저체온증 사망 발생",
+        "유엔 등 기관의 보고"
+      ],
+      "unconfirmed": [
+        "정확한 전체 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "HuffPost",
+        "Vatican News",
+        "www.ochaopt.org",
+        "2026.12.21 06:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 가자지구에서 혹한 속 영유아 사망이 잇따르고 있습니다\n\n· 겨울 폭풍이 겹치면서 고통이 가중되고 있다고 보도됐습니다\n· 기반시설이 파괴되어 겨울나기가 거의 불가능한 상태라고 유엔 기구가 전했습니다\n\n출처: AP통신·알자지라·유엔 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "가자지구에서 혹한 속 영유아 사망이 잇따르고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 겨울 폭풍으로 피해가 커지고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "기반시설이 파괴되어 겨울나기가 거의 불가능한 상태입니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "가자지구에서\n무슨 일이?",
+  "broll": [
+    "winter snow camp",
+    "damaged buildings street"
+  ],
+  "place_en": "Gaza"
+}

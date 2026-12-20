@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "mauritania_migrant_boat_capsise_2026",
-    "topic": "모리타니 해상서 이주민 보트 전복 사망자 수 보도 엇갈림",
-    "slug": "2026-12-02-news-mauritania-migrant-boat-capsise-2026",
-    "cluster": "CBMiW0FVX3lxTE9sc3FjZVM5MEJwMWJsN3lPU1JYQ081cnRnTzFvVEZSV29JSVVYTnVvZDhKMU41NVkzb201aG52NHJjYlR5WVVNVVphU2RXVXFyY2dhNjh2cUs1RDQ",
-    "badge": "breaking",
-    "at": 1796153669.7614717,
-    "country": "모리타니",
-    "category": "사고"
-  },
-  {
     "event_key": "wall_street_stocks_climb_ai_nov_2026",
     "topic": "미국 증시, AI 반등세 힘입어 상승 마감",
     "slug": "2026-12-02-news-wall-street-stocks-climb-ai-nov-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797783039.01497,
     "country": "레바논",
     "category": "국제"
+  },
+  {
+    "event_key": "gaza_winter_baby_deaths_2026",
+    "topic": "가자지구에서 한파로 영유아 사망",
+    "slug": "2026-12-21-news-gaza-winter-baby-deaths-2026",
+    "cluster": "CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv",
+    "badge": "brief",
+    "at": 1797800902.9923809,
+    "country": "팔레스타인",
+    "category": "재난"
   }
 ]
