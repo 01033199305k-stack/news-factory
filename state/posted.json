@@ -71439,5 +71439,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797748316
+  },
+  {
+    "slug": "2026-12-20-news-houthi-drone-strike-saudi-jeddah-gas-2026",
+    "event_ms": 1797758989000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 사우디 제다 가스 시설, 예멘 후티 반군 드론 공격으로 피격\n\n· 사우디 주도 연합군은 제다의 가스 회사가 후티 드론 공격을 받았다고 밝혔습니다 (인디언익스프레스·NDTV)\n· 후티 반군은 자잔 지역 발전소 등 사우디 내 에너지 시설을 겨냥했다고 주장했습니다 (힌두·더프린트)\n· 사우디아라비아 정부는 이번 공격에 단호히 대응하겠다고 밝혔습니다 (알자지라)\n\n중동 에너지 시설을 둘러싼 군사적 충돌 확산, 어떻게 보십니까?\n출처: 인디언익스프레스·알자지라·힌두·NDTV 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "사우디아라비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18066478010546309",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhKp8Uem8JU",
+        "kind": "carousel",
+        "at": 1797761388
+      },
+      "youtube": {
+        "id": "I6XQGyK8iow",
+        "permalink": "https://youtube.com/shorts/I6XQGyK8iow",
+        "kind": "shorts",
+        "at": 1797761573
+      },
+      "tiktok": {
+        "id": "7721327217011117332",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721327217011117332",
+        "kind": "video",
+        "at": 1797761705
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797768510
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797768510
   }
 ]
