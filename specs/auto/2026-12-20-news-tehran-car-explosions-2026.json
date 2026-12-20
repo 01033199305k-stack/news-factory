@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-20-news-tehran-car-explosions-2026",
+  "topic": "테헤란 인근서 차량 폭발 과학자 사망 보도 등 사상자 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 20:36 KST",
+  "source": "Israel Hayom·The Indian Express·The Jerusalem Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiVkFVX3lxTFBzQlBIV0Q3S3pzLUVobndRaTJ3QlZJYlo2X3dhTndmX2QzLXlLMUdyNnphTlFncjZZVFNDMWI3M2dPUXlLcUhmaWhBNHRFeElKQ0RHYkJB",
+    "related": [
+      [
+        "Deadly car explosions near Tehran; unconfirmed report says two scientists killed",
+        "Ynetnews"
+      ],
+      [
+        "Iranian 'technological specialist' killed in blast near Tehran; local news agency: 'Assassination'",
+        "The Times of Israel"
+      ],
+      [
+        "Two cars explode near Iran's capital, news agency says",
+        "The Jerusalem Post"
+      ],
+      [
+        "US-Iran War Live Updates: Two cars explode west of Tehran, casualties reported",
+        "The Indian Express"
+      ],
+      [
+        "Car explosions west of Tehran spark unconfirmed reports of two dead tech experts",
+        "Israel Hayom"
+      ]
+    ],
+    "event_key": "tehran_car_explosions_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "테헤란 인근서 [[차량 폭발]]\n과학자 사망 보도 등 사상자 발생",
+      "sub": "이란 수도 서부 지역서 차량 두 대 폭발",
+      "chips": [
+        {
+          "k": "폭발",
+          "v": "차량 2대"
+        }
+      ],
+      "alt": "테헤란 인근서 차량 폭발 과학자 사망 보도 등 사상자 발생",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "암살 가능성 보도",
+          "d": "현지 통신사는 이번 폭발이 암살이라고 보도했습니다 (타임스오브이스라엘)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "테헤란 서부 차량 2대 폭발",
+        "사상자 발생 보도"
+      ],
+      "unconfirmed": [
+        "정확한 사망자 수와 신원",
+        "폭발 원인과 배후",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Israel Hayom",
+        "The Indian Express",
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "Ynetnews",
+        "2026.12.20 22:36 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 테헤란 인근서 차량 폭발… 과학자 사망 보도 등 사상자 발생\n\n· 이란 수도 테헤란 서부 지역에서 차량 두 대가 폭발했습니다 (인디언 익스프레스)\n· 현지 통신사는 이번 사건을 암살로 보도했습니다 (타임스오브이스라엘)\n\n출처: 와이넷뉴스·타임스오브이스라엘·예루살렘 포스트·인디언 익스프레스·이스라엘 하욤 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란 수도 테헤란 인근에서 차량 두 대가 폭발해 사상자가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "타임스오브이스라엘 등은 테헤란 인근에서 발생한 폭발로 기술 전문가가 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지 통신사는 이번 사건을 암살로 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 폭발 원인과 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "테헤란 인근서\n[[차량 폭발]] 발생",
+  "broll": [
+    "car explosion smoke",
+    "tehran street traffic"
+  ],
+  "place_en": "Tehran, Iran"
+}
