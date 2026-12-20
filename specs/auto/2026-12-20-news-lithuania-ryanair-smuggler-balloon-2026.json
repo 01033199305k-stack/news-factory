@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-20-news-lithuania-ryanair-smuggler-balloon-2026",
+  "topic": "리투아니아 공항서 주차된 여객기에 밀수업자 풍선 충돌",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 10:01 KST",
+  "source": "Reuters·The Telegraph·DW.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiS0FVX3lxTE0xempiZ1o4NElFRUhwNlVTV1lNNFYxaV9IdW9YdHBZM043UUIyQ3dyS2k5Z0xzUjMwa1Y2cElGelNhMjZrMjN5eGotYw",
+    "related": [
+      [
+        "Smuggling Balloons Carrying 3,000 Cigarette Packs Strike Ryanair Plane in Lithuania",
+        "Kyiv Post"
+      ],
+      [
+        "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania",
+        "Reuters"
+      ],
+      [
+        "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
+        "DW.com"
+      ],
+      [
+        "Smuggler balloons linked to Russia crash into parked Ryanair plane",
+        "The Telegraph"
+      ],
+      [
+        "Belarus smuggler balloon hits Ryanair plane in Lithuania airport",
+        "The Kyiv Independent"
+      ]
+    ],
+    "event_key": "lithuania_ryanair_smuggler_balloon_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "리투아니아 공항서 주차된 여객기에\n밀수업자 [[풍선]] 충돌",
+      "sub": "벨라루스발 담배 밀수 풍선이 라이언에어 여객기를 강타했습니다.",
+      "chips": [
+        {
+          "k": "담배 3000갑",
+          "v": "밀수"
+        }
+      ],
+      "alt": "리투아니아 공항서 주차된 여객기에 밀수업자 풍선 충돌",
+      "map": {
+        "lat": 54.6349686,
+        "lon": 25.2905319,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "리투아니아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "리투아니아\n빌뉴스",
+      "video_only": true,
+      "map": {
+        "lat": 54.6349686,
+        "lon": 25.2905319,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "빌뉴스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 장소",
+          "d": "리투아니아 공항에 주차되어 있던 라이언에어 여객기가 타격을 입었습니다 (Reuters·DW.com)"
+        },
+        {
+          "t": "밀수품",
+          "d": "담배 3천 갑을 실은 풍선이 비행기와 충돌했습니다 (Kyiv Post)"
+        },
+        {
+          "t": "러시아 연계",
+          "d": "일부 매체는 러시아와 연계된 밀수업자의 풍선이라고 전했습니다 (The Telegraph)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "리투아니아 공항",
+        "라이언에어 여객기 피격",
+        "담배 밀수 풍선 충돌"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 사고 경위 및 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "DW.com",
+        "Kyiv Post",
+        "Reuters",
+        "The Kyiv Independent",
+        "The Telegraph",
+        "2026.12.20 11:05 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 리투아니아 공항서 주차된 라이언에어 여객기에 담배 밀수 풍선 충돌 (Reuters·DW.com)\n\n· 담배 3천 갑을 실은 밀수 풍선이 비행기를 강타했습니다 (Kyiv Post)\n· 러시아와 연계된 밀수업자의 풍선이라는 보도가 나왔습니다 (The Telegraph)\n\n출처: Kyiv Post·Reuters·DW.com·The Telegraph·The Kyiv Independent 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "리투아니아 공항에 주차되어 있던 여객기가 밀수 풍선과 충돌했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 담배 삼천 갑을 실은 풍선이 라이언에어 여객기를 강타했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "일부 매체는 러시아와 연계된 밀수업자의 풍선이라고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "주차된 여객기에\n날아든 [[밀수 풍선]]?",
+  "broll": [
+    "airport tarmac airplane",
+    "hot air balloon sky"
+  ],
+  "place_en": "Vilnius Airport, Lithuania"
+}

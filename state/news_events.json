@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "saudi_gas_facility_houthi_drone_attack_2026",
-    "topic": "사우디 가스 시설 후티 드론 공격받아",
-    "slug": "2026-12-01-news-saudi-gas-facility-houthi-drone-attack-2026",
-    "cluster": "CBMinAFBVV95cUxQRGc0UHEwSjZfVEVTa1N1Y3J5NG1LcmZJOXkyWmo3XzlfRjZFUmxHdm9EQS1vd1paUjhTcU9LQ2xSMWpwMlFXUHJ1TmhoTVh0ZnRVSE1hS1FENjBydmNSOEZmcXFQNFowa1NDMXZCTkdjRWZlRTVXeENxQ0FGbUNqZTJNZnFZWUtYM3F0OFExdDRsUGtVRzZidlpzakU",
-    "badge": "breaking",
-    "at": 1796101630.3467767,
-    "country": "사우디아라비아",
-    "category": "국제"
-  },
-  {
     "event_key": "china_shanghai_party_boss_investigation_2026",
     "topic": "중국 상하이 당서기 조사 착수",
     "slug": "2026-12-01-news-china-shanghai-party-boss-investigation-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797729048.6684942,
     "country": "미국",
     "category": "국제"
+  },
+  {
+    "event_key": "lithuania_ryanair_smuggler_balloon_2026",
+    "topic": "리투아니아 공항서 주차된 여객기에 밀수업자 풍선 충돌",
+    "slug": "2026-12-20-news-lithuania-ryanair-smuggler-balloon-2026",
+    "cluster": "CBMiS0FVX3lxTE0xempiZ1o4NElFRUhwNlVTV1lNNFYxaV9IdW9YdHBZM043UUIyQ3dyS2k5Z0xzUjMwa1Y2cElGelNhMjZrMjN5eGotYw",
+    "badge": "breaking",
+    "at": 1797732369.7177825,
+    "country": "리투아니아",
+    "category": "사고"
   }
 ]
