@@ -71333,5 +71333,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797732541
+  },
+  {
+    "slug": "2026-12-20-news-lithuania-ryanair-smuggler-balloon-2026",
+    "event_ms": 1797728468000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 리투아니아 공항서 주차된 라이언에어 여객기에 담배 밀수 풍선 충돌 (Reuters·DW.com)\n\n· 담배 3천 갑을 실은 밀수 풍선이 비행기를 강타했습니다 (Kyiv Post)\n· 러시아와 연계된 밀수업자의 풍선이라는 보도가 나왔습니다 (The Telegraph)\n\n출처: Kyiv Post·Reuters·DW.com·The Telegraph·The Kyiv Independent 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "리투아니아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18426213178092456",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhJyrkfgJXQ",
+        "kind": "carousel",
+        "at": 1797732416
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797736009
+      },
+      "tiktok": {
+        "id": "7721217330503535880",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721217330503535880",
+        "kind": "video",
+        "at": 1797736131
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797739575
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797739575
   }
 ]
