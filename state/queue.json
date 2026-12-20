@@ -29,10 +29,20 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DhJyrkfgJXQ",
         "kind": "carousel",
         "at": 1797732416
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1797736009
+      },
+      "tiktok": {
+        "id": "7721217330503535880",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721217330503535880",
+        "kind": "video",
+        "at": 1797736131
       }
     },
     "attempts": {
-      "instagram": 1
+      "instagram": 2
     },
     "video": "video.mp4"
   }
