@@ -1,0 +1,153 @@
+{
+  "slug": "2026-12-20-news-houthi-drone-strike-saudi-jeddah-gas-2026",
+  "topic": "사우디 가스 시설 피격 예멘 후티 드론 공격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 18:29 KST",
+  "source": "Al Jazeera·NDTV·The Hindu 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi8AFBVV95cUxQdkl1M1ljYUdSaHZEc0dRRGNOXzFObUZ0MWRxMmlsWW8xWVNQM1ZtRHNYWEh1RUVOb0JVWXBWNmZqeDhkTHo2LVFkc3ZnNW5nXzByeE9odGk4elF5bDZiM09YbjVVSVFoMlQ5ZTZwZnowTzV0RDNzNGFhNUptcG1SakNHSFpjZUNSRmdxSUJNaUhhLWl2ZWV2OHhnbkRkdG9VZXBnQjRERzZaekxKUEJGeG04ZWpyaFZKS0FZZ0FJVDR6cHhMLUJfLV9uejlRSWdCZG90R2gzQldmX25mcklqUGZUU3NvWVJySjBZRzBOZUnSAfcBQVVfeXFMT1FvR0huM1pqQm5iYmgyZjJTNjVkVnByTDFrVjU5RHZhS2hqRDFiRW44bC0xQ2RKcFdWWXpQWWd3ejhTbVVMaWFOTENMRTBHX0ZteVVkTzJlVTJ4VzFlU0ZuallkQmN1dE5tR0stUlhBaFQ2ZTBjZmhIVXpLdDFLd0xQRjlqVW5DQUhuY20wekJ4UEROMHd4c0g2WU1YSjgwRWVUbExVNkl3SThHZVBPZkc5QVVkVm90ZnRvOV9YWHotRWozTGNDbnUwZDFtVnFDaGFra29lajRualdZTjJtWkJ2OEduZUJOQ25PcjVfb0VPWklacFVwdw",
+    "related": [
+      [
+        "US-Iran War Live Updates | Houthi drone strikes gas company in Saudi Arabia’s Jeddah: Coalition",
+        "The Indian Express"
+      ],
+      [
+        "Iran war live: Saudi Arabia vows ‘firm response’ after Houthi attacks",
+        "Al Jazeera"
+      ],
+      [
+        "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+        "The Hindu"
+      ],
+      [
+        "Houthis Strike Jeddah Gas Firm, Saudi Arabia Vows Firm Response",
+        "NDTV"
+      ],
+      [
+        "Yemen’s Houthis say they hit power stations in Saudi Arabia’s Jazan region",
+        "ThePrint"
+      ]
+    ],
+    "event_key": "houthi_drone_strike_saudi_jeddah_gas_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "사우디 [[가스 시설]] 피격\n예멘 후티 드론 공격",
+      "sub": "제다·자잔 에너지 시설 타격 주장",
+      "chips": [
+        {
+          "k": "공격 주체",
+          "v": "예멘 후티"
+        },
+        {
+          "k": "피격 지역",
+          "v": "제다·자잔"
+        }
+      ],
+      "alt": "사우디 가스 시설 피격 예멘 후티 드론 공격",
+      "map": {
+        "lat": 21.5504432,
+        "lon": 39.1742363,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n제다",
+      "video_only": true,
+      "map": {
+        "lat": 21.5504432,
+        "lon": 39.1742363,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "제다"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "제다 가스 시설 타격",
+          "d": "사우디 주도 연합군은 제다의 가스 회사가 후티 드론 공격을 받았다고 밝혔습니다 (인디언익스프레스·NDTV)."
+        },
+        {
+          "t": "발전소 공격 주장",
+          "d": "후티 반군은 자잔 지역 발전소 등 사우디 내 에너지 시설들을 타격했다고 주장했습니다 (힌두·더프린트)."
+        },
+        {
+          "t": "사우디 강경 대응 예고",
+          "d": "사우디아라비아 정부는 이번 공격에 단호한 대응을 취하겠다고 밝혔습니다 (알자지라)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "제다 가스 시설 드론 피격",
+        "사우디 정부 강경 대응 예고"
+      ],
+      "unconfirmed": [
+        "정확한 인명 및 설비 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "NDTV",
+        "The Hindu",
+        "The Indian Express",
+        "ThePrint",
+        "2026.12.20 19:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 사우디 제다 가스 시설, 예멘 후티 반군 드론 공격으로 피격\n\n· 사우디 주도 연합군은 제다의 가스 회사가 후티 드론 공격을 받았다고 밝혔습니다 (인디언익스프레스·NDTV)\n· 후티 반군은 자잔 지역 발전소 등 사우디 내 에너지 시설을 겨냥했다고 주장했습니다 (힌두·더프린트)\n· 사우디아라비아 정부는 이번 공격에 단호히 대응하겠다고 밝혔습니다 (알자지라)\n\n중동 에너지 시설을 둘러싼 군사적 충돌 확산, 어떻게 보십니까?\n출처: 인디언익스프레스·알자지라·힌두·NDTV 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "사우디아라비아 제다의 가스 시설이 드론 공격을 받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "예멘 후티 반군은 제다와 자잔의 에너지 시설을 겨냥했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사우디아라비아 측은 이번 공격에 단호히 대응하겠다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "중동 긴장 고조 상황, 여러분은 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "사우디 [[가스 시설]]\n드론 공격받은 곳",
+  "broll": [
+    "gas refinery night",
+    "industrial plant flames"
+  ],
+  "place_en": "Jeddah, Saudi Arabia"
+}

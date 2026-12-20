@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "un_israel_war_crimes_lebanon_2026",
-    "topic": "유엔 조사위, 레바논 충돌서 이스라엘 전쟁범죄 판단",
-    "slug": "2026-12-01-news-un-israel-war-crimes-lebanon-2026",
-    "cluster": "CBMi-wFBVV95cUxNakRQME85REE3X1JfOVRoTVFfYU50SzZCa0w5dEtsYTd4bHY0VlRCdmdnTWJveENLcmthcktXX3A4cmgzRE44dnRrZ1o1R1hlbkVnRmk5MzdxU1FOTnFEbnJ3WUNENmdoQU1KTGg3OEV3bjZrRlJ3bjlWRk91QVVjYkxudFJlVmJXV2VuZC1xd3dfZmk3YlZzaGlWcWFtY1AzaENzTHowTDY4OXRQS0xSNWZsaVhrbFJubS0tZWRiaUNJbnJDSXdWeTk0UTRWaUk0YWhNbHBQZlhkV0p1dUtsRnRITTUyUTBzWWJvcnNZRy1jNUxQbkROSjdZUQ",
-    "badge": "breaking",
-    "at": 1796123377.046644,
-    "country": "레바논",
-    "category": "국제"
-  },
-  {
     "event_key": "russia_st_petersburg_ukraine_drone_attack_2026",
     "topic": "러시아 전역에 대규모 드론 공습",
     "slug": "2026-12-01-news-russia-st-petersburg-ukraine-drone-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797743195.8051777,
     "country": "요르단",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "houthi_drone_strike_saudi_jeddah_gas_2026",
+    "topic": "사우디 가스 시설 피격 예멘 후티 드론 공격",
+    "slug": "2026-12-20-news-houthi-drone-strike-saudi-jeddah-gas-2026",
+    "cluster": "CBMi8AFBVV95cUxQdkl1M1ljYUdSaHZEc0dRRGNOXzFObUZ0MWRxMmlsWW8xWVNQM1ZtRHNYWEh1RUVOb0JVWXBWNmZqeDhkTHo2LVFkc3ZnNW5nXzByeE9odGk4elF5bDZiM09YbjVVSVFoMlQ5ZTZwZnowTzV0RDNzNGFhNUptcG1SakNHSFpjZUNSRmdxSUJNaUhhLWl2ZWV2OHhnbkRkdG9VZXBnQjRERzZaekxKUEJGeG04ZWpyaFZKS0FZZ0FJVDR6cHhMLUJfLV9uejlRSWdCZG90R2gzQldmX25mcklqUGZUU3NvWVJySjBZRzBOZUnSAfcBQVVfeXFMT1FvR0huM1pqQm5iYmgyZjJTNjVkVnByTDFrVjU5RHZhS2hqRDFiRW44bC0xQ2RKcFdWWXpQWWd3ejhTbVVMaWFOTENMRTBHX0ZteVVkTzJlVTJ4VzFlU0ZuallkQmN1dE5tR0stUlhBaFQ2ZTBjZmhIVXpLdDFLd0xQRjlqVW5DQUhuY20wekJ4UEROMHd4c0g2WU1YSjgwRWVUbExVNkl3SThHZVBPZkc5QVVkVm90ZnRvOV9YWHotRWozTGNDbnUwZDFtVnFDaGFra29lajRualdZTjJtWkJ2OEduZUJOQ25PcjVfb0VPWklacFVwdw",
+    "badge": "breaking",
+    "at": 1797761339.2298253,
+    "country": "사우디아라비아",
+    "category": "국제"
   }
 ]
