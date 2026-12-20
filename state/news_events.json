@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russia_st_petersburg_ukraine_drone_attack_2026",
-    "topic": "러시아 전역에 대규모 드론 공습",
-    "slug": "2026-12-01-news-russia-st-petersburg-ukraine-drone-attack-2026",
-    "cluster": "CBMiS0FVX3lxTE5WNVZzdTA1c212ZmttbWg3Und1a05vb2d1em5tLUlSQWZBbllCSXR1X1BBeG1BdzhpZnZ3VlZfb2pFaWdiS1dEd28tOA",
-    "badge": "breaking",
-    "at": 1796126923.618215,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "west_bank_israeli_settlers_church_arson_2026",
     "topic": "서안지구 교회에 방화 공격 발생",
     "slug": "2026-12-01-news-west-bank-israeli-settlers-church-arson-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797761339.2298253,
     "country": "사우디아라비아",
+    "category": "국제"
+  },
+  {
+    "event_key": "ukraine_crimea_bridge_attack_traffic_suspended_2026",
+    "topic": "크림대교 또 피격 통행 중단",
+    "slug": "2026-12-20-news-ukraine-crimea-bridge-attack-traffic-suspended-2026",
+    "cluster": "CBMiU0FVX3lxTE1FQTRPQVpnWHZLaXVkYmVBd0Fpb2hGdDlnMGY5X2Jaa1Y3cmhwczB6bnpxcjhZSVVPbkRHOFZHdm5FeVZDWVF1eHd6RVlqaEZ3ZUJv",
+    "badge": "brief",
+    "at": 1797772557.8097742,
+    "country": "우크라이나",
     "category": "국제"
   }
 ]
