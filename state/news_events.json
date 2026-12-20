@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "google_authenticator_ios_crash_2026",
-    "topic": "구글 인증기 앱 업데이트 후 iOS 27 이용자 접속 오류 발생",
-    "slug": "2026-12-01-news-google-authenticator-ios-crash-2026",
-    "cluster": "CBMif0FVX3lxTE9vTHBpcHlMN1B2ZzlIYmxWdE5lNXgxeDNXdjM4OGdYak9iU1FSb3dwOUY4Zlp2Y2xDZEFKTTlYc0ZpcWhqbHZrbEF5RWo3cVdsNHp5NzhER2pMTnktaEh2aFlrdnBWTnhkS3E0WXN1M1V3MGRPaDRLZUZORS1BZkE",
-    "badge": "breaking",
-    "at": 1796097082.360772,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
-    "event_key": "colombia_cargo_ship_explosion_2026",
-    "topic": "콜롬비아 화물선서 가스통 폭발 15명 부상·6명 실종",
-    "slug": "2026-12-01-news-colombia-cargo-ship-explosion-2026",
-    "cluster": "CBMi-AFBVV95cUxPWEhqWTVKajE3NFZYV1ljaGZWQ3REdDBmUElPVnJ6YkJfcTFQOEVqanhkc0ZmTG5zWjJGZ3pyVVhSc3dwcTF3MDFYQjVfRDJrcUVRZzN6aTlfTFVqalRnYzcxSW5DMmFBdFQ5anZWckszY3ZQVmhxRzdLM1hyLXNTQUpHS1hId0M0T0tFNDF3M21rd1BTZWxxcXpWV0x3RG14bU9WN2diMW5EeV8xcXBGdmFHSGtDd0RXd1VaTHpQZHV4bG1Lc2c4UWlCTGJTTGhRY1NibjJyQWJIU3FGSVAzanhXTnZnZ3l2Nk56R0MtNnhXclgxVExpbQ",
-    "badge": "breaking",
-    "at": 1796097809.4026163,
-    "country": "콜롬비아",
-    "category": "사고"
-  },
-  {
     "event_key": "saudi_gas_facility_houthi_drone_attack_2026",
     "topic": "사우디 가스 시설 후티 드론 공격받아",
     "slug": "2026-12-01-news-saudi-gas-facility-houthi-drone-attack-2026",
@@ -2997,6 +2977,26 @@
     "badge": "breaking",
     "at": 1797725331.494042,
     "country": "이스라엘",
+    "category": "국제"
+  },
+  {
+    "event_key": "us_massive_storm_christmas_travel",
+    "topic": "미국 동부 크리스마스 연휴 대형 폭풍 예고",
+    "slug": "2026-12-20-news-us-massive-storm-christmas-travel",
+    "cluster": "CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg",
+    "badge": "breaking",
+    "at": 1797729037.7828422,
+    "country": "미국",
+    "category": "재난"
+  },
+  {
+    "event_key": "us_rubio_deport_somali_refugees",
+    "topic": "미국, 소말리아 난민 수천 명 추방 추진",
+    "slug": "2026-12-20-news-us-rubio-deport-somali-refugees",
+    "cluster": "CBMiqwFBVV95cUxNV1N0U3hsVUduX1p0TlRZOGtBaGNZdlExendEX0FGSjJzZlpZN2dUT0JRb0ZmbWNZTVNwTWF1eHlSN3Vla0gtRVJfNlhiZTBBTUFhV0E5aTI2QXhySDVrajFXaHNwOUtCRlhKQjZoSnkxX09FeWRxeFRfLV9ueUpnOUFhZTFSaG5FX2ZyZVgxdENXc01LY1QwREtQOVREeHlnODdaSV9qY3BpUm8",
+    "badge": "breaking",
+    "at": 1797729048.6684942,
+    "country": "미국",
     "category": "국제"
   }
 ]

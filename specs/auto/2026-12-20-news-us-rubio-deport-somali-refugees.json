@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-20-news-us-rubio-deport-somali-refugees",
+  "topic": "미국, 소말리아 난민 수천 명 추방 추진",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 08:45 KST",
+  "source": "CBS News·CNN·NPR 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqwFBVV95cUxNV1N0U3hsVUduX1p0TlRZOGtBaGNZdlExendEX0FGSjJzZlpZN2dUT0JRb0ZmbWNZTVNwTWF1eHlSN3Vla0gtRVJfNlhiZTBBTUFhV0E5aTI2QXhySDVrajFXaHNwOUtCRlhKQjZoSnkxX09FeWRxeFRfLV9ueUpnOUFhZTFSaG5FX2ZyZVgxdENXc01LY1QwREtQOVREeHlnODdaSV9qY3BpUm8",
+    "related": [
+      [
+        "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+        "CBS News"
+      ],
+      [
+        "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+        "NPR"
+      ],
+      [
+        "Rubio Targets Somali Refugees for Deportation",
+        "WSJ"
+      ],
+      [
+        "Trump administration clears way to begin deporting thousands of Somali refugees",
+        "CNN"
+      ],
+      [
+        "Somali refugees without permanent residence can be deported, Rubio determines",
+        "PBS"
+      ]
+    ],
+    "event_key": "us_rubio_deport_somali_refugees"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국, 소말리아 난민\n[[수천 명]] 추방 추진",
+      "sub": "루비오 지시로 전국적 체포 작전 준비",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "소말리아 난민"
+        },
+        {
+          "k": "조치",
+          "v": "추방 추진"
+        }
+      ],
+      "alt": "미국, 소말리아 난민 수천 명 추방 추진",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "추방 결정",
+          "d": "마코 루비오 지시에 따라 영구 거주권이 없는 소말리아 난민 수천 명을 추방하기 위한 절차가 시작됐다고 CNN 등이 보도했습니다."
+        },
+        {
+          "t": "단속 준비",
+          "d": "이민세관단속국은 전국적인 체포 작전을 준비하고 있다고 CBS 뉴스가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "소말리아 난민 추방 추진 (CNN·NPR)",
+        "이민세관단속국 전국 체포 작전 준비 (CBS 뉴스)"
+      ],
+      "unconfirmed": [
+        "실제 추방 대상자의 정확한 인원",
+        "구체적인 집행 시기"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "CNN",
+        "NPR",
+        "PBS",
+        "WSJ",
+        "2026.12.20 10:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국, 영구 거주권 없는 소말리아 난민 수천 명 추방 추진\n\n· 루비오 지시에 따라 소말리아 난민을 위협으로 규정하고 추방 절차 개시 (CNN·NPR)\n· 이민세관단속국, 전국적인 체포 작전 돌입 준비 (CBS 뉴스·WSJ)\n\n출처: CBS 뉴스·NPR·WSJ·CNN·PBS 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 정부가 영구 거주권이 없는 소말리아 난민 수천 명의 추방을 추진합니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN 등은 마코 루비오의 지시에 따라 난민들을 대상으로 한 추방 절차가 시작됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이민세관단속국은 전국적인 체포 작전을 준비하고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "실제 추방될 정확한 인원과 구체적인 집행 시기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 소말리아 난민 추방 조치, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국이 소말리아 난민을\n[[대거 추방]]하려는 이유",
+  "broll": [
+    "government building flag",
+    "immigration office sign"
+  ],
+  "place_en": "Washington, D.C., USA"
+}
