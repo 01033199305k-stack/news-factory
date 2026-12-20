@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "uk_ambassador_residence_kyiv_attack_2026",
-    "topic": "러시아 공습에 우크라이나 주재 영국 대사관저 파손",
-    "slug": "2026-12-02-news-uk-ambassador-residence-kyiv-attack-2026",
-    "cluster": "CBMiW0FVX3lxTE5EOVd6bkl0d0xGT2xYVndUbjJSTDZlVG5lNXNRckVsZGRzclB6NF9WLUhkcFYyV2h6ZmthTjd1LXZLZ0Q5MlZoM2U2a2gwd19tZm1wb09LQ1dTdVk",
-    "badge": "breaking",
-    "at": 1796152014.7879412,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "mauritania_migrant_boat_capsise_2026",
     "topic": "모리타니 해상서 이주민 보트 전복 사망자 수 보도 엇갈림",
     "slug": "2026-12-02-news-mauritania-migrant-boat-capsise-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797779515.8850453,
     "country": "이란",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "lebanon_beirut_hezbollah_protest_2026",
+    "topic": "베이루트서 수만 명 집회 헤즈볼라 반정부 시위",
+    "slug": "2026-12-20-news-lebanon-beirut-hezbollah-protest-2026",
+    "cluster": "CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M",
+    "badge": "breaking",
+    "at": 1797783039.01497,
+    "country": "레바논",
+    "category": "국제"
   }
 ]

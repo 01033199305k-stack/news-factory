@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-20-news-lebanon-beirut-hezbollah-protest-2026",
+  "topic": "베이루트서 수만 명 집회 헤즈볼라 반정부 시위",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.20 23:24 KST",
+  "source": "Al Jazeera·BBC·France 24 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M",
+    "related": [
+      [
+        "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "BBC"
+      ],
+      [
+        "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+        "Al Jazeera"
+      ],
+      [
+        "Hezbollah stages largest anti-government rally yet in Beirut",
+        "Reuters"
+      ],
+      [
+        "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+        "France 24"
+      ],
+      [
+        "Several wounded by gunfire near Hezbollah rally in Beirut, say officials",
+        "The Times of Israel"
+      ]
+    ],
+    "event_key": "lebanon_beirut_hezbollah_protest_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "베이루트서 [[수만 명]] 집회\n헤즈볼라 반정부 시위",
+      "sub": "시위 현장 근처에서 총격이 발생해 여러 명이 다쳤습니다",
+      "chips": [
+        {
+          "k": "참여 규모",
+          "v": "수만 명"
+        }
+      ],
+      "alt": "베이루트서 수만 명 집회 헤즈볼라 반정부 시위",
+      "map": {
+        "lat": 33.8892265,
+        "lon": 35.5025585,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "레바논"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "레바논\n베이루트",
+      "video_only": true,
+      "map": {
+        "lat": 33.8892265,
+        "lon": 35.5025585,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이루트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "역대 최대 규모 시위",
+          "d": "헤즈볼라 지지자들이 베이루트에서 역대 최대 규모의 반정부 집회를 열었습니다 (로이터·프랑스24)."
+        },
+        {
+          "t": "총격으로 부상자 발생",
+          "d": "집회 장소 인근에서 총격이 일어나 여러 명이 다쳤다고 당국자들이 전했습니다 (타임스오브이스라엘)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "베이루트 중심가 수만 명 규모 집회 (BBC·프랑스24)",
+        "집회 인근 총격으로 부상자 발생 (타임스오브이스라엘)"
+      ],
+      "unconfirmed": [
+        "정확한 총격 주체 및 발사 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "France 24",
+        "Reuters",
+        "The Times of Israel",
+        "2026.12.21 01:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 레바논서 수만 명 규모 반정부 시위가 발생했습니다.\n\n· 헤즈볼라 지지자들이 베이루트에서 역대 최대 규모 집회를 벌였습니다 (로이터·프랑스24).\n· 시위 장소 인근에서 총격이 일어나 여러 명이 다쳤습니다 (타임스오브이스라엘).\n· 정확한 총격 경위와 한국인 피해 여부는 확인되지 않았습니다.\n\n헤즈볼라의 대규모 시위가 레바논 정세에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: BBC·로이터·프랑스24·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "레바논 베이루트에서 수만 명이 참여한 대규모 반정부 시위가 열렸습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "시위대는 베이루트 중심가에 모여 역대 최대 규모의 집회를 벌였습니다.",
+      "card": "map"
+    },
+    {
+      "text": "집회 현장 인근에서는 총격이 발생해 여러 명이 다쳤다고 당국이 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "총격의 정확한 경위와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 대규모 시위가 레바논 정세에 어떤 영향을 줄 것으로 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[베이루트]] 도심서\n무슨 일이?",
+  "broll": [
+    "city street rally",
+    "crowd protest street"
+  ],
+  "place_en": "Beirut, Lebanon"
+}
