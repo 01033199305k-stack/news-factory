@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "china_space_weapon_test_pentagon_2026",
-    "topic": "미国 국방부 \"중국이 최근 지구 궤도서 우주 무기 시험 발사\"",
-    "slug": "2026-12-02-news-china-space-weapon-test-pentagon-2026",
-    "cluster": "CBMiW0FVX3lxTE1pNEpFdmtlVWFEX2czak4tSmFJMFpBajk3WjRWNlRCOFk4UkhwV2Z4ZktEOEZDMUxOTzFKOFJ5NGpmTXAzWW5oOGJqSUFzenhmVHhpQl9ZRW1Hd3M",
-    "badge": "breaking",
-    "at": 1796189263.2010243,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "lutnick_nvidia_testimony_reschedule_2026",
     "topic": "백악관, 하워드 루트닉 의회 증언 일정 재조정 확정",
     "slug": "2026-12-02-news-lutnick-nvidia-testimony-reschedule-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797886292.5970895,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "chile_firefighters_arson_jail_2026",
+    "topic": "칠레 대형 산불 방화로 소방관 등 중형 선고",
+    "slug": "2026-12-22-news-chile-firefighters-arson-jail-2026",
+    "cluster": "CBMiogFBVV95cUxONEFLV0RPZUU1T1BXbVpFdV9pLWpSSnRuejVEREtmcy0ybnJKWkxjWGV0QkZ0eENUbTJhamdWWTQxUEtrM0JtcHcyajZuMmtaX3YwT3JCR1JQVG5BT2xVdTRkMXU4Q3lwd3hlaEYwMTBOQ2JSRGZDcTlldlRiMXdJaGFseTdXaG9Vb3BkSm9HLW4zZFVaZWNMazZfRF9tcHFsRVE",
+    "badge": "breaking",
+    "at": 1797886908.1007185,
+    "country": "칠레",
+    "category": "사고"
   }
 ]

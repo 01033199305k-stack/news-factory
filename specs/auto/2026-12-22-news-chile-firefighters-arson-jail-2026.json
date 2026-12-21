@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-22-news-chile-firefighters-arson-jail-2026",
+  "topic": "칠레 대형 산불 방화로 소방관 등 중형 선고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 03:19 KST",
+  "source": "Al Jazeera·BBC·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiogFBVV95cUxONEFLV0RPZUU1T1BXbVpFdV9pLWpSSnRuejVEREtmcy0ybnJKWkxjWGV0QkZ0eENUbTJhamdWWTQxUEtrM0JtcHcyajZuMmtaX3YwT3JCR1JQVG5BT2xVdTRkMXU4Q3lwd3hlaEYwMTBOQ2JSRGZDcTlldlRiMXdJaGFseTdXaG9Vb3BkSm9HLW4zZFVaZWNMazZfRF9tcHFsRVE",
+    "related": [
+      [
+        "7 Firefighters Guilty of Starting Blaze That Killed 138",
+        "Newser"
+      ],
+      [
+        "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+        "BBC"
+      ],
+      [
+        "Why Did These Firefighters Start a Monstrous Fire?",
+        "The New York Times"
+      ],
+      [
+        "Chile firefighters, forestry workers get long jail terms for fatal arson",
+        "Al Jazeera"
+      ],
+      [
+        "Chile Firefighters, Forestry Officials Jailed for World's Second Deadliest Fire in Century",
+        "Firehouse.com"
+      ]
+    ],
+    "event_key": "chile_firefighters_arson_jail_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "칠레 대형 산불 방화로\n소방관 등 [[중형]] 선고",
+      "sub": "칠레 산불 방화 혐의 재판 결과 나와",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "138명"
+        },
+        {
+          "k": "범인",
+          "v": "소방관 등"
+        }
+      ],
+      "alt": "칠레 대형 산불 방화로 소방관 등 중형 선고",
+      "map": {
+        "lat": -31.7613365,
+        "lon": -71.3187697,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "칠레"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "칠레",
+      "video_only": true,
+      "map": {
+        "lat": -31.7613365,
+        "lon": -71.3187697,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "칠레"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "법원 판결",
+          "d": "칠레 소방관과 산림청 직원들이 치명적인 방화 혐의로 실형을 선고받았습니다 (BBC·알자지라)."
+        },
+        {
+          "t": "피해 규모",
+          "d": "이들이 일으킨 불로 138명이 숨졌습니다 (Newser·Firehouse.com)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "소방관 등 방화 유죄",
+        "사망자 138명 발생"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 형량 세부 내용"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Firehouse.com",
+        "Newser",
+        "The New York Times",
+        "2026.12.22 06:01 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 칠레 대형 산불을 낸 소방관 등에게 실형이 선고됐습니다\n\n· 이들이 일으킨 화재로 138명이 숨졌습니다 (Newser·Firehouse.com)\n· 법원은 방화 혐의로 기소된 소방관과 산림청 직원들에게 유죄를 선고했습니다 (BBC·알자지라)\n\n출처: Newser·BBC·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "칠레에서 대형 산불을 낸 소방관 등에게 실형이 선고됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 이들이 일으킨 불로 138명이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "법원은 방화 혐의로 기소된 소방관과 산림청 직원들에게 실형을 선고했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "칠레 산불을 낸\n범인의 [[정체]]는?",
+  "broll": [
+    "forest fire smoke",
+    "courtroom gavel"
+  ],
+  "place_en": "Chile"
+}
