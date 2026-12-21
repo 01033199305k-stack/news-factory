@@ -71922,5 +71922,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797833355
+  },
+  {
+    "slug": "2026-12-21-news-malaysia-pm-anwar-coalition-withdrawal-2026",
+    "event_ms": 1797828016000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 말레이시아 연립정부 핵심 연정이 지지를 철회했습니다\n\n· 바리산 나시온 연합, 안와르 이브라힘 총리 지원 철회 (알자지라·로이터)\n· 소속 장관들 사임 방침 밝혀 (로이터)\n\n여러분은 이번 말레이시아 정국 혼란에 대해 어떻게 보십니까?\n출처: 알자지라·로이터·더힌두 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "말레이시아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18216165355369895",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhMy9oUFugU",
+        "kind": "carousel",
+        "at": 1797833226
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1797836854
+      },
+      "tiktok": {
+        "id": "7721650494741040436",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721650494741040436",
+        "kind": "video",
+        "at": 1797836976
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797841111
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797841111
   }
 ]

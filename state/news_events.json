@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ebola_vaccine_trials_congo_2026",
-    "topic": "콩고민주공화국서 에볼라 백신 임상 시험 시작",
-    "slug": "2026-12-02-news-ebola-vaccine-trials-congo-2026",
-    "cluster": "CBMijgFBVV95cUxOQzhQOTlZOXl6WFVfSU1ZbVhyUXM0X2JyWVpTSXZ5OVYyNHdkWFFxRTZzRlZiUVNhLXgwU2JHUG1SOEJub1dOZ3JZSmplaWNEbWlEcW1uRFVWbDE2Q2dGTl9JVkt3M0ZVcmM2VXBtY3NuQUVJVmw2Y0lnVDBYNFNCZG5IT0hmUlFzeEJ0N3N3",
-    "badge": "breaking",
-    "at": 1796160986.0691476,
-    "country": "콩고민주공화국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "pakistan_troops_saudi_arabia_deployment",
     "topic": "파키스탄, 사우디아라비아에 군대 파견 공식 확인",
     "slug": "2026-12-02-news-pakistan-troops-saudi-arabia-deployment",
@@ -2998,5 +2988,15 @@
     "at": 1797833179.7879124,
     "country": "말레이시아",
     "category": "국제"
+  },
+  {
+    "event_key": "china_mers_first_cases_since_2015_death",
+    "topic": "중국 메르스 확진 2015년 이후 1명 사망",
+    "slug": "2026-12-21-news-china-mers-first-cases-since-2015-death",
+    "cluster": "CBMikAFBVV95cUxQNHVVTjVydXM3TWFWUjFtdzFWenB0TGlFVDVLRjViNEJHaTk1N0daa3p5UFl1WGtYY25iQlRrTVNneDBLWnAzR09aRENwUllUQVJxcFlNSE13Zml2eEE1TnFBcDNHQmZPX1NuNE05Y3hyY2kwQVNCT0o5Z2JLeHMyaVpWZ1JiVVRNRE5jbUZ3NjQ",
+    "badge": "breaking",
+    "at": 1797840919.0231082,
+    "country": "중국",
+    "category": "기타 사건"
   }
 ]
