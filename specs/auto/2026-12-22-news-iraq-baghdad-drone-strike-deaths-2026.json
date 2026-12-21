@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-22-news-iraq-baghdad-drone-strike-deaths-2026",
+  "topic": "이라크서 드론 공습 발생… 사망 4명 (로이터·알자지라)",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 07:19 KST",
+  "source": "Al Jazeera·Reuters·Euronews.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk",
+    "related": [
+      [
+        "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+        "Reuters"
+      ],
+      [
+        "Iran war live: Iraq condemns mystery drone strike which killed four",
+        "Al Jazeera"
+      ],
+      [
+        "Iraqi PM orders 'immediate investigation' into drone strike that killed militia commander, 3 Iranians",
+        "The Times of Israel"
+      ],
+      [
+        "Iraq car attack kills Kata'ib Hezbollah commander: report",
+        "Euronews.com"
+      ],
+      [
+        "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
+        "Middle East Eye"
+      ]
+    ],
+    "event_key": "iraq_baghdad_drone_strike_deaths_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이라크서 드론 공습 발생…\n사망 [[4명]] (로이터·알자지라)",
+      "sub": "이라크 총리실은 조사에 착수했습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "4명"
+        }
+      ],
+      "alt": "이라크서 드론 공습 발생… 사망 4명 (로이터·알자지라)",
+      "map": {
+        "lat": 33.3061701,
+        "lon": 44.3872213,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이라크"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이라크\n바그다드",
+      "video_only": true,
+      "map": {
+        "lat": 33.3061701,
+        "lon": 44.3872213,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "바그다드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "밀리셔 지휘관 등 사망",
+          "d": "민병대 지휘관과 이란인 3명이 숨졌다고 더타임스오브이스라엘 등이 보도했습니다."
+        },
+        {
+          "t": "이라크 정부 입장",
+          "d": "이라크 정부는 이번 공습을 규탄했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 4명 (로이터·알자지라)",
+        "민병대 지휘관 및 이란인 사망"
+      ],
+      "unconfirmed": [
+        "공습 주체 및 정확한 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Euronews.com",
+        "Middle East Eye",
+        "Reuters",
+        "The Times of Israel",
+        "2026.12.22 08:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이라크서 드론 공습 발생… 사망 4명 (로이터·알자지라)\n\n· 민병대 지휘관과 이란인 3명이 숨졌다고 더타임스오브이스라엘 등이 보도했습니다\n· 이라크 총리실은 이번 사건에 대해 조사를 지시했습니다\n\n출처: 로이터·알자지라·더타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이라크에서 드론 공습이 발생해 4명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신 등은 민병대 지휘관과 이란인 3명이 사망했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이라크 총리실은 조사에 착수했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "공습의 주체와 정확한 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 중동 사태 확산 가능성에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "사태 확산, 어떻게 보십니까?"
+    }
+  ],
+  "hook": "[[이라크]]에서\n발생한 공습의 주는?",
+  "broll": [
+    "baghdad street night",
+    "drone sky night"
+  ],
+  "place_en": "Baghdad, Iraq"
+}
