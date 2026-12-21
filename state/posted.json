@@ -72136,5 +72136,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797854985
+  },
+  {
+    "slug": "2026-12-21-news-europe-storm-diane-spain-waves-2026",
+    "event_ms": 1797847440000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 대형 폭풍 '디안'이 스페인과 포르투갈 등 서유럽 해안을 타격했습니다.\n\n· 스페인과 카나리아 제도 등 해안 일대에 기상 경보와 홍수 주의보가 발령됐습니다 (가디언·유로뉴스)\n· 포르투갈과 영국 등 서유럽 인근 지역도 강풍과 파도의 영향을 받고 있습니다 (BBC·유로뉴스)\n\n출처: 가디언·BBC·유로뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "스페인"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18112570544631644",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhNV47ileto",
+        "kind": "carousel",
+        "at": 1797851536
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1797851738
+      },
+      "tiktok": {
+        "id": "7721714989383388436",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721714989383388436",
+        "kind": "video",
+        "at": 1797851991
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797858694
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797858694
   }
 ]

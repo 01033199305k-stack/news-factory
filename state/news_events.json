@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "daejeon_street_knife_attack_2026",
-    "topic": "대전 대로변서 30대 여성 흉기 피습 사망 용의자 검거",
-    "slug": "2026-12-02-news-daejeon-street-knife-attack-2026",
-    "cluster": "CBMiWkFVX3lxTE5Hc01vSVN2OEw3OUZqWkFZdzFqaDZQdzFKZy1qTmlHM3FJb25qbVVWU0ZCeFM1bnNpZTl6STlhZm5jUW5EN1hyazZEN09wMERnM0NyaFBXdTN2Z9IBX0FVX3lxTE9QNnNVTXV4T2RtaHFOY3dkNk1aN3JZQXF5ekhYNExFM2lVY0MyYzlIX3Ixd1BETXA3TmpFOURIbEptREZKRUlMSzRsQ19OZTctbEdHVlVhNVRHazh4bTk0",
-    "badge": "breaking",
-    "at": 1796177176.8588102,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "yeongdong_expressway_wrong_way_collision_2026",
     "topic": "영동고속도로서 역주행 차량 버스 정면충돌로 2명 사망",
     "slug": "2026-12-02-news-yeongdong-expressway-wrong-way-collision-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797854850.852508,
     "country": "아랍에미리트",
     "category": "사고"
+  },
+  {
+    "event_key": "thailand_migrants_trafficking_rescue_2026",
+    "topic": "태국 섬에서 발견된 240명 인신매매 수사 착수",
+    "slug": "2026-12-21-news-thailand-migrants-trafficking-rescue-2026",
+    "cluster": "CBMixgFBVV95cUxNNUhpVkdScGI3UW9KYm1jTm03aGMzS2lkQkllNk01dnVaU0lpLUk2MHp1Q1FDd1AtVVlQdndpTHVtRC1Jd3V6XzBoVENoYjVtZlVNWkY5cmF2eWR2M1pxQUxfM200UVpFZ0Y5eUd3eVdNNUp3R29LbFI0aXEwRnhfTnVvNzNtM0ZlMFRMTGFMa1Z5Rnp2azVRaVU5eWhteHhmdEJPVkRRNW9hWnBzblB3OC1GeEM1MEdGdnFvbklrem1KUm51VWc",
+    "badge": "breaking",
+    "at": 1797858511.4890413,
+    "country": "태국",
+    "category": "기타 사건"
   }
 ]

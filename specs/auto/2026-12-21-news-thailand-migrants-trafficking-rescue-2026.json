@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-21-news-thailand-migrants-trafficking-rescue-2026",
+  "topic": "태국 섬에서 발견된 240명 인신매매 수사 착수",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.21 21:22 KST",
+  "source": "BBC·Reuters·DW.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixgFBVV95cUxNNUhpVkdScGI3UW9KYm1jTm03aGMzS2lkQkllNk01dnVaU0lpLUk2MHp1Q1FDd1AtVVlQdndpTHVtRC1Jd3V6XzBoVENoYjVtZlVNWkY5cmF2eWR2M1pxQUxfM200UVpFZ0Y5eUd3eVdNNUp3R29LbFI0aXEwRnhfTnVvNzNtM0ZlMFRMTGFMa1Z5Rnp2azVRaVU5eWhteHhmdEJPVkRRNW9hWnBzblB3OC1GeEM1MEdGdnFvbklrem1KUm51VWc",
+    "related": [
+      [
+        "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+        "Reuters"
+      ],
+      [
+        "Thailand: Police launch trafficking probe as 240 foreigners found on islands",
+        "BBC"
+      ],
+      [
+        "Over 120 migrants found on Thai island in human trafficking probe",
+        "DW.com"
+      ],
+      [
+        "Anutin sees no threat to US tariff talks after rescue of Bangladeshis and Rohingya off Krabi, plans Dec 23 border visit in Trat",
+        "Nation Thailand"
+      ],
+      [
+        "Migrants from Bangladesh and Myanmar’s minority Rohingya community found on islands in Krabi province",
+        "The Lufkin Daily News"
+      ]
+    ],
+    "event_key": "thailand_migrants_trafficking_rescue_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "태국 섬에서 발견된 [[240명]]\n인신매매 수사 착수",
+      "sub": "방글라데시와 미얀마 로힝야 소수민족 이주민들이 구조되었습니다.",
+      "chips": [
+        {
+          "k": "구조 인원",
+          "v": "240명"
+        }
+      ],
+      "alt": "태국 섬에서 발견된 240명 인신매매 수사 착수",
+      "map": {
+        "lat": 8.1111653,
+        "lon": 99.1097298,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "태국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "태국\n끄라비",
+      "video_only": true,
+      "map": {
+        "lat": 8.1111653,
+        "lon": 99.1097298,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "끄라비"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "이주민 구성",
+          "d": "방글라데시인과 미얀마 로힝야 소수민족이 포함됐습니다 (로이터·Lufkin Daily News)."
+        },
+        {
+          "t": "경찰 수사",
+          "d": "태국 경찰은 대규모 인신매매 조직에 대한 수사를 시작했습니다 (로이터·BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "섬에서 이주민 240명 발견",
+        "방글라데시·로힝야족 포함",
+        "태국 경찰 인신매매 수사"
+      ],
+      "unconfirmed": [
+        "인신매매 조직의 구체적인 규모",
+        "총괄 책임자 신원",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "DW.com",
+        "Nation Thailand",
+        "Reuters",
+        "The Lufkin Daily News",
+        "2026.12.21 22:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 태국 섬에서 이주민 240명 구조, 인신매매 수사 착수 (로이터·BBC)\n\n· 방글라데시인과 미얀마 로힝야 소수민족이 섬 캠프에서 발견됐습니다 (로이터·Lufkin Daily News)\n· 태국 경찰은 배후에 있는 인신매매 조직에 대한 수사를 시작했습니다 (로이터·BBC)\n\n출처: 로이터·BBC·DW·Nation Thailand·Lufkin Daily News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "태국의 한 섬에서 이주민 240명이 구조되면서 경찰이 인신매매 수사에 착수했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 방글라데시인과 미얀마 로힝야 소수민족이 포함됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "경찰은 이들을 발견하고 조직 조사에 나섰습니다.",
+      "card": "points"
+    },
+    {
+      "text": "인신매매 조직의 구체적인 실체는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "태국 섬에서 발견된\n[[240명]]의 정체",
+  "broll": [
+    "tropical island beach",
+    "police tape investigation"
+  ],
+  "place_en": "Krabi, Thailand"
+}
