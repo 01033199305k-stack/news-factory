@@ -72395,5 +72395,111 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797883615
+  },
+  {
+    "slug": "2026-12-22-news-iceland-polar-bears-killed-2026",
+    "event_ms": 1797877740000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 아이슬란드에 상륙한 북극곰 2마리가 경찰에 의해 사살됐습니다\n\n· 어미와 새끼로 추정되는 개체들이 아이슬란드 뭍으로 올라왔습니다 (CBS News)\n· 대규모 작전 끝에 사살됐다고 현지 언론을 인용해 보도됐습니다 (Euronews.com)\n\n출처: USA Today·BBC·CBS News·Euronews.com 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "아이슬란드"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18137413048688121",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhOYR0gn1Wd",
+        "kind": "carousel",
+        "at": 1797886345
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1797886554
+      },
+      "tiktok": {
+        "id": "7721863969119423745",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721863969119423745",
+        "kind": "video",
+        "at": 1797886677
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797887471
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797887471
+  },
+  {
+    "slug": "2026-12-22-news-frankie-valli-death-2026",
+    "event_ms": 1797879668000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 포시즌스 리더 프랭키 발리가 향년 92세로 별세했습니다\n\n· 뮤지컬 '저지 보이즈'에 영감을 준 포시즌스 프런트맨입니다 (CNN)\n· 동료들의 추모가 이어지고 있다고 외신들이 보도했습니다 (People.com)\n\n출처: 뉴욕타임스·CNN·피플 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18045754562643356",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhOYWgtn4DQ",
+        "kind": "carousel",
+        "at": 1797886384
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1797886554
+      },
+      "tiktok": {
+        "id": "7721864519315721480",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721864519315721480",
+        "kind": "video",
+        "at": 1797886823
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797887472
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797887472
   }
 ]

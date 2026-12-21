@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-22-news-buffalo-supermarket-shooter-hate-crimes",
+  "topic": "버팔로 슈퍼마켓 총기 난동범 연방 증오범죄 유죄 평결",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 03:11 KST",
+  "source": "ABC News·AP News·CBS News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinAFBVV95cUxOWWJZVzNHVnlvWFhyMFh3NUViOTRaT1YzUVlTUlRacEVfVG5zWnlYV2tzWk5uNmNpSUlNUC01cHAyRHF6VzYtWWRCMFNkdUttOC1mdTZ0TFNzREpJMHk3YVYzaGpkYzlGSkZCcTZBQVZyZDIyQ3JsdUV4R0lkQUxybzlsRDVHN2tmLUU1ZDhvMk9DSHRkTEE4YU4weHo",
+    "related": [
+      [
+        "Jury begins deliberating case that could lead to death penalty for Buffalo supermarket shooter",
+        "AP News"
+      ],
+      [
+        "Man who killed 10 Black people in New York is convicted of hate crimes and could get death sentence",
+        "NBC News"
+      ],
+      [
+        "Payton Gendron, Buffalo supermarket mass shooter, found guilty in federal court",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "Buffalo supermarket shooter is convicted of federal hate crimes and could get death sentence",
+        "CBS News"
+      ],
+      [
+        "Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "buffalo_supermarket_shooter_hate_crimes"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "버팔로 슈퍼마켓 총기 난동범\n연방 [[증오범죄]] 유죄 평결",
+      "sub": "사형 선고 가능성 있는 재판 배심원단 평결 진행 중",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "10명"
+        }
+      ],
+      "alt": "버팔로 슈퍼마켓 총기 난동범 연방 증오범죄 유죄 평결",
+      "map": {
+        "lat": 42.8864163,
+        "lon": -78.8781493,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n버팔로",
+      "video_only": true,
+      "map": {
+        "lat": 42.8864163,
+        "lon": -78.8781493,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "버팔로"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "연방 법원 유죄",
+          "d": "미국 뉴욕주 버팔로 슈퍼마켓 총기 난동범이 연방 법원에서 혐의가 유죄로 인정됐습니다 (NBC·ABC·CBS·NYT)."
+        },
+        {
+          "t": "배심원단 평결",
+          "d": "사형 선고 가능성이 있는 재판의 배심원단 평결이 시작됐습니다 (AP)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "흑인 10명 사망",
+        "연방 증오범죄 유죄",
+        "페이턴 젠드론 범행"
+      ],
+      "unconfirmed": [
+        "최종 형량 선고 결과",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "AP News",
+        "CBS News",
+        "NBC News",
+        "The New York Times",
+        "2026.12.22 06:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 버팔로 슈퍼마켓 총기 난동범 연방 증오범죄 유죄 평결\n\n· 흑인 10명을 숨지게 한 총기 난동범이 연방 법원에서 유죄를 선고받았습니다 (NBC·ABC·CBS·NYT)\n· 사형 선고가 가능한 재판의 배심원단 평결 절차가 시작됐습니다 (AP)\n\n출처: AP·NBC·ABC·CBS·NYT 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴욕주 버팔로의 슈퍼마켓에서 총기를 난동 부려 10명을 숨지게 한 범인이 연방 법원에서 유죄를 선고받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 사형 선고가 가능한 재판의 배심원단 평결이 시작됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사형에 처해질지 최종 형량 선고 결과는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "버팔로 슈퍼마켓\n[[총격범]]의 운명은?",
+  "broll": [
+    "courtroom exterior building",
+    "police car street night"
+  ],
+  "place_en": "Buffalo, New York"
+}
