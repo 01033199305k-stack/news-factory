@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "southern_california_major_storm_flood_2026",
-    "topic": "미 캘리포니아 남부에 폭우와 홍수 직면",
-    "slug": "2026-12-02-news-southern-california-major-storm-flood-2026",
-    "cluster": "CBMihwFBVV95cUxQNmVlWFMzMTdzUG5HZ25IUF8teDRJbWpyaVphcFhNT1BIQ3VfTmhBM0RVNG1vV2Jaay1GMWc4WTBLWnhhUkk5Wks3U2ZkeFFDb1NpdnpLOXdxdWw5b2VlaFhobnl4cWxHdU95VmdRMXhPMGFMeWxJSm5mU04wOE5nM1NuX1hpOTA",
-    "badge": "breaking",
-    "at": 1796160397.136374,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "ebola_vaccine_trials_congo_2026",
     "topic": "콩고민주공화국서 에볼라 백신 임상 시험 시작",
     "slug": "2026-12-02-news-ebola-vaccine-trials-congo-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797826077.3138785,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "malaysia_pm_anwar_coalition_withdrawal_2026",
+    "topic": "말레이시아 연립정부 붕괴 위기 핵심 연정 탈퇴 선언",
+    "slug": "2026-12-21-news-malaysia-pm-anwar-coalition-withdrawal-2026",
+    "cluster": "CBMirgFBVV95cUxNazJ3UmZmUWxRZVlMYzFEWHNpVl85b0xaQi1Td01fblBpSUVqMGNBc21WSHQ1R1ZYcHdlZE1wQkdNdFY3UkRIbGktZGplZ3ZSNHJiY09OVmVheENfYVpGTEtmdTlGMUFnTThael80R25iM1V6ellsMWFRTVlHbm5EendnUFJIRktSRGQ2ZDdlelBNTzZuZ2VyY0F3SXlOUjdSWEJzV1RlWmN0NW82ZlHSAbMBQVVfeXFMTW0xaHd2M2FpcGI2bEFZSVpOUzZlUkdfclFiYlp4Zjg3blZ1N2xVSFZ6c1U3bU5GYzRDUl9HT2Q5eElzZnlaX2ZRdnAtcFJGYmVQMWZ0N196YzJ1UWNVMFA0aGdyZXI3Mkl6QzIwS3pMV0xVOGtLcm5MM1phbkx3YzJETjViYkRZZ05KLWRQcDlFenM1dGVBTDkzQktueDZYMndMYkdrcHVaWG4yUmQzNlFKdVk",
+    "badge": "breaking",
+    "at": 1797833179.7879124,
+    "country": "말레이시아",
+    "category": "국제"
   }
 ]
