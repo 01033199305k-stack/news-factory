@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "uk_crossbow_ban_2026",
-    "topic": "영국 정부, 석궁 구매 금지 규제 강화 조치 시행",
-    "slug": "2026-12-02-news-uk-crossbow-ban-2026",
-    "cluster": "CBMiqwFBVV95cUxQajR4QWVqRnBhZzdJcmlSWFhiUlZVNlZNd0xwa2RSZGNvdkh4cXNLS1FHRVNmcFMzbnBON0JxY1BOM21fVGVwYUVIMnlYUHRSRDhoeVdfS0l3OGhTM3NTWVQxU0FOcXdzdnZOczlrcGxEOXNNTnV6ZXFGNEFNS2Rfd0xyb29SVkpDc2o3YXRnajR4ZjJxS1lwb1ZZdk05aXhDNEc5dUFSeUN4dE0",
-    "badge": "breaking",
-    "at": 1796187431.0301998,
-    "country": "영국",
-    "category": "국제"
-  },
-  {
-    "event_key": "us_measles_outbreak_deaths_2026",
-    "topic": "미국서 홍역 대유행 감염자 6천 명 넘어",
-    "slug": "2026-12-02-news-us-measles-outbreak-deaths-2026",
-    "cluster": "CBMiXkFVX3lxTE5nS1kyRHJiNG5OR1hFUzdSSUxfSlgtc1VwZV8xZjJQemEwdWg2X1RrNGlmNFZ0U2Zfd1pIWDV0Uk84WGhpTVdsWjVxaWI5WldYUnhzZEFla2JOQ0R6MEE",
-    "badge": "breaking",
-    "at": 1796188175.6251078,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "china_space_weapon_test_pentagon_2026",
     "topic": "미国 국방부 \"중국이 최근 지구 궤도서 우주 무기 시험 발사\"",
     "slug": "2026-12-02-news-china-space-weapon-test-pentagon-2026",
@@ -2998,5 +2978,25 @@
     "at": 1797880182.773365,
     "country": "우크라이나",
     "category": "국제"
+  },
+  {
+    "event_key": "iceland_polar_bears_killed_2026",
+    "topic": "아이슬란드 상륙한 북극곰 2마리 경찰에 의해 사살됐습니다",
+    "slug": "2026-12-22-news-iceland-polar-bears-killed-2026",
+    "cluster": "CBMingFBVV95cUxNNFFrSi1fVV9rMmNrdXZsVXRzdERyejlRcWlJT0Zzcm5WZmtmNmJjMURrUFNVNWhlUHFFRkZaelVOZ18zMURvMHRvcUNIcGdMVW9sbEN0dlRyMlBHM3ZGc1Z5cGFEb3VzMXhKaGd5MVJCSURST1M2OGNKbURFTTY4endteWNQQ0FOSmJHREJSVFhJZWVpQmpXMEZzRlVEQQ",
+    "badge": "breaking",
+    "at": 1797886244.122992,
+    "country": "아이슬란드",
+    "category": "기타 사건"
+  },
+  {
+    "event_key": "frankie_valli_death_2026",
+    "topic": "포시즌스 리더 프랭키 발리 향년 92세로 별세했습니다",
+    "slug": "2026-12-22-news-frankie-valli-death-2026",
+    "cluster": "CBMieEFVX3lxTE1MWk9mQTRSdHptT0g4Q2J1TlI4d2Y5eDhWRUQyY0o1LXhpZWJVWW5tZ1dFOWUtSTY5azROem1nSnBPbzJPQzJrNTV6REhsalpxWVBlR1QyYlRjZGZXQ0Z3VFg2ZGN5czdqZC1XYW1oa1NaTlZfd296VA",
+    "badge": "breaking",
+    "at": 1797886292.5970895,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]

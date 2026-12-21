@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-22-news-iceland-polar-bears-killed-2026",
+  "topic": "아이슬란드 상륙한 북극곰 2마리 경찰에 의해 사살됐습니다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 03:29 KST",
+  "source": "BBC·CBS News·USA Today 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMingFBVV95cUxNNFFrSi1fVV9rMmNrdXZsVXRzdERyejlRcWlJT0Zzcm5WZmtmNmJjMURrUFNVNWhlUHFFRkZaelVOZ18zMURvMHRvcUNIcGdMVW9sbEN0dlRyMlBHM3ZGc1Z5cGFEb3VzMXhKaGd5MVJCSURST1M2OGNKbURFTTY4endteWNQQ0FOSmJHREJSVFhJZWVpQmpXMEZzRlVEQQ",
+    "related": [
+      [
+        "2 polar bears wandered into Iceland. They were then shot and killed",
+        "USA Today"
+      ],
+      [
+        "Two polar bears killed in Iceland after rare sighting in country",
+        "BBC"
+      ],
+      [
+        "2 polar bears, likely a mother and her cub, came ashore in Iceland. They were killed by police.",
+        "CBS News"
+      ],
+      [
+        "Search for polar bear continues after cub was shot",
+        "Iceland Monitor"
+      ],
+      [
+        "Two polar bears shot in Iceland after major operation, media says",
+        "Euronews.com"
+      ]
+    ],
+    "event_key": "iceland_polar_bears_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아이슬란드 상륙한 [[북극곰 2마리]]\n경찰에 의해 사살됐습니다",
+      "sub": "어미와 새끼로 추정되는 개체들이 아이슬란드에 나타났습니다",
+      "chips": [
+        {
+          "k": "북극곰",
+          "v": "2마리"
+        },
+        {
+          "k": "장소",
+          "v": "아이슬란드"
+        }
+      ],
+      "alt": "아이슬란드 상륙한 북극곰 2마리 경찰에 의해 사살됐습니다",
+      "map": {
+        "lat": 64.145981,
+        "lon": -21.9422367,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "아이슬란드"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아이슬란드",
+      "video_only": true,
+      "map": {
+        "lat": 64.145981,
+        "lon": -21.9422367,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "아이슬란드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "드문 출몰",
+          "d": "아이슬란드에 드물게 북극곰이 나타났다고 BBC 등이 보도했습니다."
+        },
+        {
+          "t": "사살 조치",
+          "d": "대규모 작전 끝에 북극곰들이 사살됐다고 유로뉴스 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "북극곰 2마리 출몰",
+        "경찰에 의해 사살"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 상륙 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CBS News",
+        "Euronews.com",
+        "Iceland Monitor",
+        "USA Today",
+        "2026.12.22 05:50 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아이슬란드에 상륙한 북극곰 2마리가 경찰에 의해 사살됐습니다\n\n· 어미와 새끼로 추정되는 개체들이 아이슬란드 뭍으로 올라왔습니다 (CBS News)\n· 대규모 작전 끝에 사살됐다고 현지 언론을 인용해 보도됐습니다 (Euronews.com)\n\n출처: USA Today·BBC·CBS News·Euronews.com 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아이슬란드에 나타난 북극곰 2마리가 경찰에 의해 사살됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "어미와 새끼로 추정되는 개체들이 뭍으로 올라왔다고 CBS 뉴스가 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "대규모 작전 끝에 사살 조치가 이뤄졌습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "아이슬란드에 나타난\n[[북극곰]]에게 무슨 일이?",
+  "broll": [
+    "polar bear snow",
+    "arctic landscape ice"
+  ],
+  "place_en": "Reykjavik, Iceland"
+}

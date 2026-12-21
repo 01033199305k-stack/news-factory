@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-22-news-frankie-valli-death-2026",
+  "topic": "포시즌스 리더 프랭키 발리 향년 92세로 별세했습니다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 04:01 KST",
+  "source": "CNN·The New York Times·USA Today 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMieEFVX3lxTE1MWk9mQTRSdHptT0g4Q2J1TlI4d2Y5eDhWRUQyY0o1LXhpZWJVWW5tZ1dFOWUtSTY5azROem1nSnBPbzJPQzJrNTV6REhsalpxWVBlR1QyYlRjZGZXQ0Z3VFg2ZGN5czdqZC1XYW1oa1NaTlZfd296VA",
+    "related": [
+      [
+        "Frankie Valli, Sky-High Voice of the Four Seasons, Dies at 92",
+        "The New York Times"
+      ],
+      [
+        "Frankie Valli, The Four Seasons frontman and ‘Jersey Boys’ inspiration, dies at 92",
+        "CNN"
+      ],
+      [
+        "Joe Pesci Mourns Death of Frankie Valli, His Friend of More Than 60 Years: ‘There Will Never Be Another’",
+        "People.com"
+      ],
+      [
+        "Bob Gaudio, the only remaining member of The Four Seasons, pays tribute to Frankie Valli after his death",
+        "Entertainment Weekly"
+      ],
+      [
+        "Frankie Valli's cause of death revealed",
+        "USA Today"
+      ]
+    ],
+    "event_key": "frankie_valli_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "포시즌스 리더 [[프랭키 발리]]\n향년 92세로 별세했습니다",
+      "sub": "뮤지컬 '저지 보이즈'에 영감을 준 포시즌스 프런트맨입니다",
+      "chips": [
+        {
+          "k": "나이",
+          "v": "92세"
+        },
+        {
+          "k": "고인",
+          "v": "프랭키 발리"
+        }
+      ],
+      "alt": "포시즌스 리더 프랭키 발리 향년 92세로 별세했습니다",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "그룹 활동",
+          "d": "포시즌스의 프런트맨이자 고음 보컬로 활동했습니다."
+        },
+        {
+          "t": "추모 이어져",
+          "d": "동료들의 추모가 이어지고 있다고 피플 등이 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "프랭키 발리 사망",
+        "향년 92세"
+      ],
+      "unconfirmed": [
+        "사망 원인 세부 내용"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "Entertainment Weekly",
+        "People.com",
+        "The New York Times",
+        "USA Today",
+        "2026.12.22 05:51 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 포시즌스 리더 프랭키 발리가 향년 92세로 별세했습니다\n\n· 뮤지컬 '저지 보이즈'에 영감을 준 포시즌스 프런트맨입니다 (CNN)\n· 동료들의 추모가 이어지고 있다고 외신들이 보도했습니다 (People.com)\n\n출처: 뉴욕타임스·CNN·피플 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "포시즌스의 리더 프랭키 발리가 향년 92세로 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN은 고인이 뮤지컬 저지 보이즈에 영감을 준 인물이었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "동료들의 추모가 이어지고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "외신은 고인의 사망 원인이 밝혀졌다고 전했습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "포시즌스 리더\n[[프랭키 발리]]의 별세",
+  "broll": [
+    "microphone vintage",
+    "concert stage lights"
+  ],
+  "place_en": "New York, USA"
+}
