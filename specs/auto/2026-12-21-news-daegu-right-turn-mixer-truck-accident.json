@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-21-news-daegu-right-turn-mixer-truck-accident",
+  "topic": "대구 횡단보도서 우회전 레미콘 참사",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.21 18:33 KST",
+  "source": "YTN·뉴시스·연합뉴스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMidkFVX3lxTE42aVNDN1AwZndzTzFTRFc0V3AyME95VW04c2pncDRGVHlkaUhFU3NJYVd4QTVqQzE4QmM5MWRzU25xUEFRUGZ1dktvbkE4dGMwLS15Z29qZnZvWkliSDN6NDF0VE96SlNjWW90ZUM0SzRRempxX1E",
+    "related": [
+      [
+        "'우회전 집중단속' 첫날에...레미콘에 치인 10대 '참변'",
+        "YTN"
+      ],
+      [
+        "횡단보도 건너던 10대 여학생 우회전 레미콘 트럭에 치여 사망",
+        "연합뉴스"
+      ],
+      [
+        "대구 횡단보도서 우회전 레미콘 트럭에 치여 10대 사망",
+        "뉴시스"
+      ],
+      [
+        "횡단보도 건너던 10대 여성, 우회전 레미콘 차량에 치여 숨져",
+        "조선일보"
+      ],
+      [
+        "보행 신호에 길 건너던 고3 여학생, 우회전 레미콘에 치여 숨져",
+        "한국일보"
+      ]
+    ],
+    "event_key": "daegu_right_turn_mixer_truck_accident"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "대구 횡단보도서\n[[우회전 레미콘]] 참사",
+      "sub": "보행 신호에 길 건너던 고3 여학생 숨져",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "대구 횡단보도서 우회전 레미콘 참사",
+      "map": {
+        "lat": 35.8713,
+        "lon": 128.6018,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n대구",
+      "video_only": true,
+      "map": {
+        "lat": 35.8713,
+        "lon": 128.6018,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "대구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 장소",
+          "d": "대구의 한 횡단보도에서 발생했습니다 (뉴시스)."
+        },
+        {
+          "t": "피해자",
+          "d": "보행 신호에 길을 건너던 고3 여학생이 숨졌습니다 (한국일보)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "우회전 레미콘 트럭 사고",
+        "10대 여학생 사망 (연합뉴스·한국일보)"
+      ],
+      "unconfirmed": [
+        "정확한 사고 경위 조사 중"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "YTN",
+        "뉴시스",
+        "연합뉴스",
+        "조선일보",
+        "한국일보",
+        "2026.12.21 19:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 대구 횡단보도에서 우회전 레미콘 트럭에 치여 10대 사망 (뉴시스)\n\n· 보행 신호에 길을 건너던 고3 여학생이 숨졌습니다 (한국일보)\n· 우회전 집중단속 첫날에 사고가 발생했습니다 (YTN)\n\n출처: 연합뉴스·YTN·뉴시스·조선일보·한국일보 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "대구의 한 횡단보도에서 우회전하던 레미콘 트럭에 치여 10대가 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "한국일보는 보행 신호에 길을 건너던 고3 여학생이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "우회전 집중단속 첫날 사고가 발생했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 경위는 아직 조사 중입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "대구 횡단보도서\n[[우회전 레미콘]] 참사",
+  "broll": [
+    "traffic intersection street",
+    "concrete mixer truck road"
+  ],
+  "place_en": "Daegu, South Korea"
+}

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "warren_buffett_death_2026",
-    "topic": "투자 거장 워런 버핏 별세 향년 96세로 영면",
-    "slug": "2026-12-02-news-warren-buffett-death-2026",
-    "cluster": "CBMidEFVX3lxTE9SQ0l5S3lRSnY4T1MtRUpkcG9sNnh2V0FTcmE5UG1EUlh6bndGWHItZHFlTnUtOEtYeW4yaGszMXBiZ0ZSeG9RN3Y1Sy14d2RnbTRPNGlvTUZybHBHa1NQV2t2TWNPQmZ6MUpoR1pROS1mWjcy0gF6QVVfeXFMUEQwWDQ4RnByWHQycE1rT3RoeTFvNzV1R1VrZTBpTVB2Q1dPdWtSUENQNjFlVTRaMGJzZ1ZQQ2dscDMtN3EwSVBZdkhZRWhmRmpua3NFdWhwR1ZJNjViaDY3LW1uS2lmTFd0OFRpRzlpZ3BaNjMzdXNrVFE",
-    "badge": "breaking",
-    "at": 1796167475.3613946,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "uk_raf_base_suspicious_package_2026",
     "topic": "영국 미 공군 기지서 수상한 소포 발견",
     "slug": "2026-12-02-news-uk-raf-base-suspicious-package-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797844854.5160806,
     "country": "방글라데시",
     "category": "국제"
+  },
+  {
+    "event_key": "daegu_right_turn_mixer_truck_accident",
+    "topic": "대구 횡단보도서 우회전 레미콘 참사",
+    "slug": "2026-12-21-news-daegu-right-turn-mixer-truck-accident",
+    "cluster": "CBMidkFVX3lxTE42aVNDN1AwZndzTzFTRFc0V3AyME95VW04c2pncDRGVHlkaUhFU3NJYVd4QTVqQzE4QmM5MWRzU25xUEFRUGZ1dktvbkE4dGMwLS15Z29qZnZvWkliSDN6NDF0VE96SlNjWW90ZUM0SzRRempxX1E",
+    "badge": "breaking",
+    "at": 1797847761.2858584,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]
