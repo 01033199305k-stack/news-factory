@@ -1,0 +1,147 @@
+{
+  "slug": "2026-12-22-news-ukraine-zaluzhnyi-resigns-uk-ambassador-2026",
+  "topic": "우크라 잘루즈니 전 사령관 주영 대사직 공식 사임",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 02:19 KST",
+  "source": "Reuters·The Guardian·The Kyiv Independent 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz",
+    "related": [
+      [
+        "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
+        "Reuters"
+      ],
+      [
+        "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+        "The Guardian"
+      ],
+      [
+        "Ukraine's ambassador to UK Valerii Zaluzhnyi resigns",
+        "The Kyiv Independent"
+      ],
+      [
+        "Ukrainian Foreign Ministry receives UK ambassador Zaluzhnyi's resignation letter",
+        "Українська правда"
+      ],
+      [
+        "Zaluzhnyi to return to Ukraine amid mounting pressure, adviser says",
+        "The Kyiv Independent"
+      ]
+    ],
+    "event_key": "ukraine_zaluzhnyi_resigns_uk_ambassador_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라 [[잘루즈니]] 전 사령관\n주영 대사직 공식 사임",
+      "sub": "우크라이나 외무부 사직서 접수 확인 귀국 예정",
+      "chips": [
+        {
+          "k": "직책",
+          "v": "주영 대사"
+        },
+        {
+          "k": "조치",
+          "v": "사직서 제출"
+        }
+      ],
+      "alt": "우크라 잘루즈니 전 사령관 주영 대사직 공식 사임",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사직서 접수",
+          "d": "우크라이나 외무부는 잘루즈니 주영 대사의 사직서를 접수했습니다 (우크라인스카 프라우다)."
+        },
+        {
+          "t": "우크라이나 복귀",
+          "d": "참모는 잘루즈니 대사가 우크라이나로 돌아갈 예정이라고 전했습니다 (키이우 인디펜던트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "잘루즈니 주영 대사 사직서 제출",
+        "우크라이나 외무부 사직서 접수"
+      ],
+      "unconfirmed": [
+        "사임 후 향후 정치적 행보",
+        "젤렌스키 대통령과의 공식 협의 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Reuters",
+        "The Guardian",
+        "The Kyiv Independent",
+        "Українська правда",
+        "2026.12.22 04:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라이나의 발레리 잘루즈니 주영 대사가 사임했습니다.\n\n· 우크라이나 외무부는 잘루즈니 대사의 사직서를 접수했다고 밝혔습니다 (우크라인스카 프라우다).\n· 잘루즈니 측근은 우크라이나로 귀국할 예정이라고 전했습니다 (키이우 인디펜던트).\n\n이번 사임이 우크라이나 정국에 어떤 영향을 미칠 것으로 보십니까?\n출처: 가디언·키이우 인디펜던트·우크라인스카 프라우다 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나의 잘루즈니 주영 대사가 사임했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외무부는 그의 사직서를 접수했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지 언론은 잘루즈니가 우크라이나로 귀국할 예정이라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 사임 이유와 향후 행보는 공식 발표되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 사임이 우크라이나 정국에 어떤 영향을 줄 것으로 보십니까?",
+      "card": "ask",
+      "screen": "우크라 정국 영향은?"
+    }
+  ],
+  "hook": "우크라 [[‘철의 장군’]]\n대사직 사임, 왜?",
+  "broll": [
+    "diplomatic building flag"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}
