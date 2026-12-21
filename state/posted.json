@@ -72081,5 +72081,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797847923
+  },
+  {
+    "slug": "2026-12-21-news-daegu-right-turn-mixer-truck-accident",
+    "event_ms": 1797845580000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 대구 횡단보도에서 우회전 레미콘 트럭에 치여 10대 사망 (뉴시스)\n\n· 보행 신호에 길을 건너던 고3 여학생이 숨졌습니다 (한국일보)\n· 우회전 집중단속 첫날에 사고가 발생했습니다 (YTN)\n\n출처: 연합뉴스·YTN·뉴시스·조선일보·한국일보 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18125725394282599",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhNOxk9Fk1E",
+        "kind": "carousel",
+        "at": 1797847806
+      },
+      "youtube": {
+        "id": "2E0fFT7FNP8",
+        "permalink": "https://youtube.com/shorts/2E0fFT7FNP8",
+        "kind": "shorts",
+        "at": 1797851728
+      },
+      "tiktok": {
+        "id": "7721714430471326994",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721714430471326994",
+        "kind": "video",
+        "at": 1797851859
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797854985
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797854985
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "mlb_lockout_2026",
-    "topic": "미국 프로야구 사무국 선수 직장폐쇄 단행",
-    "slug": "2026-12-02-news-mlb-lockout-2026",
-    "cluster": "CBMikgJBVV95cUxOQVJ6Z0tRU1Away1oYjhHWDVSZXdLd0RRQVdOME9FQXhZTWhoaVh6VkR1QnFZdlRpVGgyY3FRSWhsanNyand0ZGRvQ2k5MjB2QWEtRzNRMGVBakd0cWw5X2VnN0huR0Y1MlV0YU82MklkS3k0OGxhZTIzV05SNzQtVVRjZWVyUWFJX1UtNGVuSXBUVW9ZVWMxdzEwTlFxZ0EtdWpnNG5oSkZMbTl4Q2R3LTV0SktVNmdfNGNteGh5QVYybjJYQ2dkWWJKVUxxY0kxNVlRR19YX005NlBEaFM1WWYtRW5tWTdycG1DN19TcXQwYmYtdTN4RXdmbEx4TEUtWXNoSWQ1eTJmOHNkRFppWGV3",
-    "badge": "breaking",
-    "at": 1796172974.9627905,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "daejeon_street_knife_attack_2026",
     "topic": "대전 대로변서 30대 여성 흉기 피습 사망 용의자 검거",
     "slug": "2026-12-02-news-daejeon-street-knife-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797851489.961916,
     "country": "스페인",
     "category": "재난"
+  },
+  {
+    "event_key": "uae_sharjah_bus_truck_crash_2026",
+    "topic": "아랍에미리트 샤르자서 트럭·버스 충돌 사망 12명·부상 31명",
+    "slug": "2026-12-21-news-uae-sharjah-bus-truck-crash-2026",
+    "cluster": "CBMigwFBVV95cUxOa2FwQjE2RFM4Q053LVlyeU9zLUxQUUxzc2VZRE9JQ29QUUNnalp0MUdVeE00VEpnZ2E1T25OUFo1QWFmVkl3c1VKVXZ2ME5ibzY5T2JIVklEQ1liSkpYS0VxY19ocXlHelhSNVBNR2ZIRW82N1MtakRSVmVtbUQ0eHZ6a9IBiAFBVV95cUxQMVNZYWxoQkxUd1liSmFBcE0zM0pjU3lndXlOUXlSeUZ3Z2hvb3N0MVNJNkR5dTQwZ1BZekloMDNmejJBYXo1ZlZnT1lCZmlPeHB0M0xWN1ZGTmlDRG5Bd01uQkgxdGFXM2o2djFEaWtUQWNqSXBOaExsME92OHQyZ0hvVWxuTHR5",
+    "badge": "breaking",
+    "at": 1797854850.852508,
+    "country": "아랍에미리트",
+    "category": "사고"
   }
 ]

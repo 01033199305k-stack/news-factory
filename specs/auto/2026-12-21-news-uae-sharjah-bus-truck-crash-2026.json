@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-21-news-uae-sharjah-bus-truck-crash-2026",
+  "topic": "아랍에미리트 샤르자서 트럭·버스 충돌 사망 12명·부상 31명",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.21 19:14 KST",
+  "source": "Al Jazeera·Gulf News·Khaleej Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxOa2FwQjE2RFM4Q053LVlyeU9zLUxQUUxzc2VZRE9JQ29QUUNnalp0MUdVeE00VEpnZ2E1T25OUFo1QWFmVkl3c1VKVXZ2ME5ibzY5T2JIVklEQ1liSkpYS0VxY19ocXlHelhSNVBNR2ZIRW82N1MtakRSVmVtbUQ0eHZ6a9IBiAFBVV95cUxQMVNZYWxoQkxUd1liSmFBcE0zM0pjU3lndXlOUXlSeUZ3Z2hvb3N0MVNJNkR5dTQwZ1BZekloMDNmejJBYXo1ZlZnT1lCZmlPeHB0M0xWN1ZGTmlDRG5Bd01uQkgxdGFXM2o2djFEaWtUQWNqSXBOaExsME92OHQyZ0hvVWxuTHR5",
+    "related": [
+      [
+        "Road crash in UAE’s Sharjah kills 12",
+        "Al Jazeera"
+      ],
+      [
+        "12 dead, 31 injured in Sharjah truck-bus collision on Emirates Road",
+        "Khaleej Times"
+      ],
+      [
+        "Traffic accident on Emirates Road causes delays; Sharjah Police urge caution",
+        "Gulf News"
+      ],
+      [
+        "12 killed, 31 injured as truck hits bus on UAE highway near Dubai",
+        "Mathrubhumi English"
+      ],
+      [
+        "Twelve dead and dozens injured as lorry and bus collide in Sharjah",
+        "The National"
+      ]
+    ],
+    "event_key": "uae_sharjah_bus_truck_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아랍에미리트 샤르자서 [[트럭·버스 충돌]]\n사망 [[12명]]·부상 31명",
+      "sub": "에미리트 도로서 발생한 교통사고",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "12명"
+        },
+        {
+          "k": "부상",
+          "v": "31명"
+        }
+      ],
+      "alt": "아랍에미리트 샤르자서 트럭·버스 충돌 사망 12명·부상 31명",
+      "map": {
+        "lat": 24.9760668,
+        "lon": 56.2536044,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "아랍에미리트"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아랍에미리트\n샤르자",
+      "video_only": true,
+      "map": {
+        "lat": 24.9760668,
+        "lon": 56.2536044,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "샤르자"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 장소",
+          "d": "아랍에미리트 샤르자의 에미리트 도로에서 일어났습니다 (알자지라·칼리지 타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 12명 (알자지라·칼리지 타임스)",
+        "부상 31명 (칼리지 타임스)",
+        "트럭과 버스 충돌 (칼리지 타임스·더 내셔널)"
+      ],
+      "unconfirmed": [
+        "정확한 사고 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Gulf News",
+        "Khaleej Times",
+        "Mathrubhumi English",
+        "The National",
+        "2026.12.21 21:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아랍에미리트 샤르자서 트럭·버스 충돌…사망 12명·부상 31명\n\n· 에미리트 도로에서 트럭과 버스가 충돌하는 사고가 발생했습니다 (칼리지 타임스·더 내셔널)\n· 이번 사고로 12명이 숨지고 31명이 다쳤습니다 (알자지라·칼리지 타임스)\n\n출처: 알자지라·칼리지 타임스·더 내셔널 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아랍에미리트 샤르자의 도로에서 트럭과 버스가 충돌하는 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 사고로 12명이 숨지고 31명이 다쳤습니다.",
+      "card": "points"
+    },
+    {
+      "text": "샤르자 경찰은 주의를 당부했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "아랍에미리트 [[샤르자]] 도로에서\n무슨 일이?",
+  "broll": [
+    "highway road traffic",
+    "ambulance night"
+  ],
+  "place_en": "Sharjah, UAE"
+}
