@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "el_nino_la_nina_shift_study_2026",
-    "topic": "지구 온난화로 엘니뇨 현상 더 강력해졌습니다",
-    "slug": "2026-12-02-news-el-nino-la-nina-shift-study-2026",
-    "cluster": "CBMi1gFBVV95cUxQcmdoNkVmbnVZNmFYY2pIdUMyR2lvbTJCdTIxZWVJV0tORzlfZUJyYmpTTFlQWmNIRnNLbU90MDR4a0V3LU1wLVdPbThDQVpNaDdZZHotUVRscFRjSGtJZ0stZlBRejl6T1pCX29Fa2ZrQVpzU3dNWF9oSGpVekxOTkZVTUl0NkRFNkQwMTJfaUxLQ3l2QWY1S2xVWUlkZExOMGlsSVJVZ3NzcVU2QVI5bk55R3hoQ2xKR3FjUzUzUE9XTVlIalFrR3B6aTE0QjlTM0tLVjJ3",
-    "badge": "breaking",
-    "at": 1796157888.5202026,
-    "country": "세계",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "southern_california_major_storm_flood_2026",
     "topic": "미 캘리포니아 남부에 폭우와 홍수 직면",
     "slug": "2026-12-02-news-southern-california-major-storm-flood-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797818802.2067866,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "us_senate_ai_chip_export_control_2026",
+    "topic": "미국 상원, 엔비디아 겨냥 AI 반도체 수출 통제 법안 통과",
+    "slug": "2026-12-21-news-us-senate-ai-chip-export-control-2026",
+    "cluster": "CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz",
+    "badge": "brief",
+    "at": 1797826077.3138785,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
