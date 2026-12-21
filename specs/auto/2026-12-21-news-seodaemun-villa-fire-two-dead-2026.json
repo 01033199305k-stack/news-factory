@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-21-news-seodaemun-villa-fire-two-dead-2026",
+  "topic": "서대문구 빌라 화재 2명 사망 확정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.21 09:15 KST",
+  "source": "KBS 뉴스·MBC 뉴스·경향신문 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMieEFVX3lxTE5iUTUyR1VmOVBVNEYyRnNweDhIY1BuV2ZUR3JRZFQ3NGdfQVNpSWxQVGdnaHRQMVB0TXZzODdZM0dEdU1fOU53R2NyMnEyT3ctVXBESmdLbW9mUXVFeVR3cGh6bGZueDJTVjVfRUJKd2dXS2R2a09nUtIBeEFVX3lxTFBsRGhJNDJmeGJEVFVlWkk4Y1dSelE2TjBLcnRiZ2MxYXNzaUo1RkdwT28tQ0V2TFYxUVUzNUVsTE9JdFpJOGIwX1ZfZ0tYdURzcHlPWXRqRURPZzFiN0xnT0dCM3F1ZXkzU0xYeVNTNHljeFU5d0FIUw",
+    "related": [
+      [
+        "'담뱃불' 서대문구 빌라 화재 심정지 2명 끝내 사망",
+        "MBC 뉴스"
+      ],
+      [
+        "전국법관대표회의 임시회의 개의…구성원 130명 중 90명 참석",
+        "연합뉴스"
+      ],
+      [
+        "방 17개 ‘다닥다닥’…‘불법 쪼개기’ 청년 피해 키웠다",
+        "KBS 뉴스"
+      ],
+      [
+        "담뱃불 화재로 심정지 빠진 20대 여성 끝내 사망",
+        "동아일보"
+      ],
+      [
+        "20대 2명 심정지···서대문구 빌라 ‘담뱃불 실수’로 불 낸 20대 여성 구속",
+        "경향신문"
+      ]
+    ],
+    "event_key": "seodaemun_villa_fire_two_dead_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "서대문구 빌라 화재\n[[2명 사망]] 확정",
+      "sub": "담뱃불 실수 추정… 불법 쪼개기 건물 피해 키워",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        }
+      ],
+      "alt": "서대문구 빌라 화재 2명 사망 확정",
+      "map": {
+        "lat": 37.5790747,
+        "lon": 126.9367861,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n서울 서대문구",
+      "video_only": true,
+      "map": {
+        "lat": 37.5790747,
+        "lon": 126.9367861,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "서울 서대문구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "담뱃불 원인 추정",
+          "d": "담뱃불 실수로 불을 낸 20대 여성이 구속됐습니다 (경향신문)."
+        },
+        {
+          "t": "불법 쪼개기 건물",
+          "d": "방 17개로 불법 개조된 구조가 인명 피해를 키운 것으로 보도됐습니다 (KBS)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "서대문구 빌라 화재 발생 (MBC)",
+        "2명 사망 (MBC·동아일보)"
+      ],
+      "unconfirmed": [
+        "정확한 재산 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "경향신문",
+        "동아일보",
+        "연합뉴스",
+        "2026.12.21 11:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 서대문구 빌라 화재로 2명이 사망했습니다 (MBC·동아일보).\n\n· 담뱃불 실수로 불을 낸 20대 여성이 구속됐습니다 (경향신문).\n· 방 17개로 불법 개조된 건물 구조가 피해를 키운 것으로 전해졌습니다 (KBS).\n\n출처: MBC·KBS·동아일보·경향신문 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "서대문구의 한 빌라에서 불이 나 2명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "경찰은 담뱃불 실수로 불을 낸 20대 여성을 구속했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "해당 건물은 방 17개로 불법 개조돼 피해가 커졌다고 KBS가 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 재산 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "서대문구 [[빌라]] 화재\n피해가 커진 이유",
+  "broll": [
+    "fire truck night",
+    "apartment building fire"
+  ],
+  "place_en": "Seodaemun-gu, Seoul, South Korea"
+}
