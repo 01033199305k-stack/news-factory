@@ -71975,5 +71975,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797841111
+  },
+  {
+    "slug": "2026-12-21-news-china-mers-first-cases-since-2015-death",
+    "event_ms": 1797832680000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 중국에서 2015년 이후 처음으로 메르스 환자가 발생해 1명이 숨졌습니다.\n\n· 대만 당국은 감염이 확인된 신장 지역에 여행 경보를 발령했습니다 (포커스 대만).\n· 태국 정부도 자국 내 위험성을 평가하고 있습니다 (네이션 태국).\n\n출처: 가디언·CNN·포커스 대만 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "중국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18350721445273851",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhNBuUclXD7",
+        "kind": "carousel",
+        "at": 1797840964
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1797845047
+      },
+      "tiktok": {
+        "id": "7721685702773214470",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7721685702773214470",
+        "kind": "video",
+        "at": 1797845168
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797845703
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797845703
   }
 ]
