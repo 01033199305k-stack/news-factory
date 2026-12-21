@@ -74,10 +74,51 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DhOaFyxHyQx",
         "kind": "carousel",
         "at": 1797887296
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797891216
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 3
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-22-news-serbia-explosives-factory-blast-investigation-2026",
+    "event_ms": 1797888300000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 세르비아 폭발 사고 조사에 유럽연합 전문가 파견\n\n· 유럽연합이 치명적인 폭발 사고 원인 조사를 지원하기 위해 전문가들을 파견했습니다 (가디언·BBC)\n· 미국 정보당국은 이번 사고와 러시아의 연관성을 지목했습니다 (파이낸셜타임스·자유유럽방송)\n\n출처: 가디언·BBC·파이낸셜타임스·폴리티코 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "세르비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18120537137277046",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhOhP0nFDkY",
+        "kind": "carousel",
+        "at": 1797891050
+      }
+    },
+    "attempts": {
+      "instagram": 1
     },
     "video": "video.mp4"
   }

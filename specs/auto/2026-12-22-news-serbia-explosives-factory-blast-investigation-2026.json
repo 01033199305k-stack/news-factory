@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-22-news-serbia-explosives-factory-blast-investigation-2026",
+  "topic": "세르비아 폭발 사고 조사에 유럽연합 전문가 파견",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 06:25 KST",
+  "source": "BBC·Financial Times·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiowFBVV95cUxQYU44RjltWG1kcEQ4SFJ1OWVwbnBIX2RYVjlQdkhuaWVobXZPeHcteUszT1VsZFBlczF4WTZxcG9VMm1PTXpTSkZ6NFdlWFo0V0JWaGF3cVBiQ3RyMjZhTzVGbmpEMk5NTy03S2FSWF9OUm9jOXRycUY1OXdGSFFITmtaZzBlM0RIamFNd1lrbV9XTzVZa3NUOWhhY0xNY1pHZXRZ",
+    "related": [
+      [
+        "EU sends experts to Serbia to help investigate explosives factory blasts",
+        "The Guardian"
+      ],
+      [
+        "European investigators to help Serbia establish cause of deadly explosion",
+        "BBC"
+      ],
+      [
+        "US intelligence points to Russia in deadly Serbian blast",
+        "Financial Times"
+      ],
+      [
+        "US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant",
+        "Radio Free Europe/Radio Liberty"
+      ],
+      [
+        "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+        "POLITICO.eu"
+      ]
+    ],
+    "event_key": "serbia_explosives_factory_blast_investigation_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "세르비아 [[폭발 사고]] 조사에\n유럽연합 전문가 파견",
+      "sub": "미국 정보당국이 러시아 연루 가능성을 제기했습니다",
+      "chips": [
+        {
+          "k": "파견",
+          "v": "EU 전문가"
+        }
+      ],
+      "alt": "세르비아 폭발 사고 조사에 유럽연합 전문가 파견",
+      "map": {
+        "lat": 44.8153318,
+        "lon": 20.4456588,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "세르비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "세르비아\n베오그라드",
+      "video_only": true,
+      "map": {
+        "lat": 44.8153318,
+        "lon": 20.4456588,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베오그라드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "EU 조사 지원",
+          "d": "유럽연합이 세르비아의 치명적인 폭발 사고 원인 조사를 돕기 위해 전문가들을 파견했다고 가디언 등이 보도했습니다."
+        },
+        {
+          "t": "미국 정보당국 분석",
+          "d": "파이낸셜타임스는 미국 정보당국이 이번 세르비아 무기 공장 폭발과 러시아의 연관성을 지목하고 있다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "세르비아 폭발 사고 발생",
+        "유럽연합 전문가 조사 지원 파견",
+        "미국 정보당국의 러시아 연루 가능성 언급"
+      ],
+      "unconfirmed": [
+        "정확한 폭발 원인",
+        "러시아 정부의 공식 입장",
+        "사상자 규모 및 한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Financial Times",
+        "POLITICO.eu",
+        "Radio Free Europe/Radio Liberty",
+        "The Guardian",
+        "2026.12.22 07:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 세르비아 폭발 사고 조사에 유럽연합 전문가 파견\n\n· 유럽연합이 치명적인 폭발 사고 원인 조사를 지원하기 위해 전문가들을 파견했습니다 (가디언·BBC)\n· 미국 정보당국은 이번 사고와 러시아의 연관성을 지목했습니다 (파이낸셜타임스·자유유럽방송)\n\n출처: 가디언·BBC·파이낸셜타임스·폴리티코 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "유럽연합이 세르비아의 치명적인 폭발 사고 원인 조사를 지원하기 위해 전문가들을 파견했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "파이낸셜타임스는 미국 정보당국이 이번 무기 공장 폭발과 러시아의 연관성을 지목하고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "유럽연합 측은 러시아가 연루되었다는 보도에 우려를 표명했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 폭발 원인과 사고 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "세르비아 [[폭발 사고]]\n유럽연합이 나선 이유는?",
+  "broll": [
+    "factory building exterior",
+    "investigation team"
+  ],
+  "place_en": "Belgrade, Serbia"
+}
