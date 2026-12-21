@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-21-news-europe-storm-diane-spain-waves-2026",
+  "topic": "대형 폭풍 디안 서유럽 해안 타격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.21 19:04 KST",
+  "source": "BBC·The Guardian·Canarian Weekly 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipAFBVV95cUxOMWJnTG9UZlZNU2tNS1JjMk5VaU5fN3hXRFNMcjRhcFJkQ0FUTDc1a0tzZ0JCREEwSnFQaVZWTm4tX0dKZEhvYTZsZWNIU1dTbXZuN3dwOE1oMzJhSGFDZjU5R00xeVZ3Zk5DemJseVl1RzBXT185M3I2RVJnT0Iwc0dkc0JfNUpqVEZ0YVo3dHNRY0pZOEpIOWdfOVFmUnUyNzJWQg",
+    "related": [
+      [
+        "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+        "The Guardian"
+      ],
+      [
+        "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
+        "BBC"
+      ],
+      [
+        "Storm Diane batters western Europe as Spain braces for 12-metre waves",
+        "Euronews.com"
+      ],
+      [
+        "Alerts activated for coastal flooding as Storm Diane approaches the Canary Islands",
+        "Canarian Weekly"
+      ],
+      [
+        "Christmas storm whips up 10-metre waves on Spain's coasts with orange alerts in Catalunya",
+        "Olive Press News Spain"
+      ]
+    ],
+    "event_key": "europe_storm_diane_spain_waves_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "대형 폭풍 [[디안]]\n서유럽 해안 타격",
+      "sub": "스페인과 포르투갈 일대에 대형 파도와 기상 경보 발령",
+      "chips": [
+        {
+          "k": "영향 지역",
+          "v": "서유럽"
+        }
+      ],
+      "alt": "대형 폭풍 디안 서유럽 해안 타격",
+      "map": {
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "스페인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "스페인",
+      "video_only": true,
+      "map": {
+        "lat": 39.3260685,
+        "lon": -4.8379791,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "스페인"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "해안 기상 경보",
+          "d": "스페인과 카나리아 제도 등 해안 지역에 대형 파도와 홍수 경보가 내려졌습니다 (가디언·유로뉴스)."
+        },
+        {
+          "t": "포르투갈·영국 영향",
+          "d": "포르투갈과 영국 등 서유럽 인근 국가들도 강풍과 폭풍의 영향을 받고 있습니다 (BBC·가디언)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "폭풍 디안 서유럽 상륙",
+        "스페인·포르투갈 해안 경보"
+      ],
+      "unconfirmed": [
+        "파도 높이 보도 엇갈림 (10~20m)",
+        "정확한 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Canarian Weekly",
+        "Euronews.com",
+        "Olive Press News Spain",
+        "The Guardian",
+        "2026.12.21 20:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 대형 폭풍 '디안'이 스페인과 포르투갈 등 서유럽 해안을 타격했습니다.\n\n· 스페인과 카나리아 제도 등 해안 일대에 기상 경보와 홍수 주의보가 발령됐습니다 (가디언·유로뉴스)\n· 포르투갈과 영국 등 서유럽 인근 지역도 강풍과 파도의 영향을 받고 있습니다 (BBC·유로뉴스)\n\n출처: 가디언·BBC·유로뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "대형 폭풍 디안이 스페인과 포르투갈 등 서유럽 해안을 타격했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "스페인 일대에는 해안 홍수 경보가 내려지고 강풍이 불고 있습니다.",
+      "card": "map"
+    },
+    {
+      "text": "가디언과 유로뉴스는 해안가로 거대한 파도가 잇따라 밀려오고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 파도 높이는 보도가 엇갈려 확인 중입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[서유럽]] 덮친 폭풍\n거대 파도 비상",
+  "broll": [
+    "storm ocean waves",
+    "coastal storm surge"
+  ],
+  "place_en": "Spain"
+}
