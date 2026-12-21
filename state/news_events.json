@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "wall_street_stocks_climb_ai_nov_2026",
-    "topic": "미국 증시, AI 반등세 힘입어 상승 마감",
-    "slug": "2026-12-02-news-wall-street-stocks-climb-ai-nov-2026",
-    "cluster": "CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz",
-    "badge": "breaking",
-    "at": 1796155421.5144253,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "michael_caine_death_2026",
     "topic": "영화 '배트맨' 출연한 원로 배우 마이클 케인 별세",
     "slug": "2026-12-02-news-michael-caine-death-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797800902.9923809,
     "country": "팔레스타인",
     "category": "재난"
+  },
+  {
+    "event_key": "openai_halts_experimental_model_autonomous_agents_2026",
+    "topic": "오픈AI, 실험용 AI 개발 전격 중단",
+    "slug": "2026-12-21-news-openai-halts-experimental-model-autonomous-agents-2026",
+    "cluster": "CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw",
+    "badge": "brief",
+    "at": 1797817913.3771224,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
