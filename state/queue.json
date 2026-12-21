@@ -29,10 +29,14 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DhNcTMDEbrK",
         "kind": "carousel",
         "at": 1797854899
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797862207
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 3
     },
     "video": "video.mp4"
   },
@@ -66,6 +70,42 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DhNjSAskQ-S",
         "kind": "carousel",
         "at": 1797858570
+      }
+    },
+    "attempts": {
+      "instagram": 2
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-21-news-french-foreign-minister-enters-gaza-2026",
+    "event_ms": 1797856722000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 프랑스 외무장관, 개전 이후 처음으로 가자지구 진입\n\n· 프랑스 외무장관이 가자지구에 잠시 진입해 이스라엘에 봉쇄 해제를 촉구했습니다 (알자지라·프랑스 24)\n· 이스라엘 측은 장관이 봉쇄를 뚫은 적이 없으며 검문소를 벗어나지 않았다고 밝혔습니다 (타임스 오브 이스라엘)\n\n이번 프랑스 외무장관의 가자지구 방문이 향후 휴전 협상에 어떤 영향을 미칠 것으로 보십니까?\n출처: 알자지라·프랑스 24·타임스 오브 이스라엘 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "팔레스타인"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg"
+    ],
+    "done": {
+      "threads": {
+        "id": "18666390928021201",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhNp_ntoJ1S",
+        "kind": "carousel",
+        "at": 1797862078
       }
     },
     "attempts": {
