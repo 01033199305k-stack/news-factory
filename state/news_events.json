@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "pakistan_troops_saudi_arabia_deployment",
-    "topic": "파키스탄, 사우디아라비아에 군대 파견 공식 확인",
-    "slug": "2026-12-02-news-pakistan-troops-saudi-arabia-deployment",
-    "cluster": "CBMinAFBVV95cUxOMm93d3JnVENKS29nZFo0T3NzVjBNQmllQVJwSm9rb0xOWVZ6M21CRFh4aG1SMjdCeG5xRHNDT2FzNWtGdzRuVG5QM2VkVnp4VnlQX2l6UmMtcGo4akphT3FRWFVnaHRnZ3RUamhoVFA1SlRrZ2lFZmtkWTFLRjRXYjRKblVoVC1qLU1IVlhSX1ZVN3lJcHR1a0VOV3LSAaIBQVVfeXFMTzQtOTNwNzQwUXdsUkdLSUQxVEU2QmQ0dWRhSVRJU3ZtdXBNRHVMeGpfWHdsbEV0Y3dnZWxXYVV1a3VYNmV1U05iay1ZMGJrYWUyNnlkUTJkeUlrNmpJWTZJWUduU1F0QlJfT29xTnlnT2NrSGg2c1FHZFV3YWVkcURPd0gyMkRCYVpBckdVQ2pEVnlOSXZqYWxCYzV1aU1GTzVR",
-    "badge": "breaking",
-    "at": 1796162927.4219646,
-    "country": "사우디아라비아",
-    "category": "국제"
-  },
-  {
     "event_key": "warren_buffett_death_2026",
     "topic": "투자 거장 워런 버핏 별세 향년 96세로 영면",
     "slug": "2026-12-02-news-warren-buffett-death-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797840919.0231082,
     "country": "중국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "bangladesh_army_border_powers_2026",
+    "topic": "방글라데시, 군대에 특별 권한 시위 대응 강화",
+    "slug": "2026-12-21-news-bangladesh-army-border-powers-2026",
+    "cluster": "CBMivgFBVV95cUxPVF9jdF9udVhvR3FRdmxROUc4TkpjTDF2dDI2d0NDWjZRNUtlQ1BxbTRLRVZyTkFJLXgwNWVBakNKSDBTVVRYLU9JcktxaTVXa3ppR3RxOEE1ZjM0NV9ncXVkcWVRMzVpZlF6ZWliNWFQd2RlZXZ1REJOLWlrckZBQzVjOTFjUUJPT1FJOGdLMGMxVmxhR0VTTFpBdDBZamFDMFhsWlplVjhVVkZQT1h4dU1YU2VLSS1rRmVXemVR0gHGAUFVX3lxTE1MTGNiRTl4b2EzVUlPME55RmZxY1ZmdUUwcFRtVEs4Zjl6eVEyLWZPUEUyZ01CVzVVcXFTMjdtY2lCZXpvbFlDSXZfN3hNdTMtdFhoWnFmSElwOGxJYzFKY1JYVE5YMThNQnQ4YVlvdkxGSUJycW0taV9UQmd1TzhNVHYtWW1NUHh4MUJ4dTMzQUEzTnFUSV90Q216NkFhTU5xalVfODJodFc3d0pKVnBfNllaOGhfelJ2bGJ0Q3pnZ0ZmLU1xdw",
+    "badge": "breaking",
+    "at": 1797844854.5160806,
+    "country": "방글라데시",
+    "category": "국제"
   }
 ]
