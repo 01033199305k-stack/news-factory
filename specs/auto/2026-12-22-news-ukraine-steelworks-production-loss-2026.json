@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-22-news-ukraine-steelworks-production-loss-2026",
+  "topic": "우크라이나 철강 생산 80% 이상 중단",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 22:04 KST",
+  "source": "Bloomberg.com·The New York Times·EADaily 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxNX3BVSU1iRUkzREgtbGY3QndNWDVjRXA0Qmh6d2V5THdNbkhYNjZ5Nm0yY3NRWV9mWkNnazZQTDN3NGM5WmVoeHJuWUlCX1FrbGhVSDZSZWRUb1RFYWhXLWtCdGp3MXJFdm5lVnB2bkk4M2kweWllOF9QMm1NQmJVVGg4SQ",
+    "related": [
+      [
+        "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+        "The New York Times"
+      ],
+      [
+        "Ukraine Steel Industry Counts Cost of Russia's Targeted Attacks",
+        "Bloomberg.com"
+      ],
+      [
+        "\"And Belgium is fighting for the Russian plant\": Kiev was called the ministers of slides",
+        "EADaily"
+      ],
+      [
+        "EBA opposes another increase in rail freight tariffs",
+        "GMK Center"
+      ],
+      [
+        "\"The situation is catastrophic.\" Ukraine has lost more than 80% of steel production due to Russian strikes",
+        "Наша Ніва"
+      ]
+    ],
+    "event_key": "ukraine_steelworks_production_loss_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라이나 철강 생산\n[[80% 이상]] 중단",
+      "sub": "1940년대 이후 처음으로 철강 공장이 가동을 멈췄습니다",
+      "chips": [
+        {
+          "k": "생산 감소",
+          "v": "80% 이상"
+        }
+      ],
+      "alt": "우크라이나 철강 생산 80% 이상 중단",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "공장 가동 중단",
+          "d": "뉴욕타임스는 1940년대 이후 처음으로 우크라이나의 제철소가 가동을 멈췄다고 보도했습니다."
+        },
+        {
+          "t": "러시아 공격 영향",
+          "d": "나라니바 등은 러시아의 공격으로 우크라이나가 철강 생산의 80% 이상을 상실했다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "우크라이나 제철소 가동 중단 (뉴욕타임스)",
+        "러시아의 표적 공격에 따른 철강 생산 피해 (블룸버그)",
+        "생산량 80% 이상 상실 보도 (나라니바)"
+      ],
+      "unconfirmed": [
+        "향후 철강 산업 복구 계획",
+        "정확한 경제적 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "EADaily",
+        "GMK Center",
+        "The New York Times",
+        "Наша Ніва",
+        "2026.12.23 00:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아 표적 공격으로 우크라이나 철강 생산 80% 이상 중단 (뉴욕타임스·나라니바)\n\n· 1940년대 이후 처음으로 우크라이나 제철소가 가동을 멈췄습니다 (뉴욕타임스)\n· 러시아의 공격으로 철강 산업이 타격을 입었습니다 (블룸버그)\n\n출처: 뉴욕타임스·블룸버그·나라니바 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아의 공격으로 우크라이나 철강 생산량의 80% 이상이 중단됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴욕타임스는 1940년대 이후 처음으로 제철소가 가동을 멈췄다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "러시아의 표적 공격으로 인해 피해가 발생했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 복구 계획은 아직 알려지지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "우크라이나 산업 기반 시설 피해, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "우크라이나 산업 피해, 생각은?"
+    }
+  ],
+  "hook": "우크라이나 철강 생산\n[[80% 이상]] 중단",
+  "broll": [
+    "steel factory industrial",
+    "abandoned plant ukraine"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}
