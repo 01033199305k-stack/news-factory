@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-23-news-us-severe-holiday-storms-2026",
+  "topic": "미국 중서부 폭설과 남부 토네이도 경보 크리스마스 여행길 비상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 04:19 KST",
+  "source": "AP News·CNN·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg",
+    "related": [
+      [
+        "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+        "AP News"
+      ],
+      [
+        "Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up",
+        "CNN"
+      ],
+      [
+        "Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.",
+        "The New York Times"
+      ],
+      [
+        "Your weather questions, answered: Paul Douglas on incoming snowstorm",
+        "Star Tribune"
+      ],
+      [
+        "Christmas travel weather: Holiday storm means flight delays",
+        "The Weather Channel"
+      ]
+    ],
+    "event_key": "us_severe_holiday_storms_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 [[중서부]] 폭설과 남부 토네이도 경보\n크리스마스 여행길 비상",
+      "sub": "시애틀 등 정전과 항공편 지연 발생",
+      "chips": [],
+      "alt": "미국 중서부 폭설과 남부 토네이도 경보 크리스마스 여행길 비상",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "폭풍 타격",
+          "d": "대형 폭풍이 덮치면서 크리스마스 여행에 차질이 빚어지고 있습니다 (AP·CNN)."
+        },
+        {
+          "t": "정전과 지연",
+          "d": "시애틀 지역에서는 정전이 이어지고 있으며 항공편 지연이 발생하고 있습니다 (AP·The Weather Channel)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 중서부 폭설 경보",
+        "미국 남부 토네이도 경보",
+        "시애틀 정전 및 항공편 지연"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 피해 규모 및 항공편 결항 수"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNN",
+        "Star Tribune",
+        "The New York Times",
+        "The Weather Channel",
+        "2026.12.23 07:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 중서부 폭설과 남부 토네이도 경보, 크리스마스 여행길 비상\n\n· 대형 폭풍이 덮치면서 크리스마스 여행에 차질이 빚어지고 있습니다 (AP·CNN)\n· 시애틀 지역에서 정전이 이어지고 항공편 지연이 발생하고 있습니다 (AP·The Weather Channel)\n\n출처: AP News·CNN·The New York Times 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국에 대형 폭풍이 덮치면서 크리스마스 여행길에 비상이 걸렸습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신과 CNN은 중서부 지역에 폭설 경보가, 남부에는 토네이도 경보가 내려졌다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "시애틀 등지에서는 정전이 이어지고 항공편 지연이 발생하고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 [[크리스마스]] 여행길에\n무슨 일이?",
+  "broll": [
+    "snowstorm highway",
+    "airport terminal departure board"
+  ],
+  "place_en": "United States"
+}

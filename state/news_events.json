@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "russia_ukraine_massive_airstrike_embassy_damage_2026",
-    "topic": "러시아군의 우크라이나 전역 공습으로 최소 17명 사망",
-    "slug": "2026-12-03-news-russia-ukraine-massive-airstrike-embassy-damage-2026",
-    "cluster": "CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg",
-    "badge": "breaking",
-    "at": 1796257371.0202985,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
-    "event_key": "trump_putin_diesel_deal_collapse_2026",
-    "topic": "트럼프와 푸틴의 디젤유 거래 붕괴 위기 직면",
-    "slug": "2026-12-03-news-trump-putin-diesel-deal-collapse-2026",
-    "cluster": "CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw",
-    "badge": "breaking",
-    "at": 1796270941.1458783,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "uae_bus_crash_indian_expat_2026",
     "topic": "아랍에미리트서 버스 사고 발생 인도인 승객 1명 사망",
     "slug": "2026-12-03-news-uae-bus-crash-indian-expat-2026",
@@ -2998,5 +2978,25 @@
     "at": 1797966439.8657718,
     "country": "아르헨티나",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "us_severe_holiday_storms_2026",
+    "topic": "미국 중서부 폭설과 남부 토네이도 경보 크리스마스 여행길 비상",
+    "slug": "2026-12-23-news-us-severe-holiday-storms-2026",
+    "cluster": "CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg",
+    "badge": "breaking",
+    "at": 1797977177.9215271,
+    "country": "미국",
+    "category": "재난"
+  },
+  {
+    "event_key": "us_tripledemic_surge_2026",
+    "topic": "미국 코로나·독감·RSV 동시 유행 겨울철 보건 비상",
+    "slug": "2026-12-23-news-us-tripledemic-surge-2026",
+    "cluster": "CBMimgFBVV95cUxPWVY4NFR4M0Q1eEZnZExjeG83NndlNGtqOFFtMEwtZTRGUlROVWgzWnFQbFhsOU5fYzd2V09oLVpiTXBweDNoU1lxckFTU1p3Y1BhMDhpVERsT1pLaEVwZThyMlo1STB3VEk0eXVvUGRBTGM2SlN4TTVUNjI1dGlPWGZHUEFnak1aZjhQbG4xcHQ4Z20xQk9UQ21n0gGfAUFVX3lxTE0zZkhrRXBiOFJhVTdyOUltSUoybjhSZ0hLWU1Qc21EUExBS2ZXOHM3Zm03UXlEcnJ5TU51N1BYU0RteXJ4TUdGR0JRa2JQMm9VYU8yRkdwbGtBX3lIdHAzLVlhUmIteVFTSlkyNGRXcUJ2WWN5a3VSLXFPQVNMeVhVOFFnMi1abVlQRTA3V19vREQ5VkFJV1lKNTF6SDlBVQ",
+    "badge": "breaking",
+    "at": 1797977189.4869318,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]

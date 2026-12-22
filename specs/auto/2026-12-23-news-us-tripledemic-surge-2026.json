@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-23-news-us-tripledemic-surge-2026",
+  "topic": "미국 코로나·독감·RSV 동시 유행 겨울철 보건 비상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 04:22 KST",
+  "source": "ABC News·The New York Times·USA Today 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimgFBVV95cUxPWVY4NFR4M0Q1eEZnZExjeG83NndlNGtqOFFtMEwtZTRGUlROVWgzWnFQbFhsOU5fYzd2V09oLVpiTXBweDNoU1lxckFTU1p3Y1BhMDhpVERsT1pLaEVwZThyMlo1STB3VEk0eXVvUGRBTGM2SlN4TTVUNjI1dGlPWGZHUEFnak1aZjhQbG4xcHQ4Z20xQk9UQ21n0gGfAUFVX3lxTE0zZkhrRXBiOFJhVTdyOUltSUoybjhSZ0hLWU1Qc21EUExBS2ZXOHM3Zm03UXlEcnJ5TU51N1BYU0RteXJ4TUdGR0JRa2JQMm9VYU8yRkdwbGtBX3lIdHAzLVlhUmIteVFTSlkyNGRXcUJ2WWN5a3VSLXFPQVNMeVhVOFFnMi1abVlQRTA3V19vREQ5VkFJV1lKNTF6SDlBVQ",
+    "related": [
+      [
+        "'Tripledemic' of COVID-19, flu, RSV surges amid holiday season",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter",
+        "The New York Times"
+      ],
+      [
+        "'Tripledemic' of 3 surging viruses may complicate the holidays",
+        "USA Today"
+      ],
+      [
+        "Flu takes the lives of 10 more US children as viral activity remains high just ahead of holiday gatherings",
+        "CIDRAP"
+      ],
+      [
+        "2 pediatric flu-related deaths reported in Tennessee",
+        "WCYB"
+      ]
+    ],
+    "event_key": "us_tripledemic_surge_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 [[코로나·독감·RSV]] 동시 유행\n겨울철 보건 비상",
+      "sub": "테네시주 어린이 2명 포함 소아 독감 사망자 발생",
+      "chips": [],
+      "alt": "미국 코로나·독감·RSV 동시 유행 겨울철 보건 비상",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "동시 유행",
+          "d": "미국에서 코로나19와 독감, 호흡기세포융합바이러스(RSV) 등 3대 호흡기 감염병이 동시에 확산하고 있습니다 (ABC News·NYT)."
+        },
+        {
+          "t": "어린이 사망",
+          "d": "테네시주에서 어린이 2명이 독감으로 사망하는 등 소아 감염 피해가 이어지고 있습니다 (CIDRAP·WCYB)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "코로나19·독감·RSV 동시 유행",
+        "테네시주 소아 독감 사망 2명"
+      ],
+      "unconfirmed": [
+        "정확한 총 감염자 수 및 추가 사망자 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "CIDRAP",
+        "The New York Times",
+        "USA Today",
+        "WCYB",
+        "2026.12.23 07:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 코로나·독감·RSV 동시 유행, 겨울철 보건 비상\n\n· 미국에서 코로나19와 독감, RSV 등 3대 호흡기 감염병이 동시에 확산하고 있습니다 (ABC News·NYT)\n· 테네시주에서 어린이 2명이 독감으로 사망하는 등 소아 감염 피해가 이어지고 있습니다 (CIDRAP·WCYB)\n\n질문: 확산하는 호흡기 감염병 예방 대책, 어떻게 보십니까?\n출처: ABC News·The New York Times·CIDRAP 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국에서 코로나19와 독감, RSV 등 3대 호흡기 감염병이 동시에 확산하고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "ABC 뉴스는 겨울철 연휴를 앞두고 바이러스 활동성이 매우 높은 상태라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "테네시주에서 어린이 2명이 독감으로 숨지는 등 소아 감염 피해가 이어지고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 총 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 호흡기 감염병 확산 상황, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "방역 대응, 어떻게 보십니까?"
+    }
+  ],
+  "hook": "미국 [[호흡기]] 감염병\n동시 유행의 실태",
+  "broll": [
+    "hospital clinic hallway",
+    "medical laboratory testing"
+  ],
+  "place_en": "United States"
+}
