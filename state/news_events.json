@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "uae_bus_crash_indian_expat_2026",
-    "topic": "아랍에미리트서 버스 사고 발생 인도인 승객 1명 사망",
-    "slug": "2026-12-03-news-uae-bus-crash-indian-expat-2026",
-    "cluster": "CBMiqgFBVV95cUxOS0xxXzV4MXlzbzRJTFVoOF9SOEZRMGxyallzcjRiZ2xuSy1wbmZqNnFaOC1xS0VlbFZxWnByOWxQZllEbm0xNmlFNmNsS0dOUjZpZGpCMVVNOWxhTUROQW93Z0ZRODdLS2xId0NnYWxVbndHajF1eTYwQVAzbGRRcXh0Vm5hNkJjOXhPdmVpX0VQN0ZPcXY5dXVHMmtMbUVzYWlDUzJSUEk0Z9IBsgFBVV95cUxONUYxQjdBUmFmSG4tYlQ0cUt0VU1FSGRIT0F4NmU0MnAwaGtuUWtKcl8zbmotS2pxMWo1c2lLN01OMThWUm9OWnRsN3BvSkxXNkx5SFh1QVNJdlZxRVlyWWZhakNqYzZfZDZMZ3dsTTh6MUg4bkpyV19jVWtSck1uRFdwWTJjUXBJSGx1Yk96NDVtZjA3Z0dLcVhZN3M2dFZCZWczb2Y2NXVzbFRQYkJGVWZ3",
-    "badge": "breaking",
-    "at": 1796274458.4284885,
-    "country": "아랍에미리트",
-    "category": "사고"
-  },
-  {
     "event_key": "riyadh_houthi_missile_debris_2026",
     "topic": "사우디 리아드 오피스 타워에 후티 미사일 잔해 낙하",
     "slug": "2026-12-03-news-riyadh-houthi-missile-debris-2026",
@@ -2996,6 +2986,16 @@
     "cluster": "CBMimgFBVV95cUxPWVY4NFR4M0Q1eEZnZExjeG83NndlNGtqOFFtMEwtZTRGUlROVWgzWnFQbFhsOU5fYzd2V09oLVpiTXBweDNoU1lxckFTU1p3Y1BhMDhpVERsT1pLaEVwZThyMlo1STB3VEk0eXVvUGRBTGM2SlN4TTVUNjI1dGlPWGZHUEFnak1aZjhQbG4xcHQ4Z20xQk9UQ21n0gGfAUFVX3lxTE0zZkhrRXBiOFJhVTdyOUltSUoybjhSZ0hLWU1Qc21EUExBS2ZXOHM3Zm03UXlEcnJ5TU51N1BYU0RteXJ4TUdGR0JRa2JQMm9VYU8yRkdwbGtBX3lIdHAzLVlhUmIteVFTSlkyNGRXcUJ2WWN5a3VSLXFPQVNMeVhVOFFnMi1abVlQRTA3V19vREQ5VkFJV1lKNTF6SDlBVQ",
     "badge": "breaking",
     "at": 1797977189.4869318,
+    "country": "미국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "nvidia_credit_rating_downgrade_sp_2026",
+    "topic": "S&P, 엔비디아 신용등급 한 단계 하향 조정",
+    "slug": "2026-12-23-news-nvidia-credit-rating-downgrade-sp-2026",
+    "cluster": "CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs",
+    "badge": "breaking",
+    "at": 1797980780.0319626,
     "country": "미국",
     "category": "경제·과학"
   }

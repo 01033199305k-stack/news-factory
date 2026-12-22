@@ -1,0 +1,154 @@
+{
+  "slug": "2026-12-23-news-nvidia-credit-rating-downgrade-sp-2026",
+  "topic": "S&P, 엔비디아 신용등급 한 단계 하향 조정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 06:15 KST",
+  "source": "Reuters·WSJ·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs",
+    "related": [
+      [
+        "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+        "Reuters"
+      ],
+      [
+        "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+        "Yahoo Finance"
+      ],
+      [
+        "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+        "South China Morning Post"
+      ],
+      [
+        "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+        "CNBC"
+      ],
+      [
+        "S&P Lowers Nvidia Credit Rating to AA-",
+        "WSJ"
+      ]
+    ],
+    "event_key": "nvidia_credit_rating_downgrade_sp_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "S&P, 엔비디아 [[신용등급]]\n한 단계 하향 조정",
+      "sub": "거버넌스 우려와 수출 규제 심사 영향",
+      "chips": [
+        {
+          "k": "신용등급",
+          "v": "AA- 하향"
+        },
+        {
+          "k": "주가",
+          "v": "4% 하락"
+        }
+      ],
+      "alt": "S&P, 엔비디아 신용등급 한 단계 하향 조정",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "신용등급 하향",
+          "d": "S&P는 거버넌스 우려와 수출 규제 심사를 이유로 엔비디아 신용등급을 한 단계 낮췄습니다 (로이터·CNBC)."
+        },
+        {
+          "t": "주가 하락",
+          "d": "신용등급 강등 여파로 엔비디아 주가는 4% 하락했습니다 (야후 파이낸스)."
+        },
+        {
+          "t": "등급 결과",
+          "d": "S&P가 평가한 엔비디아의 새로운 신용등급은 AA-입니다 (월스트리트저널)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "S&P 엔비디아 신용등급 AA-로 하향",
+        "엔비디아 주가 4% 하락",
+        "거버넌스 우려 및 수출 규제 심사 반영"
+      ],
+      "unconfirmed": [
+        "정확한 경영진 감독 부실 세부 내용",
+        "향후 수출 규제에 따른 추가 재정 영향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "Reuters",
+        "South China Morning Post",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.23 08:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] S&P, 엔비디아 신용등급 AA-로 한 단계 하향 조정 (로이터·WSJ)\n\n· S&P는 거버넌스 우려와 수출 규제 심사를 신용등급 하향 이유로 밝혔습니다 (로이터·CNBC)\n· 신용등급 강등 여파로 엔비디아 주가는 4% 하락했습니다 (야후 파이낸스)\n\n여러분은 이번 엔비디아의 신용등급 하락이 글로벌 반도체 시장에 어떤 영향을 미칠 것으로 보십니까?\n출처: 로이터·야후 파이낸스·CNBC·WSJ 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "S&P가 엔비디아의 신용등급을 한 단계 낮췄습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터통신은 거버넌스 우려와 수출 규제 심사 때문이라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "신용등급 강등 여파로 엔비디아 주가는 4% 하락했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "새로운 신용등급은 AA-로 확정됐습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 조치가 글로벌 반도체 시장에 어떤 영향을 미칠 것으로 보십니까?",
+      "card": "ask",
+      "screen": "반도체 시장 영향은?"
+    }
+  ],
+  "hook": "엔비디아 [[신용등급]]\n떨어진 이유는?",
+  "broll": [
+    "stock exchange screen",
+    "financial chart down"
+  ],
+  "place_en": "New York, USA"
+}
