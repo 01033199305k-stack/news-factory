@@ -20,7 +20,8 @@
       "01_cover.jpg",
       "02_points.jpg",
       "03_check.jpg",
-      "04_outro.jpg"
+      "04_outro.jpg",
+      "video.mp4"
     ],
     "done": {
       "threads": {
@@ -28,8 +29,119 @@
         "permalink": "https://www.threads.com/@jigeum.segye/post/DhP7DnpER4t",
         "kind": "carousel",
         "at": 1797938133
+      },
+      "youtube": {
+        "id": "6FWMCqFBDWg",
+        "permalink": "https://youtube.com/shorts/6FWMCqFBDWg",
+        "kind": "shorts",
+        "at": 1797941896
+      },
+      "tiktok": {
+        "id": "6b2a6ad48c14d634a863b701",
+        "permalink": "",
+        "kind": "video",
+        "at": 1797942172
       }
     },
-    "attempts": {}
+    "attempts": {
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-22-news-us-military-drills-guantanamo-cuba-2026",
+    "event_ms": 1797936337000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미군, 쿠바 관타모만 인근서 군사 훈련 실시\n\n· 미국 남부사령부는 관타모만 인근에서 훈련을 진행 중이라고 밝혔습니다 (CNN·로이터)\n· 쿠바 대통령은 공격을 받으면 지옥을 보게 될 것이라고 경고했습니다 (더힌두)\n· 민주당 고위 인사는 쿠바 침공이 재앙을 부르는 초대장이라고 지적했습니다 (BBC)\n\n여러분은 미국과 쿠바의 긴장 고조에 대해 어떻게 보십니까?\n출처: 로이터·BBC·CNN·더힌두 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "쿠바"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17956004529360426",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhQBTf9EeH3",
+        "kind": "carousel",
+        "at": 1797941407
+      },
+      "youtube": {
+        "id": "CmO4pyUAXY8",
+        "permalink": "https://youtube.com/shorts/CmO4pyUAXY8",
+        "kind": "shorts",
+        "at": 1797941954
+      },
+      "tiktok": {
+        "id": "7722102892001316148",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722102892001316148",
+        "kind": "video",
+        "at": 1797942304
+      }
+    },
+    "attempts": {
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-22-news-iran-uae-un-security-council-dispute-2026",
+    "event_ms": 1797934725000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 이란, 아랍에미리트를 유엔 안보리에 회부한다\n\n· 이란은 아랍에미리트 고위 인사의 공습 관련 발언을 이유로 유엔 안보리에 회부합니다 (알자지라)\n· 이란 외무 대변인은 아랍에미리트가 공격 가담에 책임을 져야 한다고 밝혔습니다 (타스님)\n· 이란 매체는 F-16 전투기 격추 영상이라고 주장하는 화면을 공개했습니다 (퍼스트포스트)\n\n이번 이란과 아랍에미리트의 갈등 격화에 대해 여러분은 어떻게 보십니까?\n출처: 알자지라·타스님·퍼스트포스트 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17917892223488046",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhQBXupkU1N",
+        "kind": "carousel",
+        "at": 1797941442
+      },
+      "youtube": {
+        "skipped": "하루 업로드 한도 초과",
+        "at": 1797941970
+      },
+      "tiktok": {
+        "id": "7722103465362722054",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722103465362722054",
+        "kind": "video",
+        "at": 1797942436
+      }
+    },
+    "attempts": {
+      "instagram": 1
+    },
+    "video": "video.mp4"
   }
 ]

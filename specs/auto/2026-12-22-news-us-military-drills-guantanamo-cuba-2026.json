@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-22-news-us-military-drills-guantanamo-cuba-2026",
+  "topic": "미군, 쿠바 관타모만 인근서 군사 훈련 실시",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 19:45 KST",
+  "source": "BBC·CNN·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8",
+    "related": [
+      [
+        "US military holds drills near Guantanamo Bay in Cuba as tension rises",
+        "Reuters"
+      ],
+      [
+        "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+        "BBC"
+      ],
+      [
+        "US military conducting training near Cuba, Southern Command says",
+        "CNN"
+      ],
+      [
+        "Escalating US threats against Cuba raise fears of surprise attack",
+        "The Guardian"
+      ],
+      [
+        "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
+        "The Hindu"
+      ]
+    ],
+    "event_key": "us_military_drills_guantanamo_cuba_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미군, 쿠바 관타모만 인근서\n[[군사 훈련]] 실시",
+      "sub": "쿠바 대통령은 공격받을 시 지옥을 보게 될 것이라고 경고했습니다",
+      "chips": [
+        {
+          "k": "훈련 지역",
+          "v": "관타모만"
+        }
+      ],
+      "alt": "미군, 쿠바 관타모만 인근서 군사 훈련 실시",
+      "map": {
+        "lat": 19.9185556,
+        "lon": -75.1593258,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "쿠바"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "쿠바\n관타모만",
+      "video_only": true,
+      "map": {
+        "lat": 19.9185556,
+        "lon": -75.1593258,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "관타모만"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미국 측 입장",
+          "d": "미국 남부사령부는 관타모만 인근에서 군사 훈련을 진행하고 있다고 밝혔습니다 (CNN·로이터)."
+        },
+        {
+          "t": "쿠바 측 반응",
+          "d": "쿠바 대통령은 공격받을 경우 지옥을 보게 될 것이라고 반발했습니다 (더힌두)."
+        },
+        {
+          "t": "정치권 반응",
+          "d": "미국 민주당 고위 인사는 쿠바 침공이 재앙을 부르는 초대장이 될 것이라고 지적했습니다 (BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 군사 훈련 실시 (CNN·로이터)",
+        "쿠바 대통령 반발 경고 (더힌두)"
+      ],
+      "unconfirmed": [
+        "미국 측의 구체적인 훈련 목적 및 향후 군사 행동 계획"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "Reuters",
+        "The Guardian",
+        "The Hindu",
+        "2026.12.22 21:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미군, 쿠바 관타모만 인근서 군사 훈련 실시\n\n· 미국 남부사령부는 관타모만 인근에서 훈련을 진행 중이라고 밝혔습니다 (CNN·로이터)\n· 쿠바 대통령은 공격을 받으면 지옥을 보게 될 것이라고 경고했습니다 (더힌두)\n· 민주당 고위 인사는 쿠바 침공이 재앙을 부르는 초대장이라고 지적했습니다 (BBC)\n\n여러분은 미국과 쿠바의 긴장 고조에 대해 어떻게 보십니까?\n출처: 로이터·BBC·CNN·더힌두 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미군이 쿠바 관타모만 인근에서 군사 훈련을 실시했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN과 로이터 통신은 미국 남부사령부를 인용해 이같이 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "쿠바 대통령은 공격을 받는다면 지옥을 보게 될 것이라고 경고했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미국 측의 구체적인 훈련 목적은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 미군의 훈련과 쿠바의 반발을 두고 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미군이 [[쿠바]] 관타모만서\n실시한 훈련은?",
+  "broll": [
+    "military training coast",
+    "ocean waves horizon"
+  ],
+  "place_en": "Guantanamo Bay, Cuba"
+}
