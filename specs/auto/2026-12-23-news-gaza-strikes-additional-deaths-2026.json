@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-23-news-gaza-strikes-additional-deaths-2026",
+  "topic": "이스라엘군 공습으로 가자지구서 사상자 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 00:30 KST",
+  "source": "Al Jazeera·BBC·CGTN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiigFBVV95cUxNTjB2TFk4bThzckJpMHBBVmhrcXdFVHRLZnBYVHByZTNUaUM1Zk10b2Y1YktUcG94c1NLNE92RGZPWFRUUmczSkxvYVJRQ1dXbkNpV2ZTVHpCbEwxajlLVFVNU3dTWktocy1sUGE0QjR5NmwwTjFUVkJmcUhEa1N2Y3ZCcHBnZDhKNmfSAY8BQVVfeXFMT2RIcjZmN2pRUFFyRHVGVDVvd1lRb0pMd3VWazhWN051dVYzdVp5VkdDQ2ZiUkRPOGdzaGtCSEswLVVmQWRrejRtb1BOV0MyWTBRa2xSNHJkTDdUbG5oYnBCbWRvSlUzXzFucC1UMnc4WXJuUVNoZ2U0WTNjRFNxb1Z4SU9OdDA3NWQ2bVJ2bFE",
+    "related": [
+      [
+        "Israeli drone strike kills three in central Gaza",
+        "Al Jazeera"
+      ],
+      [
+        "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "BBC"
+      ],
+      [
+        "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says",
+        "ThePrint"
+      ],
+      [
+        "Israel Bombs Gaza: At least 12 Palestinians killed since Saturday as IDF strikes continue across Gaza Strip",
+        "CGTN"
+      ],
+      [
+        "10 more Palestinians killed in latest Israeli violation of Gaza truce | Daily Sabah",
+        "Daily Sabah"
+      ]
+    ],
+    "event_key": "gaza_strikes_additional_deaths_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘군 공습으로\n가자지구서 [[사상자]] 발생",
+      "sub": "유엔 창고 피격 및 추가 공습 이어져",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "3~12명"
+        }
+      ],
+      "alt": "이스라엘군 공습으로 가자지구서 사상자 발생",
+      "map": {
+        "lat": -23.328398,
+        "lon": 32.8066057,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "팔레스타인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "팔레스타인\n가자지구",
+      "video_only": true,
+      "map": {
+        "lat": -23.328398,
+        "lon": 32.8066057,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "가자지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "UN 창고 피격",
+          "d": "이스라엘 포격으로 가자지구 내 유엔 창고가 타격당했다고 가자 민방위가 전했습니다 (ThePrint)"
+        },
+        {
+          "t": "사망자 수 매체별 집계 차이 있음",
+          "d": "매체별로 최소 3명에서 12명 이상이 숨졌다고 보도했습니다 (Al Jazeera·CGTN)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "가자지구 이스라엘군 공습",
+        "사망자 발생"
+      ],
+      "unconfirmed": [
+        "정확한 총사망자 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "CGTN",
+        "Daily Sabah",
+        "ThePrint",
+        "2026.12.23 01:56 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘군 공습으로 가자지구서 사상자 발생\n\n· 이스라엘 포격으로 가자지구 내 유엔 창고가 타격당했습니다 (ThePrint)\n· 매체별로 최소 3명에서 12명 이상이 숨졌다고 보도했습니다 (Al Jazeera·CGTN)\n\n출처: Al Jazeera·BBC·ThePrint·CGTN·Daily Sabah 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘군의 가자지구 공습으로 사상자가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가자 민방위는 이스라엘 포격으로 유엔 창고가 타격당했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "매체별로 최소 3명에서 12명 이상이 숨졌다고 보도했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "가자지구에서\n[[무슨 일이]]?",
+  "broll": [
+    "smoke over city",
+    "ruined buildings"
+  ],
+  "place_en": "Gaza"
+}

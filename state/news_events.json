@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_rubio_warns_ukraine_war_spillover",
-    "topic": "미국 정부, 우크라이나전 확전 경고",
-    "slug": "2026-12-03-news-us-rubio-warns-ukraine-war-spillover",
-    "cluster": "CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ",
-    "badge": "breaking",
-    "at": 1796252835.6632292,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "glp1_ozempic_breast_cancer_recurrence_study_2026",
     "topic": "비만 치료제 GLP-1, 유방암 재발 위험 낮춰",
     "slug": "2026-12-03-news-glp1-ozempic-breast-cancer-recurrence-study-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797956657.598645,
     "country": "이란",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "gaza_strikes_additional_deaths_2026",
+    "topic": "이스라엘군 공습으로 가자지구서 사상자 발생",
+    "slug": "2026-12-23-news-gaza-strikes-additional-deaths-2026",
+    "cluster": "CBMiigFBVV95cUxNTjB2TFk4bThzckJpMHBBVmhrcXdFVHRLZnBYVHByZTNUaUM1Zk10b2Y1YktUcG94c1NLNE92RGZPWFRUUmczSkxvYVJRQ1dXbkNpV2ZTVHpCbEwxajlLVFVNU3dTWktocy1sUGE0QjR5NmwwTjFUVkJmcUhEa1N2Y3ZCcHBnZDhKNmfSAY8BQVVfeXFMT2RIcjZmN2pRUFFyRHVGVDVvd1lRb0pMd3VWazhWN051dVYzdVp5VkdDQ2ZiUkRPOGdzaGtCSEswLVVmQWRrejRtb1BOV0MyWTBRa2xSNHJkTDdUbG5oYnBCbWRvSlUzXzFucC1UMnc4WXJuUVNoZ2U0WTNjRFNxb1Z4SU9OdDA3NWQ2bVJ2bFE",
+    "badge": "breaking",
+    "at": 1797958587.3786578,
+    "country": "팔레스타인",
+    "category": "총격·테러"
   }
 ]
