@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "botswana_elephants_death_dec_2026",
-    "topic": "보츠와나 보호구역서 코끼리 41마리 집단 폐사 채로 발견",
-    "slug": "2026-12-03-news-botswana-elephants-death-dec-2026",
-    "cluster": "CBMic0FVX3lxTE5WVThsLUItS3V3V01hMGxHZTJocmtBX1FnUWRQS3ZxcVRrUmZtN3Q0TGtvbHZpREs5dU1mVG4wQ01SZjRSNkUwWUdsQmVBTkdzbHNITXhSa1NudUlOTDZzOXNocWdhODM0TzRWa3JuQXRlTGs",
-    "badge": "breaking",
-    "at": 1796249227.7781463,
-    "country": "보츠와나",
-    "category": "재난"
-  },
-  {
-    "event_key": "maceo_parker_death_2026",
-    "topic": "전설적인 색소폰 연주자 마세오 파커 별세",
-    "slug": "2026-12-03-news-maceo-parker-death-2026",
-    "cluster": "CBMixgFBVV95cUxQX2F5blhDTUxTT0Jad2hiUlVKVVd1bW53WUZFbjFkMk55RDlUVDc5am9UbFF4Wk5ma0lMczEyQm1QZkw2QWlnWnJVZzhreUIyRmlJWk4yQ1NIQlVieWlJc18zc1dyc0l3NHBLenFoelpGdDVNRFFBMEQzLUk3SkJwVC1XdU9ZNHZhUmRZeTVjcXJrVjBBTUtRTVRhbGdXRkNtd2lMdGhtZ2VzV0pTd25WNGx2WkV3bEVfMFlnNk04TmhkQzQ2OGc",
-    "badge": "breaking",
-    "at": 1796249239.177702,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "us_rubio_warns_ukraine_war_spillover",
     "topic": "미국 정부, 우크라이나전 확전 경고",
     "slug": "2026-12-03-news-us-rubio-warns-ukraine-war-spillover",
@@ -2997,6 +2977,26 @@
     "badge": "breaking",
     "at": 1797952091.944923,
     "country": "우크라이나",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "strait_of_hormuz_tanker_attacks_2026",
+    "topic": "걸프해역서 유조선 잇따라 피격 인도 선원 탑승 확인",
+    "slug": "2026-12-22-news-strait-of-hormuz-tanker-attacks-2026",
+    "cluster": "CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ",
+    "badge": "breaking",
+    "at": 1797956446.1746628,
+    "country": "아랍에미리트",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "iran_third_national_shutdown_energy_2026",
+    "topic": "이란, 한 달 새 세 번째 전국적 셧다운 단행",
+    "slug": "2026-12-22-news-iran-third-national-shutdown-energy-2026",
+    "cluster": "CBMipgFBVV95cUxPS3VFMVREREVsWUdvUUhHSzlnOHJ4QWY5T0lmTGxybHMtUktmbkJNSE4yYmpYdWI0cFAtRlduWmIyLUFHajdEbkNTQTdVNXU3NGZDbUxHa2Zzd1lWWHRjNE5VUERWckItNHN0SWhUbzdPTk54VzN0V3BLbVJCbkhycmpZVVc4Q19ubzE1aXRla0xVN2FxRFdoanU3bWF1VmI0Z21ha01n0gGrAUFVX3lxTE0zc2ZMT2VBMnA2MzdQYV9pUm1uc0ZCcER6QW1WTEk1VjZOelVxU3R4b01ZUHpyLWN2Yzh5LWlBdVJkZmJZdkc3cGRMUzc5cW9ZYmVQdHkyZVhoZEQtRFViV1FKM1pJTGU4VUZHbFZ0WVJra0E5RU1LUWNsdHNEeEdydVEyZGl5MFhERm9nMHI2SkFhZ19CUEhra1BGeHh3Z1RIYUlkWno3Zy1JVQ",
+    "badge": "breaking",
+    "at": 1797956657.598645,
+    "country": "이란",
     "category": "경제·과학"
   }
 ]

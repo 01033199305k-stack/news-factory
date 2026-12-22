@@ -1,0 +1,154 @@
+{
+  "slug": "2026-12-22-news-iran-third-national-shutdown-energy-2026",
+  "topic": "이란, 한 달 새 세 번째 전국적 셧다운 단행",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 22:49 KST",
+  "source": "Al Jazeera·BBC·CBS News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipgFBVV95cUxPS3VFMVREREVsWUdvUUhHSzlnOHJ4QWY5T0lmTGxybHMtUktmbkJNSE4yYmpYdWI0cFAtRlduWmIyLUFHajdEbkNTQTdVNXU3NGZDbUxHa2Zzd1lWWHRjNE5VUERWckItNHN0SWhUbzdPTk54VzN0V3BLbVJCbkhycmpZVVc4Q19ubzE1aXRla0xVN2FxRFdoanU3bWF1VmI0Z21ha01n0gGrAUFVX3lxTE0zc2ZMT2VBMnA2MzdQYV9pUm1uc0ZCcER6QW1WTEk1VjZOelVxU3R4b01ZUHpyLWN2Yzh5LWlBdVJkZmJZdkc3cGRMUzc5cW9ZYmVQdHkyZVhoZEQtRFViV1FKM1pJTGU4VUZHbFZ0WVJra0E5RU1LUWNsdHNEeEdydVEyZGl5MFhERm9nMHI2SkFhZ19CUEhra1BGeHh3Z1RIYUlkWno3Zy1JVQ",
+    "related": [
+      [
+        "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "Al Jazeera"
+      ],
+      [
+        "Iran wakes up to third national shutdown in a month",
+        "BBC"
+      ],
+      [
+        "Power cuts and rocketing prices: Iranians reel from energy and inflation crises",
+        "The Guardian"
+      ],
+      [
+        "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+        "Fox News"
+      ],
+      [
+        "Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten",
+        "CBS News"
+      ]
+    ],
+    "event_key": "iran_third_national_shutdown_energy_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이란, 한 달 새 세 번째\n[[전국적 셧다운]] 단행",
+      "sub": "에너지난과 가스 위기로 정부 문을 닫았습니다",
+      "chips": [
+        {
+          "k": "조치",
+          "v": "전국 셧다운"
+        },
+        {
+          "k": "원인",
+          "v": "에너지난"
+        }
+      ],
+      "alt": "이란, 한 달 새 세 번째 전국적 셧다운 단행",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "배경",
+          "d": "미국의 강화된 제재 속에서 심각한 전력 부족과 가스 위기가 겹쳤습니다 (CBS 뉴스·폭스 뉴스)."
+        },
+        {
+          "t": "피해",
+          "d": "잦은 정전과 치솟는 물가로 인해 이란 주민들이 큰 고통을 겪고 있습니다 (가디언)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이란 정부의 전국적 셧다운 명령 (BBC·폭스 뉴스)",
+        "한 달 내 세 번째 전국 휴업 조치 (BBC)",
+        "에너지 부족 및 제재 강화가 원인 (CBS 뉴스)"
+      ],
+      "unconfirmed": [
+        "셧다운 종료 시점",
+        "일반 산업 시설에 미치는 구체적 경제적 타격 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "CBS News",
+        "Fox News",
+        "The Guardian",
+        "2026.12.23 01:24 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이란 정부가 심각한 에너지 위기로 한 달 만에 세 번째 전국 셧다운을 단행했습니다\n\n· 미국의 제재가 강화되는 가운데 전력 부족과 가스 위기가 겹친 결과입니다 (CBS 뉴스·폭스 뉴스)\n· 잦은 정전과 치솟는 물가로 인해 현지 주민들이 큰 고통을 겪고 있습니다 (가디언)\n\n출처: BBC·가디언·폭스 뉴스·CBS 뉴스·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란이 한 달 만에 세 번째로 전국적인 셧다운을 단행했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC 등 주요 외신은 심각한 에너지 부족과 가스 위기로 이란 정부가 이 같은 조치를 내렸다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "미국의 강화된 제재 속에서 전력난과 치솟는 물가가 겹쳤습니다.",
+      "card": "points"
+    },
+    {
+      "text": "잦은 정전으로 인해 현지 주민들은 큰 불편을 겪고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 에너지 위기가 언제까지 이어질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이란의 거듭된 경제난, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "이란 경제난"
+    }
+  ],
+  "hook": "한 달 만에 또...\n[[이란]]이 문을 닫은 이유",
+  "broll": [
+    "power plant city",
+    "city skyline night"
+  ],
+  "place_en": "Tehran, Iran"
+}

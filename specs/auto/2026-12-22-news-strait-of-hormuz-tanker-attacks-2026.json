@@ -1,0 +1,154 @@
+{
+  "slug": "2026-12-22-news-strait-of-hormuz-tanker-attacks-2026",
+  "topic": "걸프해역서 유조선 잇따라 피격 인도 선원 탑승 확인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 23:38 KST",
+  "source": "Reuters·The Hindu·BusinessLine 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ",
+    "related": [
+      [
+        "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+        "Reuters"
+      ],
+      [
+        "Projectile strikes LPG tanker with 5 Indian seafarers in Strait of Hormuz, no injuries reported",
+        "Telegraph India"
+      ],
+      [
+        "Sonowal says three ships with Indian seafarers hit by projectiles in West Asia",
+        "ThePrint"
+      ],
+      [
+        "Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq",
+        "The Hindu"
+      ],
+      [
+        "Two ships carrying 40 Indian seafarers targeted in attacks; all safe: Sonowal",
+        "BusinessLine"
+      ]
+    ],
+    "event_key": "strait_of_hormuz_tanker_attacks_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "걸프해역서 유조선 잇따라 피격\n[[인도 선원]] 탑승 확인",
+      "sub": "인도 정부는 승선원 전원 안전을 확인했다고 밝혔습니다",
+      "chips": [
+        {
+          "k": "탑승",
+          "v": "인도 선원"
+        },
+        {
+          "k": "피해",
+          "v": "인명 피해 없음"
+        }
+      ],
+      "alt": "걸프해역서 유조선 잇따라 피격 인도 선원 탑승 확인",
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "아랍에미리트"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아랍에미리트\n호르무즈 해협",
+      "video_only": true,
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "호르무즈 해협"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "피격 선박",
+          "d": "인도 선원들이 탑승한 선박 여러 척이 투사체 공격을 받았습니다 (더힌두·더프린트)."
+        },
+        {
+          "t": "정부 입장",
+          "d": "인도 정부는 관련 선박에 탄 승선원들이 모두 안전한 상태라고 밝혔습니다 (비즈니스라인)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "걸프 해역 및 이라크·UAE 인근 선박 피격 (로이터)",
+        "인도 선원 탑승 선박 대상 공격 발생 (더프린트)",
+        "부상자 없음 (텔레그래프 인디아)"
+      ],
+      "unconfirmed": [
+        "정확한 공격 주체 및 무기 종류",
+        "추가 피해 선박 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BusinessLine",
+        "Reuters",
+        "Telegraph India",
+        "The Hindu",
+        "ThePrint",
+        "2026.12.23 01:20 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 걸프 해역과 이라크 인근서 유조선들이 잇따라 피격됐습니다\n\n· 인도 선원들이 탄 선박 여러 척이 투사체 공격을 받았으나 부상은 없다고 전해졌습니다 (더프린트·텔레그래프 인디아)\n· 인도 정부는 공격받은 선박에 탄 승선원 전원이 안전하다고 밝혔습니다 (비즈니스라인)\n\n출처: 로이터·텔레그래프 인디아·더힌두·더프린트·비즈니스라인 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "걸프 해역과 이라크 인근 해상에서 유조선들이 잇따라 피격당했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "인도 선원들이 탄 선박들이 투사체 공격을 받은 것으로 전해졌습니다.",
+      "card": "map"
+    },
+    {
+      "text": "다행히 현재까지 보고된 인명피해는 없는 것으로 확인됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "인도 정부는 공격을 받은 선박의 승선원 전원이 안전하다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 공격 주체와 사고 경위는 아직 밝혀지지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 중동 해상 물류 위협, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "해상 물류 위협"
+    }
+  ],
+  "hook": "걸프해역서 피격된\n[[유조선]], 무슨 일이?",
+  "broll": [
+    "oil tanker sea",
+    "cargo ship ocean"
+  ],
+  "place_en": "Strait of Hormuz"
+}
