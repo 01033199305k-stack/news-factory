@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "strait_of_hormuz_lng_tanker_attack_2026",
-    "topic": "호르무즈 해협서 LNG 운반선 피격",
-    "slug": "2026-12-02-news-strait-of-hormuz-lng-tanker-attack-2026",
-    "cluster": "CBMimAFBVV95cUxNU3BmTDZXRnhnRGJmNVpWa2R1YVNxcUJUcVhMRUpGeEJmZkZKVGVZekpPNnBCU092VHRzWjB3bXRfWVNGbXV5OHpPZmt5TEpFenFtSUVNeGp6VkRtQ3BfMEFJQlpqbGY5WnIyU0kxUlBaT2Z1MFdINEpFazdkVTVCN1JjTUVnWGUxd3pDZ1dnUWtHeDhhTlM5S9IBngFBVV95cUxOekZIQTM4eGxveGtLc3VZdk8zajU0OFJic0FoVm9xM3M5V1RZOXlSdFlOM2NHclRsdXotVjhYLWhRUjVocWNFTi0wNVgzZDJNOVhOd3pIMWJLbDlnclZRMUVMTGRCNnJZcjMzclp5NnlKLUpsNUdvbTJsS21Fc3dqcGdILTV2TWMxMjVONGIwWWxfT21yQWpacTJBNE1wUQ",
-    "badge": "breaking",
-    "at": 1796224109.601071,
-    "country": "오만",
-    "category": "국제"
-  },
-  {
     "event_key": "new_jersey_shooting_children_officer_2026",
     "topic": "미국 뉴저지서 총격 사건 발생 어린이 2명 포함 4명 사망",
     "slug": "2026-12-03-news-new-jersey-shooting-children-officer-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797930823.6786728,
     "country": "중국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "ukraine_first_domestic_ballistic_missile_strike_russia_2026",
+    "topic": "우크라 자국산 탄도미사일로 러시아 군사시설 첫 타격",
+    "slug": "2026-12-22-news-ukraine-first-domestic-ballistic-missile-strike-russia-2026",
+    "cluster": "CBMiZEFVX3lxTE5qb1NKWUFfNUlVVDJqWGlrTEs5REF3M01UaElXSDFDMGRjMFpWak5KNjlpZTBET2YtX2pRNVRJdktmOHg3RVFpOERoeDlOTHZzejlpOEZUc3YwdVZnR3RFV0tlc3rSAXBBVV95cUxNTnlPN2VzX3J6d1QyOWR2VXZ1MG1rYzF0dU1ocWI2WkJzanNGdVBIYXBpSDFlTjVENk1UMDh1X243M3RWY1ZVNHpMQnN2U1pXRUI4cVRzb0Y0S2k2QWZfSzNLM2JtS0dESnR3OF9vMGtp",
+    "badge": "breaking",
+    "at": 1797938083.8712275,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]
