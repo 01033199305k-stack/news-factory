@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "iran_anzali_port_cargo_ship_sink_2026",
-    "topic": "이란 해상서 화물선 침몰 15명 실종 발생",
-    "slug": "2026-12-02-news-iran-anzali-port-cargo-ship-sink-2026",
-    "cluster": "CBMiakFVX3lxTE5TbHhicFBjRHlRRnJaVDg0WmRHS2wwd2VBcjBwSjAtR3BDZzRBUzVIaDFCbDlzYnJGNUFsWVhMTUxWWUphSHJVR29UVm9nQ2xxSEwtVDcyZjQtdkVYZWRtcFJOT0loZUVZdHc",
-    "badge": "breaking",
-    "at": 1796224095.9836013,
-    "country": "이란",
-    "category": "사고"
-  },
-  {
     "event_key": "strait_of_hormuz_lng_tanker_attack_2026",
     "topic": "호르무즈 해협서 LNG 운반선 피격",
     "slug": "2026-12-02-news-strait-of-hormuz-lng-tanker-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797919589.5208116,
     "country": "루마니아",
     "category": "국제"
+  },
+  {
+    "event_key": "china_satellite_weapon_test_2026",
+    "topic": "중국 위성 미사일 시험 우주 군사 경쟁 가속화",
+    "slug": "2026-12-22-news-china-satellite-weapon-test-2026",
+    "cluster": "CBMixwFBVV95cUxOcDNoelI0NWNLcGx4RUpDTmoybWhnbnBDZTZhdHZLRkcxSXFzcHIwdm1fMmQyajc2QVhCZkJXbHNXWXJIZ0U0QkVwcEljcVRCSklRTHMtZ0JyYmxVUVRweGhzNUtmSy1FNWlUdC1LNzhHay1VQXFSLU1EekdtbjVkbl9VVE84bktINEkxbUtmeWt3bjFTcVkyZy1ua3lNUUI3bXBRQ01iSkhDSGhWMmFZQW0taE9YLVVhWVctWTVPaXZwYU0xMlY0",
+    "badge": "breaking",
+    "at": 1797930823.6786728,
+    "country": "중국",
+    "category": "경제·과학"
   }
 ]
