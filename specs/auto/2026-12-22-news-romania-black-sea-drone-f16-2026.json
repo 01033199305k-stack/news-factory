@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-22-news-romania-black-sea-drone-f16-2026",
+  "topic": "루마니아 영공서 F-16이 드론 격추 루마니아, 흑해 공격 배후로 러시아 지목",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 14:29 KST",
+  "source": "Al Jazeera·CBS News·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj",
+    "related": [
+      [
+        "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+        "Reuters"
+      ],
+      [
+        "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+        "CBS News"
+      ],
+      [
+        "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+        "The Guardian"
+      ],
+      [
+        "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+        "NBC News"
+      ],
+      [
+        "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "romania_black_sea_drone_f16_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "루마니아 영공서 F-16이 드론 격추\n루마니아, 흑해 공격 배후로 [[러시아]] 지목",
+      "sub": "NATO 동맹국들, 루마니아에 대드론 자산 배치",
+      "chips": [
+        {
+          "k": "격추",
+          "v": "F-16"
+        },
+        {
+          "k": "배후",
+          "v": "러시아"
+        }
+      ],
+      "alt": "루마니아 영공서 F-16이 드론 격추 루마니아, 흑해 공격 배후로 러시아 지목",
+      "map": {
+        "lat": 44.4361414,
+        "lon": 26.102684,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "루마니아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "루마니아\n부쿠레슈티",
+      "video_only": true,
+      "map": {
+        "lat": 44.4361414,
+        "lon": 26.102684,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "부쿠레슈티"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "F-16 격추",
+          "d": "루마니아 영공에서 F-16 전투기가 드론을 격추했습니다 (CBS 뉴스)"
+        },
+        {
+          "t": "대드론 자산 배치",
+          "d": "북대서양조약기구 동맹국들이 루마니아에 대드론 자산을 배치했습니다 (로이터)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "F-16 전투기 드론 격추",
+        "루마니아의 러시아 배후 지목",
+        "NATO 동맹국 대드론 자산 배치"
+      ],
+      "unconfirmed": [
+        "흑해 선박 공격 피해 규모 상세 내용"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "CBS News",
+        "NBC News",
+        "Reuters",
+        "The Guardian",
+        "2026.12.22 15:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 루마니아 영공서 F-16이 드론 격추\n루마니아, 흑해 공격 배후로 러시아 지목\n\n· 루마니아 영공에서 F-16 전투기가 드론을 격추했습니다 (CBS 뉴스)\n· 북대서양조약기구 동맹국들이 루마니아에 대드론 자산을 배치했습니다 (로이터)\n· 루마니아 대통령은 흑해 선박 3척에 대한 드론 공격의 배후가 러시아라고 밝혔습니다 (NBC 뉴스)\n\n여러분은 이번 NATO 영공 침범 사태에 대해 어떻게 보십니까?\n\n출처: 로이터·CBS 뉴스·가디언·NBC 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "루마니아 영공에서 F-16 전투기가 드론을 격추했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "루마니아 대통령은 흑해 선박 공격의 배후로 러시아를 지목했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "북대서양조약기구 동맹국들은 루마니아에 대드론 자산을 배치했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "흑해 선박 공격의 정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 사태에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "어떻게 보십니까?"
+    }
+  ],
+  "hook": "루마니아 영공서\n[[드론]] 격추된 이유",
+  "broll": [
+    "fighter jet sky",
+    "military radar screen"
+  ],
+  "place_en": "Bucharest, Romania"
+}
