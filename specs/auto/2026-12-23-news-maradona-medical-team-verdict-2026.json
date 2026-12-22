@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-23-news-maradona-medical-team-verdict-2026",
+  "topic": "아르헨티나 법원, 마라도나 의료진 과실치사 유죄 선고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 02:13 KST",
+  "source": "Al Jazeera·BBC·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipwFBVV95cUxNQW4tOGlfRVgyeGpjRDNYRnl2M08yN2wxSWFpVVAyRDY2OWpueFo5ZWYxdTBuTTJlWE5MMElHdHliVlRLNzE0UHN5UFFoZzI5VXNfSjFLNVdheEtuTTRmSnJiZUI2NDBmRU1uQjlQUmtKOEpWRF9LaXZJV0Q5Y0dHWVZVdEo1SkxjbUk1LVNkX0s1M1BhMU1xZ19JTHRVbE1CUmtieldWdw",
+    "related": [
+      [
+        "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+        "The Guardian"
+      ],
+      [
+        "Six members of Maradona's medical team guilty of contributing to his death",
+        "BBC"
+      ],
+      [
+        "Six members of Maradona's medical team convicted of negligent homicide",
+        "RTE.ie"
+      ],
+      [
+        "Doctor jailed for 10 years over Maradona death",
+        "The Telegraph"
+      ],
+      [
+        "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "maradona_medical_team_verdict_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "아르헨티나 법원, 마라도나 [[의료진]]\n과실치사 유죄 선고",
+      "sub": "의료진 6명 유죄 판결",
+      "chips": [
+        {
+          "k": "유죄 선고",
+          "v": "의료진 6명"
+        }
+      ],
+      "alt": "아르헨티나 법원, 마라도나 의료진 과실치사 유죄 선고",
+      "map": {
+        "lat": -34.6095579,
+        "lon": -58.3887904,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "아르헨티나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아르헨티나\n부에노스아이레스",
+      "video_only": true,
+      "map": {
+        "lat": -34.6095579,
+        "lon": -58.3887904,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "부에노스아이레스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "형량",
+          "d": "담당 의사는 징역 10년을 선고받았습니다 (더 텔레그래프)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "마라도나 의료진 6명 유죄",
+        "과실치사 혐의 인정"
+      ],
+      "unconfirmed": [
+        "나머지 의료진의 정확한 형량"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "RTE.ie",
+        "The Guardian",
+        "The Telegraph",
+        "2026.12.23 04:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 아르헨티나 법원, 마라도나 의료진 과실치사 유죄 선고\n\n· 디에고 마라도나의 의료진 6명이 과실치사 혐의로 유죄 판결을 받았습니다 (가디언·BBC·RTE.ie)\n· 담당 의사는 징역 10년을 선고받았습니다 (더 텔레그래프)\n\n출처: 가디언·BBC·RTE.ie·더 텔레그래프 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아르헨티나 법원이 축구 선수 마라도나의 사망에 책임이 있는 의료진에게 유죄를 선고했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언 등 외신은 의료진 6명이 과실치사 혐의로 유죄 판결을 받았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "담당 의사는 징역 10년을 선고받았습니다.",
+      "card": "points"
+    },
+    {
+      "text": "나머지 의료진의 정확한 형량은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "마라도나를 죽음에 이르게 한\n[[의료진]]의 처벌은?",
+  "broll": [
+    "courtroom judge gavel",
+    "argentina flag Buenos Aires"
+  ],
+  "place_en": "Buenos Aires, Argentina"
+}
