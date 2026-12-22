@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "taean_haegwangho_fire_traces_found_2026",
-    "topic": "태안 침몰 어선서 화재 흔적 발견",
-    "slug": "2026-12-02-news-taean-haegwangho-fire-traces-found-2026",
-    "cluster": "CBMiW0FVX3lxTFBFc1NObDNGLTZfVFZpRUlqWVpIZmN6TVMtajJ6S0VtckNGZkduYnRnS1JGN0ZIMDEwWXJ4VkRuNEFyVkRqVzVPVVZjOHZYX3FFcFY5MVR6NDFBWlU",
-    "badge": "breaking",
-    "at": 1796199358.3699548,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "uae_withdraws_sudan_quad",
     "topic": "아랍에미리트, 수단 내전 종식 위한 4개국 중재 그룹에서 탈퇴",
     "slug": "2026-12-02-news-uae-withdraws-sudan-quad",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1797894394.9339619,
     "country": "이라크",
+    "category": "국제"
+  },
+  {
+    "event_key": "iran_kuwait_airbase_attack_2026",
+    "topic": "쿠웨이트 미군 기지 공습 이란 혁명수비대 공격 주장",
+    "slug": "2026-12-22-news-iran-kuwait-airbase-attack-2026",
+    "cluster": "CBMiqwFBVV95cUxNajZmQVpVU3FSYVYwZ1IzSFlCLVZmdFpaUUUtd0V0akZQa1VneUkyY25NRjV4TGZuZEZFd1hRWjZhVks5LTZDcEM4d1pHdTdfTVhzUnc5dUxSWk8wbXQ2QWo2cDJVTkVDbHkyN3dmNV9HUTh3UV9LMDdSVnpfNHg5bzRlUk9wZkJwZkxFZHRXUzViX1JqUzZnYXRqX1NvQzNrZl9jZld1VG5wWUU",
+    "badge": "breaking",
+    "at": 1797905193.6401625,
+    "country": "쿠웨이트",
     "category": "국제"
   }
 ]
