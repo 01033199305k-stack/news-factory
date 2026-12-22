@@ -1,7 +1,7 @@
 [
   {
-    "slug": "2026-12-22-news-iran-kuwait-airbase-attack-2026",
-    "event_ms": 1797899003000,
+    "slug": "2026-12-22-news-poland-russian-sabotage-arrests-2026",
+    "event_ms": 1797902107000,
     "category": "국제",
     "images": [
       "01_cover.png",
@@ -9,12 +9,12 @@
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] 쿠웨이트 미군 기지 공습… 이란 혁명수비대 공격 주장\n\n· 이란 혁명수비대가 쿠웨이트 내 미군이 사용하던 공항 기지를 드론으로 공격했다고 주장했습니다 (NDTV·알자지라)\n· 쿠웨이트 방공망이 적대적인 미사일과 드론 공격에 대응했습니다 (걸프뉴스)\n\n이란의 쿠웨이트 기지 공격 주장에 대해 어떻게 보십니까?\n출처: NDTV·알자지라·걸프뉴스 보도 종합",
+    "text": "[속보] 폴란드에서 러시아 배후의 사보타주 시도 혐의로 4명이 체포됐습니다.\n\n· 이들이 우크라이나군에 물자를 공급하는 창고에 불을 지르려 한 것으로 보고 있습니다 (NBC News·WP).\n· 이번 사건을 러시아군 정보기관 GRU가 계획한 것으로 의심하고 있습니다 (Newsweek).\n\n출처: Al Jazeera·NBC News·WP·Euronews·Newsweek 보도 종합",
     "topic_tag": "해외사건사고",
     "hashtags": [
       "해외사건사고",
       "국제",
-      "쿠웨이트"
+      "폴란드"
     ],
     "uploaded": [
       "01_cover.jpg",
@@ -25,26 +25,51 @@
     ],
     "done": {
       "threads": {
-        "id": "18083475893775034",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DhO8UThgLlz",
+        "id": "18108025001543821",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhPKIPXjmkn",
         "kind": "carousel",
-        "at": 1797905242
-      },
-      "youtube": {
-        "id": "T3nq2c5kNUA",
-        "permalink": "https://youtube.com/shorts/T3nq2c5kNUA",
-        "kind": "shorts",
-        "at": 1797905399
-      },
-      "tiktok": {
-        "id": "7721944887398206728",
-        "permalink": "https://tiktok.com/@jigeum.segye/video/7721944887398206728",
-        "kind": "video",
-        "at": 1797905532
+        "at": 1797912479
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 1
+    },
+    "video": "video.mp4"
+  },
+  {
+    "slug": "2026-12-22-news-us-ban-prediction-markets-war-death-2026",
+    "event_ms": 1797904788000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 하원이 사망이나 전쟁과 같은 사건에 대해 돈을 거는 '예측 시장' 베팅을 금지하는 법안을 통과시켰습니다.\n\n· 전쟁·테러 등에 대한 예측 베팅이 제한될 예정입니다 (Reuters·BBC).\n\n여러분은 이같은 규제에 대해 어떻게 생각하시나요?\n\n출처: BBC·Semafor·Reuters·Utah Public Radio·Forbes 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18002614638016992",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhPKMYbDkQG",
+        "kind": "carousel",
+        "at": 1797912513
+      }
+    },
+    "attempts": {
+      "instagram": 1
     },
     "video": "video.mp4"
   }

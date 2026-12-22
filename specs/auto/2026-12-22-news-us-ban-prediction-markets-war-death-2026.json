@@ -1,0 +1,127 @@
+{
+  "slug": "2026-12-22-news-us-ban-prediction-markets-war-death-2026",
+  "topic": "미국, 사망·전쟁 관련 예측 시장 베팅 금지",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.22 10:59 KST",
+  "source": "BBC·Reuters·Forbes 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5qTXMzODEyWFlTZk9yV1YtV0lTWmNuXzBCXzBYTEltLW8wZmFnUC05VWhZeGMweXdIeW9TdlY5bUtkZFgtQnlfQ2JsMnhOOWdxS2I5NkhNLW5TcTQ",
+    "related": [
+      [
+        "US passes bill to ban prediction market bets on death and war",
+        "BBC"
+      ],
+      [
+        "Exclusive / Gaming industry vs. prediction market clash hits House floor",
+        "Semafor"
+      ],
+      [
+        "US House adopts ban on prediction markets for war and terrorism",
+        "Reuters"
+      ],
+      [
+        "Prediction market users may be banned from betting on death and war",
+        "Utah Public Radio"
+      ],
+      [
+        "White House Push To Fast-Track Death Bets Act Could Have Unintended Consequences In Sports Prediction Markets Fight",
+        "Forbes"
+      ]
+    ],
+    "event_key": "us_ban_prediction_markets_war_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국, 사망·전쟁 관련\n[[예측 시장]] 베팅 금지",
+      "sub": "하원, 관련 법안 통과",
+      "chips": [],
+      "alt": "미국, 사망·전쟁 관련 예측 시장 베팅 금지",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "예측 시장 금지",
+          "d": "미국 하원이 테러나 전쟁, 사망과 관련된 사건을 예측하는 시장에 베팅하는 것을 금지하는 법안을 통과시켰습니다 (Reuters)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 하원 법안 통과",
+        "사망·전쟁 관련 베팅 금지"
+      ],
+      "unconfirmed": [
+        "상원 통과 및 최종 발효 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Forbes",
+        "Reuters",
+        "Semafor",
+        "Utah Public Radio",
+        "2026.12.22 13:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 하원이 사망이나 전쟁과 같은 사건에 대해 돈을 거는 '예측 시장' 베팅을 금지하는 법안을 통과시켰습니다.\n\n· 전쟁·테러 등에 대한 예측 베팅이 제한될 예정입니다 (Reuters·BBC).\n\n여러분은 이같은 규제에 대해 어떻게 생각하시나요?\n\n출처: BBC·Semafor·Reuters·Utah Public Radio·Forbes 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 하원이 사망이나 전쟁과 같은 사건에 돈을 거는 예측 시장 베팅을 금지하는 법안을 통과시켰습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 이번 법안이 전쟁과 테러 등과 관련된 베팅을 제한한다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 이번 결정, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분의 생각은?"
+    }
+  ],
+  "hook": "전쟁에도 베팅을?\n[[예측 시장]] 금지",
+  "broll": [
+    "us capitol building",
+    "stock exchange screen"
+  ],
+  "place_en": "Washington D.C., USA"
+}
