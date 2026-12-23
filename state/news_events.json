@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russia_nuclear_facility_deadly_emergency_2026",
-    "topic": "러시아 핵연구센터서 비상사태 발생",
-    "slug": "2026-12-04-news-russia-nuclear-facility-deadly-emergency-2026",
-    "cluster": "CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw",
-    "badge": "breaking",
-    "at": 1796374306.3038745,
-    "country": "러시아",
-    "category": "사고"
-  },
-  {
     "event_key": "israel_eisenkot_coalition_netanyahu_oust_2026",
     "topic": "이스라엘 연정 절차 합의 네타냐후 퇴출 추진",
     "slug": "2026-12-04-news-israel-eisenkot-coalition-netanyahu-oust-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798049368.20657,
     "country": "중국",
     "category": "사고"
+  },
+  {
+    "event_key": "spacex_starlink_throttled_ukraine_drones_2026",
+    "topic": "스페이스X 우크라 스타링크 제한",
+    "slug": "2026-12-24-news-spacex-starlink-throttled-ukraine-drones-2026",
+    "cluster": "CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw",
+    "badge": "brief",
+    "at": 1798056537.809907,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]

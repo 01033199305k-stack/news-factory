@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-24-news-spacex-starlink-throttled-ukraine-drones-2026",
+  "topic": "스페이스X 우크라 스타링크 제한",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 02:56 KST",
+  "source": "Axios·Bloomberg.com·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw",
+    "related": [
+      [
+        "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+        "CNBC"
+      ],
+      [
+        "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+        "The Guardian"
+      ],
+      [
+        "Democrats target SpaceX in final days of Congress",
+        "Axios"
+      ],
+      [
+        "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+        "WSJ"
+      ],
+      [
+        "SpaceX Offers More Details on Ukraine Starlink Controversy",
+        "Bloomberg.com"
+      ]
+    ],
+    "event_key": "spacex_starlink_throttled_ukraine_drones_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "[[스페이스X]]\n우크라 스타링크 제한",
+      "sub": "무단 드론 운용 포착 후 속도 감속 단행",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "스타링크"
+        },
+        {
+          "k": "조치",
+          "v": "속도 제한"
+        }
+      ],
+      "alt": "스페이스X 우크라 스타링크 제한",
+      "map": {
+        "lat": 49.4871968,
+        "lon": 31.2718321,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나",
+      "video_only": true,
+      "map": {
+        "lat": 49.4871968,
+        "lon": 31.2718321,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "우크라이나"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "비승인 드론 활용 포착",
+          "d": "스페이스X는 우크라이나군이 무단으로 드론 운용에 스타링크를 사용한 정황을 확인했다고 밝혔습니다 (CNBC·WSJ)."
+        },
+        {
+          "t": "통신 속도 감속 단행",
+          "d": "이에 따라 스타링크 위성 인터넷 통신 속도를 제한 조치했다고 공식 인정했습니다 (가디언·블룸버그)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "스페이스X의 스타링크 속도 제한",
+        "우크라군의 비승인 드론 운용 확인"
+      ],
+      "unconfirmed": [
+        "스타링크 정상화 시점",
+        "우크라이나군의 추가 대응"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Axios",
+        "Bloomberg.com",
+        "CNBC",
+        "The Guardian",
+        "WSJ",
+        "2026.12.24 05:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 스페이스X가 우크라이나 내 스타링크 속도를 제한했습니다.\n\n· 스페이스X는 우크라이나군이 무단으로 드론을 운용하는 정황을 다수 포착했다고 발표했습니다 (CNBC·WSJ).\n· 이에 따라 스타링크 위성 인터넷 통신 속도를 감속 조치했다고 공식 밝혔습니다 (가디언·블룸버그).\n\n민간 기업의 통신 제한 조치에 대해 어떻게 생각하십니까?\n\n출처: CNBC·가디언·Axios·WSJ·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "스페이스X가 우크라이나 내 스타링크 위성 인터넷 속도를 제한했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "스페이스X는 우크라이나군이 승인 없이 드론을 운용했다고 CNBC가 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "속도 제한이 언제까지 이어질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "민간 기업의 통신 제한 결정, 여러분은 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "스페이스X가\n[[스타링크]] 막은 이유",
+  "broll": [
+    "satellite antenna communication",
+    "drone technology control"
+  ],
+  "place_en": "Ukraine"
+}
