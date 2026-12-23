@@ -73564,5 +73564,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797980926
+  },
+  {
+    "slug": "2026-12-23-news-nvidia-credit-rating-downgrade-sp-2026",
+    "event_ms": 1797974111000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] S&P, 엔비디아 신용등급 AA-로 한 단계 하향 조정 (로이터·WSJ)\n\n· S&P는 거버넌스 우려와 수출 규제 심사를 신용등급 하향 이유로 밝혔습니다 (로이터·CNBC)\n· 신용등급 강등 여파로 엔비디아 주가는 4% 하락했습니다 (야후 파이낸스)\n\n여러분은 이번 엔비디아의 신용등급 하락이 글로벌 반도체 시장에 어떤 영향을 미칠 것으로 보십니까?\n출처: 로이터·야후 파이낸스·CNBC·WSJ 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18137475736762588",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhRMfKflrtW",
+        "kind": "carousel",
+        "at": 1797980824
+      },
+      "youtube": {
+        "id": "fVjMouFx00Q",
+        "permalink": "https://youtube.com/shorts/fVjMouFx00Q",
+        "kind": "shorts",
+        "at": 1797984475
+      },
+      "tiktok": {
+        "id": "7722284562923310354",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722284562923310354",
+        "kind": "video",
+        "at": 1797984608
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797988135
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797988135
   }
 ]

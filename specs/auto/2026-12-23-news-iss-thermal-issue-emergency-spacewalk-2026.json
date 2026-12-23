@@ -1,0 +1,134 @@
+{
+  "slug": "2026-12-23-news-iss-thermal-issue-emergency-spacewalk-2026",
+  "topic": "국제우주정거장(ISS) 냉각 시스템 고장 NASA, 비상 우주유영 일정 편성",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 08:14 KST",
+  "source": "NPR·Ars Technica·Fox Business 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ",
+    "related": [
+      [
+        "NASA schedules emergency spacewalks for space station due to thermal issue",
+        "Ars Technica"
+      ],
+      [
+        "NASA’s International Space Station reports serious malfunction in a critical component",
+        "Scientific American"
+      ],
+      [
+        "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+        "NASA (.gov)"
+      ],
+      [
+        "NASA working to fix faulty cooling pump on International Space Station",
+        "Fox Business"
+      ],
+      [
+        "NASA works to fix International Space Station cooling system",
+        "NPR"
+      ]
+    ],
+    "event_key": "iss_thermal_issue_emergency_spacewalk_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "국제우주정거장(ISS) 냉각 시스템 고장\nNASA, [[비상 우주유영]] 일정 편성",
+      "sub": "열 문제 해결 및 펌프 모듈 교체 작업 진행 예정",
+      "chips": [],
+      "alt": "국제우주정거장(ISS) 냉각 시스템 고장 NASA, 비상 우주유영 일정 편성",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "핵심 장치 고장",
+          "d": "사이언티픽 아메리칸 등은 우주정거장의 핵심 부품에 심각한 오작동이 발생했다고 보도했습니다."
+        },
+        {
+          "t": "미국 우주유영 커버",
+          "d": "NASA 공식 발표에 따르면 이번 비상 우주유영은 열 문제를 해결하고 펌프 모듈을 교체하기 위해 진행됩니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "NASA의 비상 우주유영 일정 편성 (아르스 테크니카·NASA)",
+        "냉각 시스템 고장 및 펌프 교체 (NPR·폭스 비즈니스)"
+      ],
+      "unconfirmed": [
+        "우주비행사의 구체적인 작업 완료 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Ars Technica",
+        "Fox Business",
+        "NASA (.gov)",
+        "NPR",
+        "Scientific American",
+        "2026.12.23 10:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 국제우주정거장 냉각 시스템 고장… NASA 비상 우주유영 일정 편성 (아르스 테크니카·NASA)\n\n· 우주정거장의 핵심 부품에서 심각한 오작동이 보고됐습니다 (사이언티픽 아메리칸)\n· 이번 비상 우주유영을 통해 열 문제를 해결하고 펌프 모듈을 교체할 예정입니다 (NASA)\n\n출처: 아르스 테크니카·사이언티픽 아메리칸·NASA·폭스 비즈니스·NPR 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "국제우주정거장의 냉각 시스템에 고장이 발생해 NASA가 비상 우주유영 일정을 잡았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사이언티픽 아메리칸은 우주정거장 핵심 부품에 심각한 오작동이 생겼다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "NASA는 열 문제를 해결하기 위해 펌프 모듈을 교체할 것이라고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "우주비행사들의 구체적인 작업 완료 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "국제우주정거장 냉각 고장\nNASA가 내린 [[비상조치]]",
+  "broll": [
+    "international space station orbit",
+    "nasa control room"
+  ],
+  "place_en": "Washington, DC, USA"
+}

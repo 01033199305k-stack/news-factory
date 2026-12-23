@@ -1,7 +1,7 @@
 [
   {
-    "slug": "2026-12-23-news-nvidia-credit-rating-downgrade-sp-2026",
-    "event_ms": 1797974111000,
+    "slug": "2026-12-23-news-iss-thermal-issue-emergency-spacewalk-2026",
+    "event_ms": 1797981284000,
     "category": "경제·과학",
     "images": [
       "01_cover.png",
@@ -9,7 +9,7 @@
       "03_check.png",
       "04_outro.png"
     ],
-    "text": "[속보] S&P, 엔비디아 신용등급 AA-로 한 단계 하향 조정 (로이터·WSJ)\n\n· S&P는 거버넌스 우려와 수출 규제 심사를 신용등급 하향 이유로 밝혔습니다 (로이터·CNBC)\n· 신용등급 강등 여파로 엔비디아 주가는 4% 하락했습니다 (야후 파이낸스)\n\n여러분은 이번 엔비디아의 신용등급 하락이 글로벌 반도체 시장에 어떤 영향을 미칠 것으로 보십니까?\n출처: 로이터·야후 파이낸스·CNBC·WSJ 보도 종합",
+    "text": "[속보] 국제우주정거장 냉각 시스템 고장… NASA 비상 우주유영 일정 편성 (아르스 테크니카·NASA)\n\n· 우주정거장의 핵심 부품에서 심각한 오작동이 보고됐습니다 (사이언티픽 아메리칸)\n· 이번 비상 우주유영을 통해 열 문제를 해결하고 펌프 모듈을 교체할 예정입니다 (NASA)\n\n출처: 아르스 테크니카·사이언티픽 아메리칸·NASA·폭스 비즈니스·NPR 보도 종합",
     "topic_tag": "해외사건사고",
     "hashtags": [
       "해외사건사고",
@@ -25,26 +25,14 @@
     ],
     "done": {
       "threads": {
-        "id": "18137475736762588",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DhRMfKflrtW",
+        "id": "17918490432484282",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhRaN2qFS2l",
         "kind": "carousel",
-        "at": 1797980824
-      },
-      "youtube": {
-        "id": "fVjMouFx00Q",
-        "permalink": "https://youtube.com/shorts/fVjMouFx00Q",
-        "kind": "shorts",
-        "at": 1797984475
-      },
-      "tiktok": {
-        "id": "7722284562923310354",
-        "permalink": "https://tiktok.com/@jigeum.segye/video/7722284562923310354",
-        "kind": "video",
-        "at": 1797984608
+        "at": 1797988023
       }
     },
     "attempts": {
-      "instagram": 2
+      "instagram": 1
     },
     "video": "video.mp4"
   }
