@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "indonesia_papua_riots_death_toll_2026",
-    "topic": "인도네시아 파푸아 소요 최소 62명 사망 보도",
-    "slug": "2026-12-04-news-indonesia-papua-riots-death-toll-2026",
-    "cluster": "CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI",
-    "badge": "breaking",
-    "at": 1796373474.505002,
-    "country": "인도네시아",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "russia_nuclear_facility_deadly_emergency_2026",
     "topic": "러시아 핵연구센터서 비상사태 발생",
     "slug": "2026-12-04-news-russia-nuclear-facility-deadly-emergency-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798048628.604651,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "china_mers_cases_2026",
+    "topic": "중국에서 메르스 감염 확인 사망 1명 발생",
+    "slug": "2026-12-24-news-china-mers-cases-2026",
+    "cluster": "CBMiigFBVV95cUxPV3ExUGxycVB2NjdTTnZkd1JzUFowUnIycFc5ZUtSVG9rR2dWX1FSeHhlUm9YTmFYWDBGOFNnQmN5Vi16dXhsM3I3ME9PM3ZZb1JPdERtbnBHaHVMbFd4aUVLRGsyQ0MtWmpBbkhxNDlWTHozMVJVNUxtcDRUTWQxejJFTnF6amxsNXc",
+    "badge": "breaking",
+    "at": 1798049368.20657,
+    "country": "중국",
+    "category": "사고"
   }
 ]

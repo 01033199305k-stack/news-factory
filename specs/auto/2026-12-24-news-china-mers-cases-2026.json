@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-24-news-china-mers-cases-2026",
+  "topic": "중국에서 메르스 감염 확인 사망 1명 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 00:10 KST",
+  "source": "Axios·BBC·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiigFBVV95cUxPV3ExUGxycVB2NjdTTnZkd1JzUFowUnIycFc5ZUtSVG9rR2dWX1FSeHhlUm9YTmFYWDBGOFNnQmN5Vi16dXhsM3I3ME9PM3ZZb1JPdERtbnBHaHVMbFd4aUVLRGsyQ0MtWmpBbkhxNDlWTHozMVJVNUxtcDRUTWQxejJFTnF6amxsNXc",
+    "related": [
+      [
+        "What to Know About the Mysterious New MERS Cases in China",
+        "The New York Times"
+      ],
+      [
+        "China reports 3 MERS-CoV cases, including 1 death: What to know about the virus and how it spreads",
+        "FOX 8 News"
+      ],
+      [
+        "Source of Mers virus cases in China remains unexplained",
+        "BBC"
+      ],
+      [
+        "A Rare Coronavirus That Causes MERS Has Killed One Person in China, and Its Source Remains Unknown",
+        "Discover Magazine"
+      ],
+      [
+        "A deadly coronavirus has resurfaced in China. Here's what to know",
+        "Axios"
+      ]
+    ],
+    "event_key": "china_mers_cases_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "중국에서 메르스 감염 확인\n사망 [[1명]] 발생",
+      "sub": "중국 당국이 확진 사례와 사망자 공식 발표",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        },
+        {
+          "k": "확진",
+          "v": "3명"
+        }
+      ],
+      "alt": "중국에서 메르스 감염 확인 사망 1명 발생",
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "중국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중국\n베이징",
+      "video_only": true,
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이징"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "확진 규모",
+          "d": "중국에서 총 3건의 메르스 확진 사례가 보고됐습니다 (폭스 8 뉴스)."
+        },
+        {
+          "t": "감염원 조사",
+          "d": "바이러스의 정확한 감염 경로는 아직 밝혀지지 않았습니다 (BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 1명 (폭스 8 뉴스·디스커버 매거진)",
+        "확진 3명 (폭스 8 뉴스)"
+      ],
+      "unconfirmed": [
+        "바이러스 감염원과 유입 경로",
+        "추가 감염자 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Axios",
+        "BBC",
+        "Discover Magazine",
+        "FOX 8 News",
+        "The New York Times",
+        "2026.12.24 03:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 중국서 메르스 감염… 사망 1명·확진 3명 (폭스 8 뉴스)\n\n· 중국에서 총 3건의 메르스 확진 사례가 보고됐습니다 (폭스 8 뉴스)\n· 바이러스의 정확한 감염 경로는 아직 밝혀지지 않았습니다 (BBC)\n\n출처: 뉴욕타임스·BBC·폭스 8 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "중국에서 메르스 바이러스 감염으로 사망자가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "폭스 8 뉴스는 총 3건의 확진 사례 가운데 1명이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "바이러스의 정확한 감염 경로는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "중국에서 발생한\n[[메르스]] 감염",
+  "broll": [
+    "medical laboratory research",
+    "hospital building exterior"
+  ],
+  "place_en": "Beijing, China"
+}

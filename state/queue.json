@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "slug": "2026-12-24-news-china-mers-cases-2026",
+    "event_ms": 1798038600000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 중국서 메르스 감염… 사망 1명·확진 3명 (폭스 8 뉴스)\n\n· 중국에서 총 3건의 메르스 확진 사례가 보고됐습니다 (폭스 8 뉴스)\n· 바이러스의 정확한 감염 경로는 아직 밝혀지지 않았습니다 (BBC)\n\n출처: 뉴욕타임스·BBC·폭스 8 뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "중국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "instagram": {
+        "id": "18119662586466846",
+        "permalink": "https://www.instagram.com/reel/DhTPhZChPrP/",
+        "kind": "reel",
+        "at": 1798049548
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798049558
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798049671
+      }
+    },
+    "attempts": {
+      "threads": 1
+    },
+    "video": "video.mp4"
+  }
+]
