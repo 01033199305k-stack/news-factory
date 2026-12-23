@@ -1,0 +1,131 @@
+{
+  "slug": "2026-12-24-news-us-cdc-mpox-clade-1b-spread-2026",
+  "topic": "미국서 엠폭스 변이 바이러스 확산",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 00:51 KST",
+  "source": "NBC News·The Guardian·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxOTm1jUVk5WnBiaFBhcHR1dVg4bkFJV2txNVFEbzBzLXNta0dzTGw2U3ZmaFBmRUhKeHcxUmVyMHJzeWtFYU1SVUZhdndiN2lGOU5nX0pBUUt1Wjh4THMweFExcW92STdzWG9QSVoyb2pBdlUxV2FrT0ZQSWNiS1h2OFk1NA",
+    "related": [
+      [
+        "Different type of mpox on the rise in US, warns CDC",
+        "The Guardian"
+      ],
+      [
+        "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States",
+        "Centers for Disease Control and Prevention | CDC (.gov)"
+      ],
+      [
+        "CDC issues health alert for mpox as different strain gains foothold in the U.S.",
+        "NBC News"
+      ],
+      [
+        "CDC warns mpox clade 1b is becoming predominant in US",
+        "CIDRAP"
+      ],
+      [
+        "CDC warns of rise in different type of mpox across U.S.",
+        "The Washington Post"
+      ]
+    ],
+    "event_key": "us_cdc_mpox_clade_1b_spread_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "미국서 엠폭스\n변이 바이러스 확산",
+      "sub": "미국 질병통제예방센터가 1b 변이의 미국 내 전파 증가를 경고했습니다",
+      "chips": [],
+      "alt": "미국서 엠폭스 변이 바이러스 확산",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "CDC 건강 경보",
+          "d": "미국 질병통제예방센터는 변형 엠폭스 바이러스 전파 증가에 대해 경보를 발령했습니다 (CDC·NBC)."
+        },
+        {
+          "t": "1b 변이 전파",
+          "d": "1b 변이 바이러스가 미국 내에서 확산하고 있다고 전했습니다 (가디언·워싱턴포스트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 CDC 건강 경보 발령",
+        "엠폭스 1b 변이 전파 증가"
+      ],
+      "unconfirmed": [
+        "정확한 감염자 수",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CIDRAP",
+        "Centers for Disease Control and Prevention | CDC (.gov)",
+        "NBC News",
+        "The Guardian",
+        "The Washington Post",
+        "2026.12.24 02:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 미국서 엠폭스 변이 바이러스 확산 경보가 발령됐습니다.\n\n· 미국 질병통제예방센터(CDC)는 1b 변이 바이러스의 미국 내 전파가 증가하고 있다고 발표했습니다. (CDC·NBC)\n· 보건 당국은 해당 변이가 미국 내에 정착하고 있다며 건강 경보를 발령했습니다. (가디언·워싱턴포스트)\n\n변이 바이러스의 확산세, 어떻게 보십니까?\n\n출처: CDC·가디언·NBC·워싱턴포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국에서 엠폭스 변이 바이러스가 확산하고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미국 질병통제예방센터 CDC는 1b 변이가 미국 내에서 전파되고 있다며 건강 경보를 발령했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 감염자 수와 구체적인 확산 경로는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국서 확산하는\n[[엠폭스]] 변이",
+  "broll": [
+    "laboratory scientist virus",
+    "hospital hallway night"
+  ],
+  "place_en": "Washington, D.C., USA"
+}

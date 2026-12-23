@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "openai_revenue_targets_stocks_slump_2026",
-    "topic": "오픈에이아이, 매출 목표 달성 실패 엔비디아 등 기술주 급락",
-    "slug": "2026-12-04-news-openai-revenue-targets-stocks-slump-2026",
-    "cluster": "CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z",
-    "badge": "breaking",
-    "at": 1796368008.7118382,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "ukraine_drone_strike_russia_azov_port_2026",
     "topic": "우크라이나 드론 공습으로 러시아 아조프 항 피격",
     "slug": "2026-12-04-news-ukraine-drone-strike-russia-azov-port-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798034922.7410395,
     "country": "핀란드",
     "category": "국제"
+  },
+  {
+    "event_key": "us_cdc_mpox_clade_1b_spread_2026",
+    "topic": "미국서 엠폭스 변이 바이러스 확산",
+    "slug": "2026-12-24-news-us-cdc-mpox-clade-1b-spread-2026",
+    "cluster": "CBMigwFBVV95cUxOTm1jUVk5WnBiaFBhcHR1dVg4bkFJV2txNVFEbzBzLXNta0dzTGw2U3ZmaFBmRUhKeHcxUmVyMHJzeWtFYU1SVUZhdndiN2lGOU5nX0pBUUt1Wjh4THMweFExcW92STdzWG9QSVoyb2pBdlUxV2FrT0ZQSWNiS1h2OFk1NA",
+    "badge": "brief",
+    "at": 1798045809.0585854,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
