@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-23-news-us-embassies-middle-east-iran-alert",
+  "topic": "미국 정부, 중동 주재 대사관에 경보 발령",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 16:45 KST",
+  "source": "Euronews·Gulf News·Iran International 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixAFBVV95cUxOcXlJR0VHRTRhYWZHWjFVbm5HSEdmY2x1dFZfdDFDdUFvSXJDdVJYNWt5YnhicFpONkxQYmI3WVBZMVFYaTduLWRCdkMxOUd5ems5WG9QZGpXcXRsczNxWlgxNUNNc1dnRXhoVm9Nc3hqd2VCWHBCT3RScmZrb2tSYVVfN2hOQTMzQmQ4V2JuUkVBTkdNdWs1M2tXRHZpQ3lVV3A1S21VaV9kWF9vclV2Z2NteWM3cW9pWTlEOW1TMU5qMjlB",
+    "related": [
+      [
+        "New Iran attacks, Hormuz clashes intensify as UN announces progress",
+        "Euronews"
+      ],
+      [
+        "Security Alert: Iran – December 22, 2026",
+        "U.S. Virtual Embassy Iran (.gov)"
+      ],
+      [
+        "US embassies in Mideast reissue security alerts warning of possible Iran attacks",
+        "The Times of Israel"
+      ],
+      [
+        "US urges Americans travelling to and from Middle East to prepare contingency plans",
+        "Gulf News"
+      ],
+      [
+        "US warns citizens of potential attacks by Iran and its allies",
+        "Iran International"
+      ]
+    ],
+    "event_key": "us_embassies_middle_east_iran_alert"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 정부,\n중동 주재 대사관에 [[경보]] 발령",
+      "sub": "이란 등의 잠재적 공격 위협에 대비 권고",
+      "chips": [
+        {
+          "k": "경보",
+          "v": "발령"
+        }
+      ],
+      "alt": "미국 정부, 중동 주재 대사관에 경보 발령",
+      "map": {
+        "lat": 39.3014159,
+        "lon": -76.5888477,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n중동",
+      "video_only": true,
+      "map": {
+        "lat": 39.3014159,
+        "lon": -76.5888477,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "중동"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대상 지역",
+          "d": "중동 지역 주재 미국 대사관들이 보안 경보를 재발령했습니다 (The Times of Israel·Gulf News)."
+        },
+        {
+          "t": "대비 권고",
+          "d": "미국 정부는 여행객들에게 비상 계획을 세울 것을 촉구했습니다 (Gulf News·Iran International)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "중동 주재 미국 대사관 보안 경보 재발령",
+        "이란 등의 잠재적 공격 가능성 경고",
+        "여행객 대상 비상 계획 수립 촉구"
+      ],
+      "unconfirmed": [
+        "구체적인 공격 시기와 목표",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Euronews",
+        "Gulf News",
+        "Iran International",
+        "The Times of Israel",
+        "U.S. Virtual Embassy Iran (.gov)",
+        "2026.12.23 18:16 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 정부, 중동 주재 대사관에 보안 경보 발령\n\n· 중동 주재 미국 대사관들이 보안 경보를 재발령했습니다 (The Times of Israel·Gulf News)\n· 미국 정부는 여행객들에게 비상 계획을 세울 것을 촉구했습니다 (Gulf News·Iran International)\n\n이번 중동 지역의 안보 불안 상황을 어떻게 보십니까?\n\n출처: The Times of Israel·Gulf News·Iran International 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 정부가 중동 주재 대사관에 보안 경보를 재발령했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "현지 언론은 이란 등의 잠재적 공격 위협에 대비한 조치라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미국 당국은 여행객들에게 비상 계획을 세울 것을 촉구했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 공격 시기와 목표는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 중동 지역의 안보 불안 상황을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "중동 주재\n[[대사관]]에 내린 경보",
+  "broll": [
+    "embassy building exterior",
+    "middle east city street"
+  ],
+  "place_en": "Middle East"
+}

@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "vietnam_man_rescues_biker_train_tracks",
-    "topic": "철길 위 쓰러진 오토바이 운전자 열차 직전 극적 구조",
-    "slug": "2026-12-03-news-vietnam-man-rescues-biker-train-tracks",
-    "cluster": "CBMi4wFBVV95cUxOT3dDVUtSR2ZweExhdjEzeUhLZlV3WmtsZjhkYXlXSzRwRVJBOUwteTJNTDc4REF1SEJYSDYyVXdKX0hEcmQwdUFRYjVzcFFMOFdQSnpvX2VYMmxRdjZYeDd5VUNhWGJ1SUthSk1fdTIxYnktX0lJTU9helZuQU5jNENUX3E5cnkybjV1OVZsU2pjTDJTbWhvcl9ta2M0UnZMV1ZOYjF1Z3ZUdjhjZVZBZUFGb3p4aVVSTEwydTNheVFTSnRwZ1RzZnJsYkoyNl9QMXM5YnVqdkVNajJuQ3BXYV9EVdIB6wFBVV95cUxOcEhjQUd6Unp1WmZoUExqc2s3dWs0RWxrNjdFbkFiLV9fblFNa21yZFliTnBzUVNkaG5TNWJEV0lvYmJaakJNVEUzc2RqWTd1Qy1oa1dPTzVNLUFhdUNTb3hiWVpxWXBYT2VKdGtRSTNHWkFmQmMyeWJEM2xfbEhVRkMwWDBYVG13RkxuQjktUmY4VDlvVnBiSUc0bGVGdE93QVNLYXpQZjlYOG4wR3RYcmY5a3RFNnlWY1B3b2FFRlV2cVloN0NVbkg2RjZlMFJmX3NYYlZJeDgwZkhsV0pQaVd3WWdHRC02MDNj",
-    "badge": "breaking",
-    "at": 1796314090.4362438,
-    "country": "베트남",
-    "category": "사고"
-  },
-  {
-    "event_key": "campbell_county_dog_attack_two_dead_2026",
-    "topic": "미 캠벨군서 기르던 개 공격으로 2명 사망",
-    "slug": "2026-12-04-news-campbell-county-dog-attack-two-dead-2026",
-    "cluster": "CBMi2AFBVV95cUxONy1objhfbTYyaktoUTlfaG9RSEk1UmVzVU9oMEpvSWUyczFmNm1jWGxkdmVOaXlTMFB6bmd4ZEQ5Y1g3VEg1N2hVcWhsenVndGZxT2FuN2hIMXBYUVN3MHM3UndBU0VoU2NpNUxNc1J2ZDh6Q01zYlBEekxhQlJESk5wbTNNTFBFSnUwUDU4VGJOTEVBdHJvWC1VMWpkemVFUkZ6M2RPNm1obTR6UXBtc2h0ZXhkVk5UbnlWdVVFS1dUMEp1clVhMXdhV251T0lTcy1oV0xpUGI",
-    "badge": "breaking",
-    "at": 1796328463.1913776,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "vatican_abuse_report_2026",
     "topic": "바티칸 아동보호위원회 보고서 가톨릭교회는 가스라이팅 중",
     "slug": "2026-12-04-news-vatican-abuse-report-2026",
@@ -2997,6 +2977,26 @@
     "badge": "breaking",
     "at": 1798009652.9590812,
     "country": "우크라이나",
+    "category": "국제"
+  },
+  {
+    "event_key": "us_embassies_middle_east_iran_alert",
+    "topic": "미국 정부, 중동 주재 대사관에 경보 발령",
+    "slug": "2026-12-23-news-us-embassies-middle-east-iran-alert",
+    "cluster": "CBMixAFBVV95cUxOcXlJR0VHRTRhYWZHWjFVbm5HSEdmY2x1dFZfdDFDdUFvSXJDdVJYNWt5YnhicFpONkxQYmI3WVBZMVFYaTduLWRCdkMxOUd5ems5WG9QZGpXcXRsczNxWlgxNUNNc1dnRXhoVm9Nc3hqd2VCWHBCT3RScmZrb2tSYVVfN2hOQTMzQmQ4V2JuUkVBTkdNdWs1M2tXRHZpQ3lVV3A1S21VaV9kWF9vclV2Z2NteWM3cW9pWTlEOW1TMU5qMjlB",
+    "badge": "breaking",
+    "at": 1798017378.0865786,
+    "country": "미국",
+    "category": "국제"
+  },
+  {
+    "event_key": "lebanon_hezbollah_anti_government_rally",
+    "topic": "레바논 베이루트서 헤즈볼라 반정부 시위",
+    "slug": "2026-12-23-news-lebanon-hezbollah-anti-government-rally",
+    "cluster": "CBMinwFBVV95cUxOVjc3MnJBWDg0QjJfaTFmUFZhYUU4UkduX1lNd1p6YWZTTTZWSzZ1R3h0RTNySkRtZFZNcjdJTjF5TFo0VTJ6SWpQazhnTWRJOTFxMTE1eHlCckh1Q2ZlSlhwRE13NWZ2UTdEeFo5aHByM19rZnRydlNiQnRYQmdKWFcwdE5yV0pMM2NjZXhTWVp4Zi0zQXpzWHJJVmpyemvSAaQBQVVfeXFMT2o4Rk9rcjU5VkRYV0IxVmdwakxGMDhIVnh6VWFsLUx0cEdRREdIZFdDMlI5alRycTJndWpuXy1fMHRBeUxsTGxWdDhyTmtRR1R4WU14ZG5ZeHBoVTVZSmVaNDctb0pmdi1hQTYtbjhuVWdzcnVfdk5hWWNjOExxR1hVZTJ6cW90eVJIQVp2cEhEajdBek1UNGhmcWNZYmJZdE9ROW8",
+    "badge": "breaking",
+    "at": 1798017434.3990188,
+    "country": "레바논",
     "category": "국제"
   }
 ]
