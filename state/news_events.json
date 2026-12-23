@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_drone_strike_russia_azov_port_2026",
-    "topic": "우크라이나 드론 공습으로 러시아 아조프 항 피격",
-    "slug": "2026-12-04-news-ukraine-drone-strike-russia-azov-port-2026",
-    "cluster": "CBMiS0FVX3lxTE9NN0h1OG5PbWhzTnUtRXY0elBySVp1VVRacHMxckx1UFpMR01yNjBRODVqTlZjUlZtMXBxS19ETVBiMGl2elRUbVlVOA",
-    "badge": "breaking",
-    "at": 1796369663.00284,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "indonesia_papua_riots_death_toll_2026",
     "topic": "인도네시아 파푸아 소요 최소 62명 사망 보도",
     "slug": "2026-12-04-news-indonesia-papua-riots-death-toll-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798045809.0585854,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "c1_california_oregon_king_tides_flooding",
+    "topic": "미국 서부 해안가에 킹타이드와 홍수 비상",
+    "slug": "2026-12-24-news-c1-california-oregon-king-tides-flooding",
+    "cluster": "CBMinAFBVV95cUxORmJMQlRLTVY0TGtpd1ViZ3VIdEcwM21SblF4UWJHR0V3YUh0YWJDb0pweFUzeUh2aHh3aDMwMHRZTFlYT05ZWHJoQ2ZCVWVDR0NRWVJ3MmFmRmVHT0lCT1Z6dWxsYmx6VXlDdlhIbGk4VFZFcEtmbmR5d2FIUV81eXpwQXY1Mjc5alBWeTNmbVNQd05veFFmUDNtbnA",
+    "badge": "breaking",
+    "at": 1798048628.604651,
+    "country": "미국",
+    "category": "재난"
   }
 ]

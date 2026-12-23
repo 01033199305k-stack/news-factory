@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-24-news-c1-california-oregon-king-tides-flooding",
+  "topic": "미국 서부 해안가에 킹타이드와 홍수 비상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 02:04 KST",
+  "source": "The Guardian·CalMatters·Orange County Register 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinAFBVV95cUxORmJMQlRLTVY0TGtpd1ViZ3VIdEcwM21SblF4UWJHR0V3YUh0YWJDb0pweFUzeUh2aHh3aDMwMHRZTFlYT05ZWHJoQ2ZCVWVDR0NRWVJ3MmFmRmVHT0lCT1Z6dWxsYmx6VXlDdlhIbGk4VFZFcEtmbmR5d2FIUV81eXpwQXY1Mjc5alBWeTNmbVNQd05veFFmUDNtbnA",
+    "related": [
+      [
+        "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+        "The Guardian"
+      ],
+      [
+        "Oregon coast first responders brace for another, potentially stronger round of king tides this week",
+        "OregonLive.com"
+      ],
+      [
+        "Flooding closes northbound PCH, coastal communities largely spared flooding in build up to king tides",
+        "Orange County Register"
+      ],
+      [
+        "Record king tides are back, and so is San Diego's flooding risk",
+        "cbs8.com"
+      ],
+      [
+        "San Diego braces for record high tides, as El Niño wreaks havoc on the coast",
+        "CalMatters"
+      ]
+    ],
+    "event_key": "c1_california_oregon_king_tides_flooding"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 서부 해안가에\n[[킹타이드]]와 홍수 비상",
+      "sub": "캘리포니아와 오리건 등지에서 높은 조수와 침수 피해 대비",
+      "chips": [
+        {
+          "k": "현상",
+          "v": "킹타이드"
+        }
+      ],
+      "alt": "미국 서부 해안가에 킹타이드와 홍수 비상",
+      "map": {
+        "lat": 36.7014631,
+        "lon": -118.755997,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n캘리포니아",
+      "video_only": true,
+      "map": {
+        "lat": 36.7014631,
+        "lon": -118.755997,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "캘리포니아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "해안가 침수",
+          "d": "일부 도로가 침수로 인해 폐쇄됐다고 현지 매체들이 보도했습니다."
+        },
+        {
+          "t": "대비 태세",
+          "d": "주요 해안 지역 주민들과 구조대가 비상 대응에 나섰습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 서부 해안 킹타이드 발생",
+        "일부 지역 도로 침수 및 폐쇄"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 재산 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CalMatters",
+        "Orange County Register",
+        "OregonLive.com",
+        "The Guardian",
+        "cbs8.com",
+        "2026.12.24 02:56 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 서부 해안가에 킹타이드와 홍수 비상 (가디언·CBS8)\n\n· 캘리포니아와 오리건 등지에서 높은 조수로 인한 침수 위험이 커졌습니다 (오리건라이브)\n· 일부 해안 도로가 침수로 폐쇄됐습니다 (오렌지카운티레지스터)\n\n출처: 가디언·CBS8·오렌지카운티레지스터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 서부 해안가에 높은 조수인 킹타이드로 인한 홍수 비상이 걸렸습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "캘리포니아와 오리건 등지에서 침수 위험이 커지면서 주민들과 구조대가 대비하고 있습니다.",
+      "card": "map"
+    },
+    {
+      "text": "가디언 등 외신은 일부 해안 도로가 침수로 폐쇄됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 재산 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 서부 해안에\n찾아온 [[킹타이드]]",
+  "broll": [
+    "ocean waves coast",
+    "flooded coastal road"
+  ],
+  "place_en": "California, USA"
+}
