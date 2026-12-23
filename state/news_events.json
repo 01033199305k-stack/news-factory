@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ohio_uncounted_ballots_flip_seat",
-    "topic": "미국 오하이오주서 누락된 표 발견으로 민주당 의석 역전",
-    "slug": "2026-12-03-news-ohio-uncounted-ballots-flip-seat",
-    "cluster": "CBMipAFBVV95cUxQRF9CTDNDZWRHaFlvQmxtZ1ZTclJCQTVJeTJvMnBsLTlyM1lYeE5qdE1PSjZLZTBMQV9EWTJWcVNJdl9iNm80dTJpTS1pN1lGbjFJWnpFNGZMREtzM2FJMlBLQ081VWE3Q2U1UWhhZW5NNUpxemFNLV9udkRkMl9KWUVnMEFVWWdZbG0tbGpDS3h2THNjUVNGV3pNbXI4TVZjbEs0atIBqgFBVV95cUxNMVFLcnNfY1lMYWp4cWtZVHo0dHNEeEk5LWJvamxHUkdKZzlyd0h4dzdzVTlubHpnTFdrcGl3WC1DZ2szUGtSZnFVYWM5cHZpU3o3NnE1dm9acEZoOFpYdnpCR00xT0JWc3FvSWdkbDVxM3NxN01PMC01ODhNd2JuWDdjVXR3QUREY2w5eVpvTGxMa2xkUExYbTI2RmNqTTBYSjNBV0lDVHJXZw",
-    "badge": "breaking",
-    "at": 1796306673.4428332,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "vietnam_man_rescues_biker_train_tracks",
     "topic": "철길 위 쓰러진 오토바이 운전자 열차 직전 극적 구조",
     "slug": "2026-12-03-news-vietnam-man-rescues-biker-train-tracks",
@@ -2998,5 +2988,15 @@
     "at": 1798002434.8162408,
     "country": "아프가니스탄",
     "category": "사고"
+  },
+  {
+    "event_key": "russia_attack_kyiv_zaporizhzhia_ceasefire_2026",
+    "topic": "크리스마스 휴전을 앞두고 러시아군이 키이우를 공습했습니다",
+    "slug": "2026-12-23-news-russia-attack-kyiv-zaporizhzhia-ceasefire-2026",
+    "cluster": "CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ",
+    "badge": "breaking",
+    "at": 1798009652.9590812,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]
