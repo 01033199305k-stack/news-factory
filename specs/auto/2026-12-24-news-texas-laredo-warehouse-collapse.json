@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-24-news-texas-laredo-warehouse-collapse",
+  "topic": "미국 텍사스주 창고 붕괴… 사망 3명 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 06:20 KST",
+  "source": "NBC News·KGNS·KOMO 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA",
+    "related": [
+      [
+        "Three dead, two injured in Texas warehouse collapse",
+        "NBC News"
+      ],
+      [
+        "Warehouse collapse north of Laredo, Tx; injuries reported",
+        "KGNS"
+      ],
+      [
+        "Search-and-rescue response underway after warehouse collapse north of Laredo",
+        "Laredo Morning Times"
+      ],
+      [
+        "CAUGHT ON VIDEO: 3 killed, 2 injured in Laredo warehouse collapse",
+        "KOMO"
+      ],
+      [
+        "3 dead, 2 injured after warehouse collapses near Laredo, city says",
+        "KSAT"
+      ]
+    ],
+    "event_key": "texas_laredo_warehouse_collapse"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 텍사스주 창고 붕괴…\n사망 [[3명]] 발생",
+      "sub": "부상자 2명이 발생해 구조 작업이 진행 중입니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "3명"
+        },
+        {
+          "k": "부상",
+          "v": "2명"
+        }
+      ],
+      "alt": "미국 텍사스주 창고 붕괴… 사망 3명 발생",
+      "map": {
+        "lat": 27.5024948,
+        "lon": -99.5061298,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n라레도",
+      "video_only": true,
+      "map": {
+        "lat": 27.5024948,
+        "lon": -99.5061298,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "라레도"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 위치",
+          "d": "미국 텍사스주 라레도 북부 지역의 한 창고에서 건물이 무너졌습니다 (NBC News)."
+        },
+        {
+          "t": "구조 작업",
+          "d": "사고 현장에서는 구조대가 수색 및 구조 작업을 벌이고 있습니다 (Laredo Morning Times)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 3명 (NBC News·KOMO·KSAT)",
+        "부상 2명 (NBC News·KOMO·KSAT)"
+      ],
+      "unconfirmed": [
+        "건물 붕괴 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KGNS",
+        "KOMO",
+        "KSAT",
+        "Laredo Morning Times",
+        "NBC News",
+        "2026.12.24 07:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 텍사스주 창고 붕괴로 사망 3명 발생\n\n· 부상자 2명이 발생해 수색 및 구조 작업 진행 중 (NBC News)\n· 텍사스주 라레도 북부 지역 창고에서 사고 발생 (Laredo Morning Times)\n\n출처: NBC News·KGNS·Laredo Morning Times·KOMO·KSAT 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 텍사스주 라레도 북부에서 창고가 무너져 3명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NBC 뉴스는 부상자 2명이 발생해 수색 작업이 이어지고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 텍사스주 [[창고]]에서\n일어난 일은?",
+  "broll": [
+    "collapsed building rubble",
+    "emergency rescue ambulance"
+  ],
+  "place_en": "Laredo, Texas"
+}

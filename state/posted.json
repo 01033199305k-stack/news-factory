@@ -74371,5 +74371,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798060422
+  },
+  {
+    "slug": "2026-12-24-news-texas-laredo-warehouse-collapse",
+    "event_ms": 1798060800000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 텍사스주 창고 붕괴로 사망 3명 발생\n\n· 부상자 2명이 발생해 수색 및 구조 작업 진행 중 (NBC News)\n· 텍사스주 라레도 북부 지역 창고에서 사고 발생 (Laredo Morning Times)\n\n출처: NBC News·KGNS·Laredo Morning Times·KOMO·KSAT 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18124652974997779",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhTqbQdnSzQ",
+        "kind": "carousel",
+        "at": 1798063630
+      },
+      "instagram": {
+        "id": "18123748871329347",
+        "permalink": "https://www.instagram.com/reel/DhTr8s8hmsk/",
+        "kind": "reel",
+        "at": 1798064450
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798064460
+      },
+      "tiktok": {
+        "id": "7722627934279814408",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722627934279814408",
+        "kind": "video",
+        "at": 1798064582
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798064592
   }
 ]
