@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-23-news-pakistan-airstrikes-afghanistan-deaths",
+  "topic": "파키스탄군 공습으로 아프가니스탄서 사망 12명 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 12:50 KST",
+  "source": "NDTV·The Times of India·Firstpost 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi4AFBVV95cUxOZmZwZXBWRXU1cXprcXpEc1BGai1MbTVPTkF2NTJKREs2TTNPLU5udUl6S2x6V0xISUNlN0N5UWEzd2FPd3VmSEJQWUxGcnVwdXVTM1VKaVpPSTZFY1Z4QnJYa3RpV1FpdHd0ZVFsVWxZMDl4cnd4RjBzQUdTSUZWYndOVk04YnBUNTZ4RkxNb1dsRWRZQ1NOc0xuUG5OcWVvVnMyRTRzNFEyWmFicFVFYk83X0FMVktrbmhYTExrUDJrcWxlUlRWQlphZ1pLeWlrMENMSkJuVjFKdlloTFJ6Tw",
+    "related": [
+      [
+        "12 killed, 20 injured as Pakistan strikes civilian homes in Afghanistan",
+        "The Times of India"
+      ],
+      [
+        "12, Including Children, Killed In New Pak Strikes In Afghanistan: Taliban",
+        "NDTV"
+      ],
+      [
+        "Pakistani airstrikes kill 12 in Afghanistan, Taliban say children and women among victims",
+        "Firstpost"
+      ],
+      [
+        "Fitrat vows retaliation for Pakistani military regime’s airstrikes in Paktika",
+        "Pajhwok Afghan News"
+      ],
+      [
+        "Pakistani strikes kill multiple children, Afghans say",
+        "Gulf News"
+      ]
+    ],
+    "event_key": "pakistan_airstrikes_afghanistan_deaths"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "파키스탄군 공습으로 아프가니스탄서\n[[사망 12명]] 발생",
+      "sub": "어린이와 여성을 포함한 민간인 주택이 타격당했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "12명"
+        }
+      ],
+      "alt": "파키스탄군 공습으로 아프가니스탄서 사망 12명 발생",
+      "map": {
+        "lat": 32.3936231,
+        "lon": 68.7036514,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "아프가니스탄"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아프가니스탄\n파크티카",
+      "video_only": true,
+      "map": {
+        "lat": 32.3936231,
+        "lon": 68.7036514,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "파크티카"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "민간인 피해",
+          "d": "어린이와 여성을 포함한 민간인들이 희생됐다고 아프가니스탄 탈레반 측이 밝혔습니다 (Firstpost·NDTV)"
+        },
+        {
+          "t": "보복 경고",
+          "d": "탈레반 측은 파키스탄 군사정권의 공습에 대해 보복하겠다고 경고했습니다 (Pajhwok Afghan News)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 12명 (The Times of India·NDTV)",
+        "아프간 민간인 주택 타격 (The Times of India)",
+        "탈레반 측의 보복 경고 (Pajhwok Afghan News)"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 수",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Firstpost",
+        "Gulf News",
+        "NDTV",
+        "Pajhwok Afghan News",
+        "The Times of India",
+        "2026.12.23 14:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 파키스탄군 공습으로 아프가니스탄서 사망 12명 발생\n\n· 어린이와 여성을 포함한 민간인들이 희생됐다고 아프가니스탄 탈레반 측이 밝혔습니다 (Firstpost·NDTV)\n· 탈레반 측은 파키스탄 군사정권의 공습에 대해 보복하겠다고 경고했습니다 (Pajhwok Afghan News)\n\n출처: The Times of India·NDTV·Firstpost 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "파키스탄군의 공습으로 아프가니스탄에서 12명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NDTV 등은 어린이와 여성을 포함한 민간인 주택이 타격당했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "탈레반 측은 파키스탄 군사정권의 공습에 대해 보복하겠다고 경고했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "한국인 피해 확인 중"
+    }
+  ],
+  "hook": "파키스탄 공습에\n아프간에서 [[무슨 일이]]?",
+  "broll": [
+    "destroyed village rubble",
+    "smoke rising distance"
+  ],
+  "place_en": "Paktika, Afghanistan"
+}
