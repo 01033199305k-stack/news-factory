@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "mexico_beach_crocodile_attack_2026",
-    "topic": "멕시코 해변 리조트서 악어 습격 사건 발생",
-    "slug": "2026-12-04-news-mexico-beach-crocodile-attack-2026",
-    "cluster": "CBMirAFBVV95cUxOOVF4Qzc5Xzg4VmxOOWpZdVRUbTc4cWtGUk9xNXJHY2pySjl3R2xRRVBOek5lZnpwcXdvaXM1NG9IUzIzZnBsbUxNS3NCNnp6dWdpQ3ZIaDFnd2dfYVZPWXVpSHJybzZyanJacjRHQ0l4UzFWcURQcHBLUmlGSVUxWWNldVFhZGtGbHFmd0RvX3dNZFdBemJFSEEyQzlpV3NMeVJqemlReDBPUml5",
-    "badge": "breaking",
-    "at": 1796356837.360938,
-    "country": "멕시코",
-    "category": "사고"
-  },
-  {
     "event_key": "us_arrests_russian_journalist_moscow_warning_2026",
     "topic": "미국 당국의 러시아 기자 체포에 모스크바 보복 경고",
     "slug": "2026-12-04-news-us-arrests-russian-journalist-moscow-warning-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798024194.5350966,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "peru_andes_mudslide_deaths_2026",
+    "topic": "페루 안데스산맥 인근에서 산사태로 다수 사망",
+    "slug": "2026-12-23-news-peru-andes-mudslide-deaths-2026",
+    "cluster": "CBMiW0FVX3lxTE5YVVJWZG8tSUI5TjlhcDdqOVdTYWpwTE9vQ2s2NDVaOFNURVExZEVheWgyQ2JiSDhILTlQeHJ2cUdmWEpRcVNGdzlpSWs4bGw1ZUFOVmtkNFBMQjQ",
+    "badge": "breaking",
+    "at": 1798031339.8578281,
+    "country": "페루",
+    "category": "재난"
   }
 ]
