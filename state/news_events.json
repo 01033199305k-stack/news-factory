@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_arrests_russian_journalist_moscow_warning_2026",
-    "topic": "미국 당국의 러시아 기자 체포에 모스크바 보복 경고",
-    "slug": "2026-12-04-news-us-arrests-russian-journalist-moscow-warning-2026",
-    "cluster": "CBMijgFBVV95cUxObnlDWXZLbGNPWlFvTG9LUk5TZTVPbE1lRVNJbjc5SEM2TGVKQmJ5TUJySHhoNXI5MVR3czRhdzNRYmJMaDVLWjNnU1kwdVVPUmRqR0V4cG11bDlGWXk3T3V0cnFtZ1o2TjY5Qld0bDVQZFAzaEFPMnpuZWQybnlnaG1nSmNjaUhvdEJvY3B3",
-    "badge": "breaking",
-    "at": 1796356966.674324,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "openai_revenue_targets_stocks_slump_2026",
     "topic": "오픈에이아이, 매출 목표 달성 실패 엔비디아 등 기술주 급락",
     "slug": "2026-12-04-news-openai-revenue-targets-stocks-slump-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798031339.8578281,
     "country": "페루",
     "category": "재난"
+  },
+  {
+    "event_key": "finland_shoots_down_suspected_drone_2026",
+    "topic": "핀란드 전투기 영공서 드론 격추했습니다",
+    "slug": "2026-12-23-news-finland-shoots-down-suspected-drone-2026",
+    "cluster": "CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3",
+    "badge": "breaking",
+    "at": 1798034922.7410395,
+    "country": "핀란드",
+    "category": "국제"
   }
 ]

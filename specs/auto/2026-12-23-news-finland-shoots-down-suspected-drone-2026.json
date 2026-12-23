@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-23-news-finland-shoots-down-suspected-drone-2026",
+  "topic": "핀란드 전투기 영공서 드론 격추했습니다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 21:00 KST",
+  "source": "AP News·Euronews·Yahoo News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3",
+    "related": [
+      [
+        "Finnish fighter jets shoot down suspected drone flying over Finland’s airspace",
+        "AP News"
+      ],
+      [
+        "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
+        "10TV"
+      ],
+      [
+        "The Russia-Ukraine War Continues to Spill Over Their Borders. Finland Has Shot Down a Suspected Drone.",
+        "Yahoo"
+      ],
+      [
+        "Fighter jet opens fire and shoots down 'explosives laden drone' over central Finland",
+        "Daily Mail"
+      ],
+      [
+        "Finland's air force says it shot down suspected drone over central region",
+        "Euronews"
+      ]
+    ],
+    "event_key": "finland_shoots_down_suspected_drone_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "핀란드 전투기 영공서\n[[드론]] 격추했습니다",
+      "sub": "중부 영공 침범 비행체 파괴",
+      "chips": [],
+      "alt": "핀란드 전투기 영공서 드론 격추했습니다",
+      "map": {
+        "lat": 63.2467777,
+        "lon": 25.9209164,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "핀란드"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "핀란드\n핀란드 중부",
+      "video_only": true,
+      "map": {
+        "lat": 63.2467777,
+        "lon": 25.9209164,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "핀란드 중부"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "영공 침범 비행체 격추",
+          "d": "핀란드 공군 전투기가 중부 영공에서 드론으로 의심되는 비행체를 격추했다고 밝혀졌습니다 (AP·유로뉴스)."
+        },
+        {
+          "t": "폭발물 탑재 의혹",
+          "d": "해당 비행체에는 폭발물이 탑재되어 있었던 것으로 의심받고 있습니다 (데일리메일)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "핀란드 공군의 드론 격추",
+        "핀란드 중부 영공 침범"
+      ],
+      "unconfirmed": [
+        "비행체의 정확한 발사 주체",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "10TV",
+        "AP News",
+        "Daily Mail",
+        "Euronews",
+        "Yahoo",
+        "2026.12.23 23:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 핀란드 전투기가 영공서 드론 추정체를 격추했습니다.\n\n· 핀란드 중부 영공을 침범한 비행체에 전투기가 출격했습니다 (AP·유로뉴스)\n· 해당 비행체에는 폭발물이 탑재됐을 가능성이 전해졌습니다 (데일리메일)\n\n이번 영공 침범 대응에 대해 어떻게 생각하십니까?\n\n출처: AP·유로뉴스·데일리메일 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "핀란드 전투기가 영공에서 드론을 격추했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "핀란드 중부 영공을 침범한 비행체에 공군이 대응했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "데일리메일은 해당 비행체에 폭발물이 실렸을 가능성을 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "드론의 정확한 출처와 발사 주체는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 영공 침범 대응, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[핀란드]] 영공서\n무슨 일이?",
+  "broll": [
+    "fighter jet sky",
+    "radar station"
+  ],
+  "place_en": "Finland"
+}
