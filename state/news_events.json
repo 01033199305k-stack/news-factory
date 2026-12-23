@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "vatican_abuse_report_2026",
-    "topic": "바티칸 아동보호위원회 보고서 가톨릭교회는 가스라이팅 중",
-    "slug": "2026-12-04-news-vatican-abuse-report-2026",
-    "cluster": "CBMiqAFBVV95cUxPQzJCT3oyZXI0QUdndE1NakpoUEJ2M2lqMlJTbTlSRzZhdEhNc3JweF9aSURyaHpuc05MbDlEZVJ5TTlmOUNISkNES3ZpSHFyazNNY3ZhS1FUbjc5Yjd4aTVQLXQ4eUtHcDIzZEtnV1NPUnJOeXdkTFZocko5ZTBfZUgzOVlPczFzLU1rY0kwbTUzazloek94VjgxcUR6bUJtNGlGOXNQdjLSAa4BQVVfeXFMTWI5QUZmNVZJR3RrZ1E3MzAxRVRlMWRHbnpiWlE0REJmcFBaVGxsZ3diendIWlUtZVJwTUxnNFhCSHBzVGVMWVpRNWFlZ1pPZHI0VFRFdzJ4ckxYdTRHN1FHSG01TVZfSFVRSTlCd1BwQ19ZWXM5bEExWkNHV2JJcE5RTjJmNjRrRmgwTUdRem95eFNZWl9lT0dXOFRQbi05NmxaSUtrVHJCZEtPSU13",
-    "badge": "breaking",
-    "at": 1796339243.2203434,
-    "country": "바티칸",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "mexico_beach_crocodile_attack_2026",
     "topic": "멕시코 해변 리조트서 악어 습격 사건 발생",
     "slug": "2026-12-04-news-mexico-beach-crocodile-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798017434.3990188,
     "country": "레바논",
     "category": "국제"
+  },
+  {
+    "event_key": "apple_ios_security_update_zero_day_2026",
+    "topic": "애플, 보안 취약점 악용 포착 긴급 iOS 업데이트 단행",
+    "slug": "2026-12-23-news-apple-ios-security-update-zero-day-2026",
+    "cluster": "CBMiywFBVV95cUxPZ1JuNXhqYkpTSGt6WFVsOEo2RFV1Y3R4WHQyajVMTWcwNHh6Uk1KMzhBOTQ0NVBsTVUwTV9rejlBSUJqcnU2N1JXTU8weWdia291cFFOSy1CV29udVNGZkJjS0lEdVEyOU9iYXBpZndXcTZHclQ2aHNPSjlEallmcjJSN05WZnowNDdYVEpTT3g1cGNXUEpzLWdHVnpiQUpVZUJhcjIwWDlxU0VSUHFOYk5tTzhaS2lVN1ZYb3ItOTE2c2hWdzk0X3gyWQ",
+    "badge": "breaking",
+    "at": 1798024194.5350966,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]

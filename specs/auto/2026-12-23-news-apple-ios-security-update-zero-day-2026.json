@@ -1,0 +1,147 @@
+{
+  "slug": "2026-12-23-news-apple-ios-security-update-zero-day-2026",
+  "topic": "애플, 보안 취약점 악용 포착 긴급 iOS 업데이트 단행",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 18:38 KST",
+  "source": "Reuters·Forbes·MacRumors 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiywFBVV95cUxPZ1JuNXhqYkpTSGt6WFVsOEo2RFV1Y3R4WHQyajVMTWcwNHh6Uk1KMzhBOTQ0NVBsTVUwTV9rejlBSUJqcnU2N1JXTU8weWdia291cFFOSy1CV29udVNGZkJjS0lEdVEyOU9iYXBpZndXcTZHclQ2aHNPSjlEallmcjJSN05WZnowNDdYVEpTT3g1cGNXUEpzLWdHVnpiQUpVZUJhcjIwWDlxU0VSUHFOYk5tTzhaS2lVN1ZYb3ItOTE2c2hWdzk0X3gyWQ",
+    "related": [
+      [
+        "iOS 27.3.1: Apple Pushes Unprecedented Pre-Holiday iPhone Update With 3 Key Fixes",
+        "Forbes"
+      ],
+      [
+        "Apple says security flaw exploited in 'extremely sophisticated attack'",
+        "Reuters"
+      ],
+      [
+        "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "The Hacker News"
+      ],
+      [
+        "Apple issues security update to stop \"extremely sophistacted attack\": update now!",
+        "Tom's Guide"
+      ],
+      [
+        "Apple Appears to Have Ended iOS 26 Security Updates for iPhones",
+        "MacRumors"
+      ]
+    ],
+    "event_key": "apple_ios_security_update_zero_day_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "애플, [[보안 취약점]] 악용 포착\n긴급 iOS 업데이트 단행",
+      "sub": "정교한 공격에 악용된 제로데이 취약점 패치",
+      "chips": [
+        {
+          "k": "업데이트",
+          "v": "iOS 27.3.1"
+        }
+      ],
+      "alt": "애플, 보안 취약점 악용 포착 긴급 iOS 업데이트 단행",
+      "map": {
+        "lat": 37.3228934,
+        "lon": -122.0322895,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n쿠퍼티노",
+      "video_only": true,
+      "map": {
+        "lat": 37.3228934,
+        "lon": -122.0322895,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "쿠퍼티노"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "긴급 패치",
+          "d": "애플은 3가지 핵심 수정 사항이 포함된 iOS 27.3.1 긴급 업데이트를 배포했습니다 (포브스·로이터)."
+        },
+        {
+          "t": "공격 악용",
+          "d": "해당 취약점은 매우 정교한 타겟 공격에 악용된 것으로 확인됐습니다 (로이터·더 해커 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "iOS 27.3.1 긴급 업데이트 배포",
+        "제로데이 보안 취약점 악용 확인"
+      ],
+      "unconfirmed": [
+        "구체적인 피해 대상 규모",
+        "공격 배후 세력"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Forbes",
+        "MacRumors",
+        "Reuters",
+        "The Hacker News",
+        "Tom's Guide",
+        "2026.12.23 20:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 애플, 보안 취약점 악용 포착 긴급 iOS 업데이트 단행\n\n· 애플은 3가지 핵심 수정 사항이 포함된 iOS 27.3.1 긴급 업데이트를 배포했습니다 (포브스·로이터)\n· 해당 취약점은 매우 정교한 타겟 공격에 악용된 것으로 확인됐습니다 (로이터·더 해커 뉴스)\n\n여러분은 스마트폰 보안 업데이트, 얼마나 자주 확인하십니까?\n\n출처: 포브스·로이터·더 해커 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "애플이 보안 취약점 악용이 포착되어 긴급 iOS 업데이트를 단행했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신 등은 매우 정교한 공격에 해당 취약점이 악용되었다고 전했습니다.",
+      "card": "points",
+      "screen": "보안 취약점 악용"
+    },
+    {
+      "text": "3가지 핵심 수정 사항이 포함된 iOS 27.3.1 버전이 배포되었습니다.",
+      "card": "points",
+      "screen": "iOS 27.3.1"
+    },
+    {
+      "text": "구체적인 피해 규모와 공격 배후는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 스마트폰 보안 업데이트를 얼마나 자주 확인하십니까?",
+      "card": "ask",
+      "screen": "보안 업데이트 확인?"
+    }
+  ],
+  "hook": "애플이 급하게\n[[아이폰 업데이트]]를\n낸 까닭은?",
+  "broll": [
+    "smartphone screen security",
+    "software update notification"
+  ],
+  "place_en": "Cupertino, California"
+}
