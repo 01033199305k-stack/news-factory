@@ -74424,5 +74424,113 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798064592
+  },
+  {
+    "slug": "2026-12-24-news-iran-chemist-assassination-tehran-2026",
+    "event_ms": 1798059413000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 테헤란 인근서 차량 폭발…화학무기 개발자 사망 2명\n\n· 테헤란 인근에서 차량 폭발로 2명이 숨졌다고 이란 매체들이 보도했습니다 (CNN)\n· 숨진 인물은 이란의 화학무기 개발 프로그램과 연관된 과학자였습니다 (Fox News·Axios)\n· 이번 사건은 표적 암살로 전해졌습니다 (CNN·Al Jazeera)\n\n출처: Fox News·Axios·CNN 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18103168424397538",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhTxUzwkccy",
+        "kind": "carousel",
+        "at": 1798067253
+      },
+      "instagram": {
+        "id": "18119000018118001",
+        "permalink": "https://www.instagram.com/reel/DhTxyRxMKqm/",
+        "kind": "reel",
+        "at": 1798067505
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1798067556
+      },
+      "tiktok": {
+        "id": "7722641332069567764",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722641332069567764",
+        "kind": "video",
+        "at": 1798067692
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798067702
+  },
+  {
+    "slug": "2026-12-24-news-us-china-trade-truce-extension-2026",
+    "event_ms": 1798059915000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국·중국 무역 휴전 6개월 연장 합의\n\n· 미국과 중국이 무역 휴전 기간을 6개월 더 연장하기로 합의했습니다 (CNBC·Axios)\n· 트럼프 행정부의 AI 칩 수출 법안 검토 속에서 결정됐습니다 (CNBC)\n\n의견이 갈리는 이번 미·중 무역 휴전 연장, 여러분은 어떻게 보십니까?\n\n출처: CNBC·Axios·The Washington Post 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18179759980459053",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhTxaIakXb-",
+        "kind": "carousel",
+        "at": 1798067293
+      },
+      "instagram": {
+        "id": "18023921136004266",
+        "permalink": "https://www.instagram.com/reel/DhTx3KVhdbu/",
+        "kind": "reel",
+        "at": 1798067546
+      },
+      "youtube": {
+        "id": "qEmfwa6BCQo",
+        "permalink": "https://youtube.com/shorts/qEmfwa6BCQo",
+        "kind": "shorts",
+        "at": 1798067561
+      },
+      "tiktok": {
+        "id": "7722641943330606388",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722641943330606388",
+        "kind": "video",
+        "at": 1798067824
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798067834
   }
 ]

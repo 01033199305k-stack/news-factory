@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-24-news-us-china-trade-truce-extension-2026",
+  "topic": "미국·중국 무역 휴전 6개월 연장 합의",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 06:05 KST",
+  "source": "Axios·Bloomberg.com·CBS News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ",
+    "related": [
+      [
+        "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "CNBC"
+      ],
+      [
+        "U.S. and China agree to extend trade truce by six months",
+        "Axios"
+      ],
+      [
+        "Trump administration extends China trade truce",
+        "The Washington Post"
+      ],
+      [
+        "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+        "Bloomberg.com"
+      ],
+      [
+        "Trump says U.S. and China agreed to trade truce 6-month extension",
+        "CBS News"
+      ]
+    ],
+    "event_key": "us_china_trade_truce_extension_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국·중국 무역 휴전\n[[6개월]] 연장 합의",
+      "sub": "트럼프 행정부의 AI 칩 수출 법안 검토 속에서 결정되었습니다.",
+      "chips": [
+        {
+          "k": "휴전 연장",
+          "v": "6개월"
+        }
+      ],
+      "alt": "미국·중국 무역 휴전 6개월 연장 합의",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "무역 휴전 연장",
+          "d": "미국과 중국이 무역 휴전 기간을 6개월 더 연장하기로 합의했습니다 (CNBC·Axios)."
+        },
+        {
+          "t": "배경",
+          "d": "트럼프 행정부가 AI 칩 수출 법안을 검토하는 가운데 결정됐습니다 (CNBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미·중 무역 휴전 6개월 연장 (CNBC·Axios)",
+        "트럼프 행정부의 AI 칩 수출 법안 검토 (CNBC)"
+      ],
+      "unconfirmed": [
+        "향후 관세 및 무역 협상 세부 내용"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Axios",
+        "Bloomberg.com",
+        "CBS News",
+        "CNBC",
+        "The Washington Post",
+        "2026.12.24 08:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국·중국 무역 휴전 6개월 연장 합의\n\n· 미국과 중국이 무역 휴전 기간을 6개월 더 연장하기로 합의했습니다 (CNBC·Axios)\n· 트럼프 행정부의 AI 칩 수출 법안 검토 속에서 결정됐습니다 (CNBC)\n\n의견이 갈리는 이번 미·중 무역 휴전 연장, 여러분은 어떻게 보십니까?\n\n출처: CNBC·Axios·The Washington Post 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국과 중국이 무역 휴전 기간을 6개월 더 연장하기로 합의했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC는 트럼프 행정부의 AI 칩 수출 법안 검토 속에서 결정됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 추가 협상 조건은 아직 공개되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 합의가 글로벌 경제에 어떤 영향을 미칠 것으로 보십니까?",
+      "card": "ask",
+      "screen": "글로벌 경제 영향은?"
+    }
+  ],
+  "hook": "미국과 중국이\n[[무역 휴전]]을 연장한 이유",
+  "broll": [
+    "stock exchange screen",
+    "trade cargo port"
+  ],
+  "place_en": "Washington, DC, USA"
+}

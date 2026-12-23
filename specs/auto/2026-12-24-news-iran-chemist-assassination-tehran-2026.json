@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-24-news-iran-chemist-assassination-tehran-2026",
+  "topic": "테헤란 인근서 차량 폭발… 화학무기 개발자 사망 2명",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 05:56 KST",
+  "source": "Al Jazeera·Axios·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiwgFBVV95cUxON1FsZTBBc3VYN2RfYmFCc2dSVF9uYkxjOFNsRzRtdmpqS1V5NzdVYXpiMEt3cUtUcDJnT3lqakFTTWhMQTc4ZWZtN2tCalBTWW5tVkJjb0lmNHZYald5SjhSNGlIeFVQZDQ4bmY2TExNSkNrdG9uaUJ6VV9xMlRYMEl0QnpzVS1hRzN3YnZNOHNlc2JSamhUX2ZmbzZTb1VwakxEQWJMOFBzZlJtOURwdlFRc0ktbmhXaHllMjQ5cmtRZ9IBxwFBVV95cUxOWEtYVVZjNDlpNzJUV196NTkycTFFTVlrMHpDYUNROW5FSjZkbWtwT01iWmtIVzJpdVd6ZDlNcng2ZnpGZV9YRUpCR3llSm9McXNJdXdrMUlJNTZybU8wNlRiTE1ZR1ZtU3RKejRPZDg2N25DUUlISHZCbVp6dDFpbnM1WUVPUU5JMndQdklFOVZKMWJ0Z29rNEZoalZ1VThoVk04dm1vVlQ3VUJ4TVA4NXp1VDk0dFl2YlEzUG9BYUl5bUx1S25r",
+    "related": [
+      [
+        "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+        "Fox News"
+      ],
+      [
+        "Assassinated scientist led Iran's chemical weapons effort, sources say",
+        "Axios"
+      ],
+      [
+        "Iranian chemist’s killing puts suspected chemical weapons program in focus",
+        "Iran International"
+      ],
+      [
+        "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say",
+        "CNN"
+      ],
+      [
+        "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "iran_chemist_assassination_tehran_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "테헤란 인근서 차량 폭발…\n화학무기 개발자 [[사망 2명]]",
+      "sub": "이란 매체는 이번 사건을 표적 암살로 보도했습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        }
+      ],
+      "alt": "테헤란 인근서 차량 폭발… 화학무기 개발자 사망 2명",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "표적 암살",
+          "d": "이란 매체들은 테헤란 인근에서 발생한 차량 폭발이 표적 암살이라고 전했습니다 (CNN)."
+        },
+        {
+          "t": "화학무기 개발",
+          "d": "숨진 인물이 이란의 화학무기 개발 프로그램과 연관된 과학자였다고 외신들이 보도했습니다 (Fox News·Axios)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 2명 (CNN)",
+        "테헤란 인근 차량 폭발 발생",
+        "숨진 인물 화학무기 관련 과학자"
+      ],
+      "unconfirmed": [
+        "폭발 배후 세력",
+        "정확한 사건 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Axios",
+        "CNN",
+        "Fox News",
+        "Iran International",
+        "2026.12.24 08:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 테헤란 인근서 차량 폭발…화학무기 개발자 사망 2명\n\n· 테헤란 인근에서 차량 폭발로 2명이 숨졌다고 이란 매체들이 보도했습니다 (CNN)\n· 숨진 인물은 이란의 화학무기 개발 프로그램과 연관된 과학자였습니다 (Fox News·Axios)\n· 이번 사건은 표적 암살로 전해졌습니다 (CNN·Al Jazeera)\n\n출처: Fox News·Axios·CNN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "테헤란 인근에서 차량 폭발이 발생해 2명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN은 이번 사건이 표적 암살이라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "숨진 인물은 이란의 화학무기 개발 프로그램과 연관된 과학자였습니다.",
+      "card": "points"
+    },
+    {
+      "text": "폭발의 배후 세력은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "테헤란 인근에서\n일어난 [[차량 폭발]]",
+  "broll": [
+    "car explosion street",
+    "tehran street night"
+  ],
+  "place_en": "Tehran, Iran"
+}

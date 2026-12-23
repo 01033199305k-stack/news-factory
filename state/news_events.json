@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "us_texas_deputies_injured_shooting_2026",
-    "topic": "미 텍사스 총격 보안관 4명 부상",
-    "slug": "2026-12-05-news-us-texas-deputies-injured-shooting-2026",
-    "cluster": "CBMingFBVV95cUxObG44ZURxVk8taUtOemJSX3gxRjg3TWZkY1JhQkV5ZzJiYjdNcGxDUF9yYS1RQUljRUdBOXdDcTFzVklaX3YzX1ZwQy12LTRXOGdpeFVoMkhiQXhJLWZQdDJPQ25seDFtNVZQbTBkMXJneXFMdnZ4bUxJXzU3cHp0cmg4SmVCYlFKQ2owX1pnZmZteWFaT2RlX3lsRTF5Zw",
-    "badge": "breaking",
-    "at": 1796413397.8498352,
-    "country": "미국",
-    "category": "총격·테러"
-  },
-  {
-    "event_key": "new_york_measles_second_child_death_2026",
-    "topic": "뉴욕주서 홍역으로 어린이 추가 사망",
-    "slug": "2026-12-05-news-new-york-measles-second-child-death-2026",
-    "cluster": "CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c",
-    "badge": "breaking",
-    "at": 1796413761.6426039,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "fort_hood_shooter_execution_2026",
     "topic": "포트후드 총격범 니달 하산 총살형 집행 앞둬",
     "slug": "2026-12-05-news-fort-hood-shooter-execution-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798063584.2441633,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "iran_chemist_assassination_tehran_2026",
+    "topic": "테헤란 인근서 차량 폭발… 화학무기 개발자 사망 2명",
+    "slug": "2026-12-24-news-iran-chemist-assassination-tehran-2026",
+    "cluster": "CBMiwgFBVV95cUxON1FsZTBBc3VYN2RfYmFCc2dSVF9uYkxjOFNsRzRtdmpqS1V5NzdVYXpiMEt3cUtUcDJnT3lqakFTTWhMQTc4ZWZtN2tCalBTWW5tVkJjb0lmNHZYald5SjhSNGlIeFVQZDQ4bmY2TExNSkNrdG9uaUJ6VV9xMlRYMEl0QnpzVS1hRzN3YnZNOHNlc2JSamhUX2ZmbzZTb1VwakxEQWJMOFBzZlJtOURwdlFRc0ktbmhXaHllMjQ5cmtRZ9IBxwFBVV95cUxOWEtYVVZjNDlpNzJUV196NTkycTFFTVlrMHpDYUNROW5FSjZkbWtwT01iWmtIVzJpdVd6ZDlNcng2ZnpGZV9YRUpCR3llSm9McXNJdXdrMUlJNTZybU8wNlRiTE1ZR1ZtU3RKejRPZDg2N25DUUlISHZCbVp6dDFpbnM1WUVPUU5JMndQdklFOVZKMWJ0Z29rNEZoalZ1VThoVk04dm1vVlQ3VUJ4TVA4NXp1VDk0dFl2YlEzUG9BYUl5bUx1S25r",
+    "badge": "breaking",
+    "at": 1798067184.6575768,
+    "country": "이란",
+    "category": "기타 사건"
+  },
+  {
+    "event_key": "us_china_trade_truce_extension_2026",
+    "topic": "미국·중국 무역 휴전 6개월 연장 합의",
+    "slug": "2026-12-24-news-us-china-trade-truce-extension-2026",
+    "cluster": "CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ",
+    "badge": "breaking",
+    "at": 1798067195.4859316,
+    "country": "미국",
+    "category": "국제"
   }
 ]
