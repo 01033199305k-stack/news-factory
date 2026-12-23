@@ -73672,5 +73672,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1797991381
+  },
+  {
+    "slug": "2026-12-23-news-clint-eastwood-death-2026",
+    "event_ms": 1797989794000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 할리우드 전설적 배우 겸 감독 클린트 이스트우드 별세\n\n· 향년 96세의 나이로 세상을 떠났습니다 (뉴욕 타임스·버라이어티)\n· 오스카상 수상 감독이자 배우로 활약했습니다 (버라이어티·NBC 뉴스)\n\n출처: 뉴욕 타임스·버라이어티·NBC 뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18112884835961148",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhRhCYUlmbZ",
+        "kind": "carousel",
+        "at": 1797991601
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1797991684
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1797991796
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1797992326
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1797992326
   }
 ]
