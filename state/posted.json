@@ -73995,5 +73995,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798031481
+  },
+  {
+    "slug": "2026-12-23-news-peru-andes-mudslide-deaths-2026",
+    "event_ms": 1798021131000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 페루 안데스산맥 산사태로 사망자 발생\n\n· 페루 안데스산맥 인근에서 산사태가 발생했습니다 (BBC·CNN)\n· 엘니뇨의 영향으로 차량들이 강으로 휩쓸려 들어갔다고 전했습니다 (알자지라·CNN)\n\n출처: BBC·CNN·유로뉴스·알자지라 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "페루"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18139185262672677",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhSs7NxIPKf",
+        "kind": "carousel",
+        "at": 1798031387
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798035088
+      },
+      "tiktok": {
+        "id": "7722501923215052038",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722501923215052038",
+        "kind": "video",
+        "at": 1798035210
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1798038392
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798038392
   }
 ]
