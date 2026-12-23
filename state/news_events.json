@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "mauritania_migrant_boat_capsise_100_deaths_2026",
-    "topic": "모리타니 해상서 이주민 보트 전복 사망 100명 이상",
-    "slug": "2026-12-03-news-mauritania-migrant-boat-capsise-100-deaths-2026",
-    "cluster": "CBMiW0FVX3lxTFA4QzZrU1NqVUFWQVVwaS1oZFQ1N1ZHYTh3T3dWdTZUQm1CSk5OSGhiV3lxcFdBZk4xY0lDcVVONjMwdFlfTjhhYTZ0ZHNsQXZKUzZsM3ZMWWdaUEE",
-    "badge": "breaking",
-    "at": 1796285956.7587695,
-    "country": "모리타니",
-    "category": "사고"
-  },
-  {
     "event_key": "ai_quantum_cryptography_threat_2026",
     "topic": "AI 기술 급발전 속도에 양자 암호 전환 경고",
     "slug": "2026-12-03-news-ai-quantum-cryptography-threat-2026",
@@ -2998,5 +2988,15 @@
     "at": 1797987974.4612184,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "clint_eastwood_death_2026",
+    "topic": "할리우드 전설적 배우 겸 감독 클린트 이스트우드 별세",
+    "slug": "2026-12-23-news-clint-eastwood-death-2026",
+    "cluster": "CBMidEFVX3lxTFBKdDFoTUdjTUZKc3JsZVUxaXFlbFZYcEJsa3FjOTVYd2FKU2hnU01UeDFacmVVZWg5dldDVm5jRy1mU0dSS1NhYUJXeVgzVVEtaGItNU9YaUdqN2RMVnY1dTlQMUFobFhRVHV6SmVCRURiVDBy",
+    "badge": "breaking",
+    "at": 1797991555.2479246,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]

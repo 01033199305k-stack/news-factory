@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-23-news-clint-eastwood-death-2026",
+  "topic": "할리우드 전설적 배우 겸 감독 클린트 이스트우드 별세",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.23 10:36 KST",
+  "source": "NBC News·The New York Times·Yahoo News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMidEFVX3lxTFBKdDFoTUdjTUZKc3JsZVUxaXFlbFZYcEJsa3FjOTVYd2FKU2hnU01UeDFacmVVZWg5dldDVm5jRy1mU0dSS1NhYUJXeVgzVVEtaGItNU9YaUdqN2RMVnY1dTlQMUFobFhRVHV6SmVCRURiVDBy",
+    "related": [
+      [
+        "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+        "The New York Times"
+      ],
+      [
+        "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
+        "Variety"
+      ],
+      [
+        "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+        "NBC News"
+      ],
+      [
+        "Clint Eastwood, Hollywood Legend and Oscar-Winning Director, Dies at 96",
+        "Yahoo"
+      ],
+      [
+        "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
+        "The Hollywood Reporter"
+      ]
+    ],
+    "event_key": "clint_eastwood_death_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "할리우드 전설적 배우 겸 감독\n[[클린트 이스트우드]] 별세",
+      "sub": "향년 96세의 나이로 세상을 떠났습니다",
+      "chips": [
+        {
+          "k": "나이",
+          "v": "96세"
+        }
+      ],
+      "alt": "할리우드 전설적 배우 겸 감독 클린트 이스트우드 별세",
+      "map": {
+        "lat": 34.0980031,
+        "lon": -118.329523,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n할리우드",
+      "video_only": true,
+      "map": {
+        "lat": 34.0980031,
+        "lon": -118.329523,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "할리우드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "아카데미 수상",
+          "d": "오스카상 수상 감독이자 배우로 활약했습니다 (버라이어티·NBC 뉴스)"
+        },
+        {
+          "t": "대표작",
+          "d": "'더티 해리' 등의 작품으로 큰 명성을 얻었습니다 (버라이어티)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 나이 96세 (뉴욕 타임스·버라이어티)",
+        "배우 겸 영화감독 (NBC 뉴스)"
+      ],
+      "unconfirmed": [
+        "장례 절차 및 추모 행사 일정"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "NBC News",
+        "The Hollywood Reporter",
+        "The New York Times",
+        "Variety",
+        "Yahoo",
+        "2026.12.23 11:05 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 할리우드 전설적 배우 겸 감독 클린트 이스트우드 별세\n\n· 향년 96세의 나이로 세상을 떠났습니다 (뉴욕 타임스·버라이어티)\n· 오스카상 수상 감독이자 배우로 활약했습니다 (버라이어티·NBC 뉴스)\n\n출처: 뉴욕 타임스·버라이어티·NBC 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "할리우드의 전설적인 배우이자 감독인 클린트 이스트우드가 별세했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴욕 타임스는 향년 96세로 세상을 떠났다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "고인은 오스카상을 수상한 감독이자 주연 배우로 큰 명성을 얻었습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "할리우드의 전설\n[[클린트 이스트우드]]의 별세",
+  "broll": [
+    "hollywood sign hills",
+    "movie theater marquee"
+  ],
+  "place_en": "Hollywood, Los Angeles, USA"
+}
