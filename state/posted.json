@@ -73832,5 +73832,115 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798021029
+  },
+  {
+    "slug": "2026-12-23-news-us-embassies-middle-east-iran-alert",
+    "event_ms": 1798011905000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 정부, 중동 주재 대사관에 보안 경보 발령\n\n· 중동 주재 미국 대사관들이 보안 경보를 재발령했습니다 (The Times of Israel·Gulf News)\n· 미국 정부는 여행객들에게 비상 계획을 세울 것을 촉구했습니다 (Gulf News·Iran International)\n\n이번 중동 지역의 안보 불안 상황을 어떻게 보십니까?\n\n출처: The Times of Israel·Gulf News·Iran International 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18085820198385560",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhSSa-skbGD",
+        "kind": "carousel",
+        "at": 1798017492
+      },
+      "youtube": {
+        "id": "PZNX5atzyIk",
+        "permalink": "https://youtube.com/shorts/PZNX5atzyIk",
+        "kind": "shorts",
+        "at": 1798020846
+      },
+      "tiktok": {
+        "id": "7722441536968903988",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722441536968903988",
+        "kind": "video",
+        "at": 1798021150
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1798021416
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798021416
+  },
+  {
+    "slug": "2026-12-23-news-lebanon-hezbollah-anti-government-rally",
+    "event_ms": 1798011619000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 레바논 베이루트서 헤즈볼라 반정부 시위 발생\n\n· 헤즈볼라 지지자들이 베이루트의 여러 도로를 차단하고 반정부 시위를 벌였습니다 (Al Jazeera·France 24)\n· 최소 1명이 숨졌습니다 (France 24)\n\n레바논의 정국 혼란 상황을 어떻게 보십니까?\n\n출처: Al Jazeera·France 24 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "레바논"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18057001991822370",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhSSfgoEdc0",
+        "kind": "carousel",
+        "at": 1798017524
+      },
+      "youtube": {
+        "id": "qAjVUBQipUA",
+        "permalink": "https://youtube.com/shorts/qAjVUBQipUA",
+        "kind": "shorts",
+        "at": 1798020886
+      },
+      "tiktok": {
+        "id": "7722442075752402184",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722442075752402184",
+        "kind": "video",
+        "at": 1798021281
+      },
+      "instagram": {
+        "failed": "GET me → 400: Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.",
+        "at": 1798021416
+      }
+    },
+    "attempts": {
+      "instagram": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798021416
   }
 ]
