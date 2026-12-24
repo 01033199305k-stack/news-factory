@@ -74692,5 +74692,111 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798089090
+  },
+  {
+    "slug": "2026-12-24-news-cheongju-mountains-student-death-2026",
+    "event_ms": 1798088152000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 청주 야산에서 10대 여고생이 숨진 채 발견됐습니다\n\n· 실종된 노인을 찾기 위해 수색하던 경찰이 야산에서 시신을 발견했습니다 (경향신문·JTBC)\n· 발견 당시 몸에 흉기에 찔린 상처가 있었던 것으로 전해졌습니다 (MBC·KBS 뉴스)\n\n출처: MBC·경향신문·JTBC·연합뉴스·KBS 뉴스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "기타 사건",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18135879541942934",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhUoVgnHLta",
+        "kind": "carousel",
+        "at": 1798096088
+      },
+      "instagram": {
+        "id": "18422211370089770",
+        "permalink": "https://www.instagram.com/reel/DhUozGIsXn4/",
+        "kind": "reel",
+        "at": 1798096343
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1798096417
+      },
+      "tiktok": {
+        "id": "7722765376924290325",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722765376924290325",
+        "kind": "video",
+        "at": 1798096554
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798096564
+  },
+  {
+    "slug": "2026-12-24-news-gyeongbu-highway-vehicle-fire-rescue-2026",
+    "event_ms": 1798087560000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 경부고속도로에서 차량 화재가 발생해 1명이 중상을 입었습니다\n\n· 50대 운전자가 몰던 SUV 차량이 갓길을 들이받은 뒤 불이 났습니다 (뉴시스·한국안전뉴스)\n· 후미등이 깜박이는 것을 발견한 지나던 운전자가 차 안에서 운전자를 구조했습니다 (KBS 뉴스·매일경제)\n\n출처: KBS 뉴스·매일경제·미주중앙일보·뉴시스·한국안전뉴스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18117089207575333",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhUoZPqHCx-",
+        "kind": "carousel",
+        "at": 1798096129
+      },
+      "instagram": {
+        "id": "17910345522350594",
+        "permalink": "https://www.instagram.com/reel/DhUo6V0B8qs/",
+        "kind": "reel",
+        "at": 1798096407
+      },
+      "youtube": {
+        "id": "3Dmfjyx3CSs",
+        "permalink": "https://youtube.com/shorts/3Dmfjyx3CSs",
+        "kind": "shorts",
+        "at": 1798096423
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798096676
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798096676
   }
 ]
