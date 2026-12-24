@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-25-news-us-chip-export-control-bill-china-2026",
+  "topic": "트럼프, 대중 반도체 수출 규제 법안 서명",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 03:19 KST",
+  "source": "CNN·NBC News·Politico 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY",
+    "related": [
+      [
+        "Trump will sign sweeping export controls bill despite reservations",
+        "NBC News"
+      ],
+      [
+        "Trump says he’ll sign bill restricting export of advanced chips",
+        "CNN"
+      ],
+      [
+        "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns",
+        "WSJ"
+      ],
+      [
+        "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs",
+        "The New York Times"
+      ],
+      [
+        "Congress pressing forward on more chips bills, veto or not",
+        "Politico"
+      ]
+    ],
+    "event_key": "us_chip_export_control_bill_china_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "트럼프, 대중 반도체\n[[수출 규제]] 법안 서명",
+      "sub": "우려 표명에도 불구하고 첨단 칩 수출을 제한하는 법안이 추진됩니다.",
+      "chips": [],
+      "alt": "트럼프, 대중 반도체 수출 규제 법안 서명",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "첨단 반도체 규제",
+          "d": "미국 의회는 중국을 겨냥한 첨단 반도체 수출 제한 법안을 추진하고 있습니다."
+        },
+        {
+          "t": "우려 속 법안 서명",
+          "d": "트럼프 당선인은 일부 우려에도 해당 법안에 서명하겠다는 뜻을 나타냈습니다."
+        },
+        {
+          "t": "중국·유럽 반발",
+          "d": "중국과 유럽 등 주요국은 미국의 추가 규제 움직임에 강력히 반발했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "트럼프의 대중 반도체 수출 규제 법안 서명 방침",
+        "미국 의회의 첨단 칩 수출 제한 법안 추진"
+      ],
+      "unconfirmed": [
+        "법안의 구체적인 최종 발효 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "NBC News",
+        "Politico",
+        "The New York Times",
+        "WSJ",
+        "2026.12.25 05:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 트럼프 미국 대통령 당선인이 대중국 첨단 반도체 수출 규제 법안에 서명하겠다고 밝혔습니다.\n\n· 의회가 추진 중인 첨단 칩 수출 제한 법안에 우려를 표시하면서도 서명 방침을 전했습니다 (NBC·CNN).\n· 중국을 비롯해 유럽과 일본 등은 미국의 추가 규제 움직임에 강력히 반발했습니다 (NYT).\n\n미국의 반도체 수출 규제가 글로벌 기술 시장에 어떤 영향을 미칠 것이라 보십니까?\n\n출처: NBC·CNN·WSJ·NYT·Politico 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "트럼프 당선인이 중국에 대한 첨단 반도체 수출 규제 법안에 서명하겠다고 밝혔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "대중국 제재를 강화하는 법안이 추진되고 있습니다.",
+      "card": "map"
+    },
+    {
+      "text": "NBC 등은 일부 우려에도 불구하고 법안 서명이 진행될 것이라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 규제 항목과 적용 시점은 추가 조율이 필요한 상황입니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 반도체 규제 강화, 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국이 [[반도체]]를\n막아선 이유",
+  "broll": [
+    "semiconductor microchip",
+    "washington dc capitol"
+  ],
+  "place_en": "Washington, D.C., USA"
+}
