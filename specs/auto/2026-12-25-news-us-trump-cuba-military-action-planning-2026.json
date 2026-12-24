@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-25-news-us-trump-cuba-military-action-planning-2026",
+  "topic": "미국, 쿠바 군사 작전 수주 내 결정 방침",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 03:38 KST",
+  "source": "NBC News·The Guardian·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinwFBVV95cUxNVXM1YUFHc1ZrSjlyb09WUUVMYXR5VWxjRW95OVZvdU9qWFNoLVlyS3BGTGgwTV91YUowd3FLWlN4YzlWNU9Ja3ZfampTTGNFc3UzSThXVE8xVFNCak9IcktzS21pM1BWcDB6RzhRZFRXSWhvWS1nYjNJY2NFVkJpZTFrdEFmSURZa0VGQjRLUnE2U3hfWWVWdTdEQm9EZGs",
+    "related": [
+      [
+        "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
+        "NBC News"
+      ],
+      [
+        "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
+        "The Hill"
+      ],
+      [
+        "Trump says he'll decide within weeks on possible Cuba military operations",
+        "Le Monde.fr"
+      ],
+      [
+        "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
+        "The Guardian"
+      ],
+      [
+        "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "us_trump_cuba_military_action_planning_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "미국, [[쿠바 군사 작전]]\n수주 내 결정 방침",
+      "sub": "트럼프, 공습·군사 행동 실행 여부 검토 공식 언급",
+      "chips": [
+        {
+          "k": "결정 시기",
+          "v": "수주 내"
+        }
+      ],
+      "alt": "미국, 쿠바 군사 작전 수주 내 결정 방침",
+      "map": {
+        "lat": 23.135305,
+        "lon": -82.3589631,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "쿠바"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "쿠바\n하바나",
+      "video_only": true,
+      "map": {
+        "lat": 23.135305,
+        "lon": -82.3589631,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "하바나"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "군사 행동 검토",
+          "d": "트럼프 미국 대통령이 쿠바를 겨냥한 군사 작전 실행 여부를 몇 주 안에 결정하겠다고 밝혔습니다 (NBC 뉴스)."
+        },
+        {
+          "t": "공습 계획 수립",
+          "d": "미국 정부가 쿠바에 대한 군사 공습 계획 수립을 강화하고 있는 것으로 전해졌습니다 (뉴욕 타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국의 쿠바 군사 작전 검토",
+        "수주 내 실행 여부 결정 방침"
+      ],
+      "unconfirmed": [
+        "실제 군사 공격 감행 여부",
+        "구체적 작전 대상 및 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Le Monde.fr",
+        "NBC News",
+        "The Guardian",
+        "The Hill",
+        "The New York Times",
+        "2026.12.25 07:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 미국, 쿠바 군사 작전 여부 수주 내 결정 방침\n\n· 도널드 트럼프 미국 대통령이 쿠바를 상대로 한 군사 작전 및 공습 검토 사실을 밝혔습니다 (NBC 뉴스·르몽드)\n· 미국 정부가 쿠바에 대한 군사 공습 계획 수립을 강화하고 있는 것으로 전해졌습니다 (뉴욕 타임스)\n\n미국의 쿠바 군사 작전 검토 방침, 어떻게 보십니까?\n\n출처: NBC 뉴스·뉴욕 타임스·르몽드 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국이 쿠바 군사 작전 여부를 수주 내 결정합니다.",
+      "card": "cover"
+    },
+    {
+      "text": "뉴욕 타임스는 미국이 쿠바 공습 계획 수립을 강화하고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "트럼프 대통령은 몇 주 안에 군사 행동 여부를 정할 것이라고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "실제 군사 공격이 감행될지 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 미국의 이번 결정 방침, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국, [[쿠바 군사 작전]]\n실제 감행할까",
+  "broll": [
+    "pentagon building exterior",
+    "us flag military"
+  ],
+  "place_en": "Havana, Cuba"
+}

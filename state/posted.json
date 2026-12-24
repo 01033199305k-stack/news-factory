@@ -75169,5 +75169,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798143253
+  },
+  {
+    "slug": "2026-12-25-news-us-trump-cuba-military-action-planning-2026",
+    "event_ms": 1798150082634,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 미국, 쿠바 군사 작전 여부 수주 내 결정 방침\n\n· 도널드 트럼프 미국 대통령이 쿠바를 상대로 한 군사 작전 및 공습 검토 사실을 밝혔습니다 (NBC 뉴스·르몽드)\n· 미국 정부가 쿠바에 대한 군사 공습 계획 수립을 강화하고 있는 것으로 전해졌습니다 (뉴욕 타임스)\n\n미국의 쿠바 군사 작전 검토 방침, 어떻게 보십니까?\n\n출처: NBC 뉴스·뉴욕 타임스·르몽드 보도 종합",
+    "topic_tag": "세계뉴스",
+    "hashtags": [
+      "세계뉴스",
+      "국제",
+      "쿠바"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18138877687843586",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhWPajsoC8K",
+        "kind": "carousel",
+        "at": 1798150132
+      },
+      "instagram": {
+        "id": "18135205891923794",
+        "permalink": "https://www.instagram.com/reel/DhWPqDqRnzn/",
+        "kind": "reel",
+        "at": 1798150277
+      },
+      "youtube": {
+        "skipped": "유튜브는 [속보]만 ([정리]는 스레드·인스타·틱톡)",
+        "at": 1798150287
+      },
+      "tiktok": {
+        "id": "7722996662251048193",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722996662251048193",
+        "kind": "video",
+        "at": 1798150409
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798150419
   }
 ]
