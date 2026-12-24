@@ -1,0 +1,153 @@
+{
+  "slug": "2026-12-24-news-strait-of-hormuz-four-tankers-mine-attack-2026",
+  "topic": "호르무즈 해협서 유조선 4척 기뢰 피격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 18:28 KST",
+  "source": "Al Jazeera·BBC·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisgFBVV95cUxNbm9vb3pjeGZtYTlCdlMwSlZ6aHVWcldRTHZSbEVoZ29UZXppQ2NJbHJvbHpXMW5HbEhmTUxDaXpfNWRhekxCWVhiNzROWFAwMWxGTm92b09XN0ttcl9ENUxIb01sQzlmcGhtVGh3NzNiNkhWMEZpR3RnN1AtRXBBTVdyV1lZekt2dlI3cEs5SEpiSE9jV3MzZldjR0M4YllHMGttNTFGbERzaTQ3MXAxMFBB",
+    "related": [
+      [
+        "Four oil tankers hit mines and catch fire in Strait of Hormuz: Iran",
+        "Euronews.com"
+      ],
+      [
+        "Iran war live: 2 crew members missing, 3 injured in tanker attack off Oman",
+        "Al Jazeera"
+      ],
+      [
+        "Live - Iran says tankers hit mines in Hormuz, threatens regional retaliation",
+        "Iran International"
+      ],
+      [
+        "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+        "CNN"
+      ],
+      [
+        "Strait of Hormuz ship attacks reach new weekly record",
+        "BBC"
+      ]
+    ],
+    "event_key": "strait_of_hormuz_four_tankers_mine_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "호르무즈 해협서\n유조선 4척 [[기뢰 피격]]",
+      "sub": "이란 측 발표… 오만 인근 피격으로 선원 실종·부상",
+      "chips": [
+        {
+          "k": "피격 유조선",
+          "v": "4척"
+        },
+        {
+          "k": "실종",
+          "v": "2명"
+        },
+        {
+          "k": "부상",
+          "v": "3명"
+        }
+      ],
+      "alt": "호르무즈 해협서 유조선 4척 기뢰 피격",
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n호르무즈 해협",
+      "video_only": true,
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "호르무즈 해협"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기뢰 부딪혀 화재",
+          "d": "호르무즈 해협에서 유조선 4척이 기뢰에 부딪혀 불이 났다고 이란 측이 밝혔습니다 (유로뉴스)."
+        },
+        {
+          "t": "선원 2명 실종",
+          "d": "오만 인근 해상 피격으로 선원 2명이 실종되고 3명이 다쳤습니다 (알자지라)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "유조선 4척 기뢰 피격 (유로뉴스)",
+        "선원 2명 실종·3명 부상 (알자지라)"
+      ],
+      "unconfirmed": [
+        "정확한 공격 주체",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "CNN",
+        "Euronews.com",
+        "Iran International",
+        "2026.12.24 23:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 호르무즈 해협서 유조선 4척이 기뢰에 피격돼 불이 났습니다.\n\n· 이란 측은 호르무즈 해협에서 유조선 4척이 기뢰에 부딪혀 화재가 발생했다고 밝혔습니다 (유로뉴스)\n· 오만 인근 피격으로 선원 2명이 실종되고 3명이 다쳤습니다 (알자지라)\n\n출처: 유로뉴스·알자지라·CNN·BBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "호르무즈 해협에서 유조선 4척이 기뢰에 피격돼 불이 났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사건은 호르무즈 해협과 오만 인근 해상에서 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "이란 측은 유조선 4척이 기뢰에 부딪혔다고 밝혔으며 알자지라는 선원 2명이 실종되고 3명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 공격 주체와 피해 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 전해지지 않았습니다.",
+      "card": "korea",
+      "screen": "한국인 피해 여부"
+    }
+  ],
+  "hook": "[[호르무즈 해협]]서\n무슨 일이?",
+  "broll": [
+    "oil tanker sea",
+    "ship fire ocean"
+  ],
+  "place_en": "Strait of Hormuz"
+}

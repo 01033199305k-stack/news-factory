@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "iran_britain_us_mediation_request",
-    "topic": "이란, 영국에 미국과의 회담 중재 요청",
-    "slug": "2026-12-05-news-iran-britain-us-mediation-request",
-    "cluster": "CBMilwFBVV95cUxPY2Z3M2dMZkUtakFjQjFrcUtjTTFjeVdLV3pRVVo5ajNZWlpibUNtUFg2NU4wT2FpQjV2b2R2Q0lLR3dvOVdJVmtySEY2WE9ZaVFjWVhEZ3N0NTljelphell3ZjNndXVDeDBBYzg1YkZ3aXdna1ZPT2gtaVotU3RGR0VmbENsbllvOG5nOVRJWkRvR1JGMWdv",
-    "badge": "breaking",
-    "at": 1796421479.5124104,
-    "country": "영국",
-    "category": "국제"
-  },
-  {
     "event_key": "us_f16_crashes_strait_of_hormuz_2026",
     "topic": "호르무즈 해협 인근서 F-16 전투기 추락 조종사는 무사히 구조",
     "slug": "2026-12-05-news-us-f16-crashes-strait-of-hormuz-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798112461.9242973,
     "country": "방글라데시",
     "category": "국제"
+  },
+  {
+    "event_key": "strait_of_hormuz_four_tankers_mine_attack_2026",
+    "topic": "호르무즈 해협서 유조선 4척 기뢰 피격",
+    "slug": "2026-12-24-news-strait-of-hormuz-four-tankers-mine-attack-2026",
+    "cluster": "CBMisgFBVV95cUxNbm9vb3pjeGZtYTlCdlMwSlZ6aHVWcldRTHZSbEVoZ29UZXppQ2NJbHJvbHpXMW5HbEhmTUxDaXpfNWRhekxCWVhiNzROWFAwMWxGTm92b09XN0ttcl9ENUxIb01sQzlmcGhtVGh3NzNiNkhWMEZpR3RnN1AtRXBBTVdyV1lZekt2dlI3cEs5SEpiSE9jV3MzZldjR0M4YllHMGttNTFGbERzaTQ3MXAxMFBB",
+    "badge": "brief",
+    "at": 1798121258.3399608,
+    "country": "이란",
+    "category": "폭발·화재"
   }
 ]
