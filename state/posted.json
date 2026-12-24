@@ -75275,5 +75275,113 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798153952
+  },
+  {
+    "slug": "2026-12-25-news-russia-ukraine-christmas-ceasefile-2026",
+    "event_ms": 1798145762000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 우크라이나와 러시아 휴전 돌입, 푸틴과 젤렌스키 준수 확인\n\n· 푸틴 대통령과 젤렌스키 대통령은 크리스마스 휴전이 대체로 지켜지고 있다고 밝혔습니다 (BBC·스카이뉴스)\n· 젤렌스키 대통령과 유럽 정상들은 휴전 연장을 촉구했습니다 (가디언)\n· 우크라이나와 러시아는 휴전 개시 이후 서로 상대방의 위반을 주장했습니다 (로이터)\n\n출처: BBC·스카이뉴스·가디언·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "우크라이나"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18142397914644212",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhWZOWXkTeT",
+        "kind": "carousel",
+        "at": 1798155271
+      },
+      "instagram": {
+        "id": "18348154285302724",
+        "permalink": "https://www.instagram.com/reel/DhWZsO5RDhx/",
+        "kind": "reel",
+        "at": 1798155537
+      },
+      "youtube": {
+        "id": "uUvdWli5VGE",
+        "permalink": "https://youtube.com/shorts/uUvdWli5VGE",
+        "kind": "shorts",
+        "at": 1798155615
+      },
+      "tiktok": {
+        "id": "7723019613298003220",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723019613298003220",
+        "kind": "video",
+        "at": 1798155748
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798155758
+  },
+  {
+    "slug": "2026-12-25-news-us-christmas-winter-storm-2026",
+    "event_ms": 1798147865000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 동북부 겨울 폭풍 강습, 수많은 항공편 지연\n\n· 크리스마스이브에 수천 편의 미국 항공편이 지연됐습니다 (BBC)\n· 겨울 폭풍이 동북부를 강타해 전력이 끊기고 여행객들이 발이 묶였습니다 (CNN)\n· 폭풍으로 인해 미국 내 여러 지역에 홍수 경보와 강풍 주의보가 내려졌습니다 (BBC·가디언)\n\n출처: BBC·CNN·가디언·뉴욕타임스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17984211369174419",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhWZSRJEWc7",
+        "kind": "carousel",
+        "at": 1798155306
+      },
+      "instagram": {
+        "id": "18185583322437786",
+        "permalink": "https://www.instagram.com/reel/DhWZxWOyARU/",
+        "kind": "reel",
+        "at": 1798155580
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798155625
+      },
+      "tiktok": {
+        "id": "7723020145794288904",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723020145794288904",
+        "kind": "video",
+        "at": 1798155879
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798155889
   }
 ]

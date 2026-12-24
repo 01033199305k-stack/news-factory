@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "busan_subway_arson_attempt_2026",
-    "topic": "달리는 부산 지하철서 방화 시도 발생",
-    "slug": "2026-12-05-news-busan-subway-arson-attempt-2026",
-    "cluster": "CBMiW0FVX3lxTE9kUFRXdy0wV1BROS1xZEl6OVY3NVlPRmN3SzhackFYODEtTXo2RE5yWjYwdUtmMnBBWFFGcE9tMUcxOFBrV2NSTXZwTHF2dF9VbXRWa2NOTHV4cXc",
-    "badge": "breaking",
-    "at": 1796448956.2751749,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
-    "event_key": "sancheong_house_fire_death_2026",
-    "topic": "경남 산청 주택서 화재 발생 60대 거주자 사망",
-    "slug": "2026-12-05-news-sancheong-house-fire-death-2026",
-    "cluster": "CBMid0FVX3lxTFBmTEQ5aVlKQVZVWEJHeVlOUV80ZmZSdGNpUFA0eGNBa3VvMHNicmJrTDV5azN4NkxGT21Bbk01dmRGNU43QzhpWUhHZVdfNWpxLXlxYTNkSERUSFNfSlhfYkxMSTlCcTZIS2ZjdlZYLVAxNjNYUWlj0gF3QVVfeXFMT1hZam9ZODlmN1RBVExoZ3FIUkFCcGFzM0NTS3k3Zl90eElIcF9EdTBRVmZ6Vm8xNkVNNDhiSE9nczVBeXVFSWlvdmlKTFZEU01OMVRMdWtkYVN0UjhMczNpTkItTzNfWGM0eEQ1WGJHbTZ1TzdkMmM",
-    "badge": "breaking",
-    "at": 1796450812.614447,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "ukraine_kyiv_missile_strike_2026",
     "topic": "우크라이나 키이우 미사일 공습 최소 2명 사망",
     "slug": "2026-12-05-news-ukraine-kyiv-missile-strike-2026",
@@ -2997,6 +2977,26 @@
     "badge": "breaking",
     "at": 1798153593.3084228,
     "country": "파라과이",
+    "category": "재난"
+  },
+  {
+    "event_key": "russia_ukraine_christmas_ceasefile_2026",
+    "topic": "우크라이나와 러시아 휴전 돌입 푸틴과 젤렌스키 준수 확인",
+    "slug": "2026-12-25-news-russia-ukraine-christmas-ceasefile-2026",
+    "cluster": "CBMiW0FVX3lxTFBFZ0kxbG5TM3Y1WUFDUks1WHdhcVpPZDNqTkpQSWdRU1laNmtNdFo3VndtMWJ2T1dDWVRTanRra1ZDTGxhZktIbEJ0NXNWYm1heFZpUDVFSVhQMkU",
+    "badge": "breaking",
+    "at": 1798155213.15014,
+    "country": "우크라이나",
+    "category": "국제"
+  },
+  {
+    "event_key": "us_christmas_winter_storm_2026",
+    "topic": "미국 동북부 겨울 폭풍 강습 수많은 항공편 지연",
+    "slug": "2026-12-25-news-us-christmas-winter-storm-2026",
+    "cluster": "CBMiWEFVX3lxTFBkeWxFZHdGSWhfT0kzSkV2d1RzSXBxYjdWMXFHcmFtUE9aUnBuUTZXOGZybFpaRVljSHNqU29aMDhWdnhWbmhrVGdyaC1RTzdaSkZPcGdidW4",
+    "badge": "breaking",
+    "at": 1798155224.228825,
+    "country": "미국",
     "category": "재난"
   }
 ]

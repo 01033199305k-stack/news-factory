@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-25-news-us-christmas-winter-storm-2026",
+  "topic": "미국 동북부 겨울 폭풍 강습 수많은 항공편 지연",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 06:31 KST",
+  "source": "BBC·CNN·The Guardian 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiWEFVX3lxTFBkeWxFZHdGSWhfT0kzSkV2d1RzSXBxYjdWMXFHcmFtUE9aUnBuUTZXOGZybFpaRVljSHNqU29aMDhWdnhWbmhrVGdyaC1RTzdaSkZPcGdidW4",
+    "related": [
+      [
+        "Flood warnings and strong winds in US as storm leaves millions facing travel disruption",
+        "BBC"
+      ],
+      [
+        "Thousands of US flights delayed by Christmas Eve storm",
+        "BBC"
+      ],
+      [
+        "Winter storm wallops the Northeast, wiping out power and stranding holiday travelers nationwide",
+        "CNN"
+      ],
+      [
+        "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+        "The New York Times"
+      ],
+      [
+        "Christmas storm brings snow and rain and threatens US holiday travelers",
+        "The Guardian"
+      ]
+    ],
+    "event_key": "us_christmas_winter_storm_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 동북부 겨울 폭풍 강습\n수많은 [[항공편]] 지연",
+      "sub": "미국 전역에서 전력 중단과 여행객 발이 묶이는 피해가 발생했습니다",
+      "chips": [
+        {
+          "k": "폭풍",
+          "v": "강습"
+        }
+      ],
+      "alt": "미국 동북부 겨울 폭풍 강습 수많은 항공편 지연",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n미국 동북부",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국 동북부"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "항공편 지연",
+          "d": "크리스마스이브에 수천 편의 미국 항공편이 지연됐다고 BBC가 보도했습니다."
+        },
+        {
+          "t": "전력 중단과 여행 차질",
+          "d": "겨울 폭풍이 동북부를 강타해 전력이 끊기고 명절 여행객들이 발이 묶였다고 CNN이 전했습니다."
+        },
+        {
+          "t": "홍수 경보",
+          "d": "폭풍으로 인해 미국 내 여러 지역에 홍수 경보와 강풍 주의보가 내려졌습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 동북부 겨울 폭풍 강습",
+        "항공편 수천 편 지연",
+        "전력 중단 및 여행 차질"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모",
+        "복구 완료 시점",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "The Guardian",
+        "The New York Times",
+        "2026.12.25 08:33 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 동북부 겨울 폭풍 강습, 수많은 항공편 지연\n\n· 크리스마스이브에 수천 편의 미국 항공편이 지연됐습니다 (BBC)\n· 겨울 폭풍이 동북부를 강타해 전력이 끊기고 여행객들이 발이 묶였습니다 (CNN)\n· 폭풍으로 인해 미국 내 여러 지역에 홍수 경보와 강풍 주의보가 내려졌습니다 (BBC·가디언)\n\n출처: BBC·CNN·가디언·뉴욕타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 동북부가 강력한 겨울 폭풍의 직격탄을 맞았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 크리스마스이브에 수천 편의 항공편이 지연됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "CNN은 폭풍으로 전력이 끊기고 명절 여행객들의 발이 묶였다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미국 내 여러 지역에는 홍수 경보와 강풍 주의보가 발령됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 복구 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 동북부를 강습한\n겨울 [[폭풍]]",
+  "broll": [
+    "snow storm winter",
+    "airport terminal people"
+  ],
+  "place_en": "New York, USA"
+}

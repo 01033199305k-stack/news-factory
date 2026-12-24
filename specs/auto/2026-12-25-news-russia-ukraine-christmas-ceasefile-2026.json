@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-25-news-russia-ukraine-christmas-ceasefile-2026",
+  "topic": "우크라이나와 러시아 휴전 돌입 푸틴과 젤렌스키 준수 확인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 05:56 KST",
+  "source": "BBC·Reuters·Sky News 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFBFZ0kxbG5TM3Y1WUFDUks1WHdhcVpPZDNqTkpQSWdRU1laNmtNdFo3VndtMWJ2T1dDWVRTanRra1ZDTGxhZktIbEJ0NXNWYm1heFZpUDVFSVhQMkU",
+    "related": [
+      [
+        "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "BBC"
+      ],
+      [
+        "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "BBC"
+      ],
+      [
+        "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+        "Sky News"
+      ],
+      [
+        "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+        "The Guardian"
+      ],
+      [
+        "Ukraine and Russia trade blame over violations as Christmas truce begins",
+        "Reuters"
+      ]
+    ],
+    "event_key": "russia_ukraine_christmas_ceasefile_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라이나와 러시아 휴전 돌입\n푸틴과 젤렌스키 [[준수]] 확인",
+      "sub": "유럽 정상들과 젤렌스키는 휴전 연장을 촉구했습니다",
+      "chips": [
+        {
+          "k": "휴전",
+          "v": "돌입"
+        }
+      ],
+      "alt": "우크라이나와 러시아 휴전 돌입 푸틴과 젤렌스키 준수 확인",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "휴전 연장 요구",
+          "d": "젤렌스키 대통령과 유럽 정상들은 휴전 연장을 촉구했다고 가디언 등이 보도했습니다."
+        },
+        {
+          "t": "합의 위반 공방",
+          "d": "우크라이나와 러시아는 휴전 개시 이후 서로 상대방의 합의 위반을 주장했다고 로이터가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "크리스마스 휴전 개시",
+        "푸틴과 젤렌스키 휴전 준수 확인"
+      ],
+      "unconfirmed": [
+        "휴전 연장 성사 여부",
+        "정확한 위반 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Reuters",
+        "Sky News",
+        "The Guardian",
+        "2026.12.25 08:33 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라이나와 러시아 휴전 돌입, 푸틴과 젤렌스키 준수 확인\n\n· 푸틴 대통령과 젤렌스키 대통령은 크리스마스 휴전이 대체로 지켜지고 있다고 밝혔습니다 (BBC·스카이뉴스)\n· 젤렌스키 대통령과 유럽 정상들은 휴전 연장을 촉구했습니다 (가디언)\n· 우크라이나와 러시아는 휴전 개시 이후 서로 상대방의 위반을 주장했습니다 (로이터)\n\n출처: BBC·스카이뉴스·가디언·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나와 러시아가 크리스마스 휴전에 돌입했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "푸틴 대통령과 젤렌스키 대통령은 휴전이 대체로 지켜지고 있다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "가디언은 젤렌스키 대통령과 유럽 정상들이 휴전 연장을 촉구했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "로이터는 양측이 휴전 개시 이후 서로 상대방의 합의 위반을 주장했다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "실제 휴전이 연장될지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 휴전 합의가 이어질 것으로 보십니까?",
+      "card": "ask",
+      "screen": "휴전 연장될까?"
+    }
+  ],
+  "hook": "우크라이나와 러시아\n[[휴전]] 돌입",
+  "broll": [
+    "winter snow landscape",
+    "city street winter"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}
