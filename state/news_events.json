@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_f16_crashes_strait_of_hormuz_2026",
-    "topic": "호르무즈 해협 인근서 F-16 전투기 추락 조종사는 무사히 구조",
-    "slug": "2026-12-05-news-us-f16-crashes-strait-of-hormuz-2026",
-    "cluster": "CBMikAFBVV95cUxOQ3huOG1haHdqYXE0cXh3cnllWjRzdVEtaVBRUmVaaWJHYWlfMkt2MThuY3VSV0F2T1I0YjlBYmp2endTYVpGUGh3T1ZWa1hhV09YX2dmQjB2cGpsZG1YaG95UmdrZjM5QVBhaWdteDFTQm4xUWhsVHNSRGdjLWx3QjNMYTh3R09qYTFiQWFMVzI",
-    "badge": "breaking",
-    "at": 1796427834.7722988,
-    "country": "이란",
-    "category": "사고"
-  },
-  {
     "event_key": "nvidia_sec_filing_delay_investigation_2026",
     "topic": "엔비디아, 실적 보고서 제출 연기하고 이해충돌 조사 착수",
     "slug": "2026-12-05-news-nvidia-sec-filing-delay-investigation-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798121258.3399608,
     "country": "이란",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "gulf_of_oman_tanker_attack_missing_sailors_2026",
+    "topic": "오만만서 유조선 피격 선원 2명 실종 발생",
+    "slug": "2026-12-24-news-gulf-of-oman-tanker-attack-missing-sailors-2026",
+    "cluster": "CBMitgFBVV95cUxQN2RBX0pWejRvZ3FEZllZZGdsem02YkxOeDBiN3ZmUnd4a3BPZ2lGeU1GYjllbGEtN2kyT0lXOUgtS2NPZ3BrZ2lmNnZYWWZIVU9PU1hQWlBuV2VXc0dmYTRiNlhyRTFrVEQzckx3WlNZNEh2TkkyckVzZUVIRG1qb3RpYmhVN1RuaGdqNVItWGdXeHRLalh4WlN5RWFJU21oMno2LVZIYWJZQmRUZmo4YXRKbHFzZ9IBvgFBVV95cUxPbmZMcEJnZV9zU2o3OU11NzdSRF8yRGJmNkl6TS04bk1kenFIaFVQdE8zRlhBMzJtNEFWb2E3d19BdkNrNkQyY0RPQXpYd3Q3VjhkNXcxYnRBcE53UG5SdnQtV2IzandZdkVKTjVBZU02MXk2ODBhb3g5RFlGWFRWUm9LZXQxMkYyVThxOTdRTlNVcmhMdTRrQnRQRXYwNlNtMTVrR0o1S0NJUm5HRnM2VXR1Vkl1czdSN2ZTRm9n",
+    "badge": "breaking",
+    "at": 1798128593.0385344,
+    "country": "오만",
+    "category": "사고"
   }
 ]
