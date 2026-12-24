@@ -74849,5 +74849,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798103990
+  },
+  {
+    "slug": "2026-12-24-news-bangladesh-buys-chinese-j10-jets-2026",
+    "event_ms": 1798112461924,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 방글라데시, 중국산 전투기 20대 도입 계약 체결\n\n· 방글라데시 공군이 중국 CATIC과 J-10CE 전투기 20대 도입 정부간 계약을 체결했습니다 (더데일리스타·ANI뉴스)\n· 파키스탄에 이어 방글라데시가 중국산 J-10 전투기를 도입하게 됐습니다 (블룸버그)\n· 구체적인 계약 금액과 기체 인도 일정은 아직 확인되지 않았습니다\n\n남아시아 안보 지형에 어떤 변화를 가져올까요?\n출처: 블룸버그·더데일리스타·ANI뉴스 보도 종합",
+    "topic_tag": "세계뉴스",
+    "hashtags": [
+      "세계뉴스",
+      "국제",
+      "방글라데시"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18293774257290176",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhVHpqVHIIW",
+        "kind": "carousel",
+        "at": 1798112508
+      },
+      "instagram": {
+        "id": "17874083490658578",
+        "permalink": "https://www.instagram.com/reel/DhVH8rIg9Aa/",
+        "kind": "reel",
+        "at": 1798112682
+      },
+      "youtube": {
+        "skipped": "유튜브는 [속보]만 ([정리]는 스레드·인스타·틱톡)",
+        "at": 1798112692
+      },
+      "tiktok": {
+        "id": "7722835222055619858",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722835222055619858",
+        "kind": "video",
+        "at": 1798112814
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798112824
   }
 ]

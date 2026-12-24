@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "minneapolis_police_chief_shot_dead",
-    "topic": "미국 미니애폴리스서 경찰서장 총격 사망",
-    "slug": "2026-12-05-news-minneapolis-police-chief-shot-dead",
-    "cluster": "CBMilAFBVV95cUxPSVFmSDJid0N6TlMydXY1LVA2RGtmYWJOQTFxaHVNeGxweFBRc0RvTDFsTlY5R2kzVGF1SUlZWWxXWHQ2bXRYMVdHQ3RtcDFhbTdmS2xjTUZZYlRUUWdBNmJyaUFLYk1FcDkzQ0RPZW9tQUxkN2hQYmZZdjVzLTdtaUE4ZFIteUI1Q1ZkN1B3c2tSUUw1",
-    "badge": "breaking",
-    "at": 1796421128.3224983,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "iran_britain_us_mediation_request",
     "topic": "이란, 영국에 미국과의 회담 중재 요청",
     "slug": "2026-12-05-news-iran-britain-us-mediation-request",
@@ -2998,5 +2988,15 @@
     "at": 1798103581.1115031,
     "country": "파키스탄",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "bangladesh_buys_chinese_j10_jets_2026",
+    "topic": "방글라데시 공군 중국 전투기 20대 도입",
+    "slug": "2026-12-24-news-bangladesh-buys-chinese-j10-jets-2026",
+    "cluster": "CBMi0gFBVV95cUxNX19vSDFneDEwZHMxMlI4UE1MbWdBV0xvSTZvRmE0N29GaHVBTFI0LUwyZ1VjeTJuN2gtMTkxdGtnY19hakg4a1AzTVo3aWgzS0FWNzUxa19fQ01JRkN5ZWFaREhQZTRlZDdRX2lnZFJmMGZ0R1FucFRfM3hWVXRrVjc1TjFWS0p3X2tYTXJqRENkRVAtdnJMLXdSckVzbjdJa1R3TkI1czJWMTFhclRsT2s5RWtXbXhYaGh2M092eU1jYUNCQ2xRWmVBdnNDcEE1V2fSAdcBQVVfeXFMTWg2dVU3U3I3LWJETXhjNGYtdnhOSTk4cFUxLUVVaHYtbEdGVkR3dlBpZVV5ZDdtNko3dXR2YnNUeG50VUZfc010OVNlQVpvU2hwd1dhTUtFTnZCZHNvaE5pRDhtejczMS14OEhyXzB6NW5BR0FSdDlGa1RiY1FqYVF3OWVYOWtNYnlFQktKQ25yeWhNTnp2ZDBudF9VMng5YUl1MnBGWVpRcGJzUXRtdVk5aENrRWJselBFZS1qaE5qYXBqTjJUN3Zrc240cTM4a19uX3dIcmc",
+    "badge": "brief",
+    "at": 1798112461.9242973,
+    "country": "방글라데시",
+    "category": "국제"
   }
 ]
