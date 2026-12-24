@@ -75063,5 +75063,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798136347
+  },
+  {
+    "slug": "2026-12-25-news-syria-damascus-car-explosion-2026",
+    "event_ms": 1798136354000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 시리아 다마스쿠스에서 차량 폭발로 3명이 숨졌습니다.\n\n· 수도 다마스쿠스서 차량 폭발 발생 (알자지라)\n· 폭발로 3명 사망·7명 부상 (알자지라·야후)\n· 정확한 폭발 원인은 조사 중\n\n출처: 알자지라·타임스오브이스라엘·야후 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "폭발화재",
+      "시리아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17983262445149761",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhV5RaTm-zY",
+        "kind": "carousel",
+        "at": 1798138523
+      },
+      "instagram": {
+        "id": "18000338169027687",
+        "permalink": "https://www.instagram.com/reel/DhV5fWvvngq/",
+        "kind": "reel",
+        "at": 1798138649
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1798138659
+      },
+      "tiktok": {
+        "id": "7722946747235929396",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7722946747235929396",
+        "kind": "video",
+        "at": 1798138781
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798138791
   }
 ]

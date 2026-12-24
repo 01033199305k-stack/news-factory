@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-25-news-syria-damascus-car-explosion-2026",
+  "topic": "시리아 다마스쿠스서 차량 폭발 3명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 03:19 KST",
+  "source": "Al Jazeera·Yahoo News·Anadolu Ajansı 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMingFBVV95cUxQSHBUOGNaUDRCZXdmX0JsbkRzQTBLeEU5TDV5U0VqdXUtd3U2SUhFaXVSTllVU3NubE15S24zM0EyalhvR0lmUWtyVXVqYmVoY3FIbll4dUcwMFIyaVdqNlRvWjJsdmtOMUtFT1ZRUjlzOXhjczVOMTA5RmNGOUhFSUx2RWlPbXgtWTBhenZ4QVVXRUNadVVSbmVQR3RfZ9IBowFBVV95cUxNOHBJTkFFcHluZXpNejl5NE1sYUNLbXR0a3N1UGpvOVQxWkdvQWhjUHk2SFpfTVZ5TXIwT2xFRldWbkZqZVkzMmlQeHI1M0Q5MkpxV2xxZ3BreEZhb3N6b044N2FpR3oyYTZCOU92aUpEQkozYlNJWEpfNXBUYnZfa0ozWVl1b011N2llcnBxTmNKa2NLaUFrdy12ZnRzelNMN2Jr",
+    "related": [
+      [
+        "Three killed, seven injured in car explosion in Syria’s Damascus",
+        "Al Jazeera"
+      ],
+      [
+        "Three dead as Syria security source reports car bomb in Damascus",
+        "The Times of Israel"
+      ],
+      [
+        "Three killed, seven injured in vehicle explosion in Damascus",
+        "Yahoo"
+      ],
+      [
+        "Syria Explosion",
+        "chronicleonline.com"
+      ],
+      [
+        "At least 5 people injured in taxi explosion in Syrian capital Damascus",
+        "Anadolu Ajansı"
+      ]
+    ],
+    "event_key": "syria_damascus_car_explosion_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "시리아 [[다마스쿠스]]서\n차량 폭발 3명 사망",
+      "sub": "수도서 차량 폭발로 7명 부상",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "3명"
+        },
+        {
+          "k": "부상",
+          "v": "7명"
+        }
+      ],
+      "alt": "시리아 다마스쿠스서 차량 폭발 3명 사망",
+      "map": {
+        "lat": 33.5130695,
+        "lon": 36.3095814,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "시리아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "시리아\n다마스쿠스",
+      "video_only": true,
+      "map": {
+        "lat": 33.5130695,
+        "lon": 36.3095814,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "다마스쿠스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "수도 차량 폭발",
+          "d": "시리아 수도 다마스쿠스에서 차량 폭발 사고가 발생했습니다 (알자지라·타임스오브이스라엘)."
+        },
+        {
+          "t": "인명 피해 발생",
+          "d": "이번 폭발로 3명이 숨지고 7명이 다쳤습니다 (알자지라·야후)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "다마스쿠스 차량 폭발 발생",
+        "사망 3명 (알자지라·타임스오브이스라엘)",
+        "부상 7명 (알자지라·야후)"
+      ],
+      "unconfirmed": [
+        "폭발 원인 및 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Anadolu Ajansı",
+        "The Times of Israel",
+        "Yahoo",
+        "chronicleonline.com",
+        "2026.12.25 03:54 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 시리아 다마스쿠스에서 차량 폭발로 3명이 숨졌습니다.\n\n· 수도 다마스쿠스서 차량 폭발 발생 (알자지라)\n· 폭발로 3명 사망·7명 부상 (알자지라·야후)\n· 정확한 폭발 원인은 조사 중\n\n출처: 알자지라·타임스오브이스라엘·야후 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "시리아 수도 다마스쿠스에서 차량 폭발 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라는 폭발로 3명이 숨지고 7명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "폭발 원인과 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[다마스쿠스]]서\n차량 폭발 발생",
+  "broll": [
+    "damaged car street",
+    "police car night"
+  ],
+  "place_en": "Damascus, Syria"
+}
