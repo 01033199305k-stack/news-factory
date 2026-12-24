@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-24-news-singapore-bus-rampage-shooting-2026",
+  "topic": "싱가포르 고속도로서 난동 낸 버스 기사 경찰 총격에 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 13:17 KST",
+  "source": "BBC·The Guardian·The Times of India 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisgFBVV95cUxQUDA1VmJlVjN1cnJZelRGcmsyRHhSUzZrQi0yZmVTZlN1NzczODU4cFlIeUk4VWNQa21PamVTX1NSNTlUc1M5S1pGNUdNWVFrclEwY01NcWFKOFgwLVp0U0dQcEFXSUs0S2lrT2puU0dQcU5hcnA4cktRQWVJdlhsMXdVUkplUjBMZW9jc213WGthSUVZS1hqaGJMR1QtV0JjMXFWLWtucDlVamNxR3dkNDdn",
+    "related": [
+      [
+        "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+        "The Guardian"
+      ],
+      [
+        "Singapore bus driver shot dead by police after dramatic car chase on expressways",
+        "BBC"
+      ],
+      [
+        "'Public safety comes first': Indian bus driver injures 21 in Singapore; shot by police",
+        "The Times of India"
+      ],
+      [
+        "CNA Now: Police 'did what was necessary' to stop bus driver, says Shanmugam, plus other news as it happens",
+        "CNA"
+      ],
+      [
+        "Police stop bus on BKE after multiple accidents; shots fired, driver injured",
+        "The Straits Times"
+      ]
+    ],
+    "event_key": "singapore_bus_rampage_shooting_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "싱가포르 고속도로서 난동 낸 버스 기사\n경찰 총격에 [[사망]]",
+      "sub": "위험 주행으로 부상자 21명 발생",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "21명"
+        },
+        {
+          "k": "대응",
+          "v": "경찰 총격"
+        }
+      ],
+      "alt": "싱가포르 고속도로서 난동 낸 버스 기사 경찰 총격에 사망",
+      "map": {
+        "lat": 1.357107,
+        "lon": 103.8194992,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "싱가포르"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "싱가포르",
+      "video_only": true,
+      "map": {
+        "lat": 1.357107,
+        "lon": 103.8194992,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "싱가포르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "고속도로 난동",
+          "d": "싱가포르 고속도로에서 버스가 난동을 부렸습니다 (가디언·BBC)."
+        },
+        {
+          "t": "인명 피해",
+          "d": "이번 일로 21명이 다쳤습니다 (가디언·BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "버스 기사 사망 (가디언·BBC)",
+        "부상자 21명 발생 (가디언·BBC)",
+        "경찰 총격 대응 (BBC·가디언)"
+      ],
+      "unconfirmed": [
+        "범행 동기 및 구체적 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNA",
+        "The Guardian",
+        "The Straits Times",
+        "The Times of India",
+        "2026.12.24 14:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 싱가포르 고속도로서 난동 낸 버스 기사 경찰 총격에 사망\n\n· 싱가포르 고속도로에서 버스가 난동을 부려 21명이 다쳤습니다 (가디언·BBC)\n· 경찰은 필요한 조치였다고 밝혔습니다 (CNA)\n\n출처: 가디언·BBC·CNA 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "싱가포르 고속도로에서 난동을 부리던 버스 기사가 경찰 총격에 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 21명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "당국은 필요한 조치였다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 범행 동기와 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "싱가포르 고속도로서\n벌어진 [[총격]] 사건",
+  "broll": [
+    "police car highway night",
+    "bus on expressway"
+  ],
+  "place_en": "Singapore"
+}
