@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-24-news-south-africa-soccer-lightning-strike-2026",
+  "topic": "축구 경기 중 벼락 사망 6명·부상 11명",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.24 23:42 KST",
+  "source": "AP News·Al Jazeera·Bleacher Report 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqwFBVV95cUxQU3dGLXlfa3Fscl9tcExDcU94YkpxTVJjbHN0dkE3MXBHc3pIWnFELUdXaW1YWnRwMFNmUlJPb2V1QzlRUTBoTDdwRzU5ekZjZElyVk1reUoxbkRSSERJMGxBOFRCVWlkd0pSRTlmVmxrakY1YlQtQ2NZaEwyRkg2OWFMR3FkQ0lFaGVMSlc0SU9SSjJhSEpXSzYtV3J5aGlrdWs0OWVoNXU2ZEk",
+    "related": [
+      [
+        "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
+        "AP News"
+      ],
+      [
+        "Lightning strike kills 6, injures 11 at South Africa football tournament",
+        "ESPN"
+      ],
+      [
+        "Six killed in South Africa by lightning strike during football match",
+        "Al Jazeera"
+      ],
+      [
+        "Tragic loss: 17 people killed and injured during a match in South Africa",
+        "Goal.com"
+      ],
+      [
+        "Lightning Strike Kills and Injures People at Soccer Tournament in South Africa",
+        "Bleacher Report"
+      ]
+    ],
+    "event_key": "south_africa_soccer_lightning_strike_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "[[축구 경기 중]] 벼락\n사망 6명·부상 11명",
+      "sub": "남아프리카공화국 대회 도중 벼락이 떨어졌습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "6명"
+        },
+        {
+          "k": "부상",
+          "v": "11명"
+        }
+      ],
+      "alt": "축구 경기 중 벼락 사망 6명·부상 11명",
+      "map": {
+        "lat": -28.8166236,
+        "lon": 24.991639,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "남아프리카공화국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "남아프리카공화국",
+      "video_only": true,
+      "map": {
+        "lat": -28.8166236,
+        "lon": 24.991639,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "남아프리카공화국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "경기 중 낙뢰 발생",
+          "d": "축구 경기가 진행되던 중 벼락이 떨어졌습니다."
+        },
+        {
+          "t": "인명 피해 집계",
+          "d": "이번 사고로 6명이 숨지고 11명이 다쳤습니다 (AP·ESPN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 6명 (AP·알자지라)",
+        "부상 11명 (AP·ESPN)"
+      ],
+      "unconfirmed": [
+        "정확한 사고 경위",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "Bleacher Report",
+        "ESPN",
+        "Goal.com",
+        "2026.12.25 03:12 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 남아공 축구 경기 중 벼락 맞아 6명 사망 (AP·알자지라)\n\n· 남아프리카공화국 축구 대회 도중 벼락이 떨어졌습니다 (AP)\n· 6명이 숨지고 11명이 다친 것으로 전해졌습니다 (AP·ESPN)\n\n출처: AP·알자지라·ESPN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "남아공 축구 경기 중 벼락이 떨어져 6명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "남아프리카공화국에서 열린 축구 대회 도중 낙뢰 사고가 발생했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "AP 통신은 이번 사고로 6명이 숨지고 11명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[축구 경기 중]] 벼락\n무슨 일이?",
+  "broll": [
+    "lightning storm sky",
+    "soccer field stadium"
+  ],
+  "place_en": "South Africa"
+}
