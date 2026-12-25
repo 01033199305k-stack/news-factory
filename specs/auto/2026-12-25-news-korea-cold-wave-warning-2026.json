@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-25-news-korea-cold-wave-warning-2026",
+  "topic": "전국에 한파특보 발령… 정부 위기경보 '주의' 격상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 13:00 KST",
+  "source": "MBC 뉴스·동아일보·서울Pn 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMieEFVX3lxTE9YUG9CbnBHVDA4bmplMWV5Mm1zeFhIZFBoVGI4OEs2cjhBdW1UVmxEUVI1VlE1bFM1QkN6djIzWUZIQy02RnpqRjAwVklzbk1VRldKSlFnZFlETDZsdEtYQ3I4S0RWM0RsZ18yVl9nMmZ6TnRmU2s5LdIBeEFVX3lxTFBoQzFRSDJkWXVOQ3N3VUdGM3YyUmtsRmNrMjRpWHRxaHJGRGF1dUlXUEYyOVU2QXRqOEpXMm81NEhoUkZYNThZNk1wRmNzNHkzcFduZkJrV25qVmwzQnVBOWViRXpKQW4zVUdvbVc5VUhDdFNraFpjMg",
+    "related": [
+      [
+        "내일부터 영하 강추위‥정부 한파재난위기경보 '주의' 격상",
+        "MBC 뉴스"
+      ],
+      [
+        "서울 올겨울 첫 한파주의보 '비상'…구청사 24곳 대피소로 개방",
+        "연합뉴스"
+      ],
+      [
+        "주말 전국 최저기온 영하 16도…정부, 재난 위기경보 ‘주의’로 격상",
+        "동아일보"
+      ],
+      [
+        "주말 ‘영하 16도’ 올겨울 최강 한파...전국에 한파특보",
+        "조선일보"
+      ],
+      [
+        "성탄절 연휴 강추위 대비, 한파 재난 위기경보 '주의' 단계 격상",
+        "서울Pn"
+      ]
+    ],
+    "event_key": "korea_cold_wave_warning_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "전국에 [[한파특보]] 발령…\n정부 위기경보 '주의' 격상",
+      "sub": "주말 최저기온 영하 16도 안팎까지 급강하",
+      "chips": [
+        {
+          "k": "최저기온",
+          "v": "영하 16도"
+        },
+        {
+          "k": "위기경보",
+          "v": "주의"
+        }
+      ],
+      "alt": "전국에 한파특보 발령… 정부 위기경보 '주의' 격상",
+      "map": {
+        "lat": 37.5666791,
+        "lon": 126.9782914,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n전국",
+      "video_only": true,
+      "map": {
+        "lat": 37.5666791,
+        "lon": 126.9782914,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "전국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "서울 한파주의보",
+          "d": "서울시는 올겨울 첫 한파주의보를 발령하고 구청사 24곳을 대피소로 개방했습니다 (연합뉴스)."
+        },
+        {
+          "t": "정부 대응",
+          "d": "정부는 성탄절 연휴 강추위에 대비해 한파 재난 위기경보를 '주의' 단계로 격상했습니다 (MBC·동아일보)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "전국 한파특보 발령",
+        "최저기온 영하 16도",
+        "재난 위기경보 주의 격상"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모",
+        "향후 특보 확대 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "MBC 뉴스",
+        "동아일보",
+        "서울Pn",
+        "연합뉴스",
+        "조선일보",
+        "2026.12.25 15:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 전국에 한파특보 발령… 정부 위기경보 '주의' 격상\n\n· 주말 전국 최저기온이 영하 16도까지 떨어질 것으로 예보됐습니다 (동아일보·조선일보).\n· 서울시는 올겨울 첫 한파주의보를 내리고 구청사 24곳을 대피소로 개방했습니다 (연합뉴스).\n· 정부는 성탄절 연휴 강추위에 대비해 재난 위기경보를 '주의'로 높였습니다 (MBC·서울Pn).\n\n출처: MBC·연합뉴스·동아일보·조선일보·서울Pn 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "전국에 한파특보가 내려지고 정부의 재난 위기경보는 주의 단계로 격상됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "주말 전국 최저기온은 영하 16도 안팎까지 떨어질 것으로 예보됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "서울시는 올겨울 첫 한파주의보를 발령하고 구청사 24곳을 대피소로 개방했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 한파로 인한 정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "영하 16도 [[한파]]에\n정부가 내린 조치는?",
+  "broll": [
+    "snow winter street",
+    "cold weather thermometer"
+  ],
+  "place_en": "Seoul, South Korea"
+}

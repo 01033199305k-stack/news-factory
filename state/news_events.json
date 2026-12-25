@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "saudi_coalition_strikes_yemen_houthis_2026",
-    "topic": "사우디 연합군, 예멘 공습 후티 항구 공격에 반격",
-    "slug": "2026-12-06-news-saudi-coalition-strikes-yemen-houthis-2026",
-    "cluster": "CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI",
-    "badge": "breaking",
-    "at": 1796497778.845522,
-    "country": "예멘",
-    "category": "국제"
-  },
-  {
-    "event_key": "jeju_heavy_rain_gale_flights_cancelled_2026",
-    "topic": "전국 덮친 12월 폭우 제주서 항공편 결항",
-    "slug": "2026-12-06-news-jeju-heavy-rain-gale-flights-cancelled-2026",
-    "cluster": "CBMiZEFVX3lxTE9fT1FKUTdVMHladGhwUGdDY3U3RUxCbUZSSC1mNC1PMWVXS0Fub3ZqT1hVQU8tSFNwRlZNSkRvNVpRVXdHNW1BR3k4NDAycEhSdmFwYjFwaVY5Z2lqc0Q2OXBZcnbSAXhBVV95cUxOaUVmTW0xQTNqY0lkeW9hdkdiOEFCeVFpVW1oREE3SmtzdEtxeG0xLUJfNDRVSHN2aHFENmFfTFJmMzlBV25tTGprZDlQOGw5Z3IzUzhnSy02VzkyYXNzejF2OVVZaUhFVmo4MzlIWkd0QVc2STZQNzM",
-    "badge": "breaking",
-    "at": 1796503218.1521535,
-    "country": "대한민국",
-    "category": "재난"
-  },
-  {
     "event_key": "bitcoin_price_plunge_40k_2026",
     "topic": "비트코인 4만 달러 선마저 위태롭다",
     "slug": "2026-12-06-news-bitcoin-price-plunge-40k-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798171706.1960654,
     "country": "이라크",
     "category": "국제"
+  },
+  {
+    "event_key": "korea_cold_wave_warning_2026",
+    "topic": "전국에 한파특보 발령… 정부 위기경보 '주의' 격상",
+    "slug": "2026-12-25-news-korea-cold-wave-warning-2026",
+    "cluster": "CBMieEFVX3lxTE9YUG9CbnBHVDA4bmplMWV5Mm1zeFhIZFBoVGI4OEs2cjhBdW1UVmxEUVI1VlE1bFM1QkN6djIzWUZIQy02RnpqRjAwVklzbk1VRldKSlFnZFlETDZsdEtYQ3I4S0RWM0RsZ18yVl9nMmZ6TnRmU2s5LdIBeEFVX3lxTFBoQzFRSDJkWXVOQ3N3VUdGM3YyUmtsRmNrMjRpWHRxaHJGRGF1dUlXUEYyOVU2QXRqOEpXMm81NEhoUkZYNThZNk1wRmNzNHkzcFduZkJrV25qVmwzQnVBOWViRXpKQW4zVUdvbVc5VUhDdFNraFpjMg",
+    "badge": "breaking",
+    "at": 1798178782.1105795,
+    "country": "대한민국",
+    "category": "재난"
+  },
+  {
+    "event_key": "taean_haegwangho_missing_found_2026",
+    "topic": "태안 침몰 '해광호' 실종자, 신안서 시신 발견",
+    "slug": "2026-12-25-news-taean-haegwangho-missing-found-2026",
+    "cluster": "CBMib0FVX3lxTE1xbVZ5TzBLYWtxc3hxNjBzdnhTUS1mdmM1VkhOVEF5SnRVT1NFV0ZwZGp1c0xHTFhIUkhVM2k5eEhGV2FTVS02d1VCVkdKZGx6MDNtcl9RVWdyUTBRcXlRczZBcGVQWHJ2MG9NZFlwSQ",
+    "badge": "breaking",
+    "at": 1798178816.4461777,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]
