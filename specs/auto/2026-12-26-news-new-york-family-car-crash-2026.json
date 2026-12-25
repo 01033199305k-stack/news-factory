@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-26-news-new-york-family-car-crash-2026",
+  "topic": "뉴욕 주간고속도로서 차량 충돌 일가족 4명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 06:47 KST",
+  "source": "NBC News·Gothamist·New York Daily News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiugFBVV95cUxOaC1CSkM2VUFUbGY1VzRGQW81OURCU3JmV08zWUFlMWVsOERwYXEwX1VpSzl4VkFUNnlwVDJ0RWQxeTBPeHl1SEYzZ1QxUFJvVU9wb1kzdXZ1LTNEN3dDMk40NEZ5Q3dJTVk2ZmtJUVFjeXRtalJjdlR5bUxtME5Id2k0OVFQTnZMN3ZLbXliN1c5cm8weWhmYldYRVFUcXMyNkVJZHNDN2hMaEtBZlFwTWhpeXJHQWh4NVE",
+    "related": [
+      [
+        "New York family killed in car crash while driving wrongly accused son home from jail",
+        "NBC News"
+      ],
+      [
+        "Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas",
+        "Gothamist"
+      ],
+      [
+        "Brooklyn family dies in devastating NY crash while driving exonerated son home",
+        "New York Daily News"
+      ],
+      [
+        "Man killed in Thruway crash had been wrongfully accused of rape",
+        "Times Union"
+      ],
+      [
+        "4 killed when truck slams into back of car slowing down with flat tire on Thruway",
+        "Syracuse.com"
+      ]
+    ],
+    "event_key": "new_york_family_car_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "뉴욕 주간고속도로서 차량 충돌\n일가족 [[4명]] 사망",
+      "sub": "누명을 벗은 아들을 집으로 태워다 주던 길에 참변이 발생했습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "4명"
+        }
+      ],
+      "alt": "뉴욕 주간고속도로서 차량 충돌 일가족 4명 사망",
+      "map": {
+        "lat": 42.6300802,
+        "lon": -73.7794102,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 42.6300802,
+        "lon": -73.7794102,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 당시 상황",
+          "d": "트럭이 타이어 펑크로 속도를 줄이던 승용차의 뒷부분을 들이받았습니다 (Syracuse.com)."
+        },
+        {
+          "t": "가족의 사연",
+          "d": "숨진 일가족은 무죄로 풀려난 아들을 집으로 데려가던 중이었습니다 (NBC News·New York Daily News)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 4명 (Syracuse.com·Times Union)",
+        "트럭과 승용차 충돌 사고 (Syracuse.com)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 사고 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Gothamist",
+        "NBC News",
+        "New York Daily News",
+        "Syracuse.com",
+        "Times Union",
+        "2026.12.26 08:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 뉴욕 주간고속도로서 차량 충돌… 일가족 4명 사망\n\n· 트럭이 타이어 펑크로 속도를 줄이던 승용차의 뒷부분을 들이받았습니다 (Syracuse.com)\n· 숨진 일가족은 무죄로 풀려난 아들을 집으로 데려가던 중이었습니다 (NBC News·New York Daily News)\n\n출처: NBC News·New York Daily News·Syracuse.com 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴욕 주간고속도로에서 트럭과 승용차가 부딪쳐 일가족 4명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 트럭이 펑크로 속도를 줄이던 승용차를 들이받았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "숨진 가족은 무죄로 풀려난 아들을 집으로 데려가던 길이었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 경위는 아직 알려지지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "뉴욕 고속도로에서\n일가족이 [[참변]]을 당한 이유",
+  "broll": [
+    "highway night cars",
+    "police lights road"
+  ],
+  "place_en": "New York State Thruway"
+}

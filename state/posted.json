@@ -76077,5 +76077,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798236944
+  },
+  {
+    "slug": "2026-12-26-news-new-york-family-car-crash-2026",
+    "event_ms": 1798235238000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 뉴욕 주간고속도로서 차량 충돌… 일가족 4명 사망\n\n· 트럭이 타이어 펑크로 속도를 줄이던 승용차의 뒷부분을 들이받았습니다 (Syracuse.com)\n· 숨진 일가족은 무죄로 풀려난 아들을 집으로 데려가던 중이었습니다 (NBC News·New York Daily News)\n\n출처: NBC News·New York Daily News·Syracuse.com 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18099464003677607",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhY6_7zjNm1",
+        "kind": "carousel",
+        "at": 1798240089
+      },
+      "instagram": {
+        "id": "18029178011710805",
+        "permalink": "https://www.instagram.com/reel/DhY7Q8XPKnu/",
+        "kind": "reel",
+        "at": 1798240251
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798240261
+      },
+      "tiktok": {
+        "id": "7723383027899976967",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723383027899976967",
+        "kind": "video",
+        "at": 1798240383
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798240393
   }
 ]

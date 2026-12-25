@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "saudi_riyadh_skyscraper_houthi_drone_strike_2026",
-    "topic": "사우디 수도 초고층 타워 예멘 후티 드론에 피격",
-    "slug": "2026-12-07-news-saudi-riyadh-skyscraper-houthi-drone-strike-2026",
-    "cluster": "CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E",
-    "badge": "breaking",
-    "at": 1796580459.0187087,
-    "country": "사우디아라비아",
-    "category": "국제"
-  },
-  {
     "event_key": "arkansas_tornado_2026",
     "topic": "미 남부 아칸소주서 토네이도 발생 최소 25명 부상",
     "slug": "2026-12-07-news-arkansas-tornado-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798236551.892611,
     "country": "쿠웨이트",
     "category": "국제"
+  },
+  {
+    "event_key": "new_york_family_car_crash_2026",
+    "topic": "뉴욕 주간고속도로서 차량 충돌 일가족 4명 사망",
+    "slug": "2026-12-26-news-new-york-family-car-crash-2026",
+    "cluster": "CBMiugFBVV95cUxOaC1CSkM2VUFUbGY1VzRGQW81OURCU3JmV08zWUFlMWVsOERwYXEwX1VpSzl4VkFUNnlwVDJ0RWQxeTBPeHl1SEYzZ1QxUFJvVU9wb1kzdXZ1LTNEN3dDMk40NEZ5Q3dJTVk2ZmtJUVFjeXRtalJjdlR5bUxtME5Id2k0OVFQTnZMN3ZLbXliN1c5cm8weWhmYldYRVFUcXMyNkVJZHNDN2hMaEtBZlFwTWhpeXJHQWh4NVE",
+    "badge": "breaking",
+    "at": 1798240041.1318467,
+    "country": "미국",
+    "category": "사고"
   }
 ]
