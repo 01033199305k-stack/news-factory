@@ -75383,5 +75383,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798155889
+  },
+  {
+    "slug": "2026-12-25-news-jindo-vessels-collision-oil-spill-prevention-2026",
+    "event_ms": 1798151280000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 진도 해상서 선박 2척 충돌… 해양오염 방지 총력 지시\n\n· 전남 진도 해상에서 석유제품운반선 등 선박 2척이 충돌했습니다 (JTBC·연합뉴스)\n· 다행히 현재까지 인명 피해는 없는 것으로 파악됐습니다 (MBC 뉴스)\n· 대통령과 행안부 장관 등이 방제 장비와 인력을 동원해 오염 확산 방지를 지시했습니다 (JTBC·서울Pn)\n\n출처: JTBC·연합뉴스·동아일보·MBC 뉴스·서울Pn 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18126847585953148",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhWdODzj9XY",
+        "kind": "carousel",
+        "at": 1798157370
+      },
+      "instagram": {
+        "id": "18165955210510681",
+        "permalink": "https://www.instagram.com/reel/DhWdipphw2Z/",
+        "kind": "reel",
+        "at": 1798157557
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798157567
+      },
+      "tiktok": {
+        "id": "7723027903096655112",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723027903096655112",
+        "kind": "video",
+        "at": 1798157688
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798157698
   }
 ]

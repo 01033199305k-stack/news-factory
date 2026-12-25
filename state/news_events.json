@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_kyiv_missile_strike_2026",
-    "topic": "우크라이나 키이우 미사일 공습 최소 2명 사망",
-    "slug": "2026-12-05-news-ukraine-kyiv-missile-strike-2026",
-    "cluster": "CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn",
-    "badge": "breaking",
-    "at": 1796454434.1453543,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "uae_fujairah_tankers_attack_fire_2026",
     "topic": "UAE 인근 해상서 유조선 피격 화재",
     "slug": "2026-12-05-news-uae-fujairah-tankers-attack-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798155224.228825,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "jindo_vessels_collision_oil_spill_prevention_2026",
+    "topic": "진도 해상서 선박 2척 충돌 해양오염 방지 총력 지시",
+    "slug": "2026-12-25-news-jindo-vessels-collision-oil-spill-prevention-2026",
+    "cluster": "CBMiVEFVX3lxTE9xMjBLejlfZDNBX29YY2NtMDRMdHdyZkhkWktVZlJoM3NaVFNEcnNTQm0yTGx5YmlOSWozdGZrRzhCQTdFbFRJbHgyTXhRSVV4dEZrRA",
+    "badge": "breaking",
+    "at": 1798157319.1619565,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]
