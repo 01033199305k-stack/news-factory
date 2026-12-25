@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-25-news-nigeria-calabar-christmas-rice-stampede-2026",
+  "topic": "성탄절 쌀 배포 소문 인파 쏠려 19명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 22:51 KST",
+  "source": "NBC News·Reuters·Anadolu Ajansı 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0",
+    "related": [
+      [
+        "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+        "Reuters"
+      ],
+      [
+        "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+        "NBC News"
+      ],
+      [
+        "Christmas rice stampede kills 19, injures 12 in Calabar",
+        "Punch Newspapers"
+      ],
+      [
+        "Nigeria: 19 killed in stampede over rumored Christmas rice giveaway",
+        "Anadolu Ajansı"
+      ],
+      [
+        "Nigeria: Rice distribution rumor causes 19 deaths in stampede",
+        "Nessma TV"
+      ]
+    ],
+    "event_key": "nigeria_calabar_christmas_rice_stampede_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "성탄절 [[쌀 배포]] 소문\n인파 쏠려 19명 사망",
+      "sub": "나이지리아 칼라바르 자선 행사장에서 압사 사고가 발생했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "19명"
+        },
+        {
+          "k": "부상",
+          "v": "12명"
+        }
+      ],
+      "alt": "성탄절 쌀 배포 소문 인파 쏠려 19명 사망",
+      "map": {
+        "lat": 4.9795999,
+        "lon": 8.3373597,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "나이지리아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "나이지리아\n칼라바르",
+      "video_only": true,
+      "map": {
+        "lat": 4.9795999,
+        "lon": 8.3373597,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "칼라바르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "무상 배포 소문 확산",
+          "d": "크리스마스 쌀을 무상으로 배포한다는 소문이 퍼지면서 현장에 대규모 인파가 몰렸습니다 (로이터·아나돌루)."
+        },
+        {
+          "t": "대형 압사 사고 발생",
+          "d": "갑작스러운 인파 밀집으로 압사 사고가 일어나 최소 19명이 숨졌습니다 (로이터·NBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "자선 행사장 압사 사고 발생 (NBC)",
+        "사망 19명(로이터·펀치)·부상 12명(펀치)"
+      ],
+      "unconfirmed": [
+        "정확한 사고 경위 (로이터)",
+        "한국인 피해 여부 (로이터)"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Anadolu Ajansı",
+        "NBC News",
+        "Nessma TV",
+        "Punch Newspapers",
+        "Reuters",
+        "2026.12.26 02:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 나이지리아서 쌀 배포 소문으로 19명 사망\n\n· 나이지리아 칼라바르 자선 행사장에 크리스마스 쌀을 무상 배포한다는 소문이 퍼지며 인파가 몰렸습니다 (로이터·아나돌루).\n· 갑작스러운 인파 쏠림으로 압사 사고가 발생해 19명이 숨지고(로이터·펀치) 12명이 다쳤습니다(펀치).\n· 정확한 사고 경위는 아직 확인되지 않았습니다 (로이터).\n\n출처: 로이터·NBC·펀치 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "나이지리아에서 쌀 배포 소문에 인파가 몰려 19명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사고는 나이지리아 칼라바르의 한 자선 행사장에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 쌀을 무료로 준다는 잘못된 소문으로 인파가 몰렸다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[쌀 배포]] 소문에\n벌어진 비극",
+  "broll": [
+    "crowd gathering outdoor",
+    "emergency ambulance night"
+  ],
+  "place_en": "Calabar, Nigeria"
+}

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "azores_floods_landslides_2026",
-    "topic": "아조레스 폭우 산사태·부상 발생",
-    "slug": "2026-12-06-news-azores-floods-landslides-2026",
-    "cluster": "CBMirwFBVV95cUxPYWMyVEJXQXZwaXg0V1BFbWhTMmZEeXZrclNoUGxQSlBqMFNJbXMtTXBSX3l5Ujl4V3pwRDk5S1NaemxmTHFqRE5nZUZMZnk2SHVxME51N3J4OXNibnZjbURfakVNaWY4VmZhUU4yZnQ4UzZ4bzkwT3RJUENaU19PV3h6YnU2UkZCUXN5MTd0c3lvWElzeVZ1UFdyemRFbmptdlg3Y2lxSUpiUzFXa1Jj0gG0AUFVX3lxTE5qcUVsMTJUZW0tX2p2YUplZVZVd3JMa29xRXdmNEhvVkZmeS1mUklhLUMzT2Z3eVhEMzRweG5LZEFxSjJfdUhuN1NST1NUdHR0WmQwRFYzTFVjZW5pdzNjbi04dGlUc3M4NWVnSy1KNkJ6QzRLcVhiSzFOc0dtaTBsQzZkMU9mcFRYTHZMbmlPdElsbUFmZXhKNTFGdDA4SnY0cUI3d1FtOVdaQjdtbTNLR1BjNQ",
-    "badge": "breaking",
-    "at": 1796555870.297641,
-    "country": "포르투갈",
-    "category": "재난"
-  },
-  {
     "event_key": "hospital_bleach_injection_sabotage_2026",
     "topic": "주사액에 락스 혼입 환자 7명 피해",
     "slug": "2026-12-06-news-hospital-bleach-injection-sabotage-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798210516.2702074,
     "country": "대한민국",
     "category": "재난"
+  },
+  {
+    "event_key": "nigeria_calabar_christmas_rice_stampede_2026",
+    "topic": "성탄절 쌀 배포 소문 인파 쏠려 19명 사망",
+    "slug": "2026-12-25-news-nigeria-calabar-christmas-rice-stampede-2026",
+    "cluster": "CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0",
+    "badge": "brief",
+    "at": 1798218617.45238,
+    "country": "나이지리아",
+    "category": "사고"
   }
 ]
