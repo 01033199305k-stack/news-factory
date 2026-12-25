@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-25-news-finland-shoots-down-russian-missile-2026",
+  "topic": "핀란드 영공 침범한 러시아 미사일 격추",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 21:53 KST",
+  "source": "AP News·BBC·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI",
+    "related": [
+      [
+        "Finland says it shot down a Russian cruise missile that violated its airspace",
+        "CNN"
+      ],
+      [
+        "EU and NATO rally behind Finland after it shot down Russian missile in its airspace",
+        "Politico"
+      ],
+      [
+        "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+        "AP News"
+      ],
+      [
+        "Finland says unmanned object shot down after crossing eastern border with Russia",
+        "BBC"
+      ],
+      [
+        "Finland says object it shot down was likely to have been a Russian cruise missile",
+        "Reuters"
+      ]
+    ],
+    "event_key": "finland_shoots_down_russian_missile_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "핀란드 영공 침범한\n[[러시아 미사일]] 격추",
+      "sub": "동부 국경 넘어온 순항미사일 추정 물체 전투기로 요격",
+      "chips": [
+        {
+          "k": "격추",
+          "v": "러시아 미사일"
+        }
+      ],
+      "alt": "핀란드 영공 침범한 러시아 미사일 격추",
+      "map": {
+        "lat": 63.2467777,
+        "lon": 25.9209164,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "핀란드"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "핀란드\n동부 국경 지역",
+      "video_only": true,
+      "map": {
+        "lat": 63.2467777,
+        "lon": 25.9209164,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "동부 국경 지역"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "영공 침범 물체 요격",
+          "d": "핀란드군이 동부 국경을 넘어 영공을 침범한 러시아 순항미사일 추정 물체를 전투기로 격추했습니다 (CNN·AP)."
+        },
+        {
+          "t": "서방 동맹 지지",
+          "d": "EU와 NATO는 핀란드의 대응을 지지했습니다 (Politico)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "핀란드 영공 침범 물체 요격",
+        "러시아 순항미사일 추정"
+      ],
+      "unconfirmed": [
+        "러시아 측 공식 반응",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "BBC",
+        "CNN",
+        "Politico",
+        "Reuters",
+        "2026.12.25 23:52 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 핀란드가 영공을 침범한 러시아 순항미사일을 격추했습니다.\n\n· 핀란드군은 동부 국경을 넘어온 미사일 추정 물체를 전투기로 요격했습니다 (CNN·AP)\n· EU와 NATO는 핀란드를 지지한다고 밝혔습니다 (Politico)\n\n질문: 이번 사건으로 유럽 내 긴장이 더 고조될까요?\n출처: CNN·Politico·AP·BBC·Reuters 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "핀란드가 영공을 침범한 러시아 순항미사일을 격추했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "핀란드 동부 국경 지역에서 영공을 침범한 무인 물체가 발견됐습니다.",
+      "card": "map"
+    },
+    {
+      "text": "핀란드군 전투기가 출동해 이를 요격했다고 AP 통신 등이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "러시아 측의 공식 반응은 아직 나오지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "유럽 내 긴장이 고조되는 이번 상황, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[핀란드 영공]]에 나타난\n정체불명 미사일",
+  "broll": [
+    "fighter jet sky",
+    "radar screen military"
+  ],
+  "place_en": "Finland"
+}

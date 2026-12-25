@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "uk_backs_poland_shoot_down_russian_missiles_2026",
-    "topic": "영국, 폴란드의 미사일 요격 요청 지지",
-    "slug": "2026-12-06-news-uk-backs-poland-shoot-down-russian-missiles-2026",
-    "cluster": "CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWtuSTNFTzdpVEZVQmx4bUVQWm5SV1JHVnRIRjNzNHNtYldhQWhxc3VnOXpMV1VDYzJvVUhqcGtFQzFZenlKS2trRG90M2FyRFFPWE02Z2RRdmJ5R2JnLW1VYXhnZTZiRGlqYWM2T1JpX25SSWV4dDlMQzRKYXROSjBmaFVmQ0c0ME5YNzhuN1V6ZlV0ZXNrUlpoZGZkRFRwM0xYcW5nVVI1VVY5Vlc3ZWhHNmpxOTRZbWs",
-    "badge": "brief",
-    "at": 1796530142.2670934,
-    "country": "영국",
-    "category": "국제"
-  },
-  {
-    "event_key": "israel_gaza_strike_hamas_commander_2026",
-    "topic": "가자지구 야간 공습 하마스 지휘관 표적",
-    "slug": "2026-12-06-news-israel-gaza-strike-hamas-commander-2026",
-    "cluster": "CBMiXkFVX3lxTFBqc1ZUb2dvaHp6OU9IckdSdzRQSnRIR05WY3RXa0UtVzRfNlZjUHBfYnRQcGJtaW1wTVY5Z2Y4Qndpdjlmb1JsVlFCTm1pQmY3SWg3ZHMyM1p1VWtmUkE",
-    "badge": "breaking",
-    "at": 1796548326.298569,
-    "country": "팔레스타인",
-    "category": "국제"
-  },
-  {
     "event_key": "azores_floods_landslides_2026",
     "topic": "아조레스 폭우 산사태·부상 발생",
     "slug": "2026-12-06-news-azores-floods-landslides-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798207692.9459083,
     "country": "수단",
     "category": "국제"
+  },
+  {
+    "event_key": "finland_shoots_down_russian_missile_2026",
+    "topic": "핀란드 영공 침범한 러시아 미사일 격추",
+    "slug": "2026-12-25-news-finland-shoots-down-russian-missile-2026",
+    "cluster": "CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI",
+    "badge": "breaking",
+    "at": 1798210368.218325,
+    "country": "핀란드",
+    "category": "국제"
+  },
+  {
+    "event_key": "jeju_strong_wind_flights_cancelled_2026",
+    "topic": "강풍·대설 덮친 제주 항공 126편 결항",
+    "slug": "2026-12-25-news-jeju-strong-wind-flights-cancelled-2026",
+    "cluster": "CBMiWkFVX3lxTE54S1pWNUwtaW1vMlpJRl85aDFCTHF3N2FlaGI0SWRqZmp6XzVJUElFU0I3Y0F1RUxhV25rTUViOVJMWFFoSDNzeW9oQlVUQV8xUGMta1I3SUlMQdIBX0FVX3lxTE9HaC1EU2ZmbFZQMk9CT3JwR0xpeDFqNWR4ZkNkWmJrNmxYMGhuOFdOeFZ5ZUl4OUc5VUF4RWRqdmpHaFFEa3AySVQ4dXFISU1JaFJkSmtvMmRNMnkyVk04",
+    "badge": "breaking",
+    "at": 1798210516.2702074,
+    "country": "대한민국",
+    "category": "재난"
   }
 ]
