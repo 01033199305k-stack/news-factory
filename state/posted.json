@@ -75702,5 +75702,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798179960
+  },
+  {
+    "slug": "2026-12-25-news-sudan-ethiopia-border-rsf-drone-attack-2026",
+    "event_ms": 1798198234000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 수단군이 에티오피아 국경 지대에서 반군과 교전했습니다.\n\n· 수단군은 에티오피아 국경을 넘어온 신속지원군과 충돌했다고 밝혔습니다 (로이터·알자지라)\n· 에티오피아 방향에서 날아온 드론 2대가 군·민간 시설에 미사일 7발을 발사했습니다 (아나돌루 통신)\n\n아프리카의 뿔 지역 정세 악화, 어떻게 보십니까?\n\n출처: 로이터·알자지라·수단트리뷴·아나돌루통신 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "수단"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18190291162422510",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhX9S7voERk",
+        "kind": "carousel",
+        "at": 1798207741
+      },
+      "instagram": {
+        "id": "17917870704565503",
+        "permalink": "https://www.instagram.com/reel/DhX9kHwyT6Y/",
+        "kind": "reel",
+        "at": 1798207901
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1798207911
+      },
+      "tiktok": {
+        "id": "7723244190301310209",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723244190301310209",
+        "kind": "video",
+        "at": 1798208033
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798208043
   }
 ]

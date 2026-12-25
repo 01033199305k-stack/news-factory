@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-25-news-sudan-ethiopia-border-rsf-drone-attack-2026",
+  "topic": "수단군, 에티오피아 국경서 RSF와 충돌",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 20:30 KST",
+  "source": "Al Jazeera·Reuters·Anadolu Ajansı 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc",
+    "related": [
+      [
+        "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
+        "Reuters"
+      ],
+      [
+        "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+        "Al Jazeera"
+      ],
+      [
+        "Sudan army says drones from Ethiopia hit Gedaref border areas, reserves right to respond",
+        "Sudan Tribune"
+      ],
+      [
+        "Sudan claims 2 drones from Ethiopia fired 7 missiles at military, civilian sites",
+        "Anadolu Ajansı"
+      ],
+      [
+        "Sudan and Ethiopia: Is another war looming across the Horn of Africa, as tensions rise across borders?",
+        "DW.com"
+      ]
+    ],
+    "event_key": "sudan_ethiopia_border_rsf_drone_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "수단군, [[에티오피아]] 국경서\nRSF와 충돌",
+      "sub": "에티오피아 방향에서 날아온 드론이 미사일 7발을 발사했습니다",
+      "chips": [
+        {
+          "k": "발사 미사일",
+          "v": "7발"
+        }
+      ],
+      "alt": "수단군, 에티오피아 국경서 RSF와 충돌",
+      "map": {
+        "lat": 14.040941,
+        "lon": 35.398832,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "수단"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "수단\n게다레프",
+      "video_only": true,
+      "map": {
+        "lat": 14.040941,
+        "lon": 35.398832,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "게다레프"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "국경 침투 교전",
+          "d": "수단군은 에티오피아 국경을 넘어온 신속지원군과 교전 중이라고 밝혔습니다 (로이터·알자지라)."
+        },
+        {
+          "t": "드론 공습 피해",
+          "d": "에티오피아 방향에서 날아온 드론 2대가 군 및 민간 시설에 미사일 7발을 발사했습니다 (아나돌루 통신)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "수단군과 RSF의 국경 교전",
+        "에티오피아발 드론의 미사일 발사"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 규모",
+        "에티오피아 정부의 공식 입장",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Anadolu Ajansı",
+        "DW.com",
+        "Reuters",
+        "Sudan Tribune",
+        "2026.12.25 23:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 수단군이 에티오피아 국경 지대에서 반군과 교전했습니다.\n\n· 수단군은 에티오피아 국경을 넘어온 신속지원군과 충돌했다고 밝혔습니다 (로이터·알자지라)\n· 에티오피아 방향에서 날아온 드론 2대가 군·민간 시설에 미사일 7발을 발사했습니다 (아나돌루 통신)\n\n아프리카의 뿔 지역 정세 악화, 어떻게 보십니까?\n\n출처: 로이터·알자지라·수단트리뷴·아나돌루통신 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "수단군이 에티오피아 국경에서 반군과 교전했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "수단 게다레프 국경 지역에서 충돌이 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "에티오피아 쪽 드론 두 대가 미사일 7발을 쐈다고 아나돌루 통신이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 인명 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "국경 지대의 긴장 고조, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[수단]] 국경 지대서\n무슨 일이?",
+  "broll": [
+    "military vehicle desert",
+    "border post arid"
+  ],
+  "place_en": "Gedaref, Sudan"
+}

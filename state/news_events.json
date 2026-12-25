@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "bitcoin_price_plunge_40k_2026",
-    "topic": "비트코인 4만 달러 선마저 위태롭다",
-    "slug": "2026-12-06-news-bitcoin-price-plunge-40k-2026",
-    "cluster": "CBMicEFVX3lxTE1WZG5sTkFBS2stdThybXlxRW1wdThyYnJIa3Y4TkJNZEpWSVZFUHN5d1dGZG9lcE1aTEFic0ttVE5renFUYjRtM2FHQmhCZ3ZVbURUN3VyUkhxTVJpMDk4Nzh3Qi1zSkhRUVlpSmZOVng",
-    "badge": "brief",
-    "at": 1796522906.7972894,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "uk_backs_poland_shoot_down_russian_missiles_2026",
     "topic": "영국, 폴란드의 미사일 요격 요청 지지",
     "slug": "2026-12-06-news-uk-backs-poland-shoot-down-russian-missiles-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798178816.4461777,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "sudan_ethiopia_border_rsf_drone_attack_2026",
+    "topic": "수단군, 에티오피아 국경서 RSF와 충돌",
+    "slug": "2026-12-25-news-sudan-ethiopia-border-rsf-drone-attack-2026",
+    "cluster": "CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc",
+    "badge": "breaking",
+    "at": 1798207692.9459083,
+    "country": "수단",
+    "category": "국제"
   }
 ]
