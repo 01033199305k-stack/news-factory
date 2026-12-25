@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-26-news-kuwait-us-base-drone-attack-intercept-2026",
+  "topic": "쿠웨이트 미군 기지 드론 공격·요격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 05:41 KST",
+  "source": "AP News·Al Jazeera·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y",
+    "related": [
+      [
+        "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+        "AP News"
+      ],
+      [
+        "Iran-backed Iraq militia says it attacked US base in Kuwait",
+        "Reuters"
+      ],
+      [
+        "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+        "Al Jazeera"
+      ],
+      [
+        "Kuwait says recent drone attacks were launched from Iraq",
+        "Yahoo"
+      ],
+      [
+        "Kuwait army says intercepting hostile drones",
+        "Arab News"
+      ]
+    ],
+    "event_key": "kuwait_us_base_drone_attack_intercept_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[쿠웨이트]] 미군 기지\n드론 공격·요격",
+      "sub": "이라크 친이란 민병대 공격 주장… 쿠웨이트군 요격",
+      "chips": [
+        {
+          "k": "공격 주체",
+          "v": "친이란 민병대"
+        }
+      ],
+      "alt": "쿠웨이트 미군 기지 드론 공격·요격",
+      "map": {
+        "lat": 29.2733964,
+        "lon": 47.4979476,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "쿠웨이트"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "쿠웨이트",
+      "video_only": true,
+      "map": {
+        "lat": 29.2733964,
+        "lon": 47.4979476,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "쿠웨이트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미군 기지 표적",
+          "d": "이라크 내 친이란 민병대가 쿠웨이트 주둔 미군 기지를 드론으로 공격했다고 밝혔습니다."
+        },
+        {
+          "t": "방공망 작동",
+          "d": "쿠웨이트 군당국은 영공에 침입한 적대적 드론을 요격했다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이라크 친이란 민병대의 쿠웨이트 미군 기지 공격 주장",
+        "쿠웨이트군의 적대적 드론 요격"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "Arab News",
+        "Reuters",
+        "Yahoo",
+        "2026.12.26 07:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 쿠웨이트 미군 기지를 겨냥한 드론 공격이 발생했습니다.\n\n· 이라크 내 친이란 민병대가 쿠웨이트 미군 기지를 겨냥해 드론을 발사했다고 밝혔습니다. (AP·로이터)\n· 쿠웨이트 군당국은 영공을 침입한 적대적 드론을 요격했다고 발표했습니다. (아랍뉴스)\n\n이번 공격으로 인한 정확한 피해 규모는 아직 확인되지 않았습니다.\n\n질문: 중동 정세에 악영향을 미칠 이번 사건, 어떻게 보십니까?\n\n출처: AP·로이터·알자지라·야후·아랍뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "쿠웨이트에 위치한 미군 기지를 겨냥한 드론 공격이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이라크 내 친이란 민병대는 쿠웨이트의 미군 기지를 표적으로 드론을 발사했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "쿠웨이트 군당국은 영공에 접근한 적대적 드론을 요격했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "중동 정세에 영향을 미칠 이번 공격, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[쿠웨이트]] 미군 기지\n드론 공격",
+  "broll": [
+    "military base desert",
+    "drone interception night"
+  ],
+  "place_en": "Kuwait"
+}
