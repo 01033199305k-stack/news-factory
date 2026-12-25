@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-25-news-iraq-strike-kataib-hezbollah-iranian-deaths-2026",
+  "topic": "이라크 공습 이란인 3명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 10:49 KST",
+  "source": "Al Jazeera·BBC·CBS News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitAFBVV95cUxPY296VEZXMjNlN0xlN0wwcjhjMWZiR0M0MFBuWGlnQUVOZW40OHd5T0R3ZWphMTZhUnhfLWhDVWFuMXNtaDNLY0hXYkFjLW1fZDVFLXo5QXFIOUlMaTR4aGJrVlpvckhpVThReEFIYzVHb3hKbDNXTDNXdHZERFVGQ3NaYl9GSXBEdWtaODFNa1FPQ0dyR0FtTWpuTDBaNHhfdXZ1VjloLWVvclRvaFZVTmxRRFXSAboBQVVfeXFMUDFzbVpKUHFtTnY3MWI4cTE4SXVBdWNJa0hLODNGbzdqMGdJY3E2dEh1emdQM1BEYUw2MkRlUVZrbFZwcTc1RUlUWFpwOEZUUjQ4WXRkUnJ2blViandnUEFuUkU2YVd3NEdNRzVUUXVzSDk5eldEcE5MTThiV2JTRHhJbVplazk1R1pUZUJYVzV5d3FWV2xncW1haVBzWTQ5TmVNclBqcXc2S2QyRjltcTRZNGtfVGlpbnFn",
+    "related": [
+      [
+        "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+        "Al Jazeera"
+      ],
+      [
+        "Iran blames US for deadly drone strike in Iraq",
+        "BBC"
+      ],
+      [
+        "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran",
+        "CBS News"
+      ],
+      [
+        "A strike in Iraq hits cars belonging to Iran-backed Kataeb Hezbollah",
+        "The Times of Israel"
+      ],
+      [
+        "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+        "The Guardian"
+      ]
+    ],
+    "event_key": "iraq_strike_kataib_hezbollah_iranian_deaths_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이라크 공습\n[[이란인 3명]] 사망",
+      "sub": "친이란 무장단체 차량 피격",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "3명"
+        }
+      ],
+      "alt": "이라크 공습 이란인 3명 사망",
+      "map": {
+        "lat": 33.3061701,
+        "lon": 44.3872213,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이라크"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이라크\n바그다드",
+      "video_only": true,
+      "map": {
+        "lat": 33.3061701,
+        "lon": 44.3872213,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "바그다드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "이란인 3명 사망",
+          "d": "가디언은 이라크 내 공습으로 이란인 3명이 숨졌다고 전했습니다."
+        },
+        {
+          "t": "이란 보복 경고",
+          "d": "이란 안보 수석은 이번 공격의 배후로 미국을 지목하며 강력한 보복을 경고했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이라크 내 차량 공습 발생",
+        "이란인 3명 사망 (가디언)"
+      ],
+      "unconfirmed": [
+        "공습 주체 공식 확인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "CBS News",
+        "The Guardian",
+        "The Times of Israel",
+        "2026.12.25 13:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이라크에서 공습이 발생해 이란인 3명이 숨졌습니다 (가디언).\n\n· 이라크 내 친이란 무장단체 카타이브 헤즈볼라 관련 차량이 공습을 받았습니다 (타임스오브이스라엘).\n· 이란 정부는 이번 공격의 배후로 미국을 지목하며 강력한 보복을 경고했습니다 (BBC·CBS).\n\n질문: 중동 지역 내 군사적 긴장 상황, 어떻게 보습니까?\n출처: 가디언·BBC·CBS·타임스오브이스라엘·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이라크에서 친이란 무장단체 관련 차량이 공습을 받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언은 이번 공격으로 이란인 3명이 숨졌다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "이란 측은 공격 배후로 미국을 지목하며 강력한 보복을 경고했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "공격 주체와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "중동 내 긴장 고조 상황, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[이라크]] 차량 공습\n이란 \"보복\" 경고",
+  "broll": [
+    "smoke rising city",
+    "military vehicle night"
+  ],
+  "place_en": "Baghdad, Iraq"
+}

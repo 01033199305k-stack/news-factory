@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-25-news-serbia-explosives-factory-blast-2026",
+  "topic": "세르비아 공장 폭발 사망 20명으로 늘어",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.25 10:28 KST",
+  "source": "AP News·CNN·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw",
+    "related": [
+      [
+        "Trump questions suspected Russian sabotage behind Serbia blasts",
+        "AP News"
+      ],
+      [
+        "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+        "The New York Times"
+      ],
+      [
+        "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, sources say",
+        "NBC News"
+      ],
+      [
+        "After the Prva Iskra Explosion, the West Should Confront Russia",
+        "CSIS | Center for Strategic and International Studies"
+      ],
+      [
+        "Death toll from Serbia’s explosives factory blasts climbs to 20",
+        "CNN"
+      ]
+    ],
+    "event_key": "serbia_explosives_factory_blast_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "세르비아 공장 폭발\n[[사망 20명]]으로 늘어",
+      "sub": "러시아 배후 공작 의혹 속 인명 피해 확대",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "20명"
+        }
+      ],
+      "alt": "세르비아 공장 폭발 사망 20명으로 늘어",
+      "map": {
+        "lat": 44.6515602,
+        "lon": 20.2583617,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "세르비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "세르비아\n바리치",
+      "video_only": true,
+      "map": {
+        "lat": 44.6515602,
+        "lon": 20.2583617,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "바리치"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망 20명으로 증가",
+          "d": "CNN은 세르비아 폭발물 제조 공장에서 일어난 폭발 사고로 사망자가 20명으로 늘었다고 전했습니다."
+        },
+        {
+          "t": "러시아 공작 의혹",
+          "d": "미국 언론은 공장 폭발 배후에 러시아의 공작이 의심된다고 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "폭발물 공장 폭발 사고",
+        "사망자 20명 집계 (CNN)"
+      ],
+      "unconfirmed": [
+        "정확한 폭발 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNN",
+        "CSIS | Center for Strategic and International Studies",
+        "NBC News",
+        "The New York Times",
+        "2026.12.25 13:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 세르비아 폭발물 공장에서 폭발이 발생해 20명이 숨졌습니다 (CNN).\n\n· 세르비아의 폭발물 제조 공장에서 일어난 폭발로 사망자가 20명으로 증가했습니다 (CNN).\n· 미국 언론은 이번 폭발의 배후에 러시아의 공작이 있다는 의혹을 제기했습니다 (AP·NYT).\n\n출처: CNN·AP·NYT 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "세르비아의 폭발물 공장에서 폭발 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN은 이번 폭발 사고로 인한 사망자가 20명으로 늘어났다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "미국 언론은 폭발 배후에 러시아의 공작이 의심된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 폭발 원인과 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[폭발물 공장]] 폭발\n러시아 배후 공작 의혹?",
+  "broll": [
+    "factory explosion damage",
+    "fire truck night"
+  ],
+  "place_en": "Barič, Serbia"
+}

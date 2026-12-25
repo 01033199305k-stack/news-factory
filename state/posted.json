@@ -75489,5 +75489,111 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798164716
+  },
+  {
+    "slug": "2026-12-25-news-serbia-explosives-factory-blast-2026",
+    "event_ms": 1798162080000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 세르비아 폭발물 공장에서 폭발이 발생해 20명이 숨졌습니다 (CNN).\n\n· 세르비아의 폭발물 제조 공장에서 일어난 폭발로 사망자가 20명으로 증가했습니다 (CNN).\n· 미국 언론은 이번 폭발의 배후에 러시아의 공작이 있다는 의혹을 제기했습니다 (AP·NYT).\n\n출처: CNN·AP·NYT 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "폭발화재",
+      "세르비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18745432123042353",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhW4qIYke8R",
+        "kind": "carousel",
+        "at": 1798171757
+      },
+      "instagram": {
+        "id": "18117917296895008",
+        "permalink": "https://www.instagram.com/reel/DhW5QKTRXY_/",
+        "kind": "reel",
+        "at": 1798172088
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1798172141
+      },
+      "tiktok": {
+        "id": "7723090678808448264",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723090678808448264",
+        "kind": "video",
+        "at": 1798172297
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798172307
+  },
+  {
+    "slug": "2026-12-25-news-iraq-strike-kataib-hezbollah-iranian-deaths-2026",
+    "event_ms": 1798163378000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 이라크에서 공습이 발생해 이란인 3명이 숨졌습니다 (가디언).\n\n· 이라크 내 친이란 무장단체 카타이브 헤즈볼라 관련 차량이 공습을 받았습니다 (타임스오브이스라엘).\n· 이란 정부는 이번 공격의 배후로 미국을 지목하며 강력한 보복을 경고했습니다 (BBC·CBS).\n\n질문: 중동 지역 내 군사적 긴장 상황, 어떻게 보습니까?\n출처: 가디언·BBC·CBS·타임스오브이스라엘·알자지라 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이라크"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18118439918618698",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhW4ujrEd7u",
+        "kind": "carousel",
+        "at": 1798171792
+      },
+      "instagram": {
+        "id": "18226134445356090",
+        "permalink": "https://www.instagram.com/reel/DhW5VrVhHO6/",
+        "kind": "reel",
+        "at": 1798172131
+      },
+      "youtube": {
+        "id": "w6Ja7aXLU9o",
+        "permalink": "https://youtube.com/shorts/w6Ja7aXLU9o",
+        "kind": "shorts",
+        "at": 1798172165
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798172419
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798172419
   }
 ]
