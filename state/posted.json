@@ -75916,5 +75916,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798218970
+  },
+  {
+    "slug": "2026-12-26-news-jangheung-house-fire-three-siblings-2026",
+    "event_ms": 1798216560000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 성탄절 전남 장흥 주택에서 불이 나 삼남매 3명이 숨졌습니다.\n\n· 부모가 외출한 사이 주택에 불길이 번진 것으로 전해졌습니다 (한겨레·동아일보)\n· 안타까운 참변 소식에 삼남매 임시분향소가 마련됐습니다 (연합뉴스TV)\n\n출처: 연합뉴스·한겨레·동아일보·JTBC·연합뉴스TV 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "폭발화재",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18101702126139833",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhYf3PxIyRz",
+        "kind": "carousel",
+        "at": 1798225867
+      },
+      "instagram": {
+        "id": "18165168328507708",
+        "permalink": "https://www.instagram.com/reel/DhYgNt5oS8e/",
+        "kind": "reel",
+        "at": 1798226076
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1798226086
+      },
+      "tiktok": {
+        "id": "7723322217655733505",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723322217655733505",
+        "kind": "video",
+        "at": 1798226207
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798226217
   }
 ]

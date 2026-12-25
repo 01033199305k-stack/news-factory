@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "hospital_bleach_injection_sabotage_2026",
-    "topic": "주사액에 락스 혼입 환자 7명 피해",
-    "slug": "2026-12-06-news-hospital-bleach-injection-sabotage-2026",
-    "cluster": "CBMiVEFVX3lxTE53bGdvMmhncVRQdGs2YXpNTUFmY1VtLWVDWElKRTVfSm5MSk1Uck95R0ZiSUVyVV9wY252MHhtLS00VjZNcjM1UUc5cTE4Zlo4Wmp2MA",
-    "badge": "breaking",
-    "at": 1796555904.8334482,
-    "country": "대한민국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "nigeria_plateau_state_village_attacks_2026",
     "topic": "나이지리아 무장 습격 최소 30명 사망",
     "slug": "2026-12-06-news-nigeria-plateau-state-village-attacks-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798218617.45238,
     "country": "나이지리아",
     "category": "사고"
+  },
+  {
+    "event_key": "jangheung_house_fire_three_siblings_2026",
+    "topic": "성탄절 주택 화재 삼남매 3명 사망",
+    "slug": "2026-12-26-news-jangheung-house-fire-three-siblings-2026",
+    "cluster": "CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw",
+    "badge": "breaking",
+    "at": 1798225814.9572628,
+    "country": "대한민국",
+    "category": "폭발·화재"
   }
 ]
