@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "uae_fujairah_tankers_attack_fire_2026",
-    "topic": "UAE 인근 해상서 유조선 피격 화재",
-    "slug": "2026-12-05-news-uae-fujairah-tankers-attack-fire-2026",
-    "cluster": "CBMickFVX3lxTE9Gb2h6LXhNV1EyQ3I5YmtjMXdrTjFtZWxVSjhCajlmRGoxN2VmVW9DQXo5dWJaQzVIVGFhTU5XcjZ0Z2ZsRXBmMXpGTi1MQjh3ZDNFRGRsRGxnNE9fQ3k0bnMzME1VZS05bWpJbnJZSjE0QQ",
-    "badge": "breaking",
-    "at": 1796465275.7301688,
-    "country": "아랍에미리트",
-    "category": "국제"
-  },
-  {
     "event_key": "china_ai_hack_us_agencies_2026",
     "topic": "중국 연계 해커 미 정부 기관 해킹",
     "slug": "2026-12-05-news-china-ai-hack-us-agencies-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798157319.1619565,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "north_korea_russia_arms_pipeline_slowdown",
+    "topic": "북한의 대러시아 무기 공급 크게 줄어든 것으로 나타났습니다",
+    "slug": "2026-12-25-news-north-korea-russia-arms-pipeline-slowdown",
+    "cluster": "CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ",
+    "badge": "brief",
+    "at": 1798164389.6765435,
+    "country": "북한",
+    "category": "국제"
   }
 ]
