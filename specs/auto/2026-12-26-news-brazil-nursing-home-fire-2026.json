@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-26-news-brazil-nursing-home-fire-2026",
+  "topic": "브라질 요양원 불 최소 13명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 14:27 KST",
+  "source": "BBC·Reuters·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihwFBVV95cUxQbmpHandOUndmaUNmNXd3MmgtMjlYbnI1VHU5ajExTlJuSGU5R1pibDZHVU1mQzNTTVItM2gtR2Nta3JVaWtFaG52TTVjcTJUR2I2UnlmbVlCTVBtNk44RllhNnBhM0gtRmp5cUpQS3pwbEJ0NF9SMXY1Q3pSNHJCZWtVRk93b0U",
+    "related": [
+      [
+        "At least 14 die in retirement home fire in Brazil",
+        "The Guardian"
+      ],
+      [
+        "At least 14 elderly killed in retirement home fire in southern Brazil",
+        "BBC"
+      ],
+      [
+        "Christmas night fire at a Brazilian nursing home kills 14 elderly residents",
+        "MLQ.ai"
+      ],
+      [
+        "At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports",
+        "Reuters"
+      ],
+      [
+        "Major fire in nursing home claimed the lives of 13 people · EIA",
+        "eia.media"
+      ]
+    ],
+    "event_key": "brazil_nursing_home_fire_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "브라질 요양원 불\n최소 13명 사망",
+      "sub": "남부 시설서 화재… 7명 부상",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "7명"
+        }
+      ],
+      "alt": "브라질 요양원 불 최소 13명 사망",
+      "map": {
+        "lat": -10.3333333,
+        "lon": -53.2,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "브라질"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "브라질\n남부 지역",
+      "video_only": true,
+      "map": {
+        "lat": -10.3333333,
+        "lon": -53.2,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "남부 지역"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "화재 발생",
+          "d": "브라질 남부의 한 요양원에서 불이 났습니다 (BBC)."
+        },
+        {
+          "t": "부상자 발생",
+          "d": "이번 화재로 7명이 다쳤다고 로이터 통신이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "브라질 남부 요양원 화재"
+      ],
+      "unconfirmed": [
+        "사망자 수 매체별 집계 차이 있음 (13~14명)",
+        "화재 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "MLQ.ai",
+        "Reuters",
+        "The Guardian",
+        "eia.media",
+        "2026.12.26 16:25 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 브라질 남부 요양원서 화재 발생… 최소 13명 사망 (로이터)\n\n· 브라질 남부의 한 요양시설에서 불이 났습니다 (BBC)\n· 이 화재로 7명이 다쳤습니다 (로이터)\n· 사망자 수는 13명과 14명으로 매체별 집계 차이 있음\n\n출처: 가디언·BBC·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "브라질 남부의 한 요양원에서 화재가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 시설에서 불이 나 인명 피해로 이어졌다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 13명이 숨지고 7명이 다쳤다고 보도했고 일부 매체는 사망자를 14명으로 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "브라질 요양원\n무슨 일이?",
+  "broll": [
+    "fire truck night",
+    "nursing home exterior"
+  ],
+  "place_en": "Brazil"
+}

@@ -76448,5 +76448,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798266665
+  },
+  {
+    "slug": "2026-12-26-news-brazil-nursing-home-fire-2026",
+    "event_ms": 1798262820000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 브라질 남부 요양원서 화재 발생… 최소 13명 사망 (로이터)\n\n· 브라질 남부의 한 요양시설에서 불이 났습니다 (BBC)\n· 이 화재로 7명이 다쳤습니다 (로이터)\n· 사망자 수는 13명과 14명으로 매체별 집계 차이 있음\n\n출처: 가디언·BBC·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "폭발화재",
+      "브라질"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18360753748280685",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhZ0EDdFhqv",
+        "kind": "carousel",
+        "at": 1798270008
+      },
+      "instagram": {
+        "id": "17926933146462831",
+        "permalink": "https://www.instagram.com/reel/DhZ0TSMACj3/",
+        "kind": "reel",
+        "at": 1798270150
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1798270160
+      },
+      "tiktok": {
+        "id": "7723511510097480981",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723511510097480981",
+        "kind": "video",
+        "at": 1798270282
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798270292
   }
 ]
