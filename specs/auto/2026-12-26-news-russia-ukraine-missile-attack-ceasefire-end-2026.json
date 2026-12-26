@@ -1,0 +1,150 @@
+{
+  "slug": "2026-12-26-news-russia-ukraine-missile-attack-ceasefire-end-2026",
+  "topic": "크리스마스 휴전 종료 후 러시아 미사일 공격 개시",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 08:21 KST",
+  "source": "BBC·The Guardian·Council, European Union 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E",
+    "related": [
+      [
+        "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "BBC"
+      ],
+      [
+        "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+        "Council, European Union"
+      ],
+      [
+        "Russian attack kills 2 amid accusations of Christmas truce violations",
+        "Euronews.com"
+      ],
+      [
+        "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+        "The Guardian"
+      ],
+      [
+        "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+        "The Kyiv Independent"
+      ]
+    ],
+    "event_key": "russia_ukraine_missile_attack_ceasefire_end_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "크리스마스 휴전 종료 후\n러시아 [[미사일 공격]] 개시",
+      "sub": "우크라이나 총참모부는 러시아가 휴전 기간 101차례 공격을 감행했다고 밝혔습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명 (Euronews)"
+        }
+      ],
+      "alt": "크리스마스 휴전 종료 후 러시아 미사일 공격 개시",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 발생",
+          "d": "러시아의 공격으로 2명이 숨졌다고 Euronews가 보도했습니다."
+        },
+        {
+          "t": "우크라이나 발표",
+          "d": "우크라이나 총참모부는 크리스마스 휴전 기간에도 101차례 공격이 있었다고 밝혔습니다."
+        },
+        {
+          "t": "서방 정상 성명",
+          "d": "유럽이사회와 프랑스, 독일 등 서방 정상들이 성명을 발표했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 2명 (Euronews)",
+        "러시아 미사일 공격 (BBC)",
+        "휴전 종료"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Council, European Union",
+        "Euronews.com",
+        "The Guardian",
+        "The Kyiv Independent",
+        "2026.12.26 10:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 크리스마스 휴전 종료 후 러시아 미사일 공격 개시\n\n· 러시아의 공격으로 2명이 숨졌습니다 (Euronews)\n· 우크라이나 총참모부는 휴전 기간 101차례 공격이 있었다고 밝혔습니다 (The Kyiv Independent)\n· 유럽이사회와 주요국 정상들이 공동 성명을 발표했습니다 (European Union)\n\n여러분은 이번 휴전 종료 사태, 어떻게 보십니까?\n출처: BBC·Euronews·The Kyiv Independent 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "크리스마스 휴전이 끝난 뒤 러시아가 우크라이나를 향해 미사일 공격을 개시했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "Euronews는 이번 공격으로 2명이 숨졌다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "우크라이나 총참모부는 휴전 기간에도 러시아가 101차례 공격을 감행했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 추가 공격 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 휴전 종료 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "어떻게 보십니까?"
+    }
+  ],
+  "hook": "크리스마스 휴전 끝난\n[[우크라이나]]에서 무슨 일이?",
+  "broll": [
+    "missile strike city",
+    "destroyed building ukraine"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}

@@ -76183,5 +76183,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798244136
+  },
+  {
+    "slug": "2026-12-26-news-russia-ukraine-missile-attack-ceasefire-end-2026",
+    "event_ms": 1798240896000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 크리스마스 휴전 종료 후 러시아 미사일 공격 개시\n\n· 러시아의 공격으로 2명이 숨졌습니다 (Euronews)\n· 우크라이나 총참모부는 휴전 기간 101차례 공격이 있었다고 밝혔습니다 (The Kyiv Independent)\n· 유럽이사회와 주요국 정상들이 공동 성명을 발표했습니다 (European Union)\n\n여러분은 이번 휴전 종료 사태, 어떻게 보십니까?\n출처: BBC·Euronews·The Kyiv Independent 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "우크라이나"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18491106451119191",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhZIrQXjY-n",
+        "kind": "carousel",
+        "at": 1798247263
+      },
+      "instagram": {
+        "id": "18146828977623036",
+        "permalink": "https://www.instagram.com/reel/DhZI-YFKnC7/",
+        "kind": "reel",
+        "at": 1798247438
+      },
+      "youtube": {
+        "id": "0zJj9Or_9rs",
+        "permalink": "https://youtube.com/shorts/0zJj9Or_9rs",
+        "kind": "shorts",
+        "at": 1798247454
+      },
+      "tiktok": {
+        "id": "7723414014784589074",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723414014784589074",
+        "kind": "video",
+        "at": 1798247586
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798247596
   }
 ]

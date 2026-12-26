@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "israel_eisenkot_government_2026",
-    "topic": "이스라엘 가디 아이젠코트, 새 정부 구성 완료",
-    "slug": "2026-12-07-news-israel-eisenkot-government-2026",
-    "cluster": "CBMiowFBVV95cUxPbDJIQzJ1cTd1ay1vN1pBOF9rOG5tYV81RkhYR2FOZ0wwNDh6ckVPelhIeFE3bGkzZmxfLUVlbFl1N0JKUnBOZG5Gc3c4RVVWSGZnNzFZNTNXWk9MRUpIb3hHOENKRzJWZHZRd1BLLVA1WG1BNUZndjR1cUVTVDBRNFNqTzMyVGxCMW02Q1FmTGdrbUIzYmtZeWVaX2NVTEFLWDNz",
-    "badge": "breaking",
-    "at": 1796587766.0217593,
-    "country": "이스라엘",
-    "category": "국제"
-  },
-  {
     "event_key": "gambia_election_adama_barrow_2026",
     "topic": "감비아 대선에서 아다마 바로 대통령 당선",
     "slug": "2026-12-07-news-gambia-election-adama-barrow-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1798243770.4638484,
     "country": "예멘",
+    "category": "국제"
+  },
+  {
+    "event_key": "russia_ukraine_missile_attack_ceasefire_end_2026",
+    "topic": "크리스마스 휴전 종료 후 러시아 미사일 공격 개시",
+    "slug": "2026-12-26-news-russia-ukraine-missile-attack-ceasefire-end-2026",
+    "cluster": "CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E",
+    "badge": "breaking",
+    "at": 1798247216.109718,
+    "country": "우크라이나",
     "category": "국제"
   }
 ]
