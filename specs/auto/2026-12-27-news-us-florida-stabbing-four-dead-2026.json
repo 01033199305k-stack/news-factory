@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-27-news-us-florida-stabbing-four-dead-2026",
+  "topic": "플로리다 아파트 흉기 난동 어린이 3명 등 4명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 03:58 KST",
+  "source": "AP News·CNN·FOX 13 Tampa Bay 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw",
+    "related": [
+      [
+        "Four killed, including three children, in stabbing in Florida apartment",
+        "AP News"
+      ],
+      [
+        "3 young children and a woman killed in Florida apartment stabbing, police say",
+        "CNN"
+      ],
+      [
+        "Man kills 4, including 3 children, in Florida stabbing",
+        "South China Morning Post"
+      ],
+      [
+        "4 dead, including 3 children, in stabbing at St. Petersburg apartment complex, police say",
+        "wtsp.com"
+      ],
+      [
+        "St. Petersburg stabbing leaves 3 children and woman dead, 3 hospitalized: SPPD",
+        "FOX 13 Tampa Bay"
+      ]
+    ],
+    "event_key": "us_florida_stabbing_four_dead_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "플로리다 아파트 [[흉기 난동]]\n어린이 3명 등 4명 사망",
+      "sub": "부상자 3명 병원 이송… 범행 동기 조사 중",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "4명"
+        },
+        {
+          "k": "부상",
+          "v": "3명"
+        }
+      ],
+      "alt": "플로리다 아파트 흉기 난동 어린이 3명 등 4명 사망",
+      "map": {
+        "lat": 27.7712264,
+        "lon": -82.6340259,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n플로리다주 세인트피터즈버그",
+      "video_only": true,
+      "map": {
+        "lat": 27.7712264,
+        "lon": -82.6340259,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "플로리다주 세인트피터즈버그"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "어린이 피해",
+          "d": "사망자 4명 가운데 3명은 어린이라고 보도됐습니다 (AP·CNN)."
+        },
+        {
+          "t": "부상자 이송",
+          "d": "추가로 3명이 다쳐 병원으로 옮겨졌습니다 (FOX13)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "플로리다 아파트 흉기 난동",
+        "사망 4명 (AP·CNN)",
+        "부상 3명 (FOX13)"
+      ],
+      "unconfirmed": [
+        "범행 동기 및 용의자 신원",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNN",
+        "FOX 13 Tampa Bay",
+        "South China Morning Post",
+        "wtsp.com",
+        "2026.12.27 06:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 플로리다주 아파트서 흉기 난동으로 4명 사망\n\n· 피해자 중 3명은 어린이라고 전해졌습니다 (AP)\n· 부상당한 3명은 병원으로 옮겨졌습니다 (FOX13)\n· 경찰 발표 내용을 바탕으로 보도됐습니다 (CNN)\n\n출처: AP·CNN·FOX13 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 플로리다 아파트에서 흉기 난동으로 4명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사건은 플로리다주 세인트피터즈버그에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "AP 통신은 사망자 중 3명이 어린이라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "부상당한 3명도 병원으로 이송되었습니다.",
+      "card": "points"
+    },
+    {
+      "text": "범행 동기와 정확한 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[플로리다]] 아파트\n흉기 난동 사건",
+  "broll": [
+    "police car night",
+    "apartment building facade"
+  ],
+  "place_en": "St. Petersburg, Florida, USA"
+}

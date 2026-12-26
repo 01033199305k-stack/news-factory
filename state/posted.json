@@ -76874,5 +76874,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798316248
+  },
+  {
+    "slug": "2026-12-27-news-us-florida-stabbing-four-dead-2026",
+    "event_ms": 1798311480000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 플로리다주 아파트서 흉기 난동으로 4명 사망\n\n· 피해자 중 3명은 어린이라고 전해졌습니다 (AP)\n· 부상당한 3명은 병원으로 옮겨졌습니다 (FOX13)\n· 경찰 발표 내용을 바탕으로 보도됐습니다 (CNN)\n\n출처: AP·CNN·FOX13 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18108477704532589",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhbSJBUoObS",
+        "kind": "carousel",
+        "at": 1798319333
+      },
+      "instagram": {
+        "id": "18352798555249174",
+        "permalink": "https://www.instagram.com/reel/DhbSge7K-Q7/",
+        "kind": "reel",
+        "at": 1798319545
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1798319556
+      },
+      "tiktok": {
+        "id": "7723723695948041493",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723723695948041493",
+        "kind": "video",
+        "at": 1798319677
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798319687
   }
 ]
