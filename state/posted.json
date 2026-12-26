@@ -76344,5 +76344,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798257584
+  },
+  {
+    "slug": "2026-12-26-news-south-korea-nuclear-submarine-construction-2026",
+    "event_ms": 1798261554078,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 이 대통령은 핵추진잠수함 건조 절차가 이미 시작됐다고 밝혔습니다\n\n· 핵연료 도입을 위한 협의도 함께 진행 중이라고 전했습니다 (MBC·KBS)\n· 강력한 자력방위 시대를 열겠다고 강조했습니다 (KBS·연합뉴스)\n\n여러분은 이번 핵추진잠수함 건조 추진, 어떻게 보십니까?\n\n출처: MBC·KBS·연합뉴스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "국제",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18142559689658773",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhZkBRTAMW1",
+        "kind": "carousel",
+        "at": 1798261598
+      },
+      "instagram": {
+        "id": "18094004384275846",
+        "permalink": "https://www.instagram.com/reel/DhZkW5ShEu4/",
+        "kind": "reel",
+        "at": 1798261793
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1798261803
+      },
+      "tiktok": {
+        "id": "7723475597250350354",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723475597250350354",
+        "kind": "video",
+        "at": 1798261925
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798261935
   }
 ]
