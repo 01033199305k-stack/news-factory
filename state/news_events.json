@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_f16_friendly_fire_downed_hormuz_2026",
-    "topic": "미 F-16 전투기 오인 사격으로 추락",
-    "slug": "2026-12-07-news-us-f16-friendly-fire-downed-hormuz-2026",
-    "cluster": "CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk",
-    "badge": "breaking",
-    "at": 1796609377.864001,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "pakistan_gold_mine_militant_attack_2026",
     "topic": "파키스탄 금광 피격 8명 사망 공식 확인",
     "slug": "2026-12-07-news-pakistan-gold-mine-militant-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798261554.0783544,
     "country": "대한민국",
     "category": "국제"
+  },
+  {
+    "event_key": "ecuador_el_nino_floods_landslides_2026",
+    "topic": "에콰도르 엘니뇨 홍수·산사태 최소 17명 사망",
+    "slug": "2026-12-26-news-ecuador-el-nino-floods-landslides-2026",
+    "cluster": "CBMiWEFVX3lxTE90V2gyNElyQjdoY21reEVyMjRZM3JZQ3FtTXhfXzg2UWhiVzhaS251QW5qOUN6TEl3eXNacjBSSXZ3TENkcTB4MUVFd2YwRVJhZU1MSzY2Zmw",
+    "badge": "breaking",
+    "at": 1798263070.344466,
+    "country": "에콰도르",
+    "category": "재난"
   }
 ]

@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-26-news-ecuador-el-nino-floods-landslides-2026",
+  "topic": "에콰도르 엘니뇨 홍수·산사태 최소 17명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 12:50 KST",
+  "source": "Al Jazeera·BBC·Sky News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiWEFVX3lxTE90V2gyNElyQjdoY21reEVyMjRZM3JZQ3FtTXhfXzg2UWhiVzhaS251QW5qOUN6TEl3eXNacjBSSXZ3TENkcTB4MUVFd2YwRVJhZU1MSzY2Zmw",
+    "related": [
+      [
+        "Rescuers search for survivors after deadly Ecuador landslides",
+        "BBC"
+      ],
+      [
+        "17 dead in Ecuador after El Nino-linked floods and landslides",
+        "Al Jazeera"
+      ],
+      [
+        "Flash flooding fuelled by powerful El Nino kills 22 along Ecuador's coast",
+        "Sky News"
+      ],
+      [
+        "Residents of Ecuadorian town buried by mud say aid is insufficient",
+        "Euronews.com"
+      ],
+      [
+        "Floods and landslides kill at least 17 in Ecuador",
+        "Le Monde.fr"
+      ]
+    ],
+    "event_key": "ecuador_el_nino_floods_landslides_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "에콰도르 엘니뇨 홍수·산사태\n최소 [[17명]] 사망",
+      "sub": "해안 지역에 폭우 쏟아지며 대규모 피해 발생",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "17명 이상"
+        }
+      ],
+      "alt": "에콰도르 엘니뇨 홍수·산사태 최소 17명 사망",
+      "map": {
+        "lat": -1.3397668,
+        "lon": -79.3666965,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "에콰도르"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "에콰도르",
+      "video_only": true,
+      "map": {
+        "lat": -1.3397668,
+        "lon": -79.3666965,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "에콰도르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "구조 작업",
+          "d": "구조대원들이 피해 지역에서 생존자를 수색하고 있습니다 (BBC·알자지라)."
+        },
+        {
+          "t": "주민 반응",
+          "d": "진흙에 묻힌 마을 주민들은 구호 물자가 부족하다고 호소했습니다 (유로뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 17명 이상 (알자지라·르몽드)",
+        "엘니뇨로 인한 홍수 및 산사태 (BBC·스카이뉴스)"
+      ],
+      "unconfirmed": [
+        "정확한 실종자 규모",
+        "추가 피해 상황",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Euronews.com",
+        "Le Monde.fr",
+        "Sky News",
+        "2026.12.26 14:30 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 에콰도르 엘니뇨 홍수·산사태 최소 17명 사망\n\n· 에콰도르 해안 지역에 내린 폭우로 홍수와 산사태가 발생했습니다 (알자지라·스카이뉴스)\n· 구조대원들이 피해 지역에서 생존자를 수색하고 있습니다 (BBC·알자지라)\n· 진흙에 묻힌 마을 주민들은 구호 물자가 부족하다고 호소했습니다 (유로뉴스)\n\n출처: BBC·알자지라·스카이뉴스·유로뉴스·르몽드 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "에콰도르에서 엘니뇨로 인한 홍수와 산사태로 최소 17명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라 통신은 해안 지역에 폭우가 쏟아지며 피해가 커졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구조대원들이 피해 지역에서 생존자를 수색하고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "주민들은 구호 물자가 부족하다고 호소했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 실종자 규모와 추가 피해 상황은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "에콰도르를 덮친\n[[엘니뇨]] 폭우",
+  "broll": [
+    "mudslide disaster street",
+    "flooded town aerial"
+  ],
+  "place_en": "Ecuador"
+}
