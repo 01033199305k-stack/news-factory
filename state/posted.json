@@ -76658,5 +76658,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798280601
+  },
+  {
+    "slug": "2026-12-26-news-riyadh-missile-debris-casualties-2026",
+    "event_ms": 1798296784000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 사우디 수도 리야드에 미사일 요격 파편이 떨어져 여성 2명이 숨졌습니다\n\n· 여성 2명이 사망하고 24명이 다쳤습니다 (걸프 뉴스)\n· 사우디 당국은 후티 반군의 소행이라고 밝혔습니다 (국가 헤럴드)\n\n출처: 걸프 뉴스·더 힌두·국가 헤럴드 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "사우디아라비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18125611667118568",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dha2kD4oHjG",
+        "kind": "carousel",
+        "at": 1798304875
+      },
+      "instagram": {
+        "id": "18144722899681378",
+        "permalink": "https://www.instagram.com/reel/Dha25pQCYoJ/",
+        "kind": "reel",
+        "at": 1798305073
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798305083
+      },
+      "tiktok": {
+        "id": "7723661501080358150",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723661501080358150",
+        "kind": "video",
+        "at": 1798305205
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798305215
   }
 ]

@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-26-news-riyadh-missile-debris-casualties-2026",
+  "topic": "사우디 수도 리야드에 미사일 요격 파편 낙하",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 23:53 KST",
+  "source": "The Hindu·The Times of India·Gulf News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiyAFBVV95cUxNaGRCc0g4emVGcEJKdjRmc1B1MnliNmd1UFk3RTRVSnBPRGxNdFhUMjdPX084OVp3bVA0QVd6M1QzN19ERWMtNS1IQzdtMF92dnBlYWxMXzVPSl9YQWRFSGNKVjRKRzFQY28zcUthbWdpcGEtSTRKNFREYm4yMHVCdmJwT3VfWE1taEN4VTVwUzRNblg0bFlfNWJjdjltMFUzR3c4VnUwQjQ2UGRDOFItUWhqZFQ4ZnpCb0R6SzV6cTBVeXVmYUtDVtIB3gFBVV95cUxPV2NCTHlOZ1B3ZVNQZzY3aEFReHUxbFRxLVEtLVNGbEhWckJ5OFRxSDVEQ2dwbjBjSnNyRV94WV9LYXRBcTY1NXhCeUxsTUsyU3R3WXJRTTB4bTJTZmdlQU1tWmpsR1psekdDTGFLd1Y2blZ6MHNDeTFyTTVNR2FzN1pxbHI2OXp0UnZmTFRZdnBLTVRPbnlLaWQ5MFEtWDgxeWw1SHlleVBYazQ5VzFTQ0M2bWx2SGFtMzRWYWJWTGpVbERySG5SYUc1REJ4RUZxMnJrTFNxSTdkNGJyRmc",
+    "related": [
+      [
+        "Two women killed, 24 injured by debris from intercepted Houthi missile in Riyadh",
+        "Gulf News"
+      ],
+      [
+        "2 women killed in Saudi capital by debris from intercepted missile",
+        "The Hindu"
+      ],
+      [
+        "Two women killed, 24 injured in Riyadh as Saudi Arabia blames Houthis for missile attack",
+        "National Herald"
+      ],
+      [
+        "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+        "ThePrint"
+      ],
+      [
+        "Two women killed, 24 injured as debris from intercepted missile falls in Riyadh",
+        "The Times of India"
+      ]
+    ],
+    "event_key": "riyadh_missile_debris_casualties_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "사우디 수도 리야드에\n[[미사일]] 요격 파편 낙하",
+      "sub": "여성 2명 사망·24명 부상 발생",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2명"
+        },
+        {
+          "k": "부상",
+          "v": "24명"
+        }
+      ],
+      "alt": "사우디 수도 리야드에 미사일 요격 파편 낙하",
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n리야드",
+      "video_only": true,
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리야드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "후티 공세",
+          "d": "사우디아라비아 당국은 이번 공격의 배후로 후티 반군을 지목했습니다 (국가 헤럴드)"
+        },
+        {
+          "t": "산업항 공격",
+          "d": "지잔시 산업항의 부두 시설 또한 공격을 받았습니다 (더 프린트)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 2명 (걸프 뉴스)",
+        "부상 24명 (걸프 뉴스)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "미사일 기종 및 정확한 발사 원점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Gulf News",
+        "National Herald",
+        "The Hindu",
+        "The Times of India",
+        "ThePrint",
+        "2026.12.27 02:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 사우디 수도 리야드에 미사일 요격 파편이 떨어져 여성 2명이 숨졌습니다\n\n· 여성 2명이 사망하고 24명이 다쳤습니다 (걸프 뉴스)\n· 사우디 당국은 후티 반군의 소행이라고 밝혔습니다 (국가 헤럴드)\n\n출처: 걸프 뉴스·더 힌두·국가 헤럴드 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "사우디아라비아 수도 리야드에 요격된 미사일의 파편이 떨어져 인명 피해가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "걸프 뉴스는 낙하한 파편으로 인해 여성 2명이 숨지고 24명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사우디아라비아 측은 이번 공격의 배후로 후티 반군을 지목했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "사우디 [[수도]]에 떨어진\n파편의 정체는?",
+  "broll": [
+    "city skyline night",
+    "smoke city horizon"
+  ],
+  "place_en": "Riyadh, Saudi Arabia"
+}
