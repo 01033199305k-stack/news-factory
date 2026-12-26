@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-27-news-tel-aviv-protest-clash-67-injured-2026",
+  "topic": "텔아비브 시위 충돌 67명 부상 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 07:25 KST",
+  "source": "AP News·Yahoo News·Haaretz 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx",
+    "related": [
+      [
+        "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+        "AP News"
+      ],
+      [
+        "Live updates • Thousands of pro-Netanyahu rioters block Tel Aviv highway, yell 'Death to Arabs'",
+        "Haaretz"
+      ],
+      [
+        "Police brace for renewed violence ahead of right-wing anti-government rally in Tel Aviv | LIVE BLOG",
+        "i24NEWS"
+      ],
+      [
+        "67 wounded in anti-government riots, including 16 police officers — MDA",
+        "The Times of Israel"
+      ],
+      [
+        "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+        "Yahoo"
+      ]
+    ],
+    "event_key": "tel_aviv_protest_clash_67_injured_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "텔아비브 시위 충돌\n[[67명]] 부상 발생",
+      "sub": "시위대와 경찰 충돌해 부상 발생",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "67명"
+        }
+      ],
+      "alt": "텔아비브 시위 충돌 67명 부상 발생",
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n텔아비브",
+      "video_only": true,
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "텔아비브"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "시위대 도로 점거",
+          "d": "수천 명의 시위대가 텔아비브 고속도로를 점거했습니다 (하아레츠)."
+        },
+        {
+          "t": "경찰관 부상",
+          "d": "충돌로 경찰관들이 부상을 입었습니다 (타임스오브이스라엘·야후)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "텔아비브 시위대-경찰 충돌",
+        "부상자 67명 발생 (타임스오브이스라엘·MDA)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 연행자 수"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Haaretz",
+        "The Times of Israel",
+        "Yahoo",
+        "i24NEWS",
+        "2026.12.27 08:45 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘 텔아비브에서 시위대와 경찰이 충돌해 67명이 다쳤습니다.\n\n· 수천 명의 시위대가 텔아비브 고속도로를 점거했습니다 (하아레츠)\n· 충돌 과정에서 경찰관들이 부상을 입었습니다 (타임스오브이스라엘·야후)\n\n출처: AP·하아레츠·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘 텔아비브에서 시위대와 경찰이 충돌해 67명이 다쳤습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "수천 명의 시위대가 고속도로를 점거했으며 충돌이 발생했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사법 처리 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[텔아비브]] 시위 충돌\n무슨 일이?",
+  "broll": [
+    "police highway night",
+    "city street night"
+  ],
+  "place_en": "Tel Aviv, Israel"
+}
