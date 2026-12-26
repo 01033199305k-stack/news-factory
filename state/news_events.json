@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "arkansas_tornado_2026",
-    "topic": "미 남부 아칸소주서 토네이도 발생 최소 25명 부상",
-    "slug": "2026-12-07-news-arkansas-tornado-2026",
-    "cluster": "CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB",
-    "badge": "breaking",
-    "at": 1796587695.3459256,
-    "country": "미국",
-    "category": "재난"
-  },
-  {
     "event_key": "israel_eisenkot_government_2026",
     "topic": "이스라엘 가디 아이젠코트, 새 정부 구성 완료",
     "slug": "2026-12-07-news-israel-eisenkot-government-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798240041.1318467,
     "country": "미국",
     "category": "사고"
+  },
+  {
+    "event_key": "yemen_ras_isa_port_airstrike_2026",
+    "topic": "예멘 라스이사 항구 공습 타격 받아",
+    "slug": "2026-12-26-news-yemen-ras-isa-port-airstrike-2026",
+    "cluster": "CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE",
+    "badge": "breaking",
+    "at": 1798243770.4638484,
+    "country": "예멘",
+    "category": "국제"
   }
 ]

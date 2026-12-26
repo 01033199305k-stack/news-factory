@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-26-news-yemen-ras-isa-port-airstrike-2026",
+  "topic": "예멘 라스이사 항구 공습 타격 받아",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 06:22 KST",
+  "source": "Al Jazeera·The Hindu·Arab News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE",
+    "related": [
+      [
+        "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+        "Al Jazeera"
+      ],
+      [
+        "Vessel struck at Yemen's Ras Isa port, military sources say",
+        "The Hindu"
+      ],
+      [
+        "Vessel was struck at Yemen’s Ras Isa port, Yemeni government military sources say",
+        "ThePrint"
+      ],
+      [
+        "Coalition targets Houthi resources at Yemen’s Ras Issa port",
+        "Arab News"
+      ],
+      [
+        "Yemen’s embattled government hunts for EU support",
+        "POLITICO.eu"
+      ]
+    ],
+    "event_key": "yemen_ras_isa_port_airstrike_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "예멘 [[라스이사]] 항구\n공습 타격 받아",
+      "sub": "후티 거점 항구 연료 시설과 선박 피격 보도",
+      "chips": [
+        {
+          "k": "피격 장소",
+          "v": "라스이사 항구"
+        }
+      ],
+      "alt": "예멘 라스이사 항구 공습 타격 받아",
+      "map": {
+        "lat": 15.188541,
+        "lon": 42.662465,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "예멘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "예멘\n라스이사",
+      "video_only": true,
+      "map": {
+        "lat": 15.188541,
+        "lon": 42.662465,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "라스이사"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "연료 시설 피격",
+          "d": "예멘 라스이사 항구의 연료 시설이 공습으로 타격을 받았습니다 (알자지라)."
+        },
+        {
+          "t": "선박 타격 보도",
+          "d": "라스이사 항구에 있던 선박도 공습에 피격된 것으로 알려졌습니다 (더 힌두)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "예멘 라스이사 항구 공습",
+        "연료 시설 타격"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 규모",
+        "공습 주체 공식 확인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Arab News",
+        "POLITICO.eu",
+        "The Hindu",
+        "ThePrint",
+        "2026.12.26 09:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 예멘 라스이사 항구가 공습을 받아 피격됐습니다.\n\n· 알자지라는 라스이사 항구의 연료 시설이 공습 타격을 받았다고 전했습니다 (알자지라).\n· 군 관계자들은 항구 내 선박도 피격됐다고 밝혔습니다 (더 힌두·아랍뉴스).\n\n중동 해상 안전과 정세에 미칠 영향, 어떻게 보십니까?\n출처: 알자지라·더 힌두·아랍뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "예멘 라스이사 항구가 공습을 받아 피격됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라는 항구의 연료 시설이 공습으로 타격을 받았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지 관계자들은 항구에 있던 선박도 피격됐다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 인명 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 공습 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[예멘]] 항구에\n무슨 일이?",
+  "broll": [
+    "cargo port sea",
+    "oil terminal sea"
+  ],
+  "place_en": "Ras Isa, Yemen"
+}
