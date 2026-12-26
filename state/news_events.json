@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_fort_hood_shooter_nidal_hasan_execution_2026",
-    "topic": "포트후드 총격범 65년 만에 사형 집행",
-    "slug": "2026-12-07-news-us-fort-hood-shooter-nidal-hasan-execution-2026",
-    "cluster": "CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA",
-    "badge": "breaking",
-    "at": 1796631239.2957456,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "mauritania_canary_islands_migrant_boat_capsize_2026",
     "topic": "카나리아 제도 경로서 이주민선 참사 사망 224명 확인",
     "slug": "2026-12-07-news-mauritania-canary-islands-migrant-boat-capsize-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1798304825.8417,
     "country": "사우디아라비아",
+    "category": "사고"
+  },
+  {
+    "event_key": "yemen_taiz_school_strike_2026",
+    "topic": "예멘 타이즈 학교 공습으로 인명 피해 발생",
+    "slug": "2026-12-27-news-yemen-taiz-school-strike-2026",
+    "cluster": "CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn",
+    "badge": "breaking",
+    "at": 1798312111.8874698,
+    "country": "예멘",
     "category": "사고"
   }
 ]

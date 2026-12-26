@@ -76711,5 +76711,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798305215
+  },
+  {
+    "slug": "2026-12-27-news-yemen-taiz-school-strike-2026",
+    "event_ms": 1798302120000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 예멘 타이즈 학교 공습으로 7명 사망 (가디언·타임스오브이스라엘)\n\n· 예멘 타이즈 지역의 학교가 공습을 받아 여러 명이 숨졌습니다 (가디언)\n· 예멘 정부는 민간인 대상 공격을 막기 위한 긴급한 국제적 행동을 촉구했습니다 (아나돌루 통신)\n\n출처: 가디언·타임스오브이스라엘·아나돌루 통신 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "예멘"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18120752933172953",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhbEdFemisX",
+        "kind": "carousel",
+        "at": 1798312157
+      },
+      "instagram": {
+        "id": "18043748267650570",
+        "permalink": "https://www.instagram.com/reel/DhbEuYHPmcl/",
+        "kind": "reel",
+        "at": 1798312318
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798312328
+      },
+      "tiktok": {
+        "id": "7723692599235726613",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723692599235726613",
+        "kind": "video",
+        "at": 1798312449
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798312459
   }
 ]
