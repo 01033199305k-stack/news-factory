@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-26-news-bangladesh-hasina-return-plan-2026",
+  "topic": "하시나 전 총리 방글라데시 귀국 추진",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 14:36 KST",
+  "source": "AP News·Al Jazeera·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB",
+    "related": [
+      [
+        "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
+        "AP News"
+      ],
+      [
+        "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+        "NBC News"
+      ],
+      [
+        "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+        "CNN"
+      ],
+      [
+        "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+        "Al Jazeera"
+      ],
+      [
+        "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+        "Reuters"
+      ]
+    ],
+    "event_key": "bangladesh_hasina_return_plan_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "하시나 전 총리\n방글라데시 [[귀국]] 추진",
+      "sub": "인도 망명 생활 끝내고 사형 선고 속 복귀 방침",
+      "chips": [],
+      "alt": "하시나 전 총리 방글라데시 귀국 추진",
+      "map": {
+        "lat": 23.7643863,
+        "lon": 90.3890144,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "방글라데시"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "방글라데시\n다카",
+      "video_only": true,
+      "map": {
+        "lat": 23.7643863,
+        "lon": 90.3890144,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "다카"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사형 선고에도 귀국",
+          "d": "본국에서 사형 선고를 받았으나 귀국을 추진한다고 로이터 통신이 전했습니다."
+        },
+        {
+          "t": "경계 태세 강화",
+          "d": "방글라데시 당국은 하시나 전 총리의 귀국 가능성에 대비해 경계를 강화했다고 알자지라가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "하시나 전 총리 귀국 방침",
+        "인도 망명 종료 계획"
+      ],
+      "unconfirmed": [
+        "귀국 일자 매체별 차이 있음",
+        "방글라데시 정부 체포 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "CNN",
+        "NBC News",
+        "Reuters",
+        "2026.12.26 18:15 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 하시나 전 방글라데시 총리가 귀국 방침을 세운 것으로 전해졌습니다.\n\n· 사형 선고에도 불구하고 인도 망명을 끝내고 귀국하겠다고 전했습니다 (NBC·로이터)\n· 방글라데시 당국은 귀국 가능성에 대비해 경계 태세를 강화했습니다 (알자지라)\n· 귀국 일자는 토요일과 월요일로 매체별 차이가 있습니다 (AP·NBC·CNN)\n\n긴장이 고조되는 방글라데시 상황을 어떻게 보십니까?\n\n출처: AP·NBC·CNN·알자지라·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "하시나 전 방글라데시 총리가 귀국을 추진하고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "본국에서 사형 선고를 받은 상태지만 귀국을 계획 중이라고 로이터 통신이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 귀국 날짜는 매체별로 차이가 있습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 귀국 계획, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[하시나]] 전 총리\n귀국 추진?",
+  "broll": [
+    "airport runway",
+    "city street police"
+  ],
+  "place_en": "Dhaka, Bangladesh"
+}

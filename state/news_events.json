@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "lg_energy_solution_cyber_attack_production_halt_2026",
-    "topic": "외부 사이버 공격으로 글로벌 생산 중단",
-    "slug": "2026-12-07-news-lg-energy-solution-cyber-attack-production-halt-2026",
-    "cluster": "CBMidEFVX3lxTFBIU1ZySTUzU1BGWk14ZGxCc0JjSS1Qa1lNekVJN0tkOXBLZG9wbGxuRXJzNUpOUTFhQlpId3ZGYUZSZWZDVXZycTNFd3pLN3QwTVFKblU4RHc1cms5eDh2NkVLR2NTRldWWmNMUk5HT0VOUElW0gF0QVVfeXFMTlVVTXVZcGt6am5iekxwTUpseHpnVHh2QzZFQkt0bGFONEt1UHBONVBWNDZsZk5jWEtxeWxCOG5DSXJiMHpwWm9wd0ZKem1pbUdoY1ljMHNVYmxpemtsa2ZqWnVaNUR0QWQzQVdTV3hua2FveWU",
-    "badge": "breaking",
-    "at": 1796613215.41294,
-    "country": "대한민국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "yeosu_food_factory_fire_2026",
     "topic": "여수 철거 공장서 화재 소방당국 대응 1단계 발령",
     "slug": "2026-12-07-news-yeosu-food-factory-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798269963.4561746,
     "country": "브라질",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "bangladesh_hasina_return_plan_2026",
+    "topic": "하시나 전 총리 방글라데시 귀국 추진",
+    "slug": "2026-12-26-news-bangladesh-hasina-return-plan-2026",
+    "cluster": "CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB",
+    "badge": "brief",
+    "at": 1798276529.9848807,
+    "country": "방글라데시",
+    "category": "국제"
   }
 ]
