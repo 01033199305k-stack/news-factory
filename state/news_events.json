@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "mauritania_canary_islands_migrant_boat_capsize_2026",
-    "topic": "카나리아 제도 경로서 이주민선 참사 사망 224명 확인",
-    "slug": "2026-12-07-news-mauritania-canary-islands-migrant-boat-capsize-2026",
-    "cluster": "CBMiW0FVX3lxTE1vbXYxY1N2dGEwTVZYdjFmcmtXZlZjV29VS2FLMHVZWXFzMV9zMDNneWZtUTU1Y3FaV1F2d2Q2NnNrNTJ4NTNPNFhjSVhoZVZYXzRXc1ZXUWFHZzA",
-    "badge": "breaking",
-    "at": 1796638471.961814,
-    "country": "스페인",
-    "category": "사고"
-  },
-  {
-    "event_key": "yeongdeok_reservoir_overflow_evacuation_2026",
-    "topic": "영덕 회동저수지 위기 주민 100여 명 대피",
-    "slug": "2026-12-07-news-yeongdeok-reservoir-overflow-evacuation-2026",
-    "cluster": "CBMiZkFVX3lxTFB0c0ttdHVzRTZ0S0hFVHdiT3k0QllxeThyeDl0VDFocXlJR2kyZmVWR2JuQmlHQ0h5aG56WG9idUtBY1JPcVBBcFhXV0tZa2RTSFNGRFN4N2FXTXRNekpTbjBDVzUzQQ",
-    "badge": "breaking",
-    "at": 1796641663.4889567,
-    "country": "대한민국",
-    "category": "재난"
-  },
-  {
     "event_key": "norway_budget_deal_arctic_drilling_limits_2026",
     "topic": "노르웨이 예산안 타결 정부 붕괴 위기 넘겼다",
     "slug": "2026-12-07-news-norway-budget-deal-arctic-drilling-limits-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798312111.8874698,
     "country": "예멘",
     "category": "사고"
+  },
+  {
+    "event_key": "israel_gaza_strikes_dec_2026",
+    "topic": "이스라엘군의 가자지구 공습으로 어린이 포함 최소 11명 사망",
+    "slug": "2026-12-27-news-israel-gaza-strikes-dec-2026",
+    "cluster": "CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE",
+    "badge": "breaking",
+    "at": 1798315594.857436,
+    "country": "팔레스타정부",
+    "category": "국제"
+  },
+  {
+    "event_key": "iraq_security_forces_alert_dec_2026",
+    "topic": "이라크, 민병대 위협 속에 보안군 최고 경계태세 돌입",
+    "slug": "2026-12-27-news-iraq-security-forces-alert-dec-2026",
+    "cluster": "CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E",
+    "badge": "breaking",
+    "at": 1798315614.277541,
+    "country": "이라크",
+    "category": "국제"
   }
 ]

@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-27-news-israel-gaza-strikes-dec-2026",
+  "topic": "이스라엘군의 가자지구 공습으로 어린이 포함 최소 11명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 04:50 KST",
+  "source": "Al Jazeera·NPR·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE",
+    "related": [
+      [
+        "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+        "Al Jazeera"
+      ],
+      [
+        "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
+        "Reuters"
+      ],
+      [
+        "10 said killed in Gaza; IDF says it struck terrorists, including top Hamas commander",
+        "The Times of Israel"
+      ],
+      [
+        "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+        "NPR"
+      ],
+      [
+        "Israeli forces kill 11 people in Gaza - emergency workers",
+        "RTE.ie"
+      ]
+    ],
+    "event_key": "israel_gaza_strikes_dec_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘군의 가자지구 공습으로\n어린이 포함 [[최소 11명]] 사망",
+      "sub": "하마스 매체는 사령관 1명이 사망했다고 전했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "11명"
+        },
+        {
+          "k": "부상",
+          "v": "조사 중"
+        }
+      ],
+      "alt": "이스라엘군의 가자지구 공습으로 어린이 포함 최소 11명 사망",
+      "map": {
+        "lat": -23.328398,
+        "lon": 32.8066057,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "팔레스타정부"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "팔레스타정부\n가자지구",
+      "video_only": true,
+      "map": {
+        "lat": -23.328398,
+        "lon": 32.8066057,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "가자지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 수 보도 엇갈림",
+          "d": "알자지라 등은 11명, 로이터 등은 9명으로 보도했습니다 (알자지라·로이터)"
+        },
+        {
+          "t": "이스라엘군 입장",
+          "d": "최고 사령관을 포함한 테러리스트들을 타격했다고 밝혔습니다 (타임스오브이스라엘)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "가자지구 이스라엘군 공습",
+        "사망자 9명~11명 (알자지라·로이터·RTE)",
+        "하마스 사령관 사망 확인 (로이터)"
+      ],
+      "unconfirmed": [
+        "정확한 사망자 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "NPR",
+        "RTE.ie",
+        "Reuters",
+        "The Times of Israel",
+        "2026.12.27 05:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘군의 가자지구 공습으로 어린이 포함 최소 11명 사망\n\n· 알자지라 등은 공습으로 어린이 포함 11명이 숨졌다고 보도했습니다 (알자지라·RTE)\n· 이스라엘군은 하마스 최고 사령관을 포함한 테러리스트들을 타격했다고 밝혔습니다 (타임스오브이스라엘)\n· 정확한 사상자 규모와 구체적인 교전 경위는 아직 확인되지 않았습니다\n\n출처: 알자지라·로이터·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘군의 가자지구 공습으로 어린이들을 포함해 최소 11명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라와 RTE 등은 긴급 구조대 소식을 인용해 이같이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이스라엘군은 하마스 최고 사령관을 포함한 테러리스트들을 타격했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사상자 규모와 추가 피해 상황은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "가자지구 공습으로\n[[어린이 포함]] 사망?",
+  "broll": [
+    "smoke over city skyline",
+    "destroyed buildings street"
+  ],
+  "place_en": "Gaza"
+}
