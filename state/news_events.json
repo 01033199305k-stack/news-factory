@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "yeosu_food_factory_fire_2026",
-    "topic": "여수 철거 공장서 화재 소방당국 대응 1단계 발령",
-    "slug": "2026-12-07-news-yeosu-food-factory-fire-2026",
-    "cluster": "CBMiW0FVX3lxTE1DeVFUYlVsRUswcDdmUWhZbWkyX1hOVUxyQTJ5elRvSW9UVWZWektkMExWSEIxdnV0dk9paXIyaU9JQXVuQWYteGN3d0dEUl93R3hpQWdER3UtWlE",
-    "badge": "breaking",
-    "at": 1796613830.912795,
-    "country": "대한민국",
-    "category": "폭발·화재"
-  },
-  {
-    "event_key": "russia_ukraine_children_north_korea_camp",
-    "topic": "러시아, 우크라 어린이를 북한 캠프로 이송",
-    "slug": "2026-12-07-news-russia-ukraine-children-north-korea-camp",
-    "cluster": "CBMiS0FVX3lxTE9RbzBPeEgySmdHdEhOVC1nU25jbFE2d0VzLXNHRHpkdG5zRTVuVzhyTmcwdUNzdTk5YzhaZEthZkYwempqNGNiRmJtQQ",
-    "badge": "breaking",
-    "at": 1796616422.1105807,
-    "country": "러시아·북한",
-    "category": "국제"
-  },
-  {
     "event_key": "malaysia_mh370_search_resumes_2026",
     "topic": "말레이시아항공 MH370편 실종 12년 만에 수색 재개",
     "slug": "2026-12-07-news-malaysia-mh370-search-resumes-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798276529.9848807,
     "country": "방글라데시",
     "category": "국제"
+  },
+  {
+    "event_key": "iran_designates_australian_navy_terror_group_2026",
+    "topic": "이란, 호주 해군 테러 조직 지정",
+    "slug": "2026-12-26-news-iran-designates-australian-navy-terror-group-2026",
+    "cluster": "CBMiyAFBVV95cUxOYnRWWHNyX1JhMXhkVXk1X2lZeE5XVkl4Tm5GQjlmY2pabW9NVkxVQkxha3hLZnhXSGVKQmFHT1pJcHFieEZXY0l0RHBXYWF5b0FjeC15b3BnRi1GUEt3eHoyUU1XNXZ4N1BhcDVSdjV3S21fWjVYOXdaM3R2bk1QWlpVaHBzM2JLRERtMDYweDVUR3E1RFpwUHJPSF9DRkJJVDlXWWc5amNWd0hTUDdnNV9KUzVQTzdybkVaOUh0Znp0dldtS3RkbQ",
+    "badge": "breaking",
+    "at": 1798279871.9743812,
+    "country": "이란",
+    "category": "국제"
+  },
+  {
+    "event_key": "chad_boko_haram_attack_soldiers_killed_2026",
+    "topic": "보코하람 공격 차드 군인 56명 숨져",
+    "slug": "2026-12-26-news-chad-boko-haram-attack-soldiers-killed-2026",
+    "cluster": "CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn",
+    "badge": "breaking",
+    "at": 1798279918.5627248,
+    "country": "차드",
+    "category": "총격·테러"
   }
 ]

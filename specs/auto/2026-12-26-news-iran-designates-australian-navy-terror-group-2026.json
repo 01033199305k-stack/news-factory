@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-26-news-iran-designates-australian-navy-terror-group-2026",
+  "topic": "이란, 호주 해군 테러 조직 지정",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 16:47 KST",
+  "source": "The Guardian·7NEWS·The Defense Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiyAFBVV95cUxOYnRWWHNyX1JhMXhkVXk1X2lZeE5XVkl4Tm5GQjlmY2pabW9NVkxVQkxha3hLZnhXSGVKQmFHT1pJcHFieEZXY0l0RHBXYWF5b0FjeC15b3BnRi1GUEt3eHoyUU1XNXZ4N1BhcDVSdjV3S21fWjVYOXdaM3R2bk1QWlpVaHBzM2JLRERtMDYweDVUR3E1RFpwUHJPSF9DRkJJVDlXWWc5amNWd0hTUDdnNV9KUzVQTzdybkVaOUh0Znp0dldtS3RkbQ",
+    "related": [
+      [
+        "Iran declares Australian navy a ‘terrorist organisation’ as war of words escalates",
+        "7NEWS"
+      ],
+      [
+        "Iran designates Australian Navy as terrorist organisation in political retaliation",
+        "The Guardian"
+      ],
+      [
+        "Iran designates Australian navy as terror group in reciprocal move",
+        "The Times of Israel"
+      ],
+      [
+        "Iran Designates Royal Australian Navy a ‘Terrorist Organization’",
+        "The Defense Post"
+      ],
+      [
+        "Warning after Aus Navy branded ‘terrorists’",
+        "Yahoo News Australia"
+      ]
+    ],
+    "event_key": "iran_designates_australian_navy_terror_group_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이란, 호주 해군\n[[테러 조직]] 지정",
+      "sub": "정치적 보복이자 상호 대응 조치",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "호주 해군"
+        },
+        {
+          "k": "조치",
+          "v": "테러 조직 지정"
+        }
+      ],
+      "alt": "이란, 호주 해군 테러 조직 지정",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "호주 해군 테러 조직 지정",
+          "d": "이란이 호주 해군을 테러 조직으로 지정했습니다 (가디언·7뉴스·디펜스포스트)."
+        },
+        {
+          "t": "정치적 보복 성격",
+          "d": "정치적 보복이자 상호 조치 성격의 발표라고 전했습니다 (가디언·타임스오브이스라엘)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이란의 호주 해군 테러 조직 지정 발표"
+      ],
+      "unconfirmed": [
+        "호주 정부 공식 대응",
+        "향후 실질적 영향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "7NEWS",
+        "The Defense Post",
+        "The Guardian",
+        "The Times of Israel",
+        "Yahoo News Australia",
+        "2026.12.26 19:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이란이 호주 해군을 테러 조직으로 지정했습니다.\n\n· 정치적 보복이자 상호 대응 조치인 것으로 알려졌습니다 (가디언·타임스오브이스라엘).\n· 호주 해군을 테러 조직으로 규정하면서 양국 간 설전이 격화되고 있습니다 (7뉴스).\n\n이란의 이번 테러 조직 지정 조치, 어떻게 보십니까?\n출처: 7뉴스·가디언·타임스오브이스라엘·디펜스포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란이 호주 해군을 테러 조직으로 지정했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "정치적 보복이자 상호 대응 차원의 조치라고 외신들은 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "이번 조치 이후 양국 간의 설전도 격화하고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "호주 정부의 구체적인 공식 입장은 아직 전해지지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 사안, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[호주 해군]]이\n테러 조직?",
+  "broll": [
+    "warship ocean",
+    "navy ship sea"
+  ],
+  "place_en": "Tehran, Iran"
+}

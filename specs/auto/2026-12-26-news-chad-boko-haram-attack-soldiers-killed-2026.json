@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-26-news-chad-boko-haram-attack-soldiers-killed-2026",
+  "topic": "보코하람 공격 차드 군인 56명 숨져",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 18:04 KST",
+  "source": "Al Jazeera·BBC·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn",
+    "related": [
+      [
+        "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+        "Reuters"
+      ],
+      [
+        "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "BBC"
+      ],
+      [
+        "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "The Guardian"
+      ],
+      [
+        "Chad says 56 soldiers killed in Boko Haram attack",
+        "Al Jazeera"
+      ],
+      [
+        "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
+        "巴士的報"
+      ]
+    ],
+    "event_key": "chad_boko_haram_attack_soldiers_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "보코하람 공격\n차드 군인 [[56명 숨져]]",
+      "sub": "니제르 국경 인근서 차드 군인 56명 사망",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "56명"
+        }
+      ],
+      "alt": "보코하람 공격 차드 군인 56명 숨져",
+      "map": {
+        "lat": 13.0208581,
+        "lon": 14.5801806,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "차드"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "차드\n니제르 국경 지대",
+      "video_only": true,
+      "map": {
+        "lat": 13.0208581,
+        "lon": 14.5801806,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "니제르 국경 지대"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "차드 군인 56명 사망",
+          "d": "보코하람의 공격으로 차드 군인 56명이 숨졌다고 차드군이 발표했습니다 (로이터·BBC·가디언·알자지라)."
+        },
+        {
+          "t": "니제르 국경서 공격",
+          "d": "이번 공격은 니제르 국경 인근에서 일어났습니다 (BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "차드 군인 56명 사망 (차드군)",
+        "보코하람 공격 (차드군)"
+      ],
+      "unconfirmed": [
+        "보코하람 측 사상자 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Reuters",
+        "The Guardian",
+        "巴士的報",
+        "2026.12.26 19:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 보코하람의 공격으로 차드 군인 56명이 숨졌습니다.\n\n· 차드군 당국은 니제르 국경 인근에서 공격이 발생했다고 밝혔습니다 (BBC).\n· 최근 무장단체의 폭력 사태가 급증하는 가운데 공격이 벌어졌습니다 (가디언).\n\n출처: 로이터·BBC·가디언·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "아프리카 차드에서 보코하람의 공격으로 군인 56명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "차드군은 니제르 국경 인근에서 보코하람의 공격을 받았다고 밝혔습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터와 BBC 등 외신은 군인 56명이 사망했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "보코하람 측 사상자 규모는 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "니제르 국경서\n[[차드군]] 공격?",
+  "broll": [
+    "military vehicle desert",
+    "military base fence"
+  ],
+  "place_en": "Lake Chad, Chad"
+}
