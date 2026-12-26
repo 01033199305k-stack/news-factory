@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "gambia_election_adama_barrow_2026",
-    "topic": "감비아 대선에서 아다마 바로 대통령 당선",
-    "slug": "2026-12-07-news-gambia-election-adama-barrow-2026",
-    "cluster": "CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg",
-    "badge": "brief",
-    "at": 1796594965.9749901,
-    "country": "감비아",
-    "category": "국제"
-  },
-  {
     "event_key": "strait_of_hormuz_tankers_attack_2026",
     "topic": "호르무즈 해협서 유조선 5척 피격 이란 혁명수비대 공격 주장",
     "slug": "2026-12-07-news-strait-of-hormuz-tankers-attack-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1798247216.109718,
     "country": "우크라이나",
+    "category": "국제"
+  },
+  {
+    "event_key": "us_warship_spotted_off_cuba_2026",
+    "topic": "미국 군함 쿠바 해안 포착 군사적 긴장 고조",
+    "slug": "2026-12-26-news-us-warship-spotted-off-cuba-2026",
+    "cluster": "CBMi1AFBVV95cUxPQmVPR2NvYjJMQ05IU2Zna3U1Nkk1aHpWQ2RyRDJCNHZCdDBuZ1p5QzN0TlZuTE5FNmM1V1h6bmF0VS1qUjc4VWcwMnRGb2pqQWhZOHFvclFCaFgzRzVwVlgyZkY0OGI1VjRnWDh5bHpWejNCVWNlWWdHSUE2b24wWk05b1Vxc0Fsc2UteWVvd1lhUUdqMVJTQUxvdEpKZHJYSEk4RDRkS215OGVBQVkwZlg3YzBULVNWMTllam9IN015bUJ1U1JNS21mRFJIY21GVkRxZg",
+    "badge": "brief",
+    "at": 1798254498.302239,
+    "country": "쿠바",
     "category": "국제"
   }
 ]

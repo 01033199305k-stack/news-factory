@@ -76238,5 +76238,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798247596
+  },
+  {
+    "slug": "2026-12-26-news-us-warship-spotted-off-cuba-2026",
+    "event_ms": 1798254498302,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 미국 군함이 쿠바 해안 인근에서 포착됐습니다.\n\n· 쿠바 인근 해역에서 미 해군 군함 전개 관측 (로이터·알자지라)\n· 공중급유기 등 미군 항공기 이동 현황도 확인 (타임스오브인디아)\n· 미국의 실제 군사 타격 감행 여부는 미확인\n\n미국의 이번 군사 전개, 어떻게 보십니까?\n\n출처: 로이터·알자지라·타임스오브인디아 보도 종합",
+    "topic_tag": "세계뉴스",
+    "hashtags": [
+      "세계뉴스",
+      "국제",
+      "쿠바"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18136619666484387",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhZWkQpDlCF",
+        "kind": "carousel",
+        "at": 1798254545
+      },
+      "instagram": {
+        "id": "17929337463452923",
+        "permalink": "https://www.instagram.com/reel/DhZWzO_vua8/",
+        "kind": "reel",
+        "at": 1798254684
+      },
+      "youtube": {
+        "skipped": "유튜브는 [속보]만 ([정리]는 스레드·인스타·틱톡)",
+        "at": 1798254694
+      },
+      "tiktok": {
+        "id": "7723445111773728021",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723445111773728021",
+        "kind": "video",
+        "at": 1798254816
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798254826
   }
 ]

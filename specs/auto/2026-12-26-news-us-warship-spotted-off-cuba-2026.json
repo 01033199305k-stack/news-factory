@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-26-news-us-warship-spotted-off-cuba-2026",
+  "topic": "미국 군함 쿠바 해안 포착 군사적 긴장 고조",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.26 10:49 KST",
+  "source": "Al Jazeera·Reuters·The Times of India 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi1AFBVV95cUxPQmVPR2NvYjJMQ05IU2Zna3U1Nkk1aHpWQ2RyRDJCNHZCdDBuZ1p5QzN0TlZuTE5FNmM1V1h6bmF0VS1qUjc4VWcwMnRGb2pqQWhZOHFvclFCaFgzRzVwVlgyZkY0OGI1VjRnWDh5bHpWejNCVWNlWWdHSUE2b24wWk05b1Vxc0Fsc2UteWVvd1lhUUdqMVJTQUxvdEpKZHJYSEk4RDRkS215OGVBQVkwZlg3YzBULVNWMTllam9IN015bUJ1U1JNS21mRFJIY21GVkRxZg",
+    "related": [
+      [
+        "US warship spotted off Cuba, aerial tanker movements detected: Report",
+        "The Times of India"
+      ],
+      [
+        "US warship spotted off Cuba as fears of military strike mount",
+        "Reuters"
+      ],
+      [
+        "US warship spotted off Cuban coast as fears of strike grow",
+        "Al Jazeera"
+      ],
+      [
+        "Cuba turns powder keg as US deploys warship near coast",
+        "THE WEEK"
+      ],
+      [
+        "Rear Adm. Carlos Sardiello, Rear Adm. Brian Bennett, and Maj. Gen. John Jarrard Visits Task Force 541 Aboard the Lewis B. Puller-Class Expeditionary Sea Base (ESB) USS Hershel “Woody” Williams (ESB-4)",
+        "DVIDS"
+      ]
+    ],
+    "event_key": "us_warship_spotted_off_cuba_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "미국 [[군함]] 쿠바 해안 포착\n군사적 긴장 고조",
+      "sub": "쿠바 인근 해역에서 미 군함과 공중급유기 움직임이 관측됐습니다",
+      "chips": [
+        {
+          "k": "미 군함",
+          "v": "쿠바 포착"
+        },
+        {
+          "k": "공중급유기",
+          "v": "이동 관측"
+        }
+      ],
+      "alt": "미국 군함 쿠바 해안 포착 군사적 긴장 고조",
+      "map": {
+        "lat": 23.135305,
+        "lon": -82.3589631,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "쿠바"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "쿠바\n쿠바 인근 해역",
+      "video_only": true,
+      "map": {
+        "lat": 23.135305,
+        "lon": -82.3589631,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "쿠바 인근 해역"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미 군함 쿠바 해안 관측",
+          "d": "쿠바 인근 해역에서 미 해군 군함이 포착됐다고 로이터와 알자지라가 전했습니다."
+        },
+        {
+          "t": "공중급유기 전개",
+          "d": "미군 공중급유기들의 이동 현황도 함께 관측됐다고 타임스 오브 인디아가 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미 군함 쿠바 해안 포착 (로이터·알자지라)",
+        "미 공중급유기 이동 관측 (타임스오브인디아)"
+      ],
+      "unconfirmed": [
+        "미국의 실제 군사 타격 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "DVIDS",
+        "Reuters",
+        "THE WEEK",
+        "The Times of India",
+        "2026.12.26 12:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 미국 군함이 쿠바 해안 인근에서 포착됐습니다.\n\n· 쿠바 인근 해역에서 미 해군 군함 전개 관측 (로이터·알자지라)\n· 공중급유기 등 미군 항공기 이동 현황도 확인 (타임스오브인디아)\n· 미국의 실제 군사 타격 감행 여부는 미확인\n\n미국의 이번 군사 전개, 어떻게 보십니까?\n\n출처: 로이터·알자지라·타임스오브인디아 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 군함이 쿠바 해안 인근에서 포착됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "쿠바 인근 해역에서 미군 군함과 공중급유기의 이동이 관측됐다고 로이터 통신 등이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미국의 군사 타격 가능성이 거론되는 가운데 실제 행동 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "미국의 이번 군사 전개, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국이 [[쿠바]] 해안에\n군함을 보낸 이유",
+  "broll": [
+    "warship ocean",
+    "military aircraft sky"
+  ],
+  "place_en": "Havana, Cuba"
+}
