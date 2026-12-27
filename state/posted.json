@@ -77357,5 +77357,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798357977
+  },
+  {
+    "slug": "2026-12-27-news-cameroon-stadium-concert-stampede-2026",
+    "event_ms": 1798363416785,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 카메룬 경기장서 콘서트 앞두고 관객 몰려 인명 피해 (BBC)\n\n· 프랑스 래퍼 티아콜라의 공연 시작 직전 인파가 쏠림 (BBC)\n· 카메룬 야운데 스타디움서 사고 발생 (NewsBytes)\n· 사망자 수 등 정확한 피해 규모는 매체별 집계 차이 있음 (dukagjini)\n\n출처: BBC·NewsBytes·dukagjini 보도 종합",
+    "topic_tag": "세계뉴스",
+    "hashtags": [
+      "세계뉴스",
+      "사고",
+      "카메룬"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18031548401933402",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhcmTx5lub4",
+        "kind": "carousel",
+        "at": 1798363461
+      },
+      "instagram": {
+        "id": "18108255458565683",
+        "permalink": "https://www.instagram.com/reel/DhcmlqGhn4q/",
+        "kind": "reel",
+        "at": 1798363645
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798363655
+      },
+      "tiktok": {
+        "id": "7723913075631377685",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723913075631377685",
+        "kind": "video",
+        "at": 1798363777
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798363787
   }
 ]
