@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-27-news-israel-strikes-hezbollah-chief",
+  "topic": "이스라엘군, 헤즈볼라 군사사령관 공습 타격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 09:38 KST",
+  "source": "Al Jazeera·BBC·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk",
+    "related": [
+      [
+        "Hezbollah's top military commander targeted in air strike, Israel says",
+        "BBC"
+      ],
+      [
+        "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+        "Al Jazeera"
+      ],
+      [
+        "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+        "The Guardian"
+      ],
+      [
+        "Israeli military says it struck Hezbollah's chief of staff",
+        "Reuters"
+      ],
+      [
+        "Live - Iraq on alert over Iran-backed militia threats, Israel targets Hezbollah military chief",
+        "Iran International"
+      ]
+    ],
+    "event_key": "israel_strikes_hezbollah_chief"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘군,\n[[헤즈볼라 군사사령관]] 공습 타격",
+      "sub": "베이루트 인근 군사 목표물 타격",
+      "chips": [
+        {
+          "k": "목표",
+          "v": "헤즈볼라 군사사령관"
+        }
+      ],
+      "alt": "이스라엘군, 헤즈볼라 군사사령관 공습 타격",
+      "map": {
+        "lat": 33.8892265,
+        "lon": 35.5025585,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "레바논"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "레바논\n베이루트",
+      "video_only": true,
+      "map": {
+        "lat": 33.8892265,
+        "lon": 35.5025585,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이루트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "공습 위치",
+          "d": "이스라엘군은 베이루트 인근의 군사 목표물을 타격했다고 밝혔습니다 (가디언)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "헤즈볼라 군사사령관 타격",
+        "이스라엘군 공습 실시"
+      ],
+      "unconfirmed": [
+        "사상자 규모",
+        "향후 확전 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Iran International",
+        "Reuters",
+        "The Guardian",
+        "2026.12.27 11:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘군, 헤즈볼라 군사사령관 공습 타격\n\n· 이스라엘군은 베이루트 인근의 군사 목표물을 타격했다고 밝혔습니다 (가디언)\n· 이스라엘군은 헤즈볼라 최고 군사 지휘관을 겨냥해 공습을 감행했다고 전했습니다 (BBC·로이터)\n\n어떻게 보십니까?\n\n출처: BBC·알자지라·가디언·로이터·이란 인터내셔널 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘군이 헤즈볼라 군사사령관을 겨냥해 공습을 감행했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "가디언 등은 베이루트 인근의 군사 목표물이 타격을 입었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 공습에 대해 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "베이루트 인근서 일어난\n[[공습]] 사건",
+  "broll": [
+    "city skyline smoke",
+    "military aircraft sky"
+  ],
+  "place_en": "Beirut, Lebanon"
+}
