@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-28-news-sudan-declares-ethiopia-aggressor-state-2026",
+  "topic": "수단, 에티오피아를 공격국으로 지정 수천 명 국경 지역 피신",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 05:48 KST",
+  "source": "Al Jazeera·Reuters·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ",
+    "related": [
+      [
+        "Sudan declares Ethiopia an aggressor state as thousands flee Gallabat",
+        "Al Jazeera"
+      ],
+      [
+        "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+        "The New York Times"
+      ],
+      [
+        "Sudan's military and rival RSF battle near Ethiopian border",
+        "Reuters"
+      ],
+      [
+        "U.S. urges halt to Sudan border attacks, warns neighbours against backing war",
+        "Sudan Tribune"
+      ],
+      [
+        "Macron urges end to fighting in Sudan after talks with Ethiopian premier",
+        "Anadolu Ajansı"
+      ]
+    ],
+    "event_key": "sudan_declares_ethiopia_aggressor_state_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "수단, 에티오피아를 [[공격국]]으로 지정\n수천 명 국경 지역 피신",
+      "sub": "국경 지역에서 무장 세력 공격과 교전 발생",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "에티오피아"
+        }
+      ],
+      "alt": "수단, 에티오피아를 공격국으로 지정 수천 명 국경 지역 피신",
+      "map": {
+        "lat": 12.9600399,
+        "lon": 36.1488802,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "수단"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "수단\n갈라바트",
+      "video_only": true,
+      "map": {
+        "lat": 12.9600399,
+        "lon": 36.1488802,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "갈라바트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "피난민 발생",
+          "d": "갈라바트 지역에서 수천 명이 피신했다고 알자지라 등이 보도했습니다."
+        },
+        {
+          "t": "교전 상황",
+          "d": "수단 군과 준군사조직(RSF)이 에티오피아 국경 인근에서 교전 중이라고 로이터가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "에티오피아 공격국 규정",
+        "수천 명 피신",
+        "국경 인근 교전"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모",
+        "향후 군사적 대응 방향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Anadolu Ajansı",
+        "Reuters",
+        "Sudan Tribune",
+        "The New York Times",
+        "2026.12.28 07:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 수단, 에티오피아를 공격국으로 지정하고 국경 인근 교전\n\n· 갈라바트 지역에서 수천 명이 피신 (알자지라)\n· 수단 군과 준군사조직이 국경 인근에서 교전 중 (로이터)\n\n출처: 알자지라·뉴욕타임스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "수단이 에티오피아를 공격국으로 지정했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지르는 갈라바트 지역에서 수천 명이 피신했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "국경 인근에서 교전이 벌어지고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 사태가 아프리카 정세에 미칠 영향은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "정세 변화 전망은?"
+    }
+  ],
+  "hook": "수단이 [[에티오피아]]를\n공격국으로 지정한 이유는?",
+  "broll": [
+    "border fence military",
+    "refugees walking road"
+  ],
+  "place_en": "Gallabat, Sudan"
+}

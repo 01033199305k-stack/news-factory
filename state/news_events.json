@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_navy_suicides_iran_war_2026",
-    "topic": "이란 전쟁 발발 이후 미 해군 승조원 14명 사망",
-    "slug": "2026-12-08-news-us-navy-suicides-iran-war-2026",
-    "cluster": "CBMiuwFBVV95cUxQNkxvRlhOVE9GM1JfcnBISE9HUDItTFYyMy1Ic2lfVnhYeS13b3B0ZHBkekJHVEIyUkgzNWNocXhqRzNSV1hfZEVLWnZpdTVGbDJ3N2RhaGVrRWpzUEQtSGdWdGo5dkJ2aHlzbnN3SGJTN3NteGhRZFRpd3BMZVJrSTIxZkV5Si1IVmpCTDNQRjZfVHZqeUw4ZUxMRkZrUDV0WmJnY1BKcWJFczUzaXpuZVhoOEdQajdSSXdR",
-    "badge": "breaking",
-    "at": 1796699247.1422749,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "san_antonio_ice_shooting_2026",
     "topic": "미 텍사스서 ICE 요원 발포로 남성 1명 부상",
     "slug": "2026-12-08-news-san-antonio-ice-shooting-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1798391369.1080954,
     "country": "핀란드",
+    "category": "국제"
+  },
+  {
+    "event_key": "sudan_declares_ethiopia_aggressor_state_2026",
+    "topic": "수단, 에티오피아를 공격국으로 지정 수천 명 국경 지역 피신",
+    "slug": "2026-12-28-news-sudan-declares-ethiopia-aggressor-state-2026",
+    "cluster": "CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ",
+    "badge": "breaking",
+    "at": 1798409214.461756,
+    "country": "수단",
     "category": "국제"
   }
 ]

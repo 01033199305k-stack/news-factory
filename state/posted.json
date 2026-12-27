@@ -77624,5 +77624,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798391867
+  },
+  {
+    "slug": "2026-12-28-news-sudan-declares-ethiopia-aggressor-state-2026",
+    "event_ms": 1798404525000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 수단, 에티오피아를 공격국으로 지정하고 국경 인근 교전\n\n· 갈라바트 지역에서 수천 명이 피신 (알자지라)\n· 수단 군과 준군사조직이 국경 인근에서 교전 중 (로이터)\n\n출처: 알자지라·뉴욕타임스·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "수단"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18295556392290891",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhd9q9gG7h4",
+        "kind": "carousel",
+        "at": 1798409265
+      },
+      "instagram": {
+        "id": "17970894531251678",
+        "permalink": "https://www.instagram.com/reel/Dhd94risFuz/",
+        "kind": "reel",
+        "at": 1798409395
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1798409405
+      },
+      "tiktok": {
+        "id": "7724109535710940417",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724109535710940417",
+        "kind": "video",
+        "at": 1798409527
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798409537
   }
 ]
