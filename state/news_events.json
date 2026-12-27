@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_stock_market_tech_selloff_dow_drop_2026",
-    "topic": "미 증시 동반 하락 다우 300p 넘게 밀려",
-    "slug": "2026-12-08-news-us-stock-market-tech-selloff-dow-drop-2026",
-    "cluster": "CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw",
-    "badge": "breaking",
-    "at": 1796680205.0610094,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "germany_intelligence_ukraine_russia_targets_2026",
     "topic": "독일 첩보기관, 우크라이나에 러시아 내 타겟 좌표 제공 방침",
     "slug": "2026-12-08-news-germany-intelligence-ukraine-russia-targets-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798356938.3220506,
     "country": "네팔",
     "category": "사고"
+  },
+  {
+    "event_key": "us_ai_chip_export_bill_china_threat",
+    "topic": "미국, 첨단 AI 칩 수출 제한 법안 트럼프 서명 예정·중국 반발",
+    "slug": "2026-12-27-news-us-ai-chip-export-bill-china-threat",
+    "cluster": "CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE",
+    "badge": "breaking",
+    "at": 1798357592.2209935,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
