@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-28-news-finland-accuses-russia-airspace-violation-nato-2026",
+  "topic": "러 미사일 영공 침범에 핀란드·나토 대응 강화",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 00:08 KST",
+  "source": "BBC·Financial Times·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxQUlo4OHZqQzRBZEpiUmg3WHA5MU5fenRQaHZ6WGJUamVOTzBsbEdlNW1ITG5nU1FUeG5nRTBFbG5MZC14RDlYdEFCZW50RXk4eEM0WDRucl9nU1h5djhxR09ZSGlXWTkzamVzQlJ4dHNzOW9Cd2diLTRYWTVNUk4tTlIyWWM",
+    "related": [
+      [
+        "Kremlin’s war against Ukraine spills across Nato borders",
+        "Financial Times"
+      ],
+      [
+        "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "BBC"
+      ],
+      [
+        "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "The Guardian"
+      ],
+      [
+        "Trump responded to the Finnish president’s appeal regarding the downed Russian missile",
+        "Українські Національні Новини (УНН)"
+      ],
+      [
+        "UK statement in support of Finland",
+        "GOV.UK"
+      ]
+    ],
+    "event_key": "finland_accuses_russia_airspace_violation_nato_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러 미사일 영공 침범에\n[[핀란드]]·나토 대응 강화",
+      "sub": "나토 접경국 영공 침범 고발에 방위력 강화 착수",
+      "chips": [],
+      "alt": "러 미사일 영공 침범에 핀란드·나토 대응 강화",
+      "map": {
+        "lat": 60.1666204,
+        "lon": 24.9435408,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "핀란드"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "핀란드\n핀란드 영공",
+      "video_only": true,
+      "map": {
+        "lat": 60.1666204,
+        "lon": 24.9435408,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "핀란드 영공"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "영공 침범 고발",
+          "d": "핀란드 정부는 러시아 미사일 추정 물체가 자국 영공을 침범했다고 공식 고발했습니다 (BBC·가디언)."
+        },
+        {
+          "t": "나토 방어 강화",
+          "d": "나토는 접경 지역의 방위 전력을 강화하기로 결정했습니다 (가디언·파이낸셜 타임스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "핀란드의 러시아 영공 침범 고발 (BBC)",
+        "나토의 접경지 방위 강화 결정 (가디언)"
+      ],
+      "unconfirmed": [
+        "러시아 측의 영공 침범 인정 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Financial Times",
+        "GOV.UK",
+        "The Guardian",
+        "Українські Національні Новини (УНН)",
+        "2026.12.28 02:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 핀란드가 러시아 미사일의 자국 영공 침범을 공식 고발했습니다.\n\n· 핀란드 정부, 러시아 미사일 추정 물체의 영공 침범 고발 (BBC)\n· 나토, 접경 지역 방위 전력 강화 결정 (가디언)\n\n질문: 나토와 러시아의 영공 갈등 심화, 어떻게 보십니까?\n\n출처: BBC·가디언·파이낸셜 타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "핀란드가 러시아 미사일의 자국 영공 침범을 공식 고발했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 핀란드의 고발에 따라 나토가 접경 지역 방위 전력을 강화하기로 했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "러시아 측의 공식 입장은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 나토와 러시아의 군사적 긴장 고조를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[핀란드]] 영공에\n무슨 일이?",
+  "broll": [
+    "fighter jet runway",
+    "radar dish antenna"
+  ],
+  "place_en": "Helsinki, Finland"
+}

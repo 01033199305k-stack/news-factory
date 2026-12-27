@@ -77569,5 +77569,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798384572
+  },
+  {
+    "slug": "2026-12-28-news-finland-accuses-russia-airspace-violation-nato-2026",
+    "event_ms": 1798384119000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 핀란드가 러시아 미사일의 자국 영공 침범을 공식 고발했습니다.\n\n· 핀란드 정부, 러시아 미사일 추정 물체의 영공 침범 고발 (BBC)\n· 나토, 접경 지역 방위 전력 강화 결정 (가디언)\n\n질문: 나토와 러시아의 영공 갈등 심화, 어떻게 보십니까?\n\n출처: BBC·가디언·파이낸셜 타임스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "핀란드"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18096773036503185",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhdboIMCSry",
+        "kind": "carousel",
+        "at": 1798391417
+      },
+      "instagram": {
+        "id": "18363762922175913",
+        "permalink": "https://www.instagram.com/reel/Dhdb3HjhagM/",
+        "kind": "reel",
+        "at": 1798391557
+      },
+      "youtube": {
+        "id": "0wMBlPWnUzQ",
+        "permalink": "https://youtube.com/shorts/0wMBlPWnUzQ",
+        "kind": "shorts",
+        "at": 1798391725
+      },
+      "tiktok": {
+        "id": "7724033664476073236",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724033664476073236",
+        "kind": "video",
+        "at": 1798391857
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798391867
   }
 ]
