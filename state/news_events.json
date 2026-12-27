@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "trump_hegseth_shutdown_ukraine_aid_withdrawal_2026",
-    "topic": "미국 정부 셔트다운 시 우크라 지원 중단 경고",
-    "slug": "2026-12-08-news-trump-hegseth-shutdown-ukraine-aid-withdrawal-2026",
-    "cluster": "CBMinAFBVV95cUxPOGdQSU5RSEM0SHV0WFpiQnZibzJLUUhIVU93SXV5d20xZkd4TU16ZEVGUlg4SzZJRzZ2VjIzTEdUbUk3RVNYbWdLTExPY0U4UmVnS3V2TnZ4WkNGWEd6SmsxNnd0Ym42RlVuQXZVdTFwMlE2V2tsZFR0ckdSdnZpSTFMTGc5SGZNS1NvdXhVTmZDNnY3eGk1a3JZY20",
-    "badge": "breaking",
-    "at": 1796695654.9844935,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "nepal_floods_death_toll_5000",
     "topic": "네팔 여름 홍수 공식 사망자 수 5,000명 넘어섰습니다",
     "slug": "2026-12-08-news-nepal-floods-death-toll-5000",
@@ -2998,5 +2988,15 @@
     "at": 1798369879.7525542,
     "country": "중국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "japan_hokkaido_heavy_snow_flights_cancelled_2026",
+    "topic": "일본 110cm 폭설 항공 204편 결항",
+    "slug": "2026-12-27-news-japan-hokkaido-heavy-snow-flights-cancelled-2026",
+    "cluster": "CBMiggFBVV95cUxQNWVaYTdtZGZ5VnYySG5YWnhpeTVEX2V4dC0xdlRpVkFuSXZId3FnblBoX2JVTC10dGp2S2ZUcHE4NnY4TS1HbjlXVy1lOTZUMElVcTIyOEpUa0dDYWhKZ2s0OGkxOHk4eHp6ZHZFXzlaSUV6c3J4bDNUSmk4eHpZVl93",
+    "badge": "breaking",
+    "at": 1798380776.3474212,
+    "country": "일본",
+    "category": "재난"
   }
 ]

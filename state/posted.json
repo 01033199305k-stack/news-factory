@@ -77463,5 +77463,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798378738
+  },
+  {
+    "slug": "2026-12-27-news-japan-hokkaido-heavy-snow-flights-cancelled-2026",
+    "event_ms": 1798369980000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 일본 홋카이도에 폭설이 내려 항공기 204편이 결항됐습니다\n\n· 홋카이도 지역에 110cm의 눈발과 한파가 몰아쳤습니다 (한겨레·전자신문)\n· 공항 기능이 차질을 빚으며 밤샘 체류객이 속출했습니다 (KBS·마켓인)\n\n출처: 한겨레·KBS·전자신문·마켓인 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "일본"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18097287503215682",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhdHbPblN1s",
+        "kind": "carousel",
+        "at": 1798380826
+      },
+      "instagram": {
+        "id": "18085663040438096",
+        "permalink": "https://www.instagram.com/reel/DhdHp2hsWyT/",
+        "kind": "reel",
+        "at": 1798380961
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798380971
+      },
+      "tiktok": {
+        "id": "7723987463038979348",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723987463038979348",
+        "kind": "video",
+        "at": 1798381174
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798381184
   }
 ]

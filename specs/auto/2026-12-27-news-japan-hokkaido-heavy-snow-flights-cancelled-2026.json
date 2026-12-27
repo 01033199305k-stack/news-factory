@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-27-news-japan-hokkaido-heavy-snow-flights-cancelled-2026",
+  "topic": "일본 110cm 폭설 항공 204편 결항",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 20:13 KST",
+  "source": "KBS 뉴스·SBS 뉴스·마켓인 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiggFBVV95cUxQNWVaYTdtZGZ5VnYySG5YWnhpeTVEX2V4dC0xdlRpVkFuSXZId3FnblBoX2JVTC10dGp2S2ZUcHE4NnY4TS1HbjlXVy1lOTZUMElVcTIyOEpUa0dDYWhKZ2s0OGkxOHk4eHp6ZHZFXzlaSUV6c3J4bDNUSmk4eHpZVl93",
+    "related": [
+      [
+        "일본 상공 덮쳤다, 영하 39도 최강 냉기…110㎝ 폭설 홋카이도",
+        "한겨레"
+      ],
+      [
+        "하얗게 ‘순삭’된 日 열도 근황 “폭설에 홋카이도 공항 마비” [지금뉴스]",
+        "KBS 뉴스"
+      ],
+      [
+        "유치원 스키 캠프 왔다가…눈놀이 중 실종된 3세 끝내 숨져",
+        "SBS 뉴스"
+      ],
+      [
+        "영하 39도 한기 밀려온 일본…홋카이도 110㎝ 폭설에 발 동동",
+        "전자신문"
+      ],
+      [
+        "日, 올겨울 최강 한파에 '눈폭탄'…204편 결항, 공항서 밤샘 속출",
+        "마켓인"
+      ]
+    ],
+    "event_key": "japan_hokkaido_heavy_snow_flights_cancelled_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "일본 [[110cm 폭설]]\n항공 204편 결항",
+      "sub": "홋카이도 등에 최강 한파가 덮치며 공항이 마비됐습니다",
+      "chips": [
+        {
+          "k": "적설량",
+          "v": "110cm"
+        },
+        {
+          "k": "결항",
+          "v": "204편"
+        }
+      ],
+      "alt": "일본 110cm 폭설 항공 204편 결항",
+      "map": {
+        "lat": 43.4339536,
+        "lon": 142.9521222,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "일본"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "일본\n홋카이도",
+      "video_only": true,
+      "map": {
+        "lat": 43.4339536,
+        "lon": 142.9521222,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "홋카이도"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "공항 마비 차질",
+          "d": "홋카이도 일대 공항 기능이 폭설 영향으로 차질을 빚었습니다 (KBS·전자신문)."
+        },
+        {
+          "t": "밤샘 체류 속출",
+          "d": "항공편 대거 결항으로 공항 내 밤샘 체류가 이어졌습니다 (마켓인)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "일본 홋카이도 110cm 폭설 (한겨레·전자신문)",
+        "항공기 204편 결항 (마켓인)"
+      ],
+      "unconfirmed": [
+        "항공 운항 정상화 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "SBS 뉴스",
+        "마켓인",
+        "전자신문",
+        "한겨레",
+        "2026.12.27 23:12 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 일본 홋카이도에 폭설이 내려 항공기 204편이 결항됐습니다\n\n· 홋카이도 지역에 110cm의 눈발과 한파가 몰아쳤습니다 (한겨레·전자신문)\n· 공항 기능이 차질을 빚으며 밤샘 체류객이 속출했습니다 (KBS·마켓인)\n\n출처: 한겨레·KBS·전자신문·마켓인 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "일본 홋카이도에 폭설로 항공기 204편이 결항됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "일본 홋카이도 일대에 110cm 폭설이 덮쳤습니다.",
+      "card": "map"
+    },
+    {
+      "text": "공항 마비로 밤샘 체류객이 발생했다고 마켓인은 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 항공 운항 정상화 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[일본]] 폭설에\n공항 마비된 이유",
+  "broll": [
+    "snow blizzard airport",
+    "heavy snow runway"
+  ],
+  "place_en": "Hokkaido, Japan"
+}
