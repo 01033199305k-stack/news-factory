@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "uk_didcot_barracks_suspicious_package_2026",
-    "topic": "영국 군사 기지로 배달된 수상한 소포에 대피령",
-    "slug": "2026-12-08-news-uk-didcot-barracks-suspicious-package-2026",
-    "cluster": "CBMiuwFBVV95cUxPTVhyLWYyMFE2Mk95WGt3bFk4R3lQS1FIOFd4anFmWDVjMjJfUUJySm1SQlk3eGVuVDhuenVpOWtvTUlKcHNfVWtqejVNN0pQOFN6djFzSjNVRDdRaWprTWRSVkpGZ2Q0Y3ZNQTB0aEVFOFlPUDllcjZsWXd5STJrRUlYdXRabXJmQ19GVU9rMUpNNEZpNGt2RUd0VWpES0xnejFlRUR0VHBvRXJVZXU2ZzZ2Q0owNmlEQzVN",
-    "badge": "breaking",
-    "at": 1796659829.2599535,
-    "country": "영국",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "tesla_spacex_merger_talks_called_off_2026",
     "topic": "테슬라와 스페이스X 합병 협상 최종 결렬",
     "slug": "2026-12-08-news-tesla-spacex-merger-talks-called-off-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798351142.5734305,
     "country": "대한민국",
     "category": "재난"
+  },
+  {
+    "event_key": "serbia_factory_blasts_presidential_election_2026",
+    "topic": "세르비아 대선 앞두고 공장 폭발… 원인은 아직 조사 중",
+    "slug": "2026-12-27-news-serbia-factory-blasts-presidential-election-2026",
+    "cluster": "CBMijgFBVV95cUxPVzN3T1B6MkZBSXh5REZEdTZ6eWRla3BZS2J4S0N4VVlJaXdCTHc0djdtTWFMLWJnLTlnOUJWRFRKVkpXbmRNbTNsemw2WmpyQktLN2JmWGVaZWkxNE1GS1AxOGxreE1BTDN2cnZ2V0VCZmstQmU4TjlVTElUNG5xQWVURHFrOVl6QmNPMDhn",
+    "badge": "breaking",
+    "at": 1798351575.6056378,
+    "country": "세르비아",
+    "category": "국제"
   }
 ]
