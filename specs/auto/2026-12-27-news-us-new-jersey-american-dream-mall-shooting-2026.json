@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-27-news-us-new-jersey-american-dream-mall-shooting-2026",
+  "topic": "미국 쇼핑몰서 총격 이용객 대피 소동",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 21:28 KST",
+  "source": "ABC7 New York·New York Post·News12 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihgFBVV95cUxPRUVIOVdsdlZLSDh2d3U0b2ZQNnl5SThoa2tlNTBoSFd1NFpWbmhwZXhqQ2QyaFJJS040ZmdvTzdUdzFaZ0FTakFjUkYzLXg5cmNjRldUWDdpekJDdUZLU051ejViRGNPendPdnh4Xy1ncVhwc0N2ME5GTUxXOUh1RnM4MFVWZw",
+    "related": [
+      [
+        "Mall shooting sparks evacuation as Christmas shoppers take cover in stockrooms",
+        "The Sun"
+      ],
+      [
+        "American Dream Mall shooting in East Rutherford, NJ",
+        "ABC7 New York"
+      ],
+      [
+        "Heavy Police Presence Seen At American Dream",
+        "News12 | Brooklyn"
+      ],
+      [
+        "Heavy police presence at New Jersey mall where shoppers seen evacuating",
+        "NewsNation"
+      ],
+      [
+        "Shots fired at New Jersey’s American Dream Mall as panicked shoppers flee",
+        "New York Post"
+      ]
+    ],
+    "event_key": "us_new_jersey_american_dream_mall_shooting_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 쇼핑몰서 [[총격]]\n이용객 대피 소동",
+      "sub": "뉴저지주 아메리칸 드림 쇼핑몰에서 총격이 발생해 이용객들이 긴급 대피했습니다",
+      "chips": [],
+      "alt": "미국 쇼핑몰서 총격 이용객 대피 소동",
+      "map": {
+        "lat": 40.833989,
+        "lon": -74.0970865,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴저지주 이스트러더퍼드",
+      "video_only": true,
+      "map": {
+        "lat": 40.833989,
+        "lon": -74.0970865,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴저지주 이스트러더퍼드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "쇼핑몰 긴급 대피",
+          "d": "총성이 들리자 방문객들이 창고 등으로 숨거나 밖으로 대피했다고 뉴욕포스트와 더선이 전했습니다."
+        },
+        {
+          "t": "경찰 현장 출동",
+          "d": "현장에 대규모 경찰 인력이 출동했다고 뉴스12와 뉴스네이션이 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "뉴저지 아메리칸 드림몰 총격 발생",
+        "방문객 긴급 대피 및 경찰 출동"
+      ],
+      "unconfirmed": [
+        "정확한 인명 피해 규모",
+        "총격 원인 및 피의자 신원",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC7 New York",
+        "New York Post",
+        "News12 | Brooklyn",
+        "NewsNation",
+        "The Sun",
+        "2026.12.28 00:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 뉴저지 대형 쇼핑몰에서 총격이 발생해 이용객들이 대피했습니다\n\n· 뉴저지주 이스트러더퍼드의 아메리칸 드림몰에서 총성이 들려 방문객들이 창고와 외부로 피신했습니다 (뉴욕포스트·더선)\n· 현장에 대규모 경찰 인력이 출동했습니다 (뉴스12·뉴스네이션)\n\n출처: 뉴욕포스트·더선·ABC7·뉴스12·뉴스네이션 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴저지주의 대형 쇼핑몰에서 총격 사건이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이스트러더퍼드 아메리칸 드림몰에서 총성이 발생해 이용객들이 피신했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "방문객들은 매장 창고로 숨거나 건물 밖으로 대피했다고 더선 등 현지 매체가 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 인명 피해 여부와 총격 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[미국 쇼핑몰]]서\n총성 들려 대피",
+  "broll": [
+    "shopping mall exterior",
+    "police car lights"
+  ],
+  "place_en": "East Rutherford, New Jersey, USA"
+}
