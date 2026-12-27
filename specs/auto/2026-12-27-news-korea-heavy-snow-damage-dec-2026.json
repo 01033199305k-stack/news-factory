@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-27-news-korea-heavy-snow-damage-dec-2026",
+  "topic": "전북 고창 40cm 폭설 전남 부상 6명 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 14:32 KST",
+  "source": "KBS 뉴스·MBC 뉴스·경향신문 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiZkFVX3lxTE5CM2d3eHp2NXplZHJlTDZVOVcxM1hKWU5iYmp5MlJWOXBfREdOTzI1UkpjNG5teVA4MTByOXVBcDlXQ2NIQThIelN0X0dTdEh6XzVVNDlnNW45eTRWaUEwUmRNYkJzUQ",
+    "related": [
+      [
+        "전북 고창 40cm 넘는 폭설…‘차량 고립·눈길 사고’ 잇따라",
+        "KBS 뉴스"
+      ],
+      [
+        "전남지역 대설·강풍 피해 50여 건‥6명 부상",
+        "MBC 뉴스"
+      ],
+      [
+        "전북 군산어청도에 대설주의보 해제",
+        "연합뉴스"
+      ],
+      [
+        "전북 북동부 한파·서해안 대설특보…낮 -1~1도 '강추위'",
+        "뉴시스"
+      ],
+      [
+        "눈길 교통사고 등 신고 80건…성탄연휴 전남광주 30㎝ 눈",
+        "경향신문"
+      ]
+    ],
+    "event_key": "korea_heavy_snow_damage_dec_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "전북 고창 40cm 폭설\n전남 부상 [[6명]] 발생",
+      "sub": "눈길 교통사고 등 신고 잇따라",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "6명"
+        },
+        {
+          "k": "적설",
+          "v": "40cm"
+        }
+      ],
+      "alt": "전북 고창 40cm 폭설 전남 부상 6명 발생",
+      "map": {
+        "lat": 35.8198999,
+        "lon": 127.109,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n전라북도 고창",
+      "video_only": true,
+      "map": {
+        "lat": 35.8198999,
+        "lon": 127.109,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "전라북도 고창"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "교통사고 신고",
+          "d": "눈길 교통사고 등 관련 신고가 접수됐습니다 (경향신문·KBS)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "전북 고창 40cm 넘는 폭설",
+        "전남지역 부상 6명 발생"
+      ],
+      "unconfirmed": [
+        "정확한 총 재산 피해 규모",
+        "추가 교통 통제 현황"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "경향신문",
+        "뉴시스",
+        "연합뉴스",
+        "2026.12.27 14:58 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 전북 고창 40cm 폭설\n전남 부상 6명 발생\n\n· 눈길 교통사고 등 관련 신고 잇따라 (경향신문·KBS)\n· 전북 북동부 한파 및 서해안 대설특보 (뉴시스)\n\n출처: KBS·MBC·연합뉴스·뉴시스·경향신문 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "전북 고창에 40센티미터가 넘는 폭설이 쏟아졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "MBC는 전남 지역에서 대설과 강풍으로 6명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "눈길 교통사고를 비롯한 관련 신고가 잇따르고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 총 재산 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "고창에 내린\n[[폭설]]의 피해는?",
+  "broll": [
+    "heavy snow road",
+    "winter snow storm"
+  ],
+  "place_en": "Jeollabuk-do, South Korea"
+}

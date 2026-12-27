@@ -77143,5 +77143,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798348468
+  },
+  {
+    "slug": "2026-12-27-news-korea-heavy-snow-damage-dec-2026",
+    "event_ms": 1798349520000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 전북 고창 40cm 폭설\n전남 부상 6명 발생\n\n· 눈길 교통사고 등 관련 신고 잇따라 (경향신문·KBS)\n· 전북 북동부 한파 및 서해안 대설특보 (뉴시스)\n\n출처: KBS·MBC·연합뉴스·뉴시스·경향신문 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18114415394242784",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhcO6KDAE1a",
+        "kind": "carousel",
+        "at": 1798351193
+      },
+      "instagram": {
+        "id": "18108777650386989",
+        "permalink": "https://www.instagram.com/reel/DhcPPYXJ7Ai/",
+        "kind": "reel",
+        "at": 1798351386
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798351396
+      },
+      "tiktok": {
+        "id": "7723860398285376788",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7723860398285376788",
+        "kind": "video",
+        "at": 1798351518
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798351528
   }
 ]
