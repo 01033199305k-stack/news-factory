@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-27-news-ukraine-ballistic-missile-strike",
+  "topic": "우크라이나가 개발한 탄도미사일로 러시아 시설 첫 타격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 09:47 KST",
+  "source": "AP News·Al Jazeera·CBS News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixwFBVV95cUxNb1RDaFhaYUs2SWw4UDZOWUVYLXJTeDlkamFaaWV4T3pyYXIzUHBRMVdBTjFXSy1SekFkRjVqYVEzakRxTE9Xb2pOUU5maVZ3aEtnUlZWV3NoYzVkcTFQRjlWRkhNQndKRndobnk2c1FWY1NlR2ZlYWpuQlRkTldSeDg5Y3QySlIyaXdaTGs2cGJ2NnVzX3dabW5NNUpxTFJTUXBCMjVTNDVnWXl6TjlKX3dHNjRxRVRYclZqeDU4Y0tLRXlNSExR",
+    "related": [
+      [
+        "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
+        "The Kyiv Independent"
+      ],
+      [
+        "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
+        "CBS News"
+      ],
+      [
+        "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+        "AP News"
+      ],
+      [
+        "Ukraine claims first successful FP-7 ballistic missile strike",
+        "Reuters"
+      ],
+      [
+        "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "ukraine_ballistic_missile_strike"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "우크라이나가 개발한 [[탄도미사일]]로\n러시아 시설 첫 타격",
+      "sub": "젤렌스키 대통령이 자국산 미사일 공격 성공을 직접 밝혔습니다.",
+      "chips": [
+        {
+          "k": "미사일",
+          "v": "FP-7"
+        }
+      ],
+      "alt": "우크라이나가 개발한 탄도미사일로 러시아 시설 첫 타격",
+      "map": {
+        "lat": 53.2788979,
+        "lon": 34.3659113,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n브랸스크",
+      "video_only": true,
+      "map": {
+        "lat": 53.2788979,
+        "lon": 34.3659113,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "브랸스크"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "러시아 시설 타격",
+          "d": "우크라이나 미사일이 브랸스크주의 러시아 전자제품 제조 공장을 타격했다고 AP·로이터 등이 보도했습니다."
+        },
+        {
+          "t": "자국산 무기 사용",
+          "d": "볼로디미르 젤렌스키 대통령은 우크라이나가 자체 생산한 탄도미사일을 처음으로 사용해 목표물을 맞혔다고 밝혔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "우크라이나 자국산 탄도미사일 FP-7 사용",
+        "러시아 브랸스크주 전자제품 제조 공장 타격"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모와 시설 파손 정도"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "CBS News",
+        "Reuters",
+        "The Kyiv Independent",
+        "2026.12.27 14:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 우크라이나가 자국산 탄도미사일로 러시아 시설을 처음 타격했습니다\n\n· 우크라이나가 자체 개발한 FP-7 미사일이 러시아 브랸스크주의 전자제품 제조 공장을 타격했다고 AP·로이터 통신이 보도했습니다.\n· 볼로디미르 젤렌스키 대통령은 자국산 탄도미사일을 실전에서 성공적으로 사용했다고 직접 밝혔습니다.\n\n여러분은 우크라이나의 이번 자국산 미사일 공격이 향후 전장에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: AP·로이터·CBS 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나가 자체 개발한 탄도미사일로 러시아 시설을 처음 타격했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신 등은 FP-7 미사일이 러시아 브랸스크주의 전자제품 제조 공장을 공격했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "볼로디미르 젤렌스키 대통령은 자국산 미사일로 목표물을 맞히는 데 성공했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 시설 피해 규모와 후속 상황은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 우크라이나의 이번 자국산 무기 공격, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "우크라이나가\n[[자국산 미사일]]로?",
+  "broll": [
+    "missile launch sky",
+    "industrial factory building"
+  ],
+  "place_en": "Bryansk, Russia"
+}
