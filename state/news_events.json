@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "san_antonio_ice_shooting_2026",
-    "topic": "미 텍사스서 ICE 요원 발포로 남성 1명 부상",
-    "slug": "2026-12-08-news-san-antonio-ice-shooting-2026",
-    "cluster": "CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc",
-    "badge": "breaking",
-    "at": 1796702613.3473408,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "iran_nuclear_fatwa_araghchi_2026",
     "topic": "이란 외무장관, 핵무기 금지 지침 변화 시사",
     "slug": "2026-12-08-news-iran-nuclear-fatwa-araghchi-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798409214.461756,
     "country": "수단",
     "category": "국제"
+  },
+  {
+    "event_key": "france_christmas_market_ride_accident_2026",
+    "topic": "프랑스 크리스마스 마켓서 6세 어린이 추락사",
+    "slug": "2026-12-28-news-france-christmas-market-ride-accident-2026",
+    "cluster": "CBMihAFBVV95cUxQMXk3ckVzZW90aXY5TmNTa2g1MExmakx2Rjg3bUJ2ZHN1cEZGdnBwazA4dE9tNUo0Vkh0NWJxeDBRbkIwRkNnb2tlUngtZWFwTjBsekt3S0huNnc4d3oxMWt4RWM5eHdhZ2NyQ2lRTDVpUkRZanhjM3h4bkUwUUJFZXpteWs",
+    "badge": "breaking",
+    "at": 1798412218.3194735,
+    "country": "프랑스",
+    "category": "사고"
   }
 ]

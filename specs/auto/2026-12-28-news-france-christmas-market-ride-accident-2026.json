@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-28-news-france-christmas-market-ride-accident-2026",
+  "topic": "프랑스 크리스마스 마켓서 6세 어린이 추락사",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 05:12 KST",
+  "source": "Yahoo News·Periskopi·The Mirror 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxQMXk3ckVzZW90aXY5TmNTa2g1MExmakx2Rjg3bUJ2ZHN1cEZGdnBwazA4dE9tNUo0Vkh0NWJxeDBRbkIwRkNnb2tlUngtZWFwTjBsekt3S0huNnc4d3oxMWt4RWM5eHdhZ2NyQ2lRTDVpUkRZanhjM3h4bkUwUUJFZXpteWs",
+    "related": [
+      [
+        "Girl, 6, killed after gondola ‘falls off’ ride in front of horrified revellers at packed Christmas market in France",
+        "The Sun"
+      ],
+      [
+        "Girl, 6, dies after she fell off fairground ride at busy Christmas market in front of horrified families",
+        "The Mirror"
+      ],
+      [
+        "Six-year-old dies after ride accident in La Grande-Motte",
+        "Periskopi"
+      ],
+      [
+        "Child Dies After Falling From a Ride in France",
+        "blue News"
+      ],
+      [
+        "Girl dies in fall from French funfair ride",
+        "Yahoo"
+      ]
+    ],
+    "event_key": "france_christmas_market_ride_accident_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "프랑스 크리스마스 마켓서\n[[6세 어린이]] 추락사",
+      "sub": "",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "6세 어린이"
+        }
+      ],
+      "alt": "프랑스 크리스마스 마켓서 6세 어린이 추락사",
+      "map": {
+        "lat": 43.5602672,
+        "lon": 4.0860222,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "프랑스"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "프랑스\n라그랑모트",
+      "video_only": true,
+      "map": {
+        "lat": 43.5602672,
+        "lon": 4.0860222,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "라그랑모트"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "놀이기구 사고",
+          "d": "크리스마스 마켓 내 놀이기구에서 6세 어린이가 추락해 숨졌습니다 (더선·미러)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "6세 어린이 놀이기구 추락 사망 (더선·미러)",
+        "프랑스 크리스마스 마켓에서 발생"
+      ],
+      "unconfirmed": [
+        "사고 발생 정확한 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Periskopi",
+        "The Mirror",
+        "The Sun",
+        "Yahoo",
+        "blue News",
+        "2026.12.28 07:56 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 프랑스의 한 크리스마스 마켓 놀이기구에서 6세 어린이가 추락해 숨졌습니다\n\n출처: 더선·미러·야후 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "프랑스의 한 크리스마스 마켓 놀이기구에서 어린이가 추락해 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "더선 등 외신은 6세 어린이가 놀이기구에서 떨어져 목숨을 잃었다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 원인은 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "원인 조사 중"
+    }
+  ],
+  "hook": "프랑스 크리스마스 마켓\n놀이기구에서 무슨 일이?",
+  "broll": [
+    "christmas market carnival lights",
+    "amusement park ride night"
+  ],
+  "place_en": "La Grande-Motte, France"
+}
