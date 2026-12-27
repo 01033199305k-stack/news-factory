@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-27-news-china-ai-cyberattack-payment-firms-2026",
+  "topic": "AI 해킹에 뚫렸다 중국 결제사 50곳 피해",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 18:02 KST",
+  "source": "Bloomberg.com·Reuters·Arageek 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI",
+    "related": [
+      [
+        "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+        "Bloomberg.com"
+      ],
+      [
+        "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+        "Reuters"
+      ],
+      [
+        "AI-powered hackers hit Chinese enterprise payment systems: report",
+        "South China Morning Post"
+      ],
+      [
+        "Hackers using AI tools hit settlement accounts linked to more than 50 Chinese payment firms",
+        "Arageek"
+      ],
+      [
+        "Kingdee tells customers to suspend direct bank payments after AI-assisted attacks",
+        "Cryptonews.net"
+      ]
+    ],
+    "event_key": "china_ai_cyberattack_payment_firms_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[AI 해킹]]에 뚫렸다\n중국 결제사 50곳 피해",
+      "sub": "기업 결제 시스템 타격… 은행 직접 결제 일시 중단",
+      "chips": [
+        {
+          "k": "피해 기업",
+          "v": "50곳 이상"
+        }
+      ],
+      "alt": "AI 해킹에 뚫렸다 중국 결제사 50곳 피해",
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "중국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중국\n베이징",
+      "video_only": true,
+      "map": {
+        "lat": 39.9057136,
+        "lon": 116.3912972,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베이징"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "AI 기반 해킹 도구 활용",
+          "d": "해커들이 인공지능 도구를 써서 결제 시스템을 해킹했습니다 (로이터)."
+        },
+        {
+          "t": "직접 결제 중단 요청",
+          "d": "소프트웨어 기업 킹디는 고객사들에게 은행 직접 결제를 일시 중단하라고 안내했습니다 (크립토뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "AI 활용 사이버 공격 받음",
+        "결제 기업 50곳 이상 시스템 피해"
+      ],
+      "unconfirmed": [
+        "정확한 피해 금액",
+        "해킹 배후 세력",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Arageek",
+        "Bloomberg.com",
+        "Cryptonews.net",
+        "Reuters",
+        "South China Morning Post",
+        "2026.12.27 20:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] AI를 활용한 사이버 공격으로 중국 결제 기업 50곳 이상이 피해를 입었습니다.\n\n· 해커들이 인공지능 도구를 사용해 결제 시스템을 공격함 (로이터)\n· 소프트웨어 기업 킹디는 고객사에 은행 직접 결제 중단을 요청함 (크립토뉴스)\n\n인공지능을 악용한 대규모 해킹 사태, 어떻게 보십니까?\n\n출처: 블룸버그·로이터·SCMP 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "중국 결제 기업 50곳 이상이 AI를 활용한 사이버 공격을 받았습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 해커들이 인공지능 도구를 사용해 결제 시스템을 타격했다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "공격 여파로 소프트웨어 기업 킹디는 은행 직접 결제를 일시 중단하라고 안내했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 금액과 배후 세력은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 AI 기반 해킹 사태, 어떻게 생각하십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[결제 시스템]] 멈춘\n중국 해킹 사건",
+  "broll": [
+    "cyber security server",
+    "computer code screen"
+  ],
+  "place_en": "Beijing, China"
+}
