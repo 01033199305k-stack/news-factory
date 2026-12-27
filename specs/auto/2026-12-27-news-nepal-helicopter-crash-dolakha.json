@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-27-news-nepal-helicopter-crash-dolakha",
+  "topic": "네팔 돌라카서 헬기 추락 탑승자 4명 숨져",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.27 16:02 KST",
+  "source": "NDTV·The Times of India·Deccan Herald 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi6AFBVV95cUxPVEtwX0dsTFJwQzBlXzlXRkZkQllNUU1XV0lYTk1xNGZ4ZHBHeFB1M1FxQVVibEdSVkFVeHFObEhPQnFTckVNMERHOV93QzAxZTlGZERJanNTWGpWNWhraFZsazlvNlhpN2hkYVB4NURXZVZkeUZMZHRGU2RDY0dFaVp3dDd5YmpIN01UYjM0SDBWRlJqVmVjYnN1UWd1MjRBOEZ1WVlUMUFfRU9SeXJhUFo1V211SUxBMUlQV0l3RkgtOE1BM3ZFMG1ISUZQai0zNGMwekx2VDNuWEVkc1NTdkFkaENqdTI1",
+    "related": [
+      [
+        "All 4 On Board Killed After Nepal Chopper Carrying Heavy Equipment Crashes",
+        "NDTV"
+      ],
+      [
+        "Nepal: Chopper carrying heavy construction equipment crashes after hitting zipline near hydropower project; 4 killed",
+        "The Times of India"
+      ],
+      [
+        "Helicopter ferrying construction materials crashes in Nepal, 4 bodies recovered",
+        "The Indian Express"
+      ],
+      [
+        "Helicopter crashes in Nepal; at least three dead",
+        "Deccan Herald"
+      ],
+      [
+        "Simrik Air's helicopter crashes in Dolakha",
+        "The Rising Nepal"
+      ]
+    ],
+    "event_key": "nepal_helicopter_crash_dolakha"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "네팔 돌라카서 헬기 추락\n탑승자 [[4명 숨져]]",
+      "sub": "중장비 운반 중 수력발전소 인근 지선 부딪혀",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "4명"
+        }
+      ],
+      "alt": "네팔 돌라카서 헬기 추락 탑승자 4명 숨져",
+      "map": {
+        "lat": 27.82377,
+        "lon": 86.2214665,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "네팔"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "네팔\n돌라카",
+      "video_only": true,
+      "map": {
+        "lat": 27.82377,
+        "lon": 86.2214665,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "돌라카"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 장소",
+          "d": "수력발전소 인근 공중 가이드선에 부딪힌 뒤 추락했습니다 (NDTV·타임스오브인디아)."
+        },
+        {
+          "t": "탑승 화물",
+          "d": "헬기에는 무거운 건설 장비가 실려 있었습니다 (NDTV·인디언 익스프레스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "탑승자 4명 전원 사망 (NDTV·타임스오브인디아)",
+        "건설 장비 운반 중 추락 (NDTV·인디언 익스프레스)"
+      ],
+      "unconfirmed": [
+        "정확한 사고 경위와 기체 결함 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Deccan Herald",
+        "NDTV",
+        "The Indian Express",
+        "The Rising Nepal",
+        "The Times of India",
+        "2026.12.27 16:35 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 네팔 돌라카에서 헬기가 추락해 탑승자 4명이 숨졌습니다\n\n· 수력발전소 인근에서 무거운 건설 장비를 운반하던 중 사고가 발생했습니다 (NDTV·타임스오브인디아)\n· 기체가 공중 선로에 부딪힌 뒤 추락한 것으로 나타났습니다 (NDTV·더 타임스)\n\n출처: NDTV·타임스오브인디아·인디언 익스프레스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "네팔 돌라카에서 헬기가 추락해 탑승자 4명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NDTV는 수력발전소 인근에서 무거운 건설 장비를 운반하던 중 사고가 났다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "헬기는 비행 중 공중 선로에 부딪힌 뒤 추락했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "네팔 [[돌라카]]에서\n무슨 일이?",
+  "broll": [
+    "helicopter flying mountains",
+    "mountain landscape fog"
+  ],
+  "place_en": "Dolakha, Nepal"
+}
