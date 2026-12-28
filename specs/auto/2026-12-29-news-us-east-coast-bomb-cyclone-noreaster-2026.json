@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-29-news-us-east-coast-bomb-cyclone-noreaster-2026",
+  "topic": "미 동부 폭탄 사이클론 강풍·폭설 비상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 00:37 KST",
+  "source": "CNN·NBC News·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMingFBVV95cUxQU2g1MWtYQi1wdlk4WFhuZ3phZ3JjS3JRSF9Ja2tZRGkxdDB6NlVhd0JuV1NOX0FOMk90TGNybHZkbGVWN1dSM3BsS1NobFk4RXRFam5WVzh2ZTZ5WU1fcmc1TWNvNEkwQUdKRFAyQmkwRk9VaVVoZHhjS2tKSF84T2VIRjV4RGxzMllIM05qeU5tWDZyZmFjSVVUU3I5dw",
+    "related": [
+      [
+        "Bomb cyclone nor’easter slams East Coast with strong wind, heavy rain and snow",
+        "CNN"
+      ],
+      [
+        "Nor’easter Set to Batter the East Coast With Rain, Snow and High Winds",
+        "The New York Times"
+      ],
+      [
+        "Powerful nor’easter threatens 60 million with floods and high winds on East Coast",
+        "NBC News"
+      ],
+      [
+        "East Coast bomb cyclone hits Northeast with winds, flooding",
+        "The Weather Channel"
+      ],
+      [
+        "Powerful storms bringing heavy rain and snow to east and west US coasts",
+        "The Guardian"
+      ]
+    ],
+    "event_key": "us_east_coast_bomb_cyclone_noreaster_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 동부 [[폭탄 사이클론]]\n강풍·폭설 비상",
+      "sub": "미 동북부 해안에 강풍과 폭우·폭설 동반",
+      "chips": [],
+      "alt": "미 동부 폭탄 사이클론 강풍·폭설 비상",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n동부 해안",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "동부 해안"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "동북부 직격",
+          "d": "강풍을 동반한 폭우와 폭설이 미 동부 지역을 때렸습니다. (CNN·NYT)"
+        },
+        {
+          "t": "홍수 피해 경보",
+          "d": "해안가를 중심으로 침수와 홍수 피해 위험이 고조되었습니다. (NBC 뉴스·웨더채널)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미 동부 폭탄 사이클론 상륙",
+        "강풍·폭우·폭설 동반"
+      ],
+      "unconfirmed": [
+        "정확한 인명·재산 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "NBC News",
+        "The Guardian",
+        "The New York Times",
+        "The Weather Channel",
+        "2026.12.29 01:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 동부 해안에 폭탄 사이클론이 상륙해 강풍과 폭설이 쏟아졌습니다.\n\n· 미 동북부 지역에 강풍을 동반한 폭우와 폭설이 이어졌습니다 (CNN·NYT)\n· 미 동부 해안을 중심으로 홍수와 침수 피해 우려가 커졌습니다 (NBC 뉴스·웨더채널)\n\n출처: CNN·NYT·NBC 뉴스·웨더채널·가디언 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 동부 해안에 폭탄 사이클론이 상륙해 비바람과 눈이 몰아치고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미 동북부 전역에 강풍을 동반한 폭우와 폭설이 내렸습니다.",
+      "card": "map"
+    },
+    {
+      "text": "해안가 지역을 중심으로 홍수와 침수 우려가 커졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[폭탄 사이클론]] 상륙\n미 동부 무슨 일이?",
+  "broll": [
+    "storm snow winter",
+    "flooding street rain"
+  ],
+  "place_en": "United States"
+}

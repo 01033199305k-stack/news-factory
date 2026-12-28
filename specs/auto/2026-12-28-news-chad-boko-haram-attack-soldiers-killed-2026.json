@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-28-news-chad-boko-haram-attack-soldiers-killed-2026",
+  "topic": "보코하람 습격에 차드군 56명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 23:17 KST",
+  "source": "BBC·The Times of India·ANI News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi2gFBVV95cUxNUmduOEhDRl9qSjR3N0taWVBIWDNhNHRONG1xRFJBcXlMeVNGcFR5YldaT21fUGtWTXJwSnhUWmFvNWQ0bDJaRm9yYWs1QUZKNkhaSnZ5Mmg5RFhsYXBtWF9SRE9JclJfLUF5WHZBUDJ6NHBOd2x3ai1mSHkzWC1pNEgtUTBURUZUWHJUcGVZVDhkNHZsRWY0ZXlRalZReWFWbl9RcW1GS1BsbE01TVNGU2tSSzJHcnZUM0V0SHM5aVp5OGVNM01LNnRYRzJ1Q013SWllODZIbEJ4QQ",
+    "related": [
+      [
+        "'India stands in solidarity with Chad': MEA condemns deadly Boko Haram attack",
+        "The Times of India"
+      ],
+      [
+        "Boko Haram kill Chad sojas: 56 sojas die, more dan 100 injure near Niger border afta deadly attack wit insurgents - Army tok",
+        "BBC"
+      ],
+      [
+        "India strongly condemns Chad terrorist attack, urges concerted action by international community",
+        "ANI News"
+      ],
+      [
+        "BOKO HARAM : AFRICAN UNION SEEKS UNITED FRONT AGAINST TERRORISM",
+        "Season Media"
+      ],
+      [
+        "MWL Condemns Attack Targeting Military Patrol in Chad",
+        "Fana News -"
+      ]
+    ],
+    "event_key": "chad_boko_haram_attack_soldiers_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[보코하람]] 습격에\n차드군 56명 사망",
+      "sub": "니제르 국경 인근 군 순찰대 겨냥 공격",
+      "chips": [],
+      "alt": "보코하람 습격에 차드군 56명 사망",
+      "map": {
+        "lat": 15.6134137,
+        "lon": 19.0156172,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "차드"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "차드\n니제르 국경 지대",
+      "video_only": true,
+      "map": {
+        "lat": 15.6134137,
+        "lon": 19.0156172,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "니제르 국경 지대"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "군 순찰대 습격",
+          "d": "니제르 국경 인근에서 보코하람 테러 집단이 차드군 순찰대를 공격했습니다. (BBC·MWL)"
+        },
+        {
+          "t": "대규모 인명 피해",
+          "d": "이번 습격으로 차드군 군인 56명이 숨지고 100여 명이 다쳤습니다. (BBC)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "보코하람의 차드군 순찰대 공격",
+        "차드군 사상자 발생"
+      ],
+      "unconfirmed": [
+        "정확한 전체 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ANI News",
+        "BBC",
+        "Fana News -",
+        "Season Media",
+        "The Times of India",
+        "2026.12.29 01:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 차드 국경 지대에서 보코하람의 습격으로 군인 56명이 숨졌습니다.\n\n· 니제르 국경 인근에서 군 순찰대를 겨냥한 테러 공격이 발생했습니다 (BBC·MWL)\n· 습격으로 차드군 56명이 사망하고 100여 명이 부상을 입었습니다 (BBC)\n· 인도 등 국제사회가 이번 테러 공격을 강력히 규탄했습니다 (타임스오브인디아)\n\n출처: BBC·타임스오브인디아·MWL 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "차드 국경 지대에서 보코하람의 공격으로 군인 56명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "공격은 니제르 국경 부근의 차드군 순찰대를 겨냥해 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "BBC는 56명이 숨지고 100여 명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부와 추가 피해 현황은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "국경 지대 [[순찰대]]\n공격의 전말",
+  "broll": [
+    "military truck desert",
+    "patrol vehicle arid"
+  ],
+  "place_en": "Chad"
+}
