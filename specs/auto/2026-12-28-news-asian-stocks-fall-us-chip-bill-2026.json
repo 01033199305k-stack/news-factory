@@ -1,0 +1,154 @@
+{
+  "slug": "2026-12-28-news-asian-stocks-fall-us-chip-bill-2026",
+  "topic": "미국 칩 법안 여파에 아시아 증시 하락세",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 13:08 KST",
+  "source": "AP News·Bloomberg.com·WSJ 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw",
+    "related": [
+      [
+        "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+        "Bloomberg.com"
+      ],
+      [
+        "Asian stocks sink as Trump to allow US chip bill to become law",
+        "Yahoo Finance"
+      ],
+      [
+        "Shares fall in Japan and China after US stocks finish a second straight winning week",
+        "AP News"
+      ],
+      [
+        "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
+        "WSJ"
+      ],
+      [
+        "Japan, South Korea Stocks Weaken as Kospi Drops Over 1%, SK Hynix Falls Nearly 2%, SoftBank Slumps Nearly 4%",
+        "NewsBreak: Local News & Alerts"
+      ]
+    ],
+    "event_key": "asian_stocks_fall_us_chip_bill_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 칩 법안 여파에\n아시아 [[증시]] 하락세",
+      "sub": "일본과 한국 증시 등 아시아 주요 시장이 약세를 보였습니다.",
+      "chips": [
+        {
+          "k": "코스피",
+          "v": "1% 하락"
+        },
+        {
+          "k": "SK하이닉스",
+          "v": "2% 하락"
+        },
+        {
+          "k": "소프트뱅크",
+          "v": "4% 하락"
+        }
+      ],
+      "alt": "미국 칩 법안 여파에 아시아 증시 하락세",
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "일본"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "일본\n도쿄",
+      "video_only": true,
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "도쿄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "증시 하락",
+          "d": "미국 주가가 마감한 가운데 아시아 주식 시장이 신중한 출발을 보였습니다 (블룸버그·AP)."
+        },
+        {
+          "t": "한국·일본 영향",
+          "d": "일본과 한국 증시가 약세를 보이며 코스피가 1% 이상 떨어졌습니다 (NewsBreak)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "아시아 주식 시장 하락세",
+        "코스피 1% 이상 하락"
+      ],
+      "unconfirmed": [
+        "향후 증시 반등 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Bloomberg.com",
+        "NewsBreak: Local News & Alerts",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.28 13:45 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 칩 법안 여파에 아시아 증시 하락세\n\n· 미국 주가 마감 후 아시아 주식 시장이 신중한 출발을 보였습니다 (블룸버그·AP)\n· 일본과 한국 증시가 약세를 보이며 코스피가 1% 이상 떨어졌습니다 (NewsBreak)\n\n🇰🇷 코스피가 1% 이상 하락하고 SK하이닉스와 소프트뱅크 주가가 내렸습니다 (NewsBreak)\n\n이번 아시아 증시 하락세, 어떻게 보십니까?\n\n출처: 블룸버그·AP·WSJ·NewsBreak 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 칩 수출 제한 법안 여파로 아시아 증시가 하락세를 보였습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NewsBreak는 일본과 한국 증시가 약세를 보이며 코스피가 1% 이상 떨어졌다고 전했습니다.",
+      "card": "points",
+      "screen": "코스피 1% 하락"
+    },
+    {
+      "text": "미국 주가가 마감한 가운데 아시아 시장이 영향을 받았습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국 증시와 주요 종목들도 함께 하락했습니다.",
+      "card": "korea",
+      "screen": "한국 증시 약세"
+    },
+    {
+      "text": "이번 증시 변동, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국 칩 법안에\n[[아시아 증시]] 흔들린 이유는?",
+  "broll": [
+    "stock exchange screen",
+    "financial district street"
+  ],
+  "place_en": "Tokyo, Japan"
+}
