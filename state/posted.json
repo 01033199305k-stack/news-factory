@@ -77730,5 +77730,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798412578
+  },
+  {
+    "slug": "2026-12-28-news-jangseong-three-children-fire-2026",
+    "event_ms": 1798410149000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 성탄절 화재로 숨진 어린 삼남매의 마지막 배웅이 치러졌습니다\n\n· 유족들의 깊은 슬픔과 오열 속에 장례 절차가 진행됐습니다 (뉴스1·연합뉴스)\n· 영정 사진 앞에는 장난감들이 놓여 이웃들을 안타깝게 했습니다 (경향신문)\n· 시민단체는 국가 차원의 어린이 안전 시스템 재검토를 요구했습니다 (브릿지경제)\n\n출처: 뉴스1·연합뉴스·동아일보·브릿지경제·경향신문 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18097745234216717",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DheLcPOlghY",
+        "kind": "carousel",
+        "at": 1798416485
+      },
+      "instagram": {
+        "id": "18113942018267405",
+        "permalink": "https://www.instagram.com/reel/DheLqKnMq3m/",
+        "kind": "reel",
+        "at": 1798416616
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798416626
+      },
+      "tiktok": {
+        "id": "7724140556368022804",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724140556368022804",
+        "kind": "video",
+        "at": 1798416748
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798416758
   }
 ]
