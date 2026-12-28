@@ -78214,5 +78214,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798474961
+  },
+  {
+    "slug": "2026-12-29-news-us-east-coast-bomb-cyclone-noreaster-2026",
+    "event_ms": 1798472220000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 동부 해안에 폭탄 사이클론이 상륙해 강풍과 폭설이 쏟아졌습니다.\n\n· 미 동북부 지역에 강풍을 동반한 폭우와 폭설이 이어졌습니다 (CNN·NYT)\n· 미 동부 해안을 중심으로 홍수와 침수 피해 우려가 커졌습니다 (NBC 뉴스·웨더채널)\n\n출처: CNN·NYT·NBC 뉴스·웨더채널·가디언 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18105443801422584",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhf53BNlU4Q",
+        "kind": "carousel",
+        "at": 1798474375
+      },
+      "instagram": {
+        "id": "18121380617160419",
+        "permalink": "https://www.instagram.com/reel/Dhf6bxaR58S/",
+        "kind": "reel",
+        "at": 1798474692
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798474786
+      },
+      "tiktok": {
+        "id": "7724398100340575495",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724398100340575495",
+        "kind": "video",
+        "at": 1798476706
+      }
+    },
+    "attempts": {
+      "tiktok": 1
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798476716
   }
 ]
