@@ -77999,5 +77999,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798446184
+  },
+  {
+    "slug": "2026-12-28-news-germany-leverkusen-building-collapse-2026",
+    "event_ms": 1798442977000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 독일 레버쿠젠서 아파트 붕괴…1명 사망·실종자 발생\n\n· 독일 서부 레버쿠젠에서 아파트 건물이 무너지는 사고가 발생했습니다 (The Express Tribune·Daily Sabah)\n· 이번 사고로 현재까지 1명이 숨지고 부상자와 실종자가 발생했습니다 (The Express Tribune·Daily Sabah·Reuters)\n· 출처: Reuters·Yahoo·The Express Tribune·Daily Sabah 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "독일"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18115030541193728",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhfKDoaG_AL",
+        "kind": "carousel",
+        "at": 1798449312
+      },
+      "instagram": {
+        "id": "18113740661243318",
+        "permalink": "https://www.instagram.com/reel/DhfKTRhP3Gg/",
+        "kind": "reel",
+        "at": 1798449459
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798449469
+      },
+      "tiktok": {
+        "id": "7724281591119351058",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724281591119351058",
+        "kind": "video",
+        "at": 1798449591
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798449601
   }
 ]

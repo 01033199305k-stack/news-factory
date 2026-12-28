@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-28-news-germany-leverkusen-building-collapse-2026",
+  "topic": "독일 레버쿠젠서 아파트 붕괴 1명 사망·실종자 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 16:29 KST",
+  "source": "Reuters·Yahoo News·Daily Sabah 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc",
+    "related": [
+      [
+        "Block of flats collapses in Germany, 11 missing",
+        "Reuters"
+      ],
+      [
+        "Eleven people missing after apartment building collapses in Germany",
+        "Yahoo"
+      ],
+      [
+        "Today in Germany: A roundup of the latest news on Monday",
+        "The Local Germany"
+      ],
+      [
+        "One dead, four injured after apartment building collapses in western Germany",
+        "The Express Tribune"
+      ],
+      [
+        "1 dead, 10 missing when building collapses in Germany's Leverkusen | Daily Sabah",
+        "Daily Sabah"
+      ]
+    ],
+    "event_key": "germany_leverkusen_building_collapse_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "독일 레버쿠젠서 [[아파트 붕괴]]\n1명 사망·실종자 발생",
+      "sub": "독일 서부 지역서 아파트 건물 무너져",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "독일 레버쿠젠서 아파트 붕괴 1명 사망·실종자 발생",
+      "map": {
+        "lat": 51.0324743,
+        "lon": 6.9881194,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "독일"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "독일\n레버쿠젠",
+      "video_only": true,
+      "map": {
+        "lat": 51.0324743,
+        "lon": 6.9881194,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "레버쿠젠"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "건물 붕괴",
+          "d": "독일 레버쿠젠에서 아파트 건물이 무너지는 사고가 발생했습니다 (Daily Sabah)."
+        },
+        {
+          "t": "인명 피해",
+          "d": "이번 사고로 1명이 숨졌으며 실종자와 부상자가 발생했습니다 (The Express Tribune·Daily Sabah·Reuters)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 1명 (The Express Tribune·Daily Sabah)",
+        "부상 4명 (The Express Tribune)",
+        "실종자 발생 (Reuters·Daily Sabah)"
+      ],
+      "unconfirmed": [
+        "정확한 실종자 수 (10명 또는 11명 등 매체별 집계 차이 있음)",
+        "붕괴 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Daily Sabah",
+        "Reuters",
+        "The Express Tribune",
+        "The Local Germany",
+        "Yahoo",
+        "2026.12.28 18:13 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 독일 레버쿠젠서 아파트 붕괴…1명 사망·실종자 발생\n\n· 독일 서부 레버쿠젠에서 아파트 건물이 무너지는 사고가 발생했습니다 (The Express Tribune·Daily Sabah)\n· 이번 사고로 현재까지 1명이 숨지고 부상자와 실종자가 발생했습니다 (The Express Tribune·Daily Sabah·Reuters)\n· 출처: Reuters·Yahoo·The Express Tribune·Daily Sabah 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "독일 레버쿠젠에서 아파트 건물이 무너져 인명 피해가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 이번 사고로 1명이 숨지고 4명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "건물이 무너지면서 실종자도 다수 발생한 것으로 알려졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 실종자 수와 붕괴 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "독일 레버쿠젠에서\n[[건물이 붕괴]]된 이유는?",
+  "broll": [
+    "building collapse rubble",
+    "rescue workers ambulance"
+  ],
+  "place_en": "Leverkusen, Germany"
+}
