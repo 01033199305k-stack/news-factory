@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-28-news-us-strikes-military-targets-cuba-2026",
+  "topic": "트럼프 미 대통령 쿠바에 정밀 타격 단행 발표",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 16:28 KST",
+  "source": "Reuters·Sky News·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMirAFBVV95cUxPX2Y2X1JlRXc2NEZjUFRUdnV2MFhuMEt1ZjV5SmxJdW4zd1BUWmFGcWc1RU10enlOeGRhRnhwcFp5VXcyQzhmckVOSUdaMS03OU85QUJmMm1UM1AxSk5OT003bVdROXhNMVE5Y0VkX0dubjlLZlR3NmFUVEQ5U1JfX3prNzBleUd0WjVpd2VJWE1hMDFEN3JaNDkwZkF3WXNOaG9RQkFkSjlFdkJQ",
+    "related": [
+      [
+        "Trump says US launched ‘precision strike’ against Cuba – live updates",
+        "The Guardian"
+      ],
+      [
+        "US hit military targets in Cuba, says Trump",
+        "Reuters"
+      ],
+      [
+        "US-Cuba strikes live: Trump says ‘precision’ missile attack launched",
+        "The Independent"
+      ],
+      [
+        "Trump urged not to invade Cuba as several Republicans join opposition",
+        "Sky News"
+      ],
+      [
+        "Stand by Cuba, Labour MPs urge Burnham",
+        "The Telegraph"
+      ]
+    ],
+    "event_key": "us_strikes_military_targets_cuba_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "트럼프 미 대통령\n쿠바에 [[정밀 타격]] 단행 발표",
+      "sub": "트럼프 \"미국, 쿠바 군사 목표물에 정밀 타격 단행\"",
+      "chips": [
+        {
+          "k": "작전",
+          "v": "정밀 타격"
+        },
+        {
+          "k": "공격 주체",
+          "v": "미국"
+        }
+      ],
+      "alt": "트럼프 미 대통령 쿠바에 정밀 타격 단행 발표",
+      "map": {
+        "lat": 23.135305,
+        "lon": -82.3589631,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "쿠바"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "쿠바\n쿠바 전역",
+      "video_only": true,
+      "map": {
+        "lat": 23.135305,
+        "lon": -82.3589631,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "쿠바 전역"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "군사 목표 타격",
+          "d": "도널드 트럼프 미국 대통령은 미국이 쿠바 내 군사 목표물들을 타격했다고 밝혔습니다 (로이터)."
+        },
+        {
+          "t": "미사일 동원",
+          "d": "정밀 미사일 공격이 가해졌다고 밝혔습니다 (인디펜던트)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "트럼프 미국 대통령의 쿠바 군사 목표물 타격 발표 (로이터)",
+        "쿠바 대상 정밀 미사일 공격 단행 발표 (가디언·인디펜던트)"
+      ],
+      "unconfirmed": [
+        "쿠바 측 피해 규모",
+        "구체적인 타격 지점 및 인명 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Reuters",
+        "Sky News",
+        "The Guardian",
+        "The Independent",
+        "The Telegraph",
+        "2026.12.28 17:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 트럼프 미국 대통령이 쿠바 군사 목표물에 정밀 타격을 단행했다고 밝혔습니다.\n\n· 미국이 쿠바 내 군사 목표물을 타격했습니다 (로이터)\n· 트럼프 대통령은 정밀 미사일 공격이 감행됐다고 밝혔습니다 (가디언·인디펜던트)\n\n미국의 쿠바 군사 타격, 어떻게 보십니까?\n출처: 가디언·로이터·인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "트럼프 미국 대통령은 미국이 쿠바 내 군사 목표물에 정밀 타격을 단행했다고 밝혔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "인디펜던트는 정밀 미사일 공격이 가해진 것으로 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "미국의 이번 군사 타격, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국이 [[쿠바]]에\n정밀 타격 단행?",
+  "broll": [
+    "military base fence",
+    "warship sea"
+  ],
+  "place_en": "Havana, Cuba"
+}

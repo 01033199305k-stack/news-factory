@@ -77944,5 +77944,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798438602
+  },
+  {
+    "slug": "2026-12-28-news-us-strikes-military-targets-cuba-2026",
+    "event_ms": 1798442938000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 트럼프 미국 대통령이 쿠바 군사 목표물에 정밀 타격을 단행했다고 밝혔습니다.\n\n· 미국이 쿠바 내 군사 목표물을 타격했습니다 (로이터)\n· 트럼프 대통령은 정밀 미사일 공격이 감행됐다고 밝혔습니다 (가디언·인디펜던트)\n\n미국의 쿠바 군사 타격, 어떻게 보십니까?\n출처: 가디언·로이터·인디펜던트 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "쿠바"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18614995186069838",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhfC7VmlgBN",
+        "kind": "carousel",
+        "at": 1798445574
+      },
+      "instagram": {
+        "id": "18090196769370714",
+        "permalink": "https://www.instagram.com/reel/DhfDMd0yvqW/",
+        "kind": "reel",
+        "at": 1798445732
+      },
+      "youtube": {
+        "id": "p_Q9SIL-DhQ",
+        "permalink": "https://youtube.com/shorts/p_Q9SIL-DhQ",
+        "kind": "shorts",
+        "at": 1798446042
+      },
+      "tiktok": {
+        "id": "7724266980479470869",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724266980479470869",
+        "kind": "video",
+        "at": 1798446174
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798446184
   }
 ]

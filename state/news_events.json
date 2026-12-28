@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "australia_spy_arrest_china_2026",
-    "topic": "호주 경찰, 중국 간첩 혐의로 현지 회계사 체포",
-    "slug": "2026-12-08-news-australia-spy-arrest-china-2026",
-    "cluster": "CBMilgFBVV95cUxNQzFhVUh5Y3hSZ0R6dnJlaF80VHpaWHRRVmpCb1FqU3JrQ0ZtbTBtU2dmTXNWOWdTRFl3QUMwalZKZVVLY1d1WW00cXE4QnlhbHo5eGFzSlFXYjA0MGFaNEpQOGplbUFEaGxVdWdocEtnUWJ1WGVyNG5sZHZpYVJqUGpGa1BsRVRrTFVsOHQtWXoxTEF2MEE",
-    "badge": "breaking",
-    "at": 1796708060.8173,
-    "country": "호주",
-    "category": "국제"
-  },
-  {
     "event_key": "pakistan_airstrikes_afghanistan_nimroz_2026",
     "topic": "파키스탄, 아프간 공습으로 보안 인력 3명 사망",
     "slug": "2026-12-08-news-pakistan-airstrikes-afghanistan-nimroz-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1798438256.6762772,
     "country": "미국",
+    "category": "국제"
+  },
+  {
+    "event_key": "us_strikes_military_targets_cuba_2026",
+    "topic": "트럼프 미 대통령 쿠바에 정밀 타격 단행 발표",
+    "slug": "2026-12-28-news-us-strikes-military-targets-cuba-2026",
+    "cluster": "CBMirAFBVV95cUxPX2Y2X1JlRXc2NEZjUFRUdnV2MFhuMEt1ZjV5SmxJdW4zd1BUWmFGcWc1RU10enlOeGRhRnhwcFp5VXcyQzhmckVOSUdaMS03OU85QUJmMm1UM1AxSk5OT003bVdROXhNMVE5Y0VkX0dubjlLZlR3NmFUVEQ5U1JfX3prNzBleUd0WjVpd2VJWE1hMDFEN3JaNDkwZkF3WXNOaG9RQkFkSjlFdkJQ",
+    "badge": "breaking",
+    "at": 1798445526.98918,
+    "country": "쿠바",
     "category": "국제"
   }
 ]
