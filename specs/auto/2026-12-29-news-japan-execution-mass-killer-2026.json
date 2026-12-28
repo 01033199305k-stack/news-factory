@@ -1,0 +1,131 @@
+{
+  "slug": "2026-12-29-news-japan-execution-mass-killer-2026",
+  "topic": "일본 정부, 사형수 2명 집행 2016년 장애인 시설 참사범 포함",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 00:10 KST",
+  "source": "Al Jazeera·BBC·CBS News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMigwFBVV95cUxOUWRLVUZpbkJDbktEQTlZSnZoVFRVVVRITVU5S3hKeW5JaVpOY1ZMdER3MTFwRnppWEZMT1BCSXA4WHpZUG84NDVCeVRHajdHRHdsb1BtMEloN25QOEdlUjEyTUIyZHFRajRRWVNvdGNzWEk2SXFOeHk0MFNlS0hJb3BoNA",
+    "related": [
+      [
+        "Japan executes mass killer who carried out deadliest attack in country's modern history",
+        "CBS News"
+      ],
+      [
+        "Japan executes 2 death row inmates including 2016 care home killer",
+        "CNN"
+      ],
+      [
+        "Japan executes man who stabbed 19 people in a care home",
+        "BBC"
+      ],
+      [
+        "Japan executes two death-row inmates",
+        "Al Jazeera"
+      ],
+      [
+        "Japanese man executed for murder of 19 disabled care-home residents",
+        "The Telegraph"
+      ]
+    ],
+    "event_key": "japan_execution_mass_killer_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "일본 정부, [[사형수]] 2명 집행\n2016년 장애인 시설 참사범 포함",
+      "sub": "일본 현대사 최다 인명 피해 사건 범민 처형",
+      "chips": [
+        {
+          "k": "사형수",
+          "v": "2명"
+        }
+      ],
+      "alt": "일본 정부, 사형수 2명 집행 2016년 장애인 시설 참사범 포함",
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "일본"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "일본\n도쿄",
+      "video_only": true,
+      "map": {
+        "lat": 35.6768601,
+        "lon": 139.7638947,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "도쿄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대상범죄",
+          "d": "2016년 장애인 요양시설에서 19명을 살해한 범인이 포함됐다고 보도되었습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사형 집행 2명 (CNN·BBC)",
+        "2016년 요양시설 참사범 포함 (BBC·텔레그래프)"
+      ],
+      "unconfirmed": [
+        "추가 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "CBS News",
+        "CNN",
+        "The Telegraph",
+        "2026.12.29 03:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 일본 정부, 사형수 2명 집행…2016년 장애인 시설 참사범 포함\n\n· 2016년 요양시설에서 19명을 살해한 범인이 포함됐다고 보도되었습니다.\n\n출처: CBS News·CNN·BBC·알자지라·The Telegraph 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "일본 정부가 사형수 2명에 대한 형을 집행했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 2016년 장애인 요양시설에서 19명을 살해한 범인이 포함됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 집행에 대한 구체적인 추가 입장은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "일본에서 [[사형수]] 2명\n처형된 이유는?",
+  "broll": [
+    "government building exterior",
+    "tokyo street night"
+  ],
+  "place_en": "Tokyo, Japan"
+}
