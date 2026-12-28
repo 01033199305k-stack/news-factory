@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "gangwon_heavy_snow_warning_2026",
-    "topic": "강원 산지 초겨울 이례적 폭설 모레까지 최대 70cm 이상",
-    "slug": "2026-12-08-news-gangwon-heavy-snow-warning-2026",
-    "cluster": "CBMiW0FVX3lxTE50VXpraFNadEFacWtxbUZxZC1lbWVEakFSYnBlR3lJR3VJRE0yQVdudmQ1UnpRWW53OUdFbndOX0tQRzhQZFJHZHdTZjFhenk1ZTdURTlJM0RGN28",
-    "badge": "breaking",
-    "at": 1796742689.662134,
-    "country": "대한민국",
-    "category": "재난"
-  },
-  {
     "event_key": "measles_deaths_new_definition_epidemiologists_2026",
     "topic": "미 보건 전문가들, 홍역 사망자 집계 위한 새로운 기준 마련",
     "slug": "2026-12-08-news-measles-deaths-new-definition-epidemiologists-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798481267.3483467,
     "country": "일본",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "serbia_presidential_election_student_movement_victory_2026",
+    "topic": "세르비아 대선 학생 운동측 승리",
+    "slug": "2026-12-29-news-serbia-presidential-election-student-movement-victory-2026",
+    "cluster": "CBMipgFBVV95cUxQVkQzZW1wQ3ZtNlRqQjRCRjFyS3F3WG1veVpOMFU1Znh6M19UdzRCRWxOakROZWpja1ppY2h5dTZxdlFTNVJiNG9DTWd0ekVnZTNQZDVnXzlKM2RTREZpLS11Wmx1TGRWMW9TQll4NWZ2NHpNa01ia3lvamlSeHhfbGVSNml4ejNXSXFRQTRCbUZsV2FZRWt1RGxsTVZ1a1JuMnpFUlpB",
+    "badge": "breaking",
+    "at": 1798488521.3417797,
+    "country": "세르비아",
+    "category": "국제"
   }
 ]

@@ -78322,5 +78322,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798485059
+  },
+  {
+    "slug": "2026-12-29-news-serbia-presidential-election-student-movement-victory-2026",
+    "event_ms": 1798483740000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 세르비아 대선에서 학생 주도 운동이 승리했습니다.\n\n· 세르비아 학생 주도 운동이 대통령 선거 승리를 선언했습니다 (BBC·FT)\n· 라도미르 사이치치가 세르비아의 새 대통령으로 당선됐습니다 (알자지라)\n\n이번 세르비아 대선 결과에 대해 어떻게 생각하십니까?\n\n출처: BBC·FT·알자지라 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "세르비아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18230582020339736",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhgU7w0iUME",
+        "kind": "carousel",
+        "at": 1798488571
+      },
+      "instagram": {
+        "id": "18137612689747894",
+        "permalink": "https://www.instagram.com/reel/DhgVMffHEYH/",
+        "kind": "reel",
+        "at": 1798488732
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1798488742
+      },
+      "tiktok": {
+        "id": "7724450344733789492",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724450344733789492",
+        "kind": "video",
+        "at": 1798488865
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798488875
   }
 ]

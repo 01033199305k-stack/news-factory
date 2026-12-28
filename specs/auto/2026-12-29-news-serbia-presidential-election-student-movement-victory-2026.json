@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-29-news-serbia-presidential-election-student-movement-victory-2026",
+  "topic": "세르비아 대선 학생 운동측 승리",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 03:49 KST",
+  "source": "Al Jazeera·BBC·Financial Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipgFBVV95cUxQVkQzZW1wQ3ZtNlRqQjRCRjFyS3F3WG1veVpOMFU1Znh6M19UdzRCRWxOakROZWpja1ppY2h5dTZxdlFTNVJiNG9DTWd0ekVnZTNQZDVnXzlKM2RTREZpLS11Wmx1TGRWMW9TQll4NWZ2NHpNa01ia3lvamlSeHhfbGVSNml4ejNXSXFRQTRCbUZsV2FZRWt1RGxsTVZ1a1JuMnpFUlpB",
+    "related": [
+      [
+        "Serbia’s student movement faces ideological reckoning after presidential election",
+        "The Guardian"
+      ],
+      [
+        "Serbia's student-led movement declares victory in presidential election",
+        "BBC"
+      ],
+      [
+        "Student movement wins presidency in Serbia’s new era",
+        "Financial Times"
+      ],
+      [
+        "Who is Radomir Saicic, Serbia’s new president?",
+        "Al Jazeera"
+      ],
+      [
+        "Will Serbia’s New Government Take On Russia?",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "serbia_presidential_election_student_movement_victory_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "세르비아 [[대선]]\n학생 운동측 승리",
+      "sub": "라도미르 사이치치가 새 대통령으로 당선됐습니다",
+      "chips": [
+        {
+          "k": "선거",
+          "v": "대통령 선거"
+        }
+      ],
+      "alt": "세르비아 대선 학생 운동측 승리",
+      "map": {
+        "lat": 44.8153318,
+        "lon": 20.4456588,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "세르비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "세르비아\n베오그라드",
+      "video_only": true,
+      "map": {
+        "lat": 44.8153318,
+        "lon": 20.4456588,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "베오그라드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "학생 운동 승리",
+          "d": "세르비아 학생 주도 운동이 대통령 선거 승리를 선언했습니다 (BBC·FT)."
+        },
+        {
+          "t": "새 대통령 당선",
+          "d": "라도미르 사이치치가 세르비아의 새 대통령으로 당선됐습니다 (알자지라)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "세르비아 대선 학생 운동측 승리",
+        "라도미르 사이치치 당선"
+      ],
+      "unconfirmed": [
+        "새 정부의 대외 정책 방향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Financial Times",
+        "The Guardian",
+        "The New York Times",
+        "2026.12.29 05:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 세르비아 대선에서 학생 주도 운동이 승리했습니다.\n\n· 세르비아 학생 주도 운동이 대통령 선거 승리를 선언했습니다 (BBC·FT)\n· 라도미르 사이치치가 세르비아의 새 대통령으로 당선됐습니다 (알자지라)\n\n이번 세르비아 대선 결과에 대해 어떻게 생각하십니까?\n\n출처: BBC·FT·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "세르비아 대통령 선거에서 학생 주도 운동이 승리했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "세르비아 대선 결과가 밝혀졌습니다.",
+      "card": "map"
+    },
+    {
+      "text": "BBC와 파이낸셜타임스는 학생 운동 측이 대선 승리를 선언했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "알자지라는 라도미르 사이치치가 새 대통령에 당선됐다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "새 정부의 향후 외교 정책은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "세르비아 [[대선]]\n승자는 누구?",
+  "broll": [
+    "ballot box voting",
+    "government building europe"
+  ],
+  "place_en": "Belgrade, Serbia"
+}
