@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-28-news-singapore-charges-megaspeed-nvidia-chips-2026",
+  "topic": "싱가포르 검찰, 엔비디아 칩 밀수 혐의로 메가스피드 기소",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 19:56 KST",
+  "source": "BBC·NPR·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB",
+    "related": [
+      [
+        "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+        "Reuters"
+      ],
+      [
+        "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "BBC"
+      ],
+      [
+        "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+        "The New York Times"
+      ],
+      [
+        "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "The Guardian"
+      ],
+      [
+        "Law professor discusses Singapore's indictment against Megaspeed",
+        "NPR"
+      ]
+    ],
+    "event_key": "singapore_charges_megaspeed_nvidia_chips_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "싱가포르 검찰, 엔비디아 칩\n밀수 혐의로 [[메가스피드]] 기소",
+      "sub": "엔비디아 AI 반도체 유출 사건 관련 첫 기소 사례입니다",
+      "chips": [],
+      "alt": "싱가포르 검찰, 엔비디아 칩 밀수 혐의로 메가스피드 기소",
+      "map": {
+        "lat": 1.357107,
+        "lon": 103.8194992,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "싱가포르"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "싱가포르",
+      "video_only": true,
+      "map": {
+        "lat": 1.357107,
+        "lon": 103.8194992,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "싱가포르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "엔비디아 칩 유출 기소",
+          "d": "싱가포르 검찰이 엔비디아 AI 반도체 밀수·유출 사건과 관련해 기업 메가스피드를 기소했습니다 (로이터·NYT·가디언)."
+        },
+        {
+          "t": "글로벌 사건 첫 법적 대응",
+          "d": "엔비디아 AI 칩 유출 스캔들과 관련해 정식 기소를 진행한 국가로는 이번이 처음입니다 (BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "싱가포르 검찰의 메가스피드 기소 (로이터·BBC·NYT·가디언·NPR)",
+        "엔비디아 AI 칩 밀수 및 우회 유출 혐의 (NYT·가디언)"
+      ],
+      "unconfirmed": [
+        "메가스피드 측 입장 및 구체적 유출 경로"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "NPR",
+        "Reuters",
+        "The Guardian",
+        "The New York Times",
+        "2026.12.28 22:10 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 싱가포르 검찰이 엔비디아 AI 칩 밀수 사건과 관련해 메가스피드를 기소했습니다.\n\n· 엔비디아 AI 칩 밀수 및 우회 유출 관련 혐의입니다 (NYT·가디언).\n· 엔비디아 AI 칩 유출 스캔들과 관련해 정식 기소를 진행한 첫 국가입니다 (BBC).\n\n질문: 첨단 기술 유출을 막기 위한 각국의 수사 강화, 효과를 거둘 수 있을까요?\n출처: 로이터·BBC·뉴욕타임스·가디언·NPR 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "싱가포르 검찰이 엔비디아 AI 칩 우회 유출 사건과 관련해 기업 메가스피드를 기소했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 엔비디아 AI 반도체 유출 스캔들로 정식 기소를 진행한 국가로는 이번이 처음이라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "메가스피드의 정식 재판 결과와 구체적 유출 경로는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 첨단 기술 유출 차단을 위한 각국의 강경 대응, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "엔비디아 칩 밀수\n[[싱가포르]]의 첫 기소",
+  "broll": [
+    "semiconductor microchip",
+    "courtroom gavel"
+  ],
+  "place_en": "Singapore"
+}

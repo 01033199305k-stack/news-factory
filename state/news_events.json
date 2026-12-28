@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "australia_woolworths_cyber_attack_2026",
-    "topic": "호주 대형 유통사 울워스 사이버 공격으로 온라인 중단",
-    "slug": "2026-12-08-news-australia-woolworths-cyber-attack-2026",
-    "cluster": "CBMihwFBVV95cUxPSkt4TEJJQTROZm83bXh1MjIzMlVUQnJrMDRNS3E2QkZ6dk5kTXlXYnpZemdmeDJES2M2Q3lldFZLMk9CeDBPYjBrcXFuNDFYbnRWUXlsVk1vYS1fakZKVDh5dlRTQUpZb21jd2NYV09jd3lSbFh2aGM3VDNXYXQwaDhwZHRYaU0",
-    "badge": "breaking",
-    "at": 1796719464.9895394,
-    "country": "호주",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "germany_saxony_anhalt_afd_state_premier_election_2026",
     "topic": "독일 극우 AfD 주총리 선거 승리",
     "slug": "2026-12-08-news-germany-saxony-anhalt-afd-state-premier-election-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798451809.3257596,
     "country": "방글라데시",
     "category": "국제"
+  },
+  {
+    "event_key": "singapore_charges_megaspeed_nvidia_chips_2026",
+    "topic": "싱가포르 검찰, 엔비디아 칩 밀수 혐의로 메가스피드 기소",
+    "slug": "2026-12-28-news-singapore-charges-megaspeed-nvidia-chips-2026",
+    "cluster": "CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB",
+    "badge": "brief",
+    "at": 1798463430.5841322,
+    "country": "싱가포르",
+    "category": "경제·과학"
   }
 ]
