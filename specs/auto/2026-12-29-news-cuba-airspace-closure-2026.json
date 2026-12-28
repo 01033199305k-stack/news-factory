@@ -1,0 +1,150 @@
+{
+  "slug": "2026-12-29-news-cuba-airspace-closure-2026",
+  "topic": "미국의 쿠바 공습 여파로 항공기 운항 차질 확산",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 04:36 KST",
+  "source": "ABC News·WSJ·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiowFBVV95cUxPZEJYRFp6VS15YVVJTG9jUGFibGZhX0lFV3ZwMXkwNzkwS0xSUTFrM2ktY1VrdC1pZjN5QnBaOUxPVHItQWMweS1hRkI0aE96b1hXUUUwZDJwaXd1ZUVnRDYzQnMwYVZWc2RlRmlwM0RzWHVWRkJDZnhFQ1VZU0U0QXNBWVZyTldraUJ0MG5ON2ctOWl1ZzlOR2NqZDJmcEdpLTdV",
+    "related": [
+      [
+        "Flight disruptions ripple across Americas after U.S. attack on Cuba",
+        "PBS"
+      ],
+      [
+        "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+        "CNBC"
+      ],
+      [
+        "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
+        "WSJ"
+      ],
+      [
+        "Flight disruptions ripple across the Americas after US attack on Cuba",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "FAA bans US aircraft from Cuban airspace; airlines cancel flights",
+        "Fox Business"
+      ]
+    ],
+    "event_key": "cuba_airspace_closure_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "미국의 쿠바 공습 여파로\n[[항공기 운항 차질]] 확산",
+      "sub": "미 연방항공청(FAA)이 쿠바 영공 운항을 전면 금지했습니다",
+      "chips": [
+        {
+          "k": "영공",
+          "v": "금지"
+        }
+      ],
+      "alt": "미국의 쿠바 공습 여파로 항공기 운항 차질 확산",
+      "map": {
+        "lat": 23.135305,
+        "lon": -82.3589631,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "쿠바"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "쿠바\n아바나",
+      "video_only": true,
+      "map": {
+        "lat": 23.135305,
+        "lon": -82.3589631,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "아바나"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "항공사 조치",
+          "d": "미국 항공사들이 운항을 취소하고 항공편을 우회시키고 있다고 PBS와 CNBC 등이 보도했습니다."
+        },
+        {
+          "t": "주가 영향",
+          "d": "쿠바 공습 여파로 크루즈와 항공사 주가가 하락세를 기록했다고 월스트리트저널이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미 연방항공청 쿠바 영공 운항 금지",
+        "미국 상업 항공편 우회 및 취소",
+        "관련 항공 및 크루즈 주가 하락"
+      ],
+      "unconfirmed": [
+        "운항 차질 정상화 시점",
+        "추가 항공사 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "CNBC",
+        "Fox Business",
+        "PBS",
+        "WSJ",
+        "2026.12.29 07:37 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 미국의 쿠바 공습 여파로 아메리카 지역 항공기 운항 차질 확산\n\n· 미 연방항공청(FAA)은 미국 상업 항공기의 쿠바 영공 진입을 금지하고 우회 조처를 내렸습니다 (CNBC·PBS)\n· 이번 사태로 아메리카 지역 전반에 걸쳐 항공편 취소와 우회 운항이 잇따르고 있습니다 (ABC 뉴스)\n· 공습과 운항 차질 여파로 크루즈와 항공사 주가가 하락세를 보였습니다 (월스트리트저널)\n\n여러분은 미국의 이번 쿠바 군사 행동, 어떻게 보십니까?\n\n출처: PBS·CNBC·월스트리트저널·ABC 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국의 쿠바 공습 여파로 아메리카 지역 항공기 운항 차질이 확산되고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미 연방항공청은 미국 상업 항공기의 쿠바 영공 진입을 전면 금지했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "CNBC는 주요 항공사들이 운항을 취소하고 항공편을 우회시키고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 사태로 크루즈와 항공사 주가도 함께 하락했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "항공편 운항이 언제 정상화될지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 조치, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국의 쿠바 공습,\n[[항공편]]에 어떤 일이?",
+  "broll": [
+    "airplane flight board",
+    "airport terminal night"
+  ],
+  "place_en": "Havana, Cuba"
+}

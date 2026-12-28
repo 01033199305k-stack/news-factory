@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "frank_miller_dies_at_69",
-    "topic": "만화 거장 프랭크 밀러 향년 69세로 별세",
-    "slug": "2026-12-09-news-frank-miller-dies-at-69",
-    "cluster": "CBMimAFBVV95cUxOb2tiNEN6bDlxUE9fSGN0WTczRGhFT0lOZWpTMnRIcDc0YVZPMEt1UGJhUUplSnhURTBidG9qUUhkZ2hwQkotLTJpLWhHVkdlQWFoRmxJNWJfTE5LLTAwbmFTT1F4bEpnUVlPN0FsX3ZaY1JlbTdIa0tYMUZyYTk1UUZKdVRPamxVV0VNTmRKOWZTQ0xBVDBuUQ",
-    "badge": "breaking",
-    "at": 1796750693.851779,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "estonia_uk_troops_trenches_2026",
     "topic": "유럽 국경 지키려 영국군 에스토니아에 참호 파고 있다",
     "slug": "2026-12-09-news-estonia-uk-troops-trenches-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1798492612.4202764,
     "country": "핀란드",
+    "category": "국제"
+  },
+  {
+    "event_key": "cuba_airspace_closure_2026",
+    "topic": "미국의 쿠바 공습 여파로 항공기 운항 차질 확산",
+    "slug": "2026-12-29-news-cuba-airspace-closure-2026",
+    "cluster": "CBMiowFBVV95cUxPZEJYRFp6VS15YVVJTG9jUGFibGZhX0lFV3ZwMXkwNzkwS0xSUTFrM2ktY1VrdC1pZjN5QnBaOUxPVHItQWMweS1hRkI0aE96b1hXUUUwZDJwaXd1ZUVnRDYzQnMwYVZWc2RlRmlwM0RzWHVWRkJDZnhFQ1VZU0U0QXNBWVZyTldraUJ0MG5ON2ctOWl1ZzlOR2NqZDJmcEdpLTdV",
+    "badge": "brief",
+    "at": 1798497480.47261,
+    "country": "쿠바",
     "category": "국제"
   }
 ]

@@ -78428,5 +78428,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798492945
+  },
+  {
+    "slug": "2026-12-29-news-cuba-airspace-closure-2026",
+    "event_ms": 1798497480472,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 미국의 쿠바 공습 여파로 아메리카 지역 항공기 운항 차질 확산\n\n· 미 연방항공청(FAA)은 미국 상업 항공기의 쿠바 영공 진입을 금지하고 우회 조처를 내렸습니다 (CNBC·PBS)\n· 이번 사태로 아메리카 지역 전반에 걸쳐 항공편 취소와 우회 운항이 잇따르고 있습니다 (ABC 뉴스)\n· 공습과 운항 차질 여파로 크루즈와 항공사 주가가 하락세를 보였습니다 (월스트리트저널)\n\n여러분은 미국의 이번 쿠바 군사 행동, 어떻게 보십니까?\n\n출처: PBS·CNBC·월스트리트저널·ABC 뉴스 보도 종합",
+    "topic_tag": "세계뉴스",
+    "hashtags": [
+      "세계뉴스",
+      "국제",
+      "쿠바"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17899675671432078",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhgmCFiozQ1",
+        "kind": "carousel",
+        "at": 1798497538
+      },
+      "instagram": {
+        "id": "17973239178236439",
+        "permalink": "https://www.instagram.com/reel/DhgmbxISjgp/",
+        "kind": "reel",
+        "at": 1798497809
+      },
+      "youtube": {
+        "skipped": "유튜브는 [속보]만 ([정리]는 스레드·인스타·틱톡)",
+        "at": 1798497819
+      },
+      "tiktok": {
+        "id": "7724489295905639681",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724489295905639681",
+        "kind": "video",
+        "at": 1798497942
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798497952
   }
 ]
