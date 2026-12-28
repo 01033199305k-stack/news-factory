@@ -78375,5 +78375,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798488875
+  },
+  {
+    "slug": "2026-12-29-news-russia-missile-finland-2026",
+    "event_ms": 1798492612420,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 푸틴 대통령이 러시아 미사일의 핀란드 영공 침범을 공식 인정했습니다\n\n· 푸틴 대통령은 기술적 오작동이었다고 사과했습니다 (스카이뉴스·텔레그래프)\n· 러시아의 우크라이나 공습으로 8명이 숨졌습니다 (알자지라)\n\n여러분은 이번 영공 침범 사태를 어떻게 보십니까?\n\n출처: 스카이뉴스·텔레그래프·알자지라 보도 종합",
+    "topic_tag": "세계뉴스",
+    "hashtags": [
+      "세계뉴스",
+      "국제",
+      "핀란드"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18665199553001963",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhgcvFXmZGO",
+        "kind": "carousel",
+        "at": 1798492662
+      },
+      "instagram": {
+        "id": "18126659101959108",
+        "permalink": "https://www.instagram.com/reel/Dhgc-0aB6jG/",
+        "kind": "reel",
+        "at": 1798492802
+      },
+      "youtube": {
+        "skipped": "유튜브는 [속보]만 ([정리]는 스레드·인스타·틱톡)",
+        "at": 1798492812
+      },
+      "tiktok": {
+        "id": "7724467811849899285",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724467811849899285",
+        "kind": "video",
+        "at": 1798492935
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798492945
   }
 ]
