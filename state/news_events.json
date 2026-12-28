@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "asian_stocks_gain_central_banks_2026",
-    "topic": "아시아 증시 상승 월스트리트 하락세 딛고",
-    "slug": "2026-12-08-news-asian-stocks-gain-central-banks-2026",
-    "cluster": "CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ",
-    "badge": "breaking",
-    "at": 1796718120.0046277,
-    "country": "일본",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "australia_woolworths_cyber_attack_2026",
     "topic": "호주 대형 유통사 울워스 사이버 공격으로 온라인 중단",
     "slug": "2026-12-08-news-australia-woolworths-cyber-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798449261.8867545,
     "country": "독일",
     "category": "사고"
+  },
+  {
+    "event_key": "bangladesh_hasina_denied_entry_2026",
+    "topic": "쫓겨난 하시나 방글라데시 입국 거부",
+    "slug": "2026-12-28-news-bangladesh-hasina-denied-entry-2026",
+    "cluster": "CBMiigFBVV95cUxQd2ZhTDQyUlhXZk41V2RUVTFnVE9HV1ZlVjRzZGtxYlVUSEFyRE1WQndkb0FNTGJZYkU2YVBhU0Nsc1BDa3NzUlVaRHBKNVNhNVR3dC14U0hWYnhPY1JrdVpDVXdHTGpRM0ZlUkI4amJaa2ZDc3RObUVjejlTYk5tbEtJT0hTdWhhMGc",
+    "badge": "breaking",
+    "at": 1798451809.3257596,
+    "country": "방글라데시",
+    "category": "국제"
   }
 ]

@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-28-news-bangladesh-hasina-denied-entry-2026",
+  "topic": "쫓겨난 하시나 방글라데시 입국 거부",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 16:07 KST",
+  "source": "AP News·BBC·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiigFBVV95cUxQd2ZhTDQyUlhXZk41V2RUVTFnVE9HV1ZlVjRzZGtxYlVUSEFyRE1WQndkb0FNTGJZYkU2YVBhU0Nsc1BDa3NzUlVaRHBKNVNhNVR3dC14U0hWYnhPY1JrdVpDVXdHTGpRM0ZlUkI4amJaa2ZDc3RObUVjejlTYk5tbEtJT0hTdWhhMGc",
+    "related": [
+      [
+        "Ousted leader Sheikh Hasina fails to return to Bangladesh, where she faces a death sentence",
+        "CNN"
+      ],
+      [
+        "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
+        "Reuters"
+      ],
+      [
+        "Sheikh Hasina: Ousted PM attempts to return to Bangladesh after two years in exile",
+        "BBC"
+      ],
+      [
+        "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+        "The Guardian"
+      ],
+      [
+        "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
+        "AP News"
+      ]
+    ],
+    "event_key": "bangladesh_hasina_denied_entry_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "쫓겨난 [[하시나]]\n방글라데시 입국 거부",
+      "sub": "망명 2년 만에 귀국 시도했으나 국경서 회군",
+      "chips": [
+        {
+          "k": "망명 기간",
+          "v": "2년"
+        }
+      ],
+      "alt": "쫓겨난 하시나 방글라데시 입국 거부",
+      "map": {
+        "lat": 23.7643863,
+        "lon": 90.3890144,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "방글라데시"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "방글라데시\n방글라데시 국경",
+      "video_only": true,
+      "map": {
+        "lat": 23.7643863,
+        "lon": 90.3890144,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "방글라데시 국경"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "국경에서 입국 거부",
+          "d": "하시나 전 총리가 방글라데시 국경에서 입국을 거부당했다고 AP 통신과 가디언이 전했습니다."
+        },
+        {
+          "t": "망명 2년 만의 시도",
+          "d": "총리직에서 축출된 지 2년 만에 이뤄진 귀국 시도였다고 BBC가 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "하시나 전 총리 입국 거부",
+        "방글라데시 국경서 회군"
+      ],
+      "unconfirmed": [
+        "향후 추가 귀국 시도 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "BBC",
+        "CNN",
+        "Reuters",
+        "The Guardian",
+        "2026.12.28 18:56 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 셰이크 하시나 전 방글라데시 총리가 국경에서 입국을 거부당했습니다.\n\n· 축출 후 2년 만에 귀국 시도 무산 (BBC)\n· 방글라데시 국경에서 발길 돌려 (AP·가디언)\n\n하시나 전 총리의 향후 행보는 확인되지 않았습니다. 여러분은 이번 상황, 어떻게 보십니까?\n\n출처: BBC·AP·가디언·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "쫓겨난 셰이크 하시나 전 방글라데시 총리가 국경에서 입국을 거부당했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "축출 후 2년 만에 귀국을 시도했지만 국경에서 발길을 돌렸습니다.",
+      "card": "map"
+    },
+    {
+      "text": "향후 귀국을 다시 시도할지 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "망명 2년 만의 귀국 시도 무산, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[하시나 전 총리]]\n입국 거부된 까닭",
+  "broll": [
+    "border checkpoint gate"
+  ],
+  "place_en": "Dhaka, Bangladesh"
+}
