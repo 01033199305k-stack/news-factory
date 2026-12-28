@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "belgium_prison_escape_daughter_clothes_2026",
-    "topic": "벨기에 교도소 수감자 딸 옷으로 위장 탈옥",
-    "slug": "2026-12-08-news-belgium-prison-escape-daughter-clothes-2026",
-    "cluster": "CBMiqwFBVV95cUxQSkVIY2xZbHM3c1RseGNFMGhFU3dSNTQ2Z2ExcHRSOE1rYlFKWVBHN2hmcVFxSTVHcDJzeFhnMU96SFZmR1MyMmlHdjNoZVRoY2tkUE1JeGpGTzJ4dV9UeW1IdFpBWXlhYktMcU9IT3BrME5CMnk5NDdMNXAwNmpoNGZ2OW1zelJPdUtPOTUwcGNsMmZlREpuY2hyU1l3OXJIbGkzZ3JRODdEVGc",
-    "badge": "breaking",
-    "at": 1796705012.4647114,
-    "country": "벨기에",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "indonesia_papua_riots_deaths_evacuation_2026",
     "topic": "인도네시아 파푸아주 유혈 폭동으로 사망 60명 넘어",
     "slug": "2026-12-08-news-indonesia-papua-riots-deaths-evacuation-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798416436.5062108,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "ukraine_ballistic_missile_strike_russia",
+    "topic": "우크라이나, 독자 개발 미사일로 러시아 최초 타격",
+    "slug": "2026-12-28-news-ukraine-ballistic-missile-strike-russia",
+    "cluster": "CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA",
+    "badge": "brief",
+    "at": 1798426491.3530505,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]

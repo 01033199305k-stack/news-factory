@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-28-news-ukraine-ballistic-missile-strike-russia",
+  "topic": "우크라이나, 독자 개발 미사일로 러시아 최초 타격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.28 11:15 KST",
+  "source": "BBC·CNN·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA",
+    "related": [
+      [
+        "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+        "The Guardian"
+      ],
+      [
+        "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+        "CNN"
+      ],
+      [
+        "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+        "The New York Times"
+      ],
+      [
+        "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "BBC"
+      ],
+      [
+        "Flamingo, Neptune, Sapsan, FP-7: Ukraine Confirms Unprecedented Combined Missile Strike on Russia",
+        "UNITED24 Media"
+      ]
+    ],
+    "event_key": "ukraine_ballistic_missile_strike_russia"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "우크라이나, 독자 개발 미사일로\n[[러시아]] 최초 타격",
+      "sub": "젤렌스키 대통령 평가",
+      "chips": [],
+      "alt": "우크라이나, 독자 개발 미사일로 러시아 최초 타격",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "무기 체계",
+          "d": "우크라이나가 자체 개발한 미사일을 사용했다고 외신들이 보도했습니다."
+        },
+        {
+          "t": "젤렌스키 평가",
+          "d": "젤렌스키 대통령은 이번 타격에 대해 밝혔습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "우크라이나 자체 개발 미사일 사용",
+        "러시아 최초 타격"
+      ],
+      "unconfirmed": [
+        "정확한 피해 시설과 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "CNN",
+        "The Guardian",
+        "The New York Times",
+        "UNITED24 Media",
+        "2026.12.28 11:54 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 우크라이나, 독자 개발 미사일로 러시아 최초 타격\n\n· 우크라이나가 자체 개발한 미사일로 러시아를 처음 타격했다고 외신들이 보도했습니다.\n· 젤렌스키 대통령은 이번 공격에 대해 밝혔습니다.\n\n여러분은 이번 공격이 우크라이나 전쟁에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: 가디언·CNN·BBC 등 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나가 독자 개발한 미사일로 러시아를 처음 타격했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 자국산 미사일이 동원됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "젤렌스키 대통령은 이번 공격에 대해 언급했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 피해는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 공격이 전쟁에 어떤 영향을 미칠 것이라고 보십니까?",
+      "card": "ask",
+      "screen": "전쟁 영향은?"
+    }
+  ],
+  "hook": "우크라이나가쏜\n[[국산 미사일]]의 정체",
+  "broll": [
+    "missile launch night",
+    "military map screen"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}
