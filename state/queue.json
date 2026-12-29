@@ -1,52 +1,5 @@
 [
   {
-    "slug": "2026-12-29-news-nigeria-plane-crash-2026",
-    "event_ms": 1798535584000,
-    "category": "사고",
-    "images": [
-      "01_cover.png",
-      "02_points.png",
-      "03_check.png",
-      "04_outro.png"
-    ],
-    "text": "[속보] 나이지리아 공항 인근서 비행기가 추락해 4명이 숨졌습니다. \n\n· 추락 현장에서 1명의 생존자가 구조되었습니다 (프리미엄 타임스 나이지리아).\n· 사망자 중에는 우크라이나 출신 조종사가 포함된 것으로 알려졌습니다 (BBC).\n\n출처: BBC·독립신문·프리미엄 타임스 나이지리아 보도 종합",
-    "topic_tag": "해외사건사고",
-    "hashtags": [
-      "해외사건사고",
-      "사고",
-      "나이지리아"
-    ],
-    "uploaded": [
-      "01_cover.jpg",
-      "02_points.jpg",
-      "03_check.jpg",
-      "04_outro.jpg",
-      "video.mp4"
-    ],
-    "done": {
-      "threads": {
-        "id": "18100130858490996",
-        "permalink": "https://www.threads.com/@jigeum.segye/post/DhiCs0wEaRE",
-        "kind": "carousel",
-        "at": 1798546116
-      },
-      "instagram": {
-        "id": "17995603146090889",
-        "permalink": "https://www.instagram.com/reel/DhiC8rHB8Pe/",
-        "kind": "reel",
-        "at": 1798546268
-      },
-      "youtube": {
-        "skipped": "유튜브는 국제·경제 소식만 (사고)",
-        "at": 1798546278
-      }
-    },
-    "attempts": {
-      "tiktok": 2
-    },
-    "video": "video.mp4"
-  },
-  {
     "slug": "2026-12-29-news-yemen-market-airstrike-casualty-2026",
     "event_ms": 1798542685000,
     "category": "국제",
@@ -91,7 +44,7 @@
       }
     },
     "attempts": {
-      "tiktok": 1
+      "tiktok": 2
     },
     "video": "video.mp4"
   }
