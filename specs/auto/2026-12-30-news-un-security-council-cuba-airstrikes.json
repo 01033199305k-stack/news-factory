@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-30-news-un-security-council-cuba-airstrikes",
+  "topic": "유엔 안보리서 충돌한 미·중·러 미국, 쿠바 공습 정당성 방어",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.30 04:53 KST",
+  "source": "AP News·BBC·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk",
+    "related": [
+      [
+        "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "BBC"
+      ],
+      [
+        "Waltz: Trump will not let Cuba become the Houthis of the Caribbean",
+        "The Telegraph"
+      ],
+      [
+        "US and Cuban diplomats spar at United Nations over airstrikes",
+        "AP News"
+      ],
+      [
+        "Cuba live updates: US Ambassador Mike Waltz defends military action at UN Security Council meeting",
+        "ABC7 Los Angeles"
+      ],
+      [
+        "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+        "The Guardian"
+      ]
+    ],
+    "event_key": "un_security_council_cuba_airstrikes"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "유엔 안보리서 충돌한 미·중·러\n미국, [[쿠바 공습]] 정당성 방어",
+      "sub": "미국과 쿠바 외교관들이 유엔에서 설전을 벌였습니다",
+      "chips": [
+        {
+          "k": "회의",
+          "v": "유엔 안보리"
+        }
+      ],
+      "alt": "유엔 안보리서 충돌한 미·중·러 미국, 쿠바 공습 정당성 방어",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "중국과 러시아 비판",
+          "d": "중국과 러시아는 미국의 군사 행동을 강하게 비판했습니다 (BBC·가디언)."
+        },
+        {
+          "t": "미국 입장 발표",
+          "d": "미국 대사는 유엔 안보리 회의에서 군사 행동을 방어했습니다 (ABC7 로스앤젤레스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "유엔 안보리 긴급 회의 개최",
+        "미국과 쿠바 외교관 설전"
+      ],
+      "unconfirmed": [
+        "안보리 차원의 공동 대응 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC7 Los Angeles",
+        "AP News",
+        "BBC",
+        "The Guardian",
+        "The Telegraph",
+        "2026.12.30 06:09 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 유엔 안보리 긴급 회의서 미국이 쿠바 공습 정당성을 방어했습니다\n\n· 중국과 러시아는 미국의 군사 행동을 강하게 비판했습니다 (BBC·가디언)\n· 미국과 쿠바 외교관들은 유엔에서 설전을 벌였습니다 (AP통신)\n\n여러분은 이번 유엔 안보리 공방, 어떻게 보십니까?\n\n출처: BBC·가디언·AP통신 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "유엔 안보리 긴급 회의에서 미국이 쿠바 공습 정당성을 방어했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "중국과 러시아는 미국의 군사 행동을 강하게 비판했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미국과 쿠바 외교관들은 유엔 무대에서 설전을 벌였습니다.",
+      "card": "points"
+    },
+    {
+      "text": "안보리 차원의 공동 대응 조치는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 유엔 안보리 공방, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "유엔 안보리 공방"
+    }
+  ],
+  "hook": "유엔 안보리에서\n[[미국과 쿠바]]가 벌인 일은?",
+  "broll": [
+    "united nations security council",
+    "diplomats meeting room"
+  ],
+  "place_en": "New York, USA"
+}
