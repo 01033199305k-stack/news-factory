@@ -79019,5 +79019,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798551585
+  },
+  {
+    "slug": "2026-12-29-news-yemen-market-airstrike-casualty-2026",
+    "event_ms": 1798542685000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 예멘 시장 공습으로 최소 12명이 사망했습니다.\n\n· 후티 반군은 사우디아라비아군의 공습으로 인명 피해가 났다고 전했습니다 (로이터·더힌두)\n· 사망자 수는 매체에 따라 12명에서 28명으로 다르게 보도됐습니다 (로이터·타임스오브인디아)\n\n출처: 로이터·더힌두·타임스오브인디아 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "예멘"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18396367672228915",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhiKMdHmxU7",
+        "kind": "carousel",
+        "at": 1798550048
+      },
+      "instagram": {
+        "id": "17916591900303134",
+        "permalink": "https://www.instagram.com/reel/DhiKgC0C70V/",
+        "kind": "reel",
+        "at": 1798550232
+      },
+      "youtube": {
+        "id": "qxljmwlv3NM",
+        "permalink": "https://youtube.com/shorts/qxljmwlv3NM",
+        "kind": "shorts",
+        "at": 1798550282
+      },
+      "tiktok": {
+        "failed": "createPost: You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "at": 1798553223
+      }
+    },
+    "attempts": {
+      "tiktok": 3
+    },
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798553223
   }
 ]
