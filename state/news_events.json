@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "steven_cheung_white_house_resignation_2026",
-    "topic": "스티븐 청 백악관 통신국장 사임",
-    "slug": "2026-12-09-news-steven-cheung-white-house-resignation-2026",
-    "cluster": "CBMilAFBVV95cUxOdEctODJ1Z1d0amZ4cmx5SVZ0Z1BidnhFNW1XWTUySkRRY3BVWlBOVlRwdTZxMjVOUkxNMTh6M29zYktqQjgxVTdkOUVhX0VxM25Zb0MxcXByWmNyQTVKXzRKOTliSFpnUmhFZWxVVHc5RGFzM01QLU5MeGlIV1hUbG9acU4yRFZaamlFTjBGamExSzlK",
-    "badge": "breaking",
-    "at": 1796764023.3502443,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "houthi_drone_saudi_facility_airstrikes_2026",
     "topic": "예멘 후티 공습으로 사우디 시설 피해 발생",
     "slug": "2026-12-09-news-houthi-drone-saudi-facility-airstrikes-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798510031.009373,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "california_sikh_temple_shooting_2026",
+    "topic": "미국 캘리포니아 시스교 사원서 총격… 1명 사망·6명 부상",
+    "slug": "2026-12-29-news-california-sikh-temple-shooting-2026",
+    "cluster": "CBMijAFBVV95cUxOY3FjSFpHeTAycGIyRDdycm9GMy1WM3gwSG83d3pibnY5S0FlU29NOXQwMXFhU3dWc0NUM0E3T0ZSem1McVJVN0dwc1ljeUFlNHg1eVU3R09QTV8yU3JyTV9Qcy1VczhGSE5JSUpzdElaX212WC1DdVBqRl93NFpPeG9MSllHa1N0TE5ieg",
+    "badge": "brief",
+    "at": 1798519308.2063687,
+    "country": "미국",
+    "category": "총격·테러"
   }
 ]

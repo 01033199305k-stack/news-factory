@@ -1,0 +1,152 @@
+{
+  "slug": "2026-12-29-news-california-sikh-temple-shooting-2026",
+  "topic": "미국 캘리포니아 시스교 사원서 총격… 1명 사망·6명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 09:59 KST",
+  "source": "CNN·NDTV·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijAFBVV95cUxOY3FjSFpHeTAycGIyRDdycm9GMy1WM3gwSG83d3pibnY5S0FlU29NOXQwMXFhU3dWc0NUM0E3T0ZSem1McVJVN0dwc1ljeUFlNHg1eVU3R09QTV8yU3JyTV9Qcy1VczhGSE5JSUpzdElaX212WC1DdVBqRl93NFpPeG9MSllHa1N0TE5ieg",
+    "related": [
+      [
+        "1 dead after Stockton-area Sikh temple shooting that also injured 5 men",
+        "KCRA"
+      ],
+      [
+        "1 Dead In California Gurdwara Shooting, Cops Say 'No Act Of Bias' In Attack",
+        "NDTV"
+      ],
+      [
+        "Six people injured in targeted shooting at California Sikh temple, authorities say",
+        "CNN"
+      ],
+      [
+        "One person killed and others injured in California Sikh temple shooting",
+        "The Guardian"
+      ],
+      [
+        "1 dead in shooting at Sikh temple in San Joaquin County that injured 6, officials say",
+        "ABC30 Fresno"
+      ]
+    ],
+    "event_key": "california_sikh_temple_shooting_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "미국 캘리포니아 시스교 사원서 총격…\n1명 사망·[[6명]] 부상",
+      "sub": "당국은 편견에 의한 범행은 아니라고 밝혔습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        },
+        {
+          "k": "부상",
+          "v": "6명"
+        }
+      ],
+      "alt": "미국 캘리포니아 시스교 사원서 총격… 1명 사망·6명 부상",
+      "map": {
+        "lat": 37.9372901,
+        "lon": -121.2773719,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n캘리포니아",
+      "video_only": true,
+      "map": {
+        "lat": 37.9372901,
+        "lon": -121.2773719,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "캘리포니아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사건 장소",
+          "d": "미국 캘리포니아 시스교 사원에서 발생했습니다 (KCRA·CNN)"
+        },
+        {
+          "t": "피해 규모",
+          "d": "1명이 숨지고 총 6명이 다쳤습니다 (KCRA·CNN)"
+        },
+        {
+          "t": "경찰 발표",
+          "d": "당국은 편견에 의한 범행은 아니라고 밝혔습니다 (NDTV)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "1명 사망 및 6명 부상",
+        "미국 캘리포니아 시스교 사원",
+        "편견 범행 아님"
+      ],
+      "unconfirmed": [
+        "정확한 범행 동기",
+        "용의자 신원 및 검거 현황",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC30 Fresno",
+        "CNN",
+        "KCRA",
+        "NDTV",
+        "The Guardian",
+        "2026.12.29 13:41 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 미국 캘리포니아 시스교 사원서 총격 발생해 1명 사망·6명 부상 (KCRA·CNN)\n\n· 총격이 벌어져 다수가 다쳤습니다 (KCRA·가디언)\n· 경찰은 이번 사건이 편견에 의한 범행은 아니라고 밝혔습니다 (NDTV)\n\n출처: KCRA·CNN·가디언·NDTV 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 캘리포니아의 한 사원에서 총격 사건이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 1명이 숨지고 6명이 다쳤다고 전했습니다.",
+      "card": "points",
+      "screen": "1명 사망·6명 부상"
+    },
+    {
+      "text": "경찰은 이번 사건이 편견에 의한 범행은 아니라고 밝혔습니다.",
+      "card": "points",
+      "screen": "편견 아님"
+    },
+    {
+      "text": "정확한 범행 동기는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 [[시스교 사원]]서\n무슨 일이?",
+  "broll": [
+    "temple building exterior",
+    "police tape street"
+  ],
+  "place_en": "San Joaquin County, California"
+}
