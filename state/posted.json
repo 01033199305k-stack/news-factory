@@ -78807,5 +78807,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798532029
+  },
+  {
+    "slug": "2026-12-29-news-uk-tourist-missing-los-angeles-2026",
+    "event_ms": 1798529520000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] LA 방문한 25세 영국인 여성 크리스마스이브에 실종돼 수색\n\n· 미국 로스앤젤레스에서 크리스마스이브에 실종됐다고 보도됐습니다.\n· 실종자는 25세 영국인 여성으로 확인됐습니다.\n\n출처: 더 선·인디펜던트·뉴욕 포스트 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18209229289327822",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhh1grUkezy",
+        "kind": "carousel",
+        "at": 1798539206
+      },
+      "instagram": {
+        "id": "18232843861332596",
+        "permalink": "https://www.instagram.com/reel/Dhh1veJBq6b/",
+        "kind": "reel",
+        "at": 1798539360
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1798539371
+      },
+      "tiktok": {
+        "id": "7724667764178226440",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724667764178226440",
+        "kind": "video",
+        "at": 1798539492
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798539502
   }
 ]

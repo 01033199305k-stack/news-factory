@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-29-news-uk-tourist-missing-los-angeles-2026",
+  "topic": "LA 방문한 25세 영국인 여성 크리스마스이브에 실종돼 수색",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 16:32 KST",
+  "source": "The Independent·Hoodline·New York Post 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMifkFVX3lxTFBoc3BDQzlUVnJ6azNDVFZqOEV1VWRzQlNJSDROQzd6NFQ0ZFhBaEZiSWo5X2FCQ21iaV8tUUVJNDVzZ2JsaVN5bGVqeTRhaEpRRG1uQmo3RG1kN01XblBFQmJfeGxFbjBsSFRKdklaY3d1eUhDbndlZWtqbFZRdw",
+    "related": [
+      [
+        "Desperate search to find missing Brit, 25, after she vanished in LA on Xmas Eve",
+        "The Sun"
+      ],
+      [
+        "Desperate search launched after British woman, 25, disappears in LA",
+        "The Independent"
+      ],
+      [
+        "Missing British Tourist Danielle Weightman Last Seen in LA",
+        "Hoodline"
+      ],
+      [
+        "Desperate search for British woman, 25, who vanished on trip to LA on Christmas Eve",
+        "New York Post"
+      ]
+    ],
+    "event_key": "uk_tourist_missing_los_angeles_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "LA 방문한 25세 [[영국인 여성]]\n크리스마스이브에 실종돼 수색",
+      "sub": "",
+      "chips": [
+        {
+          "k": "나이",
+          "v": "25세"
+        },
+        {
+          "k": "시기",
+          "v": "크리스마스이브"
+        }
+      ],
+      "alt": "LA 방문한 25세 영국인 여성 크리스마스이브에 실종돼 수색",
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n로스앤젤레스",
+      "video_only": true,
+      "map": {
+        "lat": 34.0536923,
+        "lon": -118.2427676,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "로스앤젤레스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "실종 장소",
+          "d": "미국 로스앤젤레스에서 크리스마스이브에 실종됐다고 보도됐습니다."
+        },
+        {
+          "t": "대상 신원",
+          "d": "실종자는 25세 영국인 여성으로 확인됐습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "25세 영국인 여성",
+        "로스앤젤레스 실종",
+        "크리스마스이브 실종"
+      ],
+      "unconfirmed": [
+        "구체적인 실종 경위",
+        "현재 소재지"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Hoodline",
+        "New York Post",
+        "The Independent",
+        "The Sun",
+        "2026.12.29 19:12 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] LA 방문한 25세 영국인 여성 크리스마스이브에 실종돼 수색\n\n· 미국 로스앤젤레스에서 크리스마스이브에 실종됐다고 보도됐습니다.\n· 실종자는 25세 영국인 여성으로 확인됐습니다.\n\n출처: 더 선·인디펜던트·뉴욕 포스트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 로스앤젤레스에서 25세 영국인 여성이 크리스마스이브에 실종돼 수색이 진행 중입니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 사라진 관광객의 행방을 찾고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 실종 경위와 현재 소재지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "LA 방문한 [[영국인 여성]]\n크리스마스이브 실종?",
+  "broll": [
+    "los angeles street night",
+    "police search urban"
+  ],
+  "place_en": "Los Angeles, United States"
+}
