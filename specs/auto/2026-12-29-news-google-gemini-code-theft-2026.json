@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-29-news-google-gemini-code-theft-2026",
+  "topic": "구글, 해커에게 제미나이 AI 코드 유출 확인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 23:39 KST",
+  "source": "Bloomberg.com·Reuters·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ",
+    "related": [
+      [
+        "Google says hacker stole code from 2 Gemini AI models",
+        "Yahoo Finance"
+      ],
+      [
+        "Google says hackers stole code linked to Gemini AI models over Christmas",
+        "The Guardian"
+      ],
+      [
+        "Google is the latest victim of a cyberattack",
+        "The Washington Post"
+      ],
+      [
+        "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+        "Bloomberg.com"
+      ],
+      [
+        "Google says attacker stole code of two Gemini AI models in data breach",
+        "Reuters"
+      ]
+    ],
+    "event_key": "google_gemini_code_theft_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "구글, 해커에게 [[제미나이 AI]]\n코드 유출 확인",
+      "sub": "크리스마스 기간 발생한 사이버 공격으로 모델 코드 탈취",
+      "chips": [
+        {
+          "k": "탈취",
+          "v": "제미나이 코드"
+        }
+      ],
+      "alt": "구글, 해커에게 제미나이 AI 코드 유출 확인",
+      "map": {
+        "lat": 37.3893889,
+        "lon": -122.0832101,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n마운틴뷰",
+      "video_only": true,
+      "map": {
+        "lat": 37.3893889,
+        "lon": -122.0832101,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "마운틴뷰"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대상 모델",
+          "d": "해커가 탈취한 코드는 2개의 제미나이 AI 모델과 연관돼 있습니다 (로이터)."
+        },
+        {
+          "t": "피해 규모",
+          "d": "구글은 크리스마스 기간에 데이터 유출 사고가 발생했다고 밝혔습니다 (가디언)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "제미나이 AI 모델 코드 유출",
+        "크리스마스 기간 발생"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 해커의 신원과 배후"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "Reuters",
+        "The Guardian",
+        "The Washington Post",
+        "Yahoo Finance",
+        "2026.12.30 01:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 구글, 해커에게 제미나이 AI 코드 유출 확인\n\n· 크리스마스 기간 사이버 공격으로 AI 모델 코드 탈취 (가디언·로이터)\n· 구글은 2개의 제미나이 AI 모델과 연관된 코드가 유출됐다고 밝혔습니다 (야후 파이낸스·블룸버그)\n\n여러분은 AI 기술 보안 사고, 어떻게 보십니까?\n출처: 야후 파이낸스·가디언·워싱턴 포스트·블룸버그·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "구글의 제미나이 AI 모델 코드가 해커에게 유출됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 크리스마스 기간 사이버 공격으로 코드가 탈취됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 해커의 신원과 배후는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 AI 기술 보안 사고, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "구글 [[제미나이]]\n코드 털렸다?",
+  "broll": [
+    "computer code screen",
+    "server room technology"
+  ],
+  "place_en": "Mountain View, California"
+}
