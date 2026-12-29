@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_justice_department_nvidia_chip_smuggling_2026",
-    "topic": "미국 법무부, 엔비디아 기술 중국 밀반출 혐의로 중국인 CEO 등 기소",
-    "slug": "2026-12-09-news-us-justice-department-nvidia-chip-smuggling-2026",
-    "cluster": "CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw",
-    "badge": "brief",
-    "at": 1796792808.2353735,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "hezbollah_lebanon_protests_strike_2026",
     "topic": "헤즈볼라, 전국 총파업 촉구 레바논 정국 긴장 고조",
     "slug": "2026-12-09-news-hezbollah-lebanon-protests-strike-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798546069.0197961,
     "country": "나이지리아",
     "category": "사고"
+  },
+  {
+    "event_key": "yemen_market_airstrike_casualty_2026",
+    "topic": "예멘 시장 공습 최소 12명 사망",
+    "slug": "2026-12-29-news-yemen-market-airstrike-casualty-2026",
+    "cluster": "CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg",
+    "badge": "breaking",
+    "at": 1798550000.0054882,
+    "country": "예멘",
+    "category": "국제"
   }
 ]

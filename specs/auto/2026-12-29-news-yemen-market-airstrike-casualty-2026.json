@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-29-news-yemen-market-airstrike-casualty-2026",
+  "topic": "예멘 시장 공습 최소 12명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 20:11 KST",
+  "source": "Reuters·The Hindu·The Times of India 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg",
+    "related": [
+      [
+        "Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
+        "Reuters"
+      ],
+      [
+        "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
+        "The Hindu"
+      ],
+      [
+        "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+        "ThePrint"
+      ],
+      [
+        "At least 12 killed, 40 injured in Yemen market airstrike; Houthis blame Saudi Arabia",
+        "The Times of India"
+      ],
+      [
+        "12 killed in airstrike at Yemeni market",
+        "The New Indian Express"
+      ]
+    ],
+    "event_key": "yemen_market_airstrike_casualty_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "[[예멘 시장]] 공습\n최소 12명 사망",
+      "sub": "후티 반군은 사우디아라비아군의 공습이라고 주장했습니다",
+      "chips": [],
+      "alt": "예멘 시장 공습 최소 12명 사망",
+      "map": {
+        "lat": 13.3179164,
+        "lon": 43.2501093,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "예멘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "예멘\n모카",
+      "video_only": true,
+      "map": {
+        "lat": 13.3179164,
+        "lon": 43.2501093,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "모카"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사우디 공습 주장",
+          "d": "후티 반군은 사우디아라비아군의 공습이라고 밝혔습니다 (타임스오브인디아)."
+        },
+        {
+          "t": "사망자 수 차이",
+          "d": "매체별 사망자 수는 12명에서 28명까지 차이를 보였습니다 (로이터·타임스오브인디아)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "예멘 공습 발생",
+        "후티 측의 사우디 공습 주장"
+      ],
+      "unconfirmed": [
+        "사망자 수 매체별 집계 차이 있음 (12~28명)",
+        "사우디아라비아 측 공식 입장",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Reuters",
+        "The Hindu",
+        "The New Indian Express",
+        "The Times of India",
+        "ThePrint",
+        "2026.12.29 22:12 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 예멘 시장 공습으로 최소 12명이 사망했습니다.\n\n· 후티 반군은 사우디아라비아군의 공습으로 인명 피해가 났다고 전했습니다 (로이터·더힌두)\n· 사망자 수는 매체에 따라 12명에서 28명으로 다르게 보도됐습니다 (로이터·타임스오브인디아)\n\n출처: 로이터·더힌두·타임스오브인디아 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "예멘의 한 시장이 공습을 받아 다수의 사망자가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "공습은 예멘 모카 지역 시장에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "후티 반군은 사우디아라비아군의 공격이라고 주장했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사망자 수는 매체별로 12명에서 28명으로 다르게 보도되고 있습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 공습 사건, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[예멘 시장]] 공습\n무슨 일이?",
+  "broll": [
+    "smoke rising city",
+    "middle east market"
+  ],
+  "place_en": "Mocha, Yemen"
+}
