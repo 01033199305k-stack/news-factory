@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-29-news-chungnam-yesan-factory-explosion-2026",
+  "topic": "예산 화학공장서 폭발·화재",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 19:18 KST",
+  "source": "JTBC·KBS 뉴스·YTN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiZkFVX3lxTFBpOFliVlB5Nm4zLThvMDUyWTdSTHo0b0dwZHZMUkR1UHRBYlhpQVdtMWpZRmdyZzhlV2drVXJWcTZtMHJ0c1I5ZFNyOWZmNkItMFc1M3ZLemhnRlFwdWdncDRNdzJNdw",
+    "related": [
+      [
+        "화학공장 화재 1명 사망·2명 중상…사흘동안 노동자 3명 사망",
+        "KBS 뉴스"
+      ],
+      [
+        "충남 예산 화학물질 제조업체서 불…1명 사망·2명 중상",
+        "JTBC"
+      ],
+      [
+        "예산군 화학물질 제조 업체서 불…1명 사망·2명 부상",
+        "연합뉴스"
+      ],
+      [
+        "충남 예산 화학공장 폭발 화재...1명 사망·2명 중상, 추가 수색 중",
+        "YTN"
+      ],
+      [
+        "예산 고덕면 화학공장서 폭발·화재…1명 사망·2명 부상",
+        "동아일보"
+      ]
+    ],
+    "event_key": "chungnam_yesan_factory_explosion_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "예산 화학공장서\n[[폭발·화재]]",
+      "sub": "1명 사망·2명 중상 발생",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        },
+        {
+          "k": "부상",
+          "v": "2명"
+        }
+      ],
+      "alt": "예산 화학공장서 폭발·화재",
+      "map": {
+        "lat": 36.6808989,
+        "lon": 126.8448742,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n충남 예산",
+      "video_only": true,
+      "map": {
+        "lat": 36.6808989,
+        "lon": 126.8448742,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "충남 예산"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 발생",
+          "d": "충남 예산군의 한 화학물질 제조업체에서 폭발과 함께 화재가 발생했습니다 (YTN·연합뉴스)."
+        },
+        {
+          "t": "피해 현황",
+          "d": "이번 사고로 1명이 사망하고 2명이 중상을 입었습니다 (KBS·JTBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "1명 사망",
+        "2명 중상",
+        "화학물질 제조업체 폭발·화재"
+      ],
+      "unconfirmed": [
+        "폭발 원인",
+        "추가 피해 가능성"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "JTBC",
+        "KBS 뉴스",
+        "YTN",
+        "동아일보",
+        "연합뉴스",
+        "2026.12.29 20:13 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 충남 예산군의 한 화학물질 제조업체에서 폭발 사고가 나 1명이 숨졌습니다.\n\n· 폭발과 함께 화재가 발생해 2명이 중상을 입었습니다 (KBS·JTBC)\n· 현재 추가 수색 작업이 진행 중입니다 (YTN)\n\n출처: KBS·JTBC·연합뉴스·YTN·동아일보 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "충남 예산군의 한 화학물질 제조업체에서 폭발과 함께 불이 났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 사고로 1명이 숨지고 2명이 크게 다쳤습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현재 소방 당국이 추가 수색 작업을 벌이고 있습니다.",
+      "card": "check",
+      "screen": "추가 수색 중"
+    }
+  ],
+  "hook": "예산 화학공장서\n[[폭발]] 사고",
+  "broll": [
+    "factory building",
+    "fire truck"
+  ],
+  "place_en": "Yesan-gun, South Korea"
+}

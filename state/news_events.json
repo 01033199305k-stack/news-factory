@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "indiana_missing_girl_aunt_found_dead_2026",
-    "topic": "미국 인디애나주 강가서 실종된 6살 소녀와 이모 사망",
-    "slug": "2026-12-09-news-indiana-missing-girl-aunt-found-dead-2026",
-    "cluster": "CBMilwFBVV95cUxOTEd4X256eTlwUlpld0NpZktmTEt4cHlWTmRYYkt0YlFIcHhmZEVScXlvR0ZQQWdsWnVxOG1NTHg4LUphbVZLQ1dvTGlNRHBNb1dQdWIxRzQ0QVdzMG5ER3dtMHVXQ1BHWmZnY2RZWUF4czhiZGk0YWp0aTRWU01WWDFCaFBKc2l6UU5JWmdEWEtaYnpONkNV",
-    "badge": "breaking",
-    "at": 1796774771.1364892,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
-    "event_key": "uk_southport_girl_bravery_award_2026",
-    "topic": "사우스포트 칼부림서 친구 구한 7세 소녀 영국 최고 민간 용기훈장 받는다",
-    "slug": "2026-12-09-news-uk-southport-girl-bravery-award-2026",
-    "cluster": "CBMilAFBVV95cUxOYzdqYXRtU3ZwblJETXVQUmFaTTQyQ3YxeHdvMDVuellzYUtqbmx2U0pDcFB4dVRXcHp3alA3YnhVQlJNUEZURy1CaVZ0NUQtaEk0dHlhSDYwUTZQNE4wS3FBU3lfMWg0VzY5V3pVSFBmdVZMOE1JSDRXT2FpNlJXelBxaGFBSXlabkRaM3BwOExMRXZP",
-    "badge": "breaking",
-    "at": 1796775450.588462,
-    "country": "영국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "busan_bus_drivers_rescue_japan_snow_2026",
     "topic": "일본 폭설 속 차량 갇히자 부산 버스기사들 출동",
     "slug": "2026-12-09-news-busan-bus-drivers-rescue-japan-snow-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798539154.7085416,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "mozambique_church_massacre_dec2026",
+    "topic": "모잠비크 교회서 참극 발생",
+    "slug": "2026-12-29-news-mozambique-church-massacre-dec2026",
+    "cluster": "CBMijwFBVV95cUxNX3g3amFtUHZlRmpBOTM1TF9ud3BOUkJ3TGI4bTViT0pqWHVCaXo3MENBNlpoZDdFVVRXQzRVR2M5RVZ6TXhpb1J6SlNuYzMtUWcyd2hWc1lDUTdhNmFMNngxOFlkY1I0c0hXcWNTRHpBTEVxN2NLTmdVRHQ2cGFLdTdZUWlqVE5lVTVuQm5XYw",
+    "badge": "breaking",
+    "at": 1798542666.6237571,
+    "country": "모잠비크",
+    "category": "총격·테러"
+  },
+  {
+    "event_key": "chungnam_yesan_factory_explosion_2026",
+    "topic": "예산 화학공장서 폭발·화재",
+    "slug": "2026-12-29-news-chungnam-yesan-factory-explosion-2026",
+    "cluster": "CBMiZkFVX3lxTFBpOFliVlB5Nm4zLThvMDUyWTdSTHo0b0dwZHZMUkR1UHRBYlhpQVdtMWpZRmdyZzhlV2drVXJWcTZtMHJ0c1I5ZFNyOWZmNkItMFc1M3ZLemhnRlFwdWdncDRNdzJNdw",
+    "badge": "breaking",
+    "at": 1798542829.0252144,
+    "country": "대한민국",
+    "category": "폭발·화재"
   }
 ]
