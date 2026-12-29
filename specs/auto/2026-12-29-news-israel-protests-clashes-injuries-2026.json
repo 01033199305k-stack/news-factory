@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-29-news-israel-protests-clashes-injuries-2026",
+  "topic": "이스라엘 시위 격화로 최소 74명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 14:11 KST",
+  "source": "Financial Times·Sky News·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMicEFVX3lxTE1EcmE3Nlk4RTFvSXlQd09kMDBvN2dUOERZTDNiSjBuM0hnRVNhVU05MnJCRFN0aTBJeW1nUGdQUjUtWWxPdzNuTHJNVm15SHhpSDN6bDZpTm9pU1FxQjZiaGZ6ZHZoZ29YaWlUTUpDRnc",
+    "related": [
+      [
+        "The ‘Netanyahu Intifada’",
+        "Financial Times"
+      ],
+      [
+        "Saturday night fever: How Tel Aviv’s main road becomes a weekly battleground for right-wing rioters",
+        "The Times of Israel"
+      ],
+      [
+        "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+        "The Guardian"
+      ],
+      [
+        "Eisenkot ministers clash with Shin Bet chief over inaction on right-wing riots",
+        "Haaretz"
+      ],
+      [
+        "Israeli PM warns against 'dangerous incitement' as at least 74 injured in protests",
+        "Sky News"
+      ]
+    ],
+    "event_key": "israel_protests_clashes_injuries_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘 시위 격화로\n최소 [[74명]] 부상",
+      "sub": "텔아비브 주도로 등에서 충돌과 폭력 사태 발생",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "74명 이상"
+        }
+      ],
+      "alt": "이스라엘 시위 격화로 최소 74명 부상",
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n텔아비브",
+      "video_only": true,
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "텔아비브"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "시위 상황",
+          "d": "텔아비브의 주요 도로가 매주 시위로 충돌하는 격전지가 되고 있습니다 (The Times of Israel)."
+        },
+        {
+          "t": "정부 반응",
+          "d": "이스라엘 총리는 위험한 선동을 경고하며 단호한 대응을 약속했습니다 (Sky News·The Guardian)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이스라엘 시위 중 충돌 발생",
+        "부상자 최소 74명 발생 (Sky News)",
+        "정부의 단호한 대응 경고 (The Guardian·Sky News)"
+      ],
+      "unconfirmed": [
+        "정확한 충돌 원인과 경위",
+        "추가 피해 상황",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Financial Times",
+        "Haaretz",
+        "Sky News",
+        "The Guardian",
+        "The Times of Israel",
+        "2026.12.29 16:26 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘 시위 격화로 최소 74명 부상 (Sky News)\n\n· 텔아비브 주요 도로 등에서 시위대와 충돌이 벌어졌습니다 (The Times of Israel)\n· 이스라엘 총리는 위험한 선동을 경고하고 나섰습니다 (Sky News·The Guardian)\n\n출처: Financial Times·The Times of Israel·The Guardian·Haaretz·Sky News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘에서 벌어진 격렬한 시위로 최소 74명이 다쳤습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "스카이 뉴스는 텔아비브 등 주요 도로에서 시위대 충돌이 이어졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이스라엘 총리는 위험한 선동을 경고하며 단호한 대응을 약속했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정부와 시위대를 둘러싼 이번 갈등, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "이스라엘 시위 격화로\n[[부상자]]가 몇 명?",
+  "broll": [
+    "protest crowd street",
+    "police street city"
+  ],
+  "place_en": "Tel Aviv, Israel"
+}

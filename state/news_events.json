@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "pakistan_afghanistan_airstrikes_retaliation_2026",
-    "topic": "파키스탄·아프간 서로 공습 보복 공격으로 양측 피해",
-    "slug": "2026-12-09-news-pakistan-afghanistan-airstrikes-retaliation-2026",
-    "cluster": "CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk",
-    "badge": "breaking",
-    "at": 1796769579.3998547,
-    "country": "파키스탄",
-    "category": "국제"
-  },
-  {
     "event_key": "yeosu_chemical_research_institute_fire_2026",
     "topic": "여수 화학연구소에서 불 인명 피해 없어",
     "slug": "2026-12-09-news-yeosu-chemical-research-institute-fire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798524401.707432,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "israel_protests_clashes_injuries_2026",
+    "topic": "이스라엘 시위 격화로 최소 74명 부상",
+    "slug": "2026-12-29-news-israel-protests-clashes-injuries-2026",
+    "cluster": "CBMicEFVX3lxTE1EcmE3Nlk4RTFvSXlQd09kMDBvN2dUOERZTDNiSjBuM0hnRVNhVU05MnJCRFN0aTBJeW1nUGdQUjUtWWxPdzNuTHJNVm15SHhpSDN6bDZpTm9pU1FxQjZiaGZ6ZHZoZ29YaWlUTUpDRnc",
+    "badge": "breaking",
+    "at": 1798529214.9685802,
+    "country": "이스라엘",
+    "category": "국제"
   }
 ]
