@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "busan_bus_drivers_rescue_japan_snow_2026",
-    "topic": "일본 폭설 속 차량 갇히자 부산 버스기사들 출동",
-    "slug": "2026-12-09-news-busan-bus-drivers-rescue-japan-snow-2026",
-    "cluster": "CBMiW0FVX3lxTE1Sa2t1bm5oT3ZjLUJrWTRJVXRJNEdfWDBkR04tRElIcnNEQ20yQ1lQWEdEakxrd01rSE5lWmZHXzRfeU5SYjZ4bTBzSDU0RERTbHFxSmljV191RTA",
-    "badge": "breaking",
-    "at": 1796788221.8285058,
-    "country": "일본",
-    "category": "사고"
-  },
-  {
     "event_key": "us_justice_department_nvidia_chip_smuggling_2026",
     "topic": "미국 법무부, 엔비디아 기술 중국 밀반출 혐의로 중국인 CEO 등 기소",
     "slug": "2026-12-09-news-us-justice-department-nvidia-chip-smuggling-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798542829.0252144,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "nigeria_plane_crash_2026",
+    "topic": "나이지리아서 비행기 추락 4명 사망",
+    "slug": "2026-12-29-news-nigeria-plane-crash-2026",
+    "cluster": "CBMiW0FVX3lxTE9rTXlYYmU3ZHVFYU5oRTE2SHQwcTBHbGFwRi1HNEJrajg2UkxCeGVsQ3NQMW5kTXA5OXNvN0VnZ2xaQVpXMlptVWVnc3pzTDlfY3JLLWRsNU1jOEE",
+    "badge": "breaking",
+    "at": 1798546069.0197961,
+    "country": "나이지리아",
+    "category": "사고"
   }
 ]

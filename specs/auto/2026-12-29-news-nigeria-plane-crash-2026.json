@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-29-news-nigeria-plane-crash-2026",
+  "topic": "나이지리아서 비행기 추락 4명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.29 18:13 KST",
+  "source": "BBC·The Independent·Premium Times Nigeria 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE9rTXlYYmU3ZHVFYU5oRTE2SHQwcTBHbGFwRi1HNEJrajg2UkxCeGVsQ3NQMW5kTXA5OXNvN0VnZ2xaQVpXMlptVWVnc3pzTDlfY3JLLWRsNU1jOEE",
+    "related": [
+      [
+        "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+        "BBC"
+      ],
+      [
+        "At least four dead after plane crash in Nigeria",
+        "The Independent"
+      ],
+      [
+        "NEMA confirms recovery of four bodies, rescue of survivor in Owerri plane crash",
+        "Premium Times Nigeria"
+      ],
+      [
+        "Owerri plane crash: Jay-Jay Okocha and I were waiting to board ill-fated jet – Ex-NNPC spokesman",
+        "Punch Newspapers"
+      ],
+      [
+        "Everything we know about the Nigeria plane crash that killed four",
+        "The Independent"
+      ]
+    ],
+    "event_key": "nigeria_plane_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "나이지리아서 [[비행기 추락]]\n4명 사망",
+      "sub": "생존자 1명 구조",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "4명"
+        }
+      ],
+      "alt": "나이지리아서 비행기 추락 4명 사망",
+      "map": {
+        "lat": 5.489736,
+        "lon": 7.0341973,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "나이지리아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "나이지리아\n오웨리",
+      "video_only": true,
+      "map": {
+        "lat": 5.489736,
+        "lon": 7.0341973,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "오웨리"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사망자 4명",
+          "d": "나이지리아 공항 인근서 발생한 비행기 추락 사고로 4명이 숨졌습니다 (BBC·독립신문)."
+        },
+        {
+          "t": "생존자 구조",
+          "d": "1명의 생존자가 구조되었습니다 (프리미엄 타임스 나이지리아)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망자 4명 확인",
+        "생존자 1명 구조"
+      ],
+      "unconfirmed": [
+        "사고 원인 조사 중",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Premium Times Nigeria",
+        "Punch Newspapers",
+        "The Independent",
+        "2026.12.29 21:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 나이지리아 공항 인근서 비행기가 추락해 4명이 숨졌습니다. \n\n· 추락 현장에서 1명의 생존자가 구조되었습니다 (프리미엄 타임스 나이지리아).\n· 사망자 중에는 우크라이나 출신 조종사가 포함된 것으로 알려졌습니다 (BBC).\n\n출처: BBC·독립신문·프리미엄 타임스 나이지리아 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "나이지리아 공항 인근에서 비행기가 추락해 4명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "현장에서 1명의 생존자가 구조되었다고 프리미엄 타임스는 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "BBC는 사망자 중 우크라이나 국적 조종사가 포함됐다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사고 경위와 한국인 탑승 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "나이지리아서\n[[비행기 추락]]",
+  "broll": [
+    "airplane wreckage",
+    "rescue workers"
+  ],
+  "place_en": "Owerri, Nigeria"
+}
