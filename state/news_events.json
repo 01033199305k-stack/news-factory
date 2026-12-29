@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "north_korea_ballistic_missile_launch_2026",
-    "topic": "북한, 바다 향해 단거리 탄도미사일 발사",
-    "slug": "2026-12-09-news-north-korea-ballistic-missile-launch-2026",
-    "cluster": "CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo",
-    "badge": "breaking",
-    "at": 1796809836.638476,
-    "country": "북한",
-    "category": "국제"
-  },
-  {
     "event_key": "pakistan_orakzai_militants_abduct_police_2026",
     "topic": "무장단체 경찰초소 습격 경찰관 10명 피납",
     "slug": "2026-12-09-news-pakistan-orakzai-militants-abduct-police-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798560435.0459232,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "mongolia_buddhist_leader_2026",
+    "topic": "11세 소년, 몽골 불교 지도자 즉위 중국 정부 반발",
+    "slug": "2026-12-30-news-mongolia-buddhist-leader-2026",
+    "cluster": "CBMiW0FVX3lxTFBfejNEZWdxdENPTTM0V0x3SF9PSUk0aHcteVhhMXk1WHFJNmhFa3d0cG9aV1dFZEROYk5uM3FqZ0ZCZlJQQldESnFsc2RZOU5iQjlEZGRKT2NMY3M",
+    "badge": "brief",
+    "at": 1798574898.2412894,
+    "country": "몽골",
+    "category": "국제"
   }
 ]

@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-30-news-mongolia-buddhist-leader-2026",
+  "topic": "11세 소년, 몽골 불교 지도자 즉위 중국 정부 반발",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.30 02:54 KST",
+  "source": "BBC·Reuters·Euronews.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTFBfejNEZWdxdENPTTM0V0x3SF9PSUk0aHcteVhhMXk1WHFJNmhFa3d0cG9aV1dFZEROYk5uM3FqZ0ZCZlJQQldESnFsc2RZOU5iQjlEZGRKT2NMY3M",
+    "related": [
+      [
+        "Eleven-year-old becomes Mongolia's top Buddhist leader",
+        "BBC"
+      ],
+      [
+        "An 11-year-old boy is Mongolia's new spiritual leader",
+        "Euronews.com"
+      ],
+      [
+        "China urges Mongolia to heed its views on Dalai Lama",
+        "Reuters"
+      ],
+      [
+        "China angered as boy, 11, made Mongolia Buddhist leader",
+        "RTE.ie"
+      ],
+      [
+        "Loves TikTok and video games: Mongolia's 11-year-old Buddhist leader who has angered China",
+        "Ynetnews"
+      ]
+    ],
+    "event_key": "mongolia_buddhist_leader_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "11세 소년, 몽골 [[불교 지도자]] 즉위\n중국 정부 반발",
+      "sub": "중국측은 달라이 라마 관련 입장을 유의하라고 촉구했습니다",
+      "chips": [
+        {
+          "k": "나이",
+          "v": "11세"
+        }
+      ],
+      "alt": "11세 소년, 몽골 불교 지도자 즉위 중국 정부 반발",
+      "map": {
+        "lat": 47.9184676,
+        "lon": 106.9177016,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "몽골"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "몽골\n울란바토르",
+      "video_only": true,
+      "map": {
+        "lat": 47.9184676,
+        "lon": 106.9177016,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "울란바토르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "불교 지도자 즉위",
+          "d": "11세 소년이 몽골의 불교 지도자로 즉위했습니다 (BBC·로이터)"
+        },
+        {
+          "t": "중국의 반발",
+          "d": "중국 정부는 몽골을 향해 달라이 라마와 관련된 입장을 유의하라고 촉구했습니다 (로이터)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "11세 소년의 불교 지도자 즉위",
+        "중국 정부의 반발 입장"
+      ],
+      "unconfirmed": [
+        "향후 양국 관계에 미칠 구체적 영향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Euronews.com",
+        "RTE.ie",
+        "Reuters",
+        "Ynetnews",
+        "2026.12.30 05:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 11세 소년이 몽골의 불교 지도자로 즉위했습니다\n\n· 11세 소년이 몽골의 불교 지도자로 즉위했습니다 (BBC·로이터)\n· 중국 정부는 몽골을 향해 달라이 라마와 관련된 입장을 유의하라고 촉구했습니다 (로이터)\n\n여러분은 이번 몽골의 지도자 즉위와 중국의 반발에 대해 어떻게 보십니까?\n\n출처: BBC·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "11세 소년이 몽골의 불교 지도자로 즉위했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC 등 외신은 소년이 새로운 지도자에 올랐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "중국 측은 달라이 라마와 관련된 입장을 유의하라고 촉구했습니다.",
+      "card": "points",
+      "screen": "중국 정부 반발"
+    },
+    {
+      "text": "이번 일로 양국 관계에 어떤 영향이 있을지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 몽골의 결정에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "몽골에서 [[11세 소년이]]\n불교 지도자가 된 사연은?",
+  "broll": [
+    "buddhist temple altar",
+    "monastery courtyard"
+  ],
+  "place_en": "Ulaanbaatar, Mongolia"
+}
