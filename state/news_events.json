@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "jin_air_cockpit_assault_investigation_2026",
-    "topic": "부산행 진에어 여객기 조종석서 기장 폭행 논란",
-    "slug": "2026-12-10-news-jin-air-cockpit-assault-investigation-2026",
-    "cluster": "CBMiwwFBVV95cUxNRDM3UFd5bjJmLUtxLVU5Z1JGYS0wWG5Sb1JqbEo2LXpVRi16anN3aUROVFNZN0kzWEdFQXdiX2l2NThEcmlUVGhpM1IxVUxTMEllR1lINVhnakFHbHBkQ1pzMUgwWms3eXM1MDZpTldOY0hqbUd4STk5SXV4VXREd3NfYnZRcDNBU0VIM05xUUluTU9CbkJlQzc4R2dEemxOWlR5WHF4c3NwdnVwejFjUXFid3cyYTI2Z0ZveFdLM0QxMGvSAcgBQVVfeXFMTnB6TFV0NTVMcGtJM3dfbE9tVDBwWFpoaFFfV3o2b2NIYTVKWmswMC00X2lXdFVjRGxiTWZOZFBKVjZTbDNkVkZBMzJjSk9lSzJsU0pWcEdSV0FvelFpb1JaMkdpVXVhV3QxVnJmSmFNcFBNaDBHNGdrdlh5MlNsdy1YcXJuZVI0Wkw5eXVvVlZkZVdDNTdiNGVqZnRQMFBwVU5KaG1Kc1ZVczlndG9kTjdZdV9EUDZtak5mLUxNU05ZRzN0OFlDSk4",
-    "badge": "breaking",
-    "at": 1796890411.9416373,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "russia_sarov_nuclear_centre_explosion_2026",
     "topic": "러 원자력 센터 폭발 과학자 등 5명 사망",
     "slug": "2026-12-10-news-russia-sarov-nuclear-centre-explosion-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798657633.4068518,
     "country": "사우디아라비아",
     "category": "국제"
+  },
+  {
+    "event_key": "fed_minutes_rate_hikes_debate_dec2026",
+    "topic": "미 연준 의사록 공개 추가 금리 인상 가능성 시사",
+    "slug": "2026-12-31-news-fed-minutes-rate-hikes-debate-dec2026",
+    "cluster": "CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ",
+    "badge": "breaking",
+    "at": 1798661246.77765,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]

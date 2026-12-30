@@ -80200,5 +80200,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798658086
+  },
+  {
+    "slug": "2026-12-31-news-fed-minutes-rate-hikes-debate-dec2026",
+    "event_ms": 1798658280000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미 연준 의사록 공개… 추가 금리 인상 가능성 시사\n\n· 일부 연준 위원들은 더 큰 폭의 금리 인상 가능성에도 열려 있는 입장을 보였습니다 (CNBC)\n· 연방준비제도 의사록 공개를 앞두고 투자자들의 경계감이 이어지며 다우지수가 400포인트 하락했습니다 (MarketWatch)\n\n여러분은 연준의 추가 금리 인상 가능성에 대해 어떻게 보십니까?\n\n출처: MarketWatch·CNBC·Reuters·WSJ·Yahoo Finance 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18123229274095560",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhleYYuG0Lo",
+        "kind": "carousel",
+        "at": 1798661295
+      },
+      "instagram": {
+        "id": "18099148928196565",
+        "permalink": "https://www.instagram.com/reel/DhleyOnAndR/",
+        "kind": "reel",
+        "at": 1798661539
+      },
+      "youtube": {
+        "id": "y-UGzX8mlz0",
+        "permalink": "https://youtube.com/shorts/y-UGzX8mlz0",
+        "kind": "shorts",
+        "at": 1798661590
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798661713
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798661713
   }
 ]

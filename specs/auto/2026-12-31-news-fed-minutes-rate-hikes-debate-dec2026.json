@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-31-news-fed-minutes-rate-hikes-debate-dec2026",
+  "topic": "미 연준 의사록 공개 추가 금리 인상 가능성 시사",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 04:18 KST",
+  "source": "Reuters·WSJ·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ",
+    "related": [
+      [
+        "Stock Market Today: Dow drops 400 points, S&P 500 and Nasdaq also fall with investors on edge ahead of the release of Fed minutes — live updates",
+        "MarketWatch"
+      ],
+      [
+        "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "CNBC"
+      ],
+      [
+        "Fed minutes to detail debate over inflation, longer-term economic changes",
+        "Reuters"
+      ],
+      [
+        "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+        "WSJ"
+      ],
+      [
+        "World stocks, dollar steady ahead of Fed minutes",
+        "Yahoo Finance"
+      ]
+    ],
+    "event_key": "fed_minutes_rate_hikes_debate_dec2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 연준 의사록 공개\n[[추가 금리 인상]] 가능성 시사",
+      "sub": "인플레이션 대응을 위한 추가 금리 인상과 빅컷 가능성 논의",
+      "chips": [
+        {
+          "k": "다우지수",
+          "v": "400p 하락"
+        }
+      ],
+      "alt": "미 연준 의사록 공개 추가 금리 인상 가능성 시사",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴DC",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴DC"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "금리 인상 논의",
+          "d": "일부 연준 위원들은 더 큰 폭의 금리 인상 가능성에도 열려 있는 입장을 보였다고 CNBC 등이 보도했습니다."
+        },
+        {
+          "t": "증시 반응",
+          "d": "연방준비제도 의사록 공개를 앞두고 투자자들의 경계감이 이어지며 다우지수가 400포인트 하락했다고 시장 매체들이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "추가 금리 인상 가능성 시사",
+        "다우지수 400포인트 하락 (MarketWatch)"
+      ],
+      "unconfirmed": [
+        "향후 기준금리 결정 방향",
+        "장기 경제 전망 변화에 대한 최종 결론"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "MarketWatch",
+        "Reuters",
+        "WSJ",
+        "Yahoo Finance",
+        "2026.12.31 05:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 연준 의사록 공개… 추가 금리 인상 가능성 시사\n\n· 일부 연준 위원들은 더 큰 폭의 금리 인상 가능성에도 열려 있는 입장을 보였습니다 (CNBC)\n· 연방준비제도 의사록 공개를 앞두고 투자자들의 경계감이 이어지며 다우지수가 400포인트 하락했습니다 (MarketWatch)\n\n여러분은 연준의 추가 금리 인상 가능성에 대해 어떻게 보십니까?\n\n출처: MarketWatch·CNBC·Reuters·WSJ·Yahoo Finance 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 연방준비제도가 추가 금리 인상 가능성을 시사했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC 등 외신은 연준 의사록을 인용해 일부 위원들이 더 큰 폭의 인상에도 열려 있었다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "의사록 공개를 앞두고 시장 경계감이 짙어지며 다우지수가 400포인트 하락했습니다.",
+      "card": "points",
+      "screen": "다우 400p 하락"
+    },
+    {
+      "text": "향후 기준금리 결정 방향은 아직 확정되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 연준의 움직임, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미 연준 의사록에서\n[[무슨 내용]]이 나왔나",
+  "broll": [
+    "stock exchange screen",
+    "financial district street"
+  ],
+  "place_en": "Washington DC, USA"
+}
