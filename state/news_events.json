@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "iran_cyber_attacks_water_uk_us_2026",
-    "topic": "영국·미국 시설 노린 사이버 공격, 배후로 이란 지목돼",
-    "slug": "2026-12-09-news-iran-cyber-attacks-water-uk-us-2026",
-    "cluster": "CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE",
-    "badge": "breaking",
-    "at": 1796826451.7903733,
-    "country": "영국",
-    "category": "국제"
-  },
-  {
-    "event_key": "ukraine_airstrike_taganrog_2026",
-    "topic": "우크라이나, 러 항구도시 타간로크 공습 사상자 발생",
-    "slug": "2026-12-09-news-ukraine-airstrike-taganrog-2026",
-    "cluster": "CBMiwgFBVV95cUxPQ3VKeGFKMEZONkZnY003eFEzOGE4Q1V5ZF9ETFp0a0F4M0d6Y0tVLW10OUFVZVh5MUo2WEpUWnlPTmNKZnVXRlpncFZKVFpJY0tqR1dQdnBOS3I4Q09mVldCZVV5QmlpX0pEMHlBVWVIZ1JNM3JsM3kydUZFdlVBTk5ZUVMweUNNMkt2Q1dfbmM2YWVlelYyQnlpeTlrRzFndGF1Tm85andTZ28wSFZSUnNxMFBxYjA1clFDaEZTeGtCQQ",
-    "badge": "breaking",
-    "at": 1796827406.995632,
-    "country": "러시아",
-    "category": "사고"
-  },
-  {
     "event_key": "eu_china_trade_kill_switch_2026",
     "topic": "유럽연합(EU), 중국 겨냥 수입품 '킬 스위치' 도입",
     "slug": "2026-12-09-news-eu-china-trade-kill-switch-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798589236.9003758,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "us_stock_market_death_cross_2026",
+    "topic": "미 뉴욕증시 S&P500 데스크로스 진입",
+    "slug": "2026-12-30-news-us-stock-market-death-cross-2026",
+    "cluster": "CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw",
+    "badge": "breaking",
+    "at": 1798592849.229953,
+    "country": "미국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "us_iran_phuket_stranded_passengers_2026",
+    "topic": "태국 푸껫 공항서 이란인 300명 발묶여",
+    "slug": "2026-12-30-news-us-iran-phuket-stranded-passengers-2026",
+    "cluster": "CBMi9AFBVV95cUxOektvZmJkVVlUTHNHVHVtdWRIUjduWHdhTHl0VjdFQk5sUVZacnJUYVgxbUVfSlEtdnJPbE5ITWVtbDVUc29TTm5sNHRwb01qdXZkbEs1UWJyWnR0UFJUbFpHbVN2aG1JWG9LSlpwSFpxZHVST0FzNlVSckJ4SmRDUWt3VlhBYUhKY2RtWTNDVVRSZm1Mam8zbDBKOFRTa3pJWmV4aUdWZUt3cXdkLTN2SFlZenp3X0dCc2xIU1k2dGxhNHB6MFJQVFNSMHB2RDVXZEFjOW1XbW1PQmh2c0QyeW9WVzhSdS1KU2lVRVMtQ19YQlpG",
+    "badge": "breaking",
+    "at": 1798592860.8632133,
+    "country": "태국",
+    "category": "국제"
   }
 ]

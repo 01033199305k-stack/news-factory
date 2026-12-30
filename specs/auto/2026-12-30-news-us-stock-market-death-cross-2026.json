@@ -1,0 +1,142 @@
+{
+  "slug": "2026-12-30-news-us-stock-market-death-cross-2026",
+  "topic": "미 뉴욕증시 S&P500 데스크로스 진입",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.30 07:46 KST",
+  "source": "WSJ·MarketWatch·Moomoo 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw",
+    "related": [
+      [
+        "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish ‘death cross’ pattern",
+        "MarketWatch"
+      ],
+      [
+        "S&P 500, Dow Hit First ‘Death Cross’ Since Liberation Day",
+        "WSJ"
+      ],
+      [
+        "Dow and S&P 500 Are on Track for Their First 'Death Crosses' Since April 2025",
+        "Moomoo"
+      ],
+      [
+        "S&P 500 nears death cross as 50-day moving average slips below 200-day",
+        "Seeking Alpha"
+      ],
+      [
+        "Is Santa Claus Delivering a Death Cross?",
+        "RealMoney Pro"
+      ]
+    ],
+    "event_key": "us_stock_market_death_cross_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 뉴욕증시 S&P500\n[[데스크로스]] 진입",
+      "sub": "지수 50일 이동평균선이 200일선 아래로 하락",
+      "chips": [
+        {
+          "k": "지수",
+          "v": "S&P 500"
+        }
+      ],
+      "alt": "미 뉴욕증시 S&P500 데스크로스 진입",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "증시 하락세",
+          "d": "국채 금리 상승과 인공지능 관련 정밀 조사 여파로 나스닥과 다우존스 등 주요 지수가 하락 마감했다고 마켓워치가 보도했습니다."
+        },
+        {
+          "t": "첫 진입",
+          "d": "S&P 500 지수가 해방절 이후 처음으로 데스크로스 패턴을 보였다고 월스트리트저널이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "S&P 500 데스크로스 진입",
+        "국채 금리 상승 및 AI 점검 여파",
+        "나스닥·다우 지수 하락 마감"
+      ],
+      "unconfirmed": [
+        "향후 증시 반등 시점",
+        "추가 금리 변동 영향"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "MarketWatch",
+        "Moomoo",
+        "RealMoney Pro",
+        "Seeking Alpha",
+        "WSJ",
+        "2026.12.30 10:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 뉴욕증시 S&P500 데스크로스 진입\n\n· S&P 500 지수 50일 이동평균선이 200일선 아래로 하락 (시킹알파)\n· 국채 금리 상승과 AI 관련 점검 여파로 다우 등 주요 지수 하락 (마켓워치)\n\n여러분은 최근 미국 증시의 흐름, 어떻게 보십니까?\n\n출처: MarketWatch·WSJ·Moomoo 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 뉴욕증시의 S&P 500 지수가 데스크로스에 진입했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "시킹알파는 지수의 50일 이동평균선이 200일선 아래로 떨어졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "마켓워치는 국채 금리 상승과 인공지능 관련 점검 여파로 주요 지수가 하락했다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 이번 뉴욕증시의 흐름, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "미 증시 흐름 전망은?"
+    }
+  ],
+  "hook": "미국 증시 S&P500\n[[데스크로스]] 진입",
+  "broll": [
+    "stock exchange screen",
+    "wall street sign"
+  ],
+  "place_en": "New York, USA"
+}
