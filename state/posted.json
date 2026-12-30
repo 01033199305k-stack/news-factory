@@ -79880,5 +79880,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798626384
+  },
+  {
+    "slug": "2026-12-30-news-uae-flydubai-copilot-hijack-terror-trial-2026",
+    "event_ms": 1798622790000,
+    "category": "총격·테러",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] UAE 검찰이 이스라엘을 겨냥해 항공기 추락을 모의한 부조종사를 기소했습니다.\n\n· 플라이두바이 소속 오만 국적 부조종사가 테러 및 납치 미수 혐의로 재판에 넘겨졌습니다 (Deccan Herald).\n· 이스라엘을 표적으로 항공기를 납치해 추락시키려 한 혐의가 적용됐습니다 (The Times of Israel).\n\n출처: Gulf News·The Times of Israel·Deccan Herald 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "총격테러",
+      "아랍에미리트"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18263821444308167",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhkfQrFldGp",
+        "kind": "carousel",
+        "at": 1798628202
+      },
+      "instagram": {
+        "id": "17975784468205529",
+        "permalink": "https://www.instagram.com/reel/DhkfmW7xtrh/",
+        "kind": "reel",
+        "at": 1798628411
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1798628421
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798628539
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798628539
   }
 ]

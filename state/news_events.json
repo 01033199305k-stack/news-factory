@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "c1",
-    "topic": "사우디 수도 랜드마크 99층 빌딩 후티 공습으로 13명 부상",
-    "slug": "2026-12-10-news-c1",
-    "cluster": "CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE",
-    "badge": "breaking",
-    "at": 1796854914.3506794,
-    "country": "사우디아라비아",
-    "category": "총격·테러"
-  },
-  {
     "event_key": "c4",
     "topic": "미 연방준비제도 기준금리 0.25%p 인상 결정",
     "slug": "2026-12-10-news-c4",
@@ -2998,5 +2988,15 @@
     "at": 1798625824.7673008,
     "country": "튀르키예",
     "category": "국제"
+  },
+  {
+    "event_key": "uae_flydubai_copilot_hijack_terror_trial_2026",
+    "topic": "플라이두바이 부조종사 테러·납치 혐의 재판",
+    "slug": "2026-12-30-news-uae-flydubai-copilot-hijack-terror-trial-2026",
+    "cluster": "CBMitAFBVV95cUxOakJkbEdKVHlwRk1DZ244M3UtTGV3cXNwQTRxcXdQeDNEWVg0MTdacmV4NDhSb1ctVU9zZE9NZVdqV2JUcWVsLVYtTkE5OVhJSUJlWFNrdjhhOS0waXBtNFdVdlJWNEVDemdTcFg1cERzZHgwcFZsYnBZeGFPdnFsbkFnRWxJQzYwcGNJTWFWN3BfVjdheGlCWFNVMFRaOXJDam9sMVRKdmNSakxQaTNOSko1U0HSAccBQVVfeXFMTkFUTUcxRzRQTmdUOVA2Z0c0UmRybjV0bjJSZVF3T3BHM29vdUJUSV8tbG1OSnpSRDVBRzBINXR1WUxoTHlrYkpxMFFRZzVMeDVIQVVHVzNoaWNMQ3FOWndXMC1Rc1g2aFUxYnk0aGI1bUtzc0hrMmk5c0ZLM0czem91MnM5bHFfTFhFd0FmN1BqTEpDTC1TY2NhNlVuOVlZTjN5Tzh5MHdvaVB0b090alZ1aUhlOVZPRjRRMDMyR3NvZG81QlJWWQ",
+    "badge": "breaking",
+    "at": 1798628157.9100804,
+    "country": "아랍에미리트",
+    "category": "총격·테러"
   }
 ]
