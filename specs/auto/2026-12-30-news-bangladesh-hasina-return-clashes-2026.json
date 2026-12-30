@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-30-news-bangladesh-hasina-return-clashes-2026",
+  "topic": "방글라 전 총리 귀국 충돌 17명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.30 18:40 KST",
+  "source": "KBS 뉴스·뉴스1·뉴시스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiZ0FVX3lxTE9GMmR4V0l2ZzBITFNiRFA5VVFhQjE0dmZic2JMRFVmMXB3YmZYYVNMZS1mM2FPb2lVeVlxVlRRTktsS1dtb0JmVy0wVlhNa1RnRDNKVVI5V0M0emptRVRyYnpnTUVvdFk",
+    "related": [
+      [
+        "’사형 선고’ 방글라 전 총리 지지파-반대파 충돌로 17명 사망",
+        "연합뉴스TV"
+      ],
+      [
+        "방글라, 前총리 귀국 시도 둘러싼 폭력사태로 최소 17명 사망",
+        "연합뉴스"
+      ],
+      [
+        "중장비로 아와미연맹 당사 철거하는 NCP 활동가들",
+        "뉴시스"
+      ],
+      [
+        "방글라 전 총리, 귀국 시도했다 발길 돌려…“당국이 입국 거부”",
+        "KBS 뉴스"
+      ],
+      [
+        "[포토] 하시나 전 총리 귀국 시도…망명 2년 만",
+        "뉴스1"
+      ]
+    ],
+    "event_key": "bangladesh_hasina_return_clashes_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "방글라 전 총리 귀국 충돌\n[[17명 사망]]",
+      "sub": "지지파와 반대파 간 폭력 사태로 대규모 인명 피해",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "17명"
+        }
+      ],
+      "alt": "방글라 전 총리 귀국 충돌 17명 사망",
+      "map": {
+        "lat": 23.7643863,
+        "lon": 90.3890144,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "방글라데시"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "방글라데시\n다카",
+      "video_only": true,
+      "map": {
+        "lat": 23.7643863,
+        "lon": 90.3890144,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "다카"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "귀국시도 둘러싼 충돌",
+          "d": "사형 선고를 받은 하시나 전 총리의 귀국 시도로 지지파와 반대파가 충돌해 최소 17명이 숨졌습니다 (연합뉴스TV·연합뉴스)."
+        },
+        {
+          "t": "당국 입국 거부",
+          "d": "하시나 전 총리는 당국의 입국 거부로 발길을 돌렸습니다 (KBS)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "충돌로 17명 사망 (연합뉴스TV·연합뉴스)",
+        "전 총리 입국 거부 (KBS)"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 수"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "뉴스1",
+        "뉴시스",
+        "연합뉴스",
+        "연합뉴스TV",
+        "2026.12.30 20:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 방글라데시서 전 총리 귀국 둘러싼 충돌로 17명 사망\n\n· 사형 선고를 받은 하시나 전 총리의 귀국 시도로 지지파와 반대파 충돌 및 폭력 사태가 발생해 최소 17명이 숨졌습니다 (연합뉴스TV·연합뉴스)\n· 전 총리는 당국의 입국 거부로 발길을 돌렸습니다 (KBS)\n\n출처: 연합뉴스TV·연합뉴스·KBS 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "방글라데시에서 충돌이 발생해 17명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "연합뉴스TV는 전 총리의 귀국 시도를 두고 지지파와 반대파가 충돌했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사형 선고를 받은 전 총리는 당국의 입국 거부로 발길을 돌렸습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 부상자 수는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[방글라데시]] 폭력 충돌\n도대체 왜?",
+  "broll": [
+    "protest street clash",
+    "police riot shield"
+  ],
+  "place_en": "Dhaka, Bangladesh"
+}

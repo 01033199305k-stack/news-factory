@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "c4",
-    "topic": "미 연방준비제도 기준금리 0.25%p 인상 결정",
-    "slug": "2026-12-10-news-c4",
-    "cluster": "CBMi3AFBVV95cUxOcWtHemVhaVpzM29JT201Sk53UVFsZl9jc29hdkRVNmZ0Wkx1N2RPNkxPbUNmZGNtZG9ocWdZZ3FZQk9nSE9vak16WllCdHYwTTlGTWdtZmNfYkJ4c2liMWVIcGhpU3F4bFcwaHJuV1ctc0N2akJVakVEQmF0VkdHb2F5VHZKZFIwQ2tCUVlBQTVBQXJRYVVXR0d1d2NCMkZDd21IQlFRcC1kalBXWTJBc25SWkN1YXJWbFJUVml3LUxUNTdIMU9JVnVsRVdNUUR4UDhMc2lBVFBFdWxL",
-    "badge": "breaking",
-    "at": 1796854927.4289286,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "havana_syndrome_cia_report",
     "topic": "미 하원 위원회 조사 결과, CIA가 '하바나 증후군' 조사를 개입·왜곡했습니다",
     "slug": "2026-12-10-news-havana-syndrome-cia-report",
@@ -2998,5 +2988,15 @@
     "at": 1798628157.9100804,
     "country": "아랍에미리트",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "bangladesh_hasina_return_clashes_2026",
+    "topic": "방글라 전 총리 귀국 충돌 17명 사망",
+    "slug": "2026-12-30-news-bangladesh-hasina-return-clashes-2026",
+    "cluster": "CBMiZ0FVX3lxTE9GMmR4V0l2ZzBITFNiRFA5VVFhQjE0dmZic2JMRFVmMXB3YmZYYVNMZS1mM2FPb2lVeVlxVlRRTktsS1dtb0JmVy0wVlhNa1RnRDNKVVI5V0M0emptRVRyYnpnTUVvdFk",
+    "badge": "breaking",
+    "at": 1798628863.1693847,
+    "country": "방글라데시",
+    "category": "기타 사건"
   }
 ]
