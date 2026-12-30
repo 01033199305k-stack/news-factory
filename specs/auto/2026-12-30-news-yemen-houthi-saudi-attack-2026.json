@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-30-news-yemen-houthi-saudi-attack-2026",
+  "topic": "예멘 후티, 사우디 에너지 시설 공격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.30 11:34 KST",
+  "source": "Al Jazeera·BBC·The Hindu 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw",
+    "related": [
+      [
+        "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+        "Al Jazeera"
+      ],
+      [
+        "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
+        "The Hindu"
+      ],
+      [
+        "Middle East war: Houthis target Saudi power plants as Yemen strike kills 18",
+        "Gulf News"
+      ],
+      [
+        "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "BBC"
+      ],
+      [
+        "Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37",
+        "The Times of Israel"
+      ]
+    ],
+    "event_key": "yemen_houthi_saudi_attack_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "예멘 후티, [[사우디]] 에너지 시설 공격",
+      "sub": "공습으로 인한 사망자 수 보도 엇갈림",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "2~37명"
+        }
+      ],
+      "alt": "예멘 후티, 사우디 에너지 시설 공격",
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n리야드",
+      "video_only": true,
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리야드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "후티 주장",
+          "d": "후티 반군은 사우디 홍해 항구의 대피를 경고했습니다 (The Times of Israel)."
+        },
+        {
+          "t": "피해 상황",
+          "d": "미사일 파편에 여성 2명이 숨졌다고 당국이 밝혔습니다 (BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "후티 반군의 에너지 시설 공격",
+        "미사일 파편 여성 2명 사망"
+      ],
+      "unconfirmed": [
+        "전체 사망자 수 (2~37명)"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Gulf News",
+        "The Hindu",
+        "The Times of Israel",
+        "2026.12.30 13:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 예멘 후티 반군이 사우디아라비아 내 에너지 시설을 공격했습니다.\n\n· 후티 반군은 사우디 홍해 항구의 대피를 요구했습니다 (The Times of Israel)\n· 당국은 미사일 파편으로 여성 2명이 숨졌다고 확인했습니다 (BBC)\n· 사망자 수에 대해 매체별로 2명에서 최대 37명까지 보도가 엇갈리고 있습니다 (BBC·Gulf News·The Times of Israel)\n\n출처: Al Jazeera·The Hindu·Gulf News 등 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "예멘 후티 반군이 사우디아라비아 내 에너지 시설을 공격했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "후티 반군은 사우디 홍해 항구의 대피를 경고했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "당국은 미사일 파편에 여성 2명이 숨졌다고 밝혔으나, 전체 사망자 수에 대해서는 보도가 엇갈리고 있습니다.",
+      "card": "check",
+      "screen": "사망자 보도 엇갈림"
+    }
+  ],
+  "hook": "사우디 [[에너지 시설]]\n후티 반군 공격",
+  "broll": [
+    "oil refinery smoke",
+    "missile launch desert"
+  ],
+  "place_en": "Riyadh, Saudi Arabia"
+}

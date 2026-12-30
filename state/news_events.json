@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "eu_china_trade_kill_switch_2026",
-    "topic": "유럽연합(EU), 중국 겨냥 수입품 '킬 스위치' 도입",
-    "slug": "2026-12-09-news-eu-china-trade-kill-switch-2026",
-    "cluster": "CBMihAFBVV95cUxOdkRTbU03QnBXaExLbjROMkZyX09hSmF5MG5UNHpoRXUydnFoTGtSOHBpTG1HSkl5RmpsQ0lDWGgwVm9ZVWVZWVROc3RxT3BBaGI4S2xhZWhSNkZUSk4zVmhILS1MM1lfSW5ld1I4X094SUVPWDBVV1VtQUNrNXUxcjBMcG4",
-    "badge": "breaking",
-    "at": 1796829213.9621093,
-    "country": "유럽연합",
-    "category": "경제·과학"
-  },
-  {
-    "event_key": "india_zoo_tiger_escape_2026",
-    "topic": "인도 동물원 탈출 식인 호랑이 5일째 수색 작전",
-    "slug": "2026-12-09-news-india-zoo-tiger-escape-2026",
-    "cluster": "CBMi0AFBVV95cUxNang3MktmLU5VMnh1c0hsRjJyVk44THZZQ3NsU05IN01RM0diTEZtNm9lNThqT3VnUVlwbnhhd3U0UWJZYkVLRmc0dGpPS09VbmgyX0RJQjk0aFVyaHdmYWU1S3BqRWFVWUU1S3dTN0tremZjT3gxMWoybEthc0hhY3VhWXBiYktIbWlFTzNNSVpKSE1Od3dDVEFIRFFTdEVOYnA2aHgzOTgzWWdnU0VSMVBmRmRxaXBnVDBXdTB4TFV6emNJSE9MUmRrOUw2Z0Z5",
-    "badge": "breaking",
-    "at": 1796836724.7834356,
-    "country": "인도",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "ny_lirr_train_strike_michael_bishop_2026",
     "topic": "미 뉴욕서 열차 치여 교사 숨져",
     "slug": "2026-12-10-news-ny-lirr-train-strike-michael-bishop-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798592860.8632133,
     "country": "태국",
     "category": "국제"
+  },
+  {
+    "event_key": "yemen_houthi_saudi_attack_2026",
+    "topic": "예멘 후티, 사우디 에너지 시설 공격",
+    "slug": "2026-12-30-news-yemen-houthi-saudi-attack-2026",
+    "cluster": "CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw",
+    "badge": "breaking",
+    "at": 1798603716.540996,
+    "country": "사우디아라비아",
+    "category": "총격·테러"
+  },
+  {
+    "event_key": "cheongju_apartment_fire_2026",
+    "topic": "청주 아파트 공사장서 화재…고립자 구조 중",
+    "slug": "2026-12-30-news-cheongju-apartment-fire-2026",
+    "cluster": "CBMiZ0FVX3lxTFBleXllTkoxRWZ6Q2VIcFdtczgxSjRuYXM5X2VnVVNRZ2F0eVZnbFFoVDl2RTFYRjduN25YWHNkWTh6Um94SDkzOVNSQVZtcktmUUM1S0M1VzZIaU5sSDRZREc2d2hwQWc",
+    "badge": "breaking",
+    "at": 1798603732.3247266,
+    "country": "대한민국",
+    "category": "폭발·화재"
   }
 ]
