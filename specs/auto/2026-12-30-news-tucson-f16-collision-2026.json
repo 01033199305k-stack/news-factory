@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-30-news-tucson-f16-collision-2026",
+  "topic": "미 애리조나 공항서 F-16 전투기 2대 충돌",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.30 06:09 KST",
+  "source": "ABC News·ABC15 Arizona·AZ Family 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi-AFBVV95cUxPa0gybkFDd1ZsNkpvODZfZ2ZhUVRMcEktUkxqalI2Qm9QT0dLSk9tTmRWUkVfZ2N6YUVPYlhpQVhGZzZqYWJOMktjZ3M0RzMxQkppVFY1RnVJV1hUTTB1S1p2MVV5cVNSV21mV25MSnp2cWF0MkIwZVVjOW1CbFVOVUtRcUNkaG54OGl2X3R0R1dKeC1XVmdKc0ROM2R3a3lSdTBEbXhTbkttUnJPNmplWUpTV3ZQSnpjTURuc0x2aUFwdEJ2bUl0SW1tcDh0ZXRDNmE1dWdDZ2wybDg3Vy1veDlmbThRYS01RXZaaFc4bGhDYXNmNHB6NQ",
+    "related": [
+      [
+        "Both pilots safe after two F-16s collide, catch fire at Tucson International Airport",
+        "KVOA"
+      ],
+      [
+        "Two F-16 jets collide, catch fire on Tucson airport taxiway; pilots evaluated",
+        "AZ Family"
+      ],
+      [
+        "2 F-16 fighter jets collide on tarmac at Arizona Air National Guard base: Officials",
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      [
+        "Aircraft assigned to Arizona National Guard's 162nd Wing involved in incident near Tucson",
+        "ABC15 Arizona"
+      ],
+      [
+        "Two F-16 planes caught fire on runway at Tucson International",
+        "KOLD"
+      ]
+    ],
+    "event_key": "tucson_f16_collision_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 애리조나 공항서\n[[F-16 전투기]] 2대 충돌",
+      "sub": "활주로에서 충돌 후 화재 발생, 조종사 안전",
+      "chips": [
+        {
+          "k": "기종",
+          "v": "F-16 2대"
+        }
+      ],
+      "alt": "미 애리조나 공항서 F-16 전투기 2대 충돌",
+      "map": {
+        "lat": 32.1126477,
+        "lon": -110.9346376,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n투손",
+      "video_only": true,
+      "map": {
+        "lat": 32.1126477,
+        "lon": -110.9346376,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "투손"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "조종사 상태",
+          "d": "조종사 모두 안전합니다 (KVOA·AZ Family)."
+        },
+        {
+          "t": "사고 장소",
+          "d": "애리조나주 투손 공항에서 사고가 발생했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "F-16 전투기 2대 충돌",
+        "조종사 안전"
+      ],
+      "unconfirmed": [
+        "정확한 충돌 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "ABC15 Arizona",
+        "AZ Family",
+        "KOLD",
+        "KVOA",
+        "2026.12.30 09:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 애리조나 공항서 F-16 전투기 2대 충돌 후 화재 (KVOA·AZ Family)\n\n· 조종사 모두 안전합니다 (AZ Family)\n· 애리조나주 투손 공항에서 사고가 발생했습니다 (ABC News)\n\n출처: KVOA·AZ Family·ABC News 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미 애리조나주 투손 공항에서 F-16 전투기 2대가 충돌했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "두 대의 항공기는 충돌 후 불에 탔습니다.",
+      "card": "map"
+    },
+    {
+      "text": "AZ Family 등은 조종사들이 모두 안전하다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 충돌 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[투손 국제공항]]에서\n일어난 일은?",
+  "broll": [
+    "fighter jet runway",
+    "airport tarmac"
+  ],
+  "place_en": "Tucson International Airport, Arizona"
+}

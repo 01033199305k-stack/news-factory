@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-30-news-us-northeast-storm-dec-2026",
+  "topic": "미 동부 강타한 폭풍으로 최소 3명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.30 07:06 KST",
+  "source": "BBC·NBC News·NPR 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE94T2pEQlZmRHJhbnVLS0Vwd2VPOThPbVB3NHhtUGFQV2JaMldweG9HSU9qYktaT2drbG1xNlp4cHA0Szlwc1E4VXVLS0MxLVIycnAxeVNnSXNtOVE",
+    "related": [
+      [
+        "Four dead after storms in US northeast as West Coast braces for more severe weather",
+        "BBC"
+      ],
+      [
+        "State of emergency declared after deadly storm batters East Coast",
+        "The Independent"
+      ],
+      [
+        "Three killed as nor’easter hits US east coast while powerful storms target west",
+        "The Guardian"
+      ],
+      [
+        "At least 3 dead as powerful nor’easter brings floods, high winds to the East Coast",
+        "NBC News"
+      ],
+      [
+        "Several dead as powerful storm hits East Coast with rain and snow",
+        "NPR"
+      ]
+    ],
+    "event_key": "us_northeast_storm_dec_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 동부 강타한 폭풍으로\n최소 [[3명]] 사망",
+      "sub": "폭설과 홍수 동반한 폭풍으로 비상사태 선포",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "3명 이상"
+        }
+      ],
+      "alt": "미 동부 강타한 폭풍으로 최소 3명 사망",
+      "map": {
+        "lat": 41.3806114,
+        "lon": -74.3126651,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n미 동부",
+      "video_only": true,
+      "map": {
+        "lat": 41.3806114,
+        "lon": -74.3126651,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미 동부"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "기상 상황",
+          "d": "강풍과 폭우, 폭설을 동반한 강력한 폭풍이 동부 해안을 강타했습니다 (NBC News)."
+        },
+        {
+          "t": "피해 대응",
+          "d": "피해 지역에 비상사태가 선포되었으며 서부 지역 또한 악천후에 대비하고 있습니다 (The Independent)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 3명 이상",
+        "비상사태 선포"
+      ],
+      "unconfirmed": [
+        "최종 인명 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "NBC News",
+        "NPR",
+        "The Guardian",
+        "The Independent",
+        "2026.12.30 09:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 동부 강타한 폭풍으로 최소 3명 사망 (NBC News)\n\n· 강풍과 폭우, 폭설을 동반한 강력한 폭풍이 동부 해안을 강타했습니다 (NBC News)\n· 피해 지역에 비상사태가 선포되었으며 서부 지역 또한 악천후에 대비하고 있습니다 (The Independent)\n\n출처: NBC News·The Independent·The Guardian 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 동부 지역이 강력한 폭풍으로 최소 3명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "NBC 뉴스는 폭우와 폭설을 동반한 폭풍으로 비상사태가 선포됐다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "동부 해안에 피해가 집중된 가운데 서부 지역도 악천후에 대비하고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 최종 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미 [[동부 해안]]을 강타한\n폭풍의 피해는?",
+  "broll": [
+    "snowstorm highway",
+    "flooded street"
+  ],
+  "place_en": "US East Coast"
+}

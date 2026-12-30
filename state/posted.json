@@ -79288,5 +79288,111 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798582467
+  },
+  {
+    "slug": "2026-12-30-news-tucson-f16-collision-2026",
+    "event_ms": 1798578549000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미 애리조나 공항서 F-16 전투기 2대 충돌 후 화재 (KVOA·AZ Family)\n\n· 조종사 모두 안전합니다 (AZ Family)\n· 애리조나주 투손 공항에서 사고가 발생했습니다 (ABC News)\n\n출처: KVOA·AZ Family·ABC News 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18149293555607690",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhjVCEPlIO0",
+        "kind": "carousel",
+        "at": 1798589285
+      },
+      "instagram": {
+        "id": "18614719168068055",
+        "permalink": "https://www.instagram.com/reel/DhjVl2AQYX6/",
+        "kind": "reel",
+        "at": 1798589589
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798589653
+      },
+      "tiktok": {
+        "id": "7724883730870848776",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724883730870848776",
+        "kind": "video",
+        "at": 1798589776
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798589786
+  },
+  {
+    "slug": "2026-12-30-news-us-northeast-storm-dec-2026",
+    "event_ms": 1798582018000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미 동부 강타한 폭풍으로 최소 3명 사망 (NBC News)\n\n· 강풍과 폭우, 폭설을 동반한 강력한 폭풍이 동부 해안을 강타했습니다 (NBC News)\n· 피해 지역에 비상사태가 선포되었으며 서부 지역 또한 악천후에 대비하고 있습니다 (The Independent)\n\n출처: NBC News·The Independent·The Guardian 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18115954844225679",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhjVGQqlE7l",
+        "kind": "carousel",
+        "at": 1798589318
+      },
+      "instagram": {
+        "id": "17982672788932381",
+        "permalink": "https://www.instagram.com/reel/DhjVqBqB-ml/",
+        "kind": "reel",
+        "at": 1798589643
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798589653
+      },
+      "tiktok": {
+        "id": "7724884317926722868",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7724884317926722868",
+        "kind": "video",
+        "at": 1798589907
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798589917
   }
 ]
