@@ -79982,5 +79982,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798629317
+  },
+  {
+    "slug": "2026-12-30-news-germany-leverkusen-building-explosion-2026",
+    "event_ms": 1798620513000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 독일 레버쿠젠서 건물 붕괴… 8명 사망\n\n· 독일 레버쿠젠에서 건물 붕괴 사고가 발생해 8명이 숨졌습니다 (도이체벨레)\n· 경찰은 주민에 의한 고의 폭발 가능성을 의심하고 있습니다 (로이터)\n\n출처: 스카이뉴스·로이터·도이체벨레·유로뉴스·인디펜던트 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "폭발화재",
+      "독일"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18010437816039985",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhkkfVKlakG",
+        "kind": "carousel",
+        "at": 1798630943
+      },
+      "instagram": {
+        "id": "17943183207409587",
+        "permalink": "https://www.instagram.com/reel/Dhkk2xxKsDn/",
+        "kind": "reel",
+        "at": 1798631159
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1798631169
+      },
+      "tiktok": {
+        "id": "6b34ef02efeef029ca0356fd",
+        "permalink": "",
+        "kind": "video",
+        "at": 1798631371
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798631381
   }
 ]

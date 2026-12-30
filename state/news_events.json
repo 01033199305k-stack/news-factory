@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "havana_syndrome_cia_report",
-    "topic": "미 하원 위원회 조사 결과, CIA가 '하바나 증후군' 조사를 개입·왜곡했습니다",
-    "slug": "2026-12-10-news-havana-syndrome-cia-report",
-    "cluster": "CBMioAFBVV95cUxONnBpclppSElVRjJDaUtsTDg2WS0wQU11OG54NE5McE5hNWM4OUdzMDgzVWdhQzdrdVM2aVNCRElYVzRRaXRlWGJpcDRCbVdnUDVMRFFKdktTN1hwWUlQejRJRHFSTVBTVEJMcXM4VGRESHIweTRsU1pRUWlCeFBsWGIyVHRSeDRDRHdvYW5rSXZJNnFsNDI5M0NyNzRmZC1I",
-    "badge": "breaking",
-    "at": 1796858621.4744804,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "seoul_subway_line_5_smoke_2026",
     "topic": "서울 지하철 5호선 광나루역 선로서 연기 발생해 운행 중단",
     "slug": "2026-12-10-news-seoul-subway-line-5-smoke-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798628863.1693847,
     "country": "방글라데시",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "germany_leverkusen_building_explosion_2026",
+    "topic": "독일 건물 폭발 붕괴 최소 8명 사망",
+    "slug": "2026-12-30-news-germany-leverkusen-building-explosion-2026",
+    "cluster": "CBMi1wFBVV95cUxQQ2sxM1I3ZnNJQ1lDdjNBdFg3VEJTRzlhVXNqOXlaRlhRam5JemMtTV9HQzd3VGRvaThwUjN0MDQyM1Z5WXJnX2ZLZ1BKWnJPRzNQUGRrb21kcDNZYWpRQnZRa2xvNmtzVDRCMXZ0RjVDeDRsSy1mc3pia2FOYUxMZnEza0E3cm1xazdSYXdHN2pIY3pkZVdHMWpMS2w1N3lkc1RYUUVDXzhtcmFWUXRLcnh0VF9JU1liMXVGVHU3YUNuRmxXLXdrZWpnczZTOUstR2VkVE5saw",
+    "badge": "breaking",
+    "at": 1798630898.8761501,
+    "country": "독일",
+    "category": "폭발·화재"
   }
 ]

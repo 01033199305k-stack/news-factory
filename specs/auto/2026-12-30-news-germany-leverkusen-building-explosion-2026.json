@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-30-news-germany-leverkusen-building-explosion-2026",
+  "topic": "독일 건물 폭발 붕괴 최소 8명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.30 17:48 KST",
+  "source": "Euronews·Reuters·Sky News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi1wFBVV95cUxQQ2sxM1I3ZnNJQ1lDdjNBdFg3VEJTRzlhVXNqOXlaRlhRam5JemMtTV9HQzd3VGRvaThwUjN0MDQyM1Z5WXJnX2ZLZ1BKWnJPRzNQUGRrb21kcDNZYWpRQnZRa2xvNmtzVDRCMXZ0RjVDeDRsSy1mc3pia2FOYUxMZnEza0E3cm1xazdSYXdHN2pIY3pkZVdHMWpMS2w1N3lkc1RYUUVDXzhtcmFWUXRLcnh0VF9JU1liMXVGVHU3YUNuRmxXLXdrZWpnczZTOUstR2VkVE5saw",
+    "related": [
+      [
+        "Resident suspected of causing deliberate blast in German building collapse - killing at least eight people",
+        "Sky News"
+      ],
+      [
+        "German police suspect blast that killed eight was deliberate",
+        "Reuters"
+      ],
+      [
+        "Leverkusen house collapse: Eighth body uncovered as police investigate possible deliberate explosion",
+        "DW.com"
+      ],
+      [
+        "German building collapse death toll rises to eight, officials say",
+        "Euronews"
+      ],
+      [
+        "German police issue update on deadly building collapse",
+        "The Independent"
+      ]
+    ],
+    "event_key": "germany_leverkusen_building_explosion_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "독일 건물 [[폭발 붕괴]]\n최소 8명 사망",
+      "sub": "현지 경찰은 고의 폭발 가능성을 두고 수사 중입니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "8명"
+        }
+      ],
+      "alt": "독일 건물 폭발 붕괴 최소 8명 사망",
+      "map": {
+        "lat": 51.0324743,
+        "lon": 6.9881194,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "독일"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "독일\n레버쿠젠",
+      "video_only": true,
+      "map": {
+        "lat": 51.0324743,
+        "lon": 6.9881194,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "레버쿠젠"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "8번째 시신 수습",
+          "d": "레버쿠젠 건물 붕괴로 8번째 시신이 발견됐다고 도이체벨레가 전했습니다."
+        },
+        {
+          "t": "고의 폭발 가능성",
+          "d": "현지 경찰은 주민의 고의적인 폭발 가능성을 조사 중이라고 로이터 통신이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "독일 건물 붕괴 발생",
+        "사망자 8명 확인 (DW·로이터)"
+      ],
+      "unconfirmed": [
+        "정확한 폭발 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "DW.com",
+        "Euronews",
+        "Reuters",
+        "Sky News",
+        "The Independent",
+        "2026.12.30 20:41 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 독일 레버쿠젠서 건물 붕괴… 8명 사망\n\n· 독일 레버쿠젠에서 건물 붕괴 사고가 발생해 8명이 숨졌습니다 (도이체벨레)\n· 경찰은 주민에 의한 고의 폭발 가능성을 의심하고 있습니다 (로이터)\n\n출처: 스카이뉴스·로이터·도이체벨레·유로뉴스·인디펜던트 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "독일 레버쿠젠에서 건물이 무너져 8명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "도이체벨레는 8번째 시신이 수습됐다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 거주자가 고의로 폭발을 일으켰을 가능성을 경찰이 의심하고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 폭발 원인과 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[독일]] 건물 붕괴\n폭발 원인은?",
+  "broll": [
+    "building collapse site",
+    "police car night"
+  ],
+  "place_en": "Leverkusen, Germany"
+}
