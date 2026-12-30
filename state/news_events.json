@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ny_lirr_train_strike_michael_bishop_2026",
-    "topic": "미 뉴욕서 열차 치여 교사 숨져",
-    "slug": "2026-12-10-news-ny-lirr-train-strike-michael-bishop-2026",
-    "cluster": "CBMitAFBVV95cUxQQXFNeWdSbnFzWWZ0YWlJa05YWVY4YzVxbFBIOUpNUEVLSlZpaW1FZ21iVm0xWmZwOERDakUweUxaYzB0OHJIOHNqUlN6QWh0dE9MV29qaHFLWW5LYVhrLWVmNzVfRXE2SFhybzV6SlhnUkVfY3JvYmpnb3dyblNFVXE2eVhYNkMxSFpMUnl4akdhRDJMZWZzMHViUDdfbnhzRzR3WEM5T0RXMkE0TXYxMkR6aUk",
-    "badge": "breaking",
-    "at": 1796836748.4259772,
-    "country": "미국",
-    "category": "사고"
-  },
-  {
     "event_key": "ohio_elementary_school_shooting_2026",
     "topic": "미 오하이오주 초등학교 밖 총격으로 여아 2명 사망",
     "slug": "2026-12-10-news-ohio-elementary-school-shooting-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798603732.3247266,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "ukraine_missile_strike_kyiv_2026",
+    "topic": "러시아 미사일 키이우 공습 새해 휴전 앞두고 1명 사망",
+    "slug": "2026-12-30-news-ukraine-missile-strike-kyiv-2026",
+    "cluster": "CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0",
+    "badge": "breaking",
+    "at": 1798607235.9996076,
+    "country": "우크라이나",
+    "category": "국제"
   }
 ]
