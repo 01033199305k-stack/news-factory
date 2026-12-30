@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-31-news-ecuador-el-ni-o-floods-landslides-2026",
+  "topic": "에콰도르 해상서 배 전복되고 산사태 발생해 사망 6명",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 01:04 KST",
+  "source": "BBC·Financial Times·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipwFBVV95cUxQRW1jY3QyN1VJOTNxQ0hCdlBwejdMUzFBbUhqN0NoOUpIaFFoSHdna1ktc3dVNW9Ua0o5U3RDV0dXSEoyeXdrSFF2eUFEMVVDbjR0N183Sl9Id19zdWRaejBiTXNMVDR6ZTU4aHhkRDUtUDRKNTR4dVNFQi1zRExXcGhoRC1OX1E1c21YMlBUMEcyZllZWGJfMjJMR2FuR1V3TDBJZlFKUQ",
+    "related": [
+      [
+        "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+        "The Guardian"
+      ],
+      [
+        "Rescuers search for survivors after deadly Ecuador landslides",
+        "BBC"
+      ],
+      [
+        "Death toll climbs as El Niño ravages South America",
+        "Financial Times"
+      ],
+      [
+        "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+        "PBS"
+      ],
+      [
+        "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency",
+        "Reuters"
+      ]
+    ],
+    "event_key": "ecuador_el_niño_floods_landslides_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "에콰도르 해상서 배 전복되고 산사태 발생해 [[사망 6명]]",
+      "sub": "엘니뇨로 남미 전역에 폭우와 홍수 피해 확산",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "6명"
+        }
+      ],
+      "alt": "에콰도르 해상서 배 전복되고 산사태 발생해 사망 6명",
+      "map": {
+        "lat": -1.3397668,
+        "lon": -79.3666965,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "에콰도르"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "에콰도르",
+      "video_only": true,
+      "map": {
+        "lat": -1.3397668,
+        "lon": -79.3666965,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "에콰도르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "해상 사고",
+          "d": "에콰도르 해안에서 배가 전복되는 사고가 발생했습니다 (PBS)."
+        },
+        {
+          "t": "석유 수출 재개",
+          "d": "국영 석유회사 페트로에콰도르는 에스메랄다스 정유소의 비상 상황을 해제하고 원유 수출을 재개했습니다 (Reuters)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 6명 이상 (BBC·PBS)",
+        "원유 수출 재개 (Reuters)"
+      ],
+      "unconfirmed": [
+        "정확한 실종자 및 부상자 규모",
+        "추가 피해 상황",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Financial Times",
+        "PBS",
+        "Reuters",
+        "The Guardian",
+        "2026.12.31 02:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 에콰도르 해상서 배 전복되고 산사태 발생해 사망 6명\n\n· 에콰도르 해안에서 배가 전복되는 사고 발생 (PBS)\n· 국영 석유회사 페트로에콰도르, 원유 수출 재개 (Reuters)\n\n출처: BBC·PBS·Reuters 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "에콰도르 해상에서 배가 전복되고 산사태가 발생해 6명 이상이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "PBS는 엘니뇨로 인한 폭우 속에서 선박 사고로 사망자가 나왔다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "국영 석유회사는 비상 상황을 해제하고 원유 수출을 재개했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 실종자 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "에콰도르 해안서\n무슨 일이?",
+  "broll": [
+    "flood water street",
+    "landslide mud road"
+  ],
+  "place_en": "Ecuador"
+}

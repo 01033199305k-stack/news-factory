@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "seoul_subway_line_5_smoke_2026",
-    "topic": "서울 지하철 5호선 광나루역 선로서 연기 발생해 운행 중단",
-    "slug": "2026-12-10-news-seoul-subway-line-5-smoke-2026",
-    "cluster": "CBMiZkFVX3lxTE9DWElPQ0ltZWVDcVMzU2Y1SGlMRWl1RW9oZEFjM245WGNOdkZ3dTdMUUREN3MzYzZLb3hoU2F6LW96WmxERmVpVTh3NlMzdDR2aUlYOVVPeTVSc1RMVTJpVUdaVll1Zw",
-    "badge": "breaking",
-    "at": 1796861231.3532379,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "post_c3_us_stock_ban",
     "topic": "미 하원, 고위 관료 주식 거래 금지 법안 통과",
     "slug": "2026-12-10-news-post-c3-us-stock-ban",
@@ -2998,5 +2988,15 @@
     "at": 1798630898.8761501,
     "country": "독일",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "ecuador_el_niño_floods_landslides_2026",
+    "topic": "에콰도르 해상서 배 전복되고 산사태 발생해 사망 6명",
+    "slug": "2026-12-31-news-ecuador-el-ni-o-floods-landslides-2026",
+    "cluster": "CBMipwFBVV95cUxQRW1jY3QyN1VJOTNxQ0hCdlBwejdMUzFBbUhqN0NoOUpIaFFoSHdna1ktc3dVNW9Ua0o5U3RDV0dXSEoyeXdrSFF2eUFEMVVDbjR0N183Sl9Id19zdWRaejBiTXNMVDR6ZTU4aHhkRDUtUDRKNTR4dVNFQi1zRExXcGhoRC1OX1E1c21YMlBUMEcyZllZWGJfMjJMR2FuR1V3TDBJZlFKUQ",
+    "badge": "breaking",
+    "at": 1798650434.3645735,
+    "country": "에콰도르",
+    "category": "재난"
   }
 ]
