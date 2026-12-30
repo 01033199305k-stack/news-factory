@@ -80308,5 +80308,113 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798665267
+  },
+  {
+    "slug": "2026-12-31-news-ukraine-drone-attack-kursk-dec2026",
+    "event_ms": 1798668588000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 우크라이나 드론 공습으로 러시아 쿠르스크서 18명 사망\n\n· 부상자 40명 발생 (Yahoo)\n· 쿠르스크 지역 주지사가 공격 사실 확인 (Reuters)\n\n출처: Reuters·The Moscow Times·Yahoo 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "러시아"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18140935693669082",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhl3NoOG3sH",
+        "kind": "carousel",
+        "at": 1798674314
+      },
+      "instagram": {
+        "id": "18144172072641668",
+        "permalink": "https://www.instagram.com/reel/Dhl3r6kJNuh/",
+        "kind": "reel",
+        "at": 1798674623
+      },
+      "youtube": {
+        "id": "aNVWxzLKvKI",
+        "permalink": "https://youtube.com/shorts/aNVWxzLKvKI",
+        "kind": "shorts",
+        "at": 1798674688
+      },
+      "tiktok": {
+        "id": "7725248921332698376",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725248921332698376",
+        "kind": "video",
+        "at": 1798674819
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798674829
+  },
+  {
+    "slug": "2026-12-31-news-ecuador-military-plane-crash-2026",
+    "event_ms": 1798671000000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 에콰도르 쿠엔카서 군용기 주택가 추락\n\n· 사고 항공기 충돌로 거대한 화염과 폭발 발생 (Daily Express)\n· 이륙 실패한 소형 군용기가 건물과 콘크리트 벽 들이받아 (The Sun)\n\n출처: Daily Express·Yahoo·The Sun 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "에콰도르"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18217007452372006",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhl3SLxm7eI",
+        "kind": "carousel",
+        "at": 1798674363
+      },
+      "instagram": {
+        "id": "18120609401165823",
+        "permalink": "https://www.instagram.com/reel/Dhl32RfBKPx/",
+        "kind": "reel",
+        "at": 1798674671
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798674698
+      },
+      "tiktok": {
+        "id": "7725249548892851476",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725249548892851476",
+        "kind": "video",
+        "at": 1798674951
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798674961
   }
 ]

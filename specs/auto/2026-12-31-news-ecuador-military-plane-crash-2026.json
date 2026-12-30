@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-31-news-ecuador-military-plane-crash-2026",
+  "topic": "에콰도르 쿠엔카서 군용기 주택가 추락",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 07:50 KST",
+  "source": "Yahoo News·BNO News·Daily Express 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMif0FVX3lxTE55ZzQ3NFA0LTByQm9qT0ZGczhOMnZ4bnFUeF90Z0VqMXVQWm5mLUM0X2g4dEVlZVVJWjNySE44b0dWLXpEc21mQnFhWmU1azNKRXI3YVZ1QkluWEV2N1BUbXM1bnEyQ3JfR1EwVmxGVVowTEM4TFpEdjlSbGl2ZVXSAYQBQVVfeXFMUExjam53V2dfN0pVTkx6SG5yRkdlSDlJaFN2ZnVya1FhRENSY3NaUTEtUk00VVJQUEk5elVDdGF1UkdySXNCdGt0TnNEN0FTb0g0S3cyVTR0WUlpNkc5SXVFRnJvLUtvcm1vVndPVW5aUWt0RU40WGE2UXVxRzRvR3Jjd1dn",
+    "related": [
+      [
+        "Ecuador plane crash LIVE: Huge fireball erupts as aircraft smashes into neighbourhood",
+        "Daily Express"
+      ],
+      [
+        "Military Plane Crashes Into Buildings in Ecuador, Erupts in Flames",
+        "Yahoo"
+      ],
+      [
+        "Terrifying moment military jet shoots off runway, plows into homes in massive explosion",
+        "New York Post"
+      ],
+      [
+        "Horror moment military light aircraft crashes into concrete wall in huge fireball as plane fails to take off",
+        "The Sun"
+      ],
+      [
+        "Small military plane crashes into building in Cuenca, Ecuador",
+        "BNO News"
+      ]
+    ],
+    "event_key": "ecuador_military_plane_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "에콰도르 쿠엔카서\n군용기 [[주택가]] 추락",
+      "sub": "에콰도르에서 군용기가 주택가 건물과 충돌하는 사고가 발생했습니다.",
+      "chips": [],
+      "alt": "에콰도르 쿠엔카서 군용기 주택가 추락",
+      "map": {
+        "lat": -2.8974072,
+        "lon": -79.0041726,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "에콰도르"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "에콰도르\n쿠엔카",
+      "video_only": true,
+      "map": {
+        "lat": -2.8974072,
+        "lon": -79.0041726,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "쿠엔카"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "화재 발생",
+          "d": "사고 항공기가 건물과 충돌하면서 거대한 화염과 폭발이 일어났습니다 (Daily Express)."
+        },
+        {
+          "t": "군용기 사고",
+          "d": "이륙하지 못한 소형 군용기가 콘크리트 벽과 건물을 들이받았습니다 (The Sun)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "에콰도르 군용기 주택가 추락 (Yahoo)",
+        "충돌 후 화재 발생 (Daily Express)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 사상자 규모와 사고 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BNO News",
+        "Daily Express",
+        "New York Post",
+        "The Sun",
+        "Yahoo",
+        "2026.12.31 08:44 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 에콰도르 쿠엔카서 군용기 주택가 추락\n\n· 사고 항공기 충돌로 거대한 화염과 폭발 발생 (Daily Express)\n· 이륙 실패한 소형 군용기가 건물과 콘크리트 벽 들이받아 (The Sun)\n\n출처: Daily Express·Yahoo·The Sun 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "에콰도르 쿠엔카의 주택가에 군용기가 추락하는 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "데일리 익스프레스 등은 이륙하지 못한 항공기가 건물과 충돌하며 큰 화염이 일어났다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사상자 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "에콰도르 주택가에\n추락한 것은?",
+  "broll": [
+    "airplane wreckage smoke",
+    "neighborhood street fire"
+  ],
+  "place_en": "Cuenca, Ecuador"
+}

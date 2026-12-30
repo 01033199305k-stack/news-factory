@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-31-news-ukraine-drone-attack-kursk-dec2026",
+  "topic": "우크라이나 드론 공습으로 러시아 쿠르스크서 18명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 07:09 KST",
+  "source": "Reuters·Yahoo News·ClashReport 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw",
+    "related": [
+      [
+        "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
+        "Reuters"
+      ],
+      [
+        "At Least 15 Killed in Ukrainian Strike on Kursk Region",
+        "The Moscow Times"
+      ],
+      [
+        "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
+        "Yahoo"
+      ],
+      [
+        "Russia Hits Lviv With Kinzhal, Says Kursk Strike Kills 10 Before Truce",
+        "ClashReport"
+      ],
+      [
+        "Ukrainian attack kills 3, injures 11 in Russia’s Kursk region",
+        "EFE - Agencia de noticias"
+      ]
+    ],
+    "event_key": "ukraine_drone_attack_kursk_dec2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "우크라이나 드론 공습으로\n러시아 쿠르스크서 [[18명]] 사망",
+      "sub": "러시아 쿠르스크 지역에 우크라이나의 드론 공격이 발생했습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "18명"
+        }
+      ],
+      "alt": "우크라이나 드론 공습으로 러시아 쿠르스크서 18명 사망",
+      "map": {
+        "lat": 51.7270357,
+        "lon": 36.192248,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "러시아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "러시아\n쿠르스크",
+      "video_only": true,
+      "map": {
+        "lat": 51.7270357,
+        "lon": 36.192248,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "쿠르스크"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "부상자 발생",
+          "d": "러시아 측은 이번 공격으로 40명이 다쳤다고 밝혔습니다 (Yahoo)."
+        },
+        {
+          "t": "주지사 발표",
+          "d": "쿠르스크 지역 주지사가 우크라이나의 공격 사실을 확인했습니다 (Reuters)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 18명 (Reuters)",
+        "부상 40명 (Yahoo)",
+        "우크라이나의 쿠르스크 공격"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 피해 집계 및 추가 사상자"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ClashReport",
+        "EFE - Agencia de noticias",
+        "Reuters",
+        "The Moscow Times",
+        "Yahoo",
+        "2026.12.31 08:44 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 우크라이나 드론 공습으로 러시아 쿠르스크서 18명 사망\n\n· 부상자 40명 발생 (Yahoo)\n· 쿠르스크 지역 주지사가 공격 사실 확인 (Reuters)\n\n출처: Reuters·The Moscow Times·Yahoo 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "우크라이나의 드론 공습으로 러시아 쿠르스크에서 18명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "야후 등은 이번 공격으로 40명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "쿠르스크 지역 주지사가 우크라이나의 공격 사실을 확인했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "러시아 쿠르스크에서\n무슨 일이?",
+  "broll": [
+    "destroyed building smoke",
+    "military drone sky"
+  ],
+  "place_en": "Kursk, Russia"
+}
