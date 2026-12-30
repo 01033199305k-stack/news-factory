@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "fed_interest_rate_hike_2026_dec",
-    "topic": "미 연방준비제도, 기준금리 0.25%p 인상 결정",
-    "slug": "2026-12-10-news-fed-interest-rate-hike-2026-dec",
-    "cluster": "CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR",
-    "badge": "breaking",
-    "at": 1796844111.1494336,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "florida_ice_suv_fatal_crash_2026",
     "topic": "미 플로리다서 ICE 단속 피해 도주하던 SUV 교통사고 사망",
     "slug": "2026-12-10-news-florida-ice-suv-fatal-crash-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1798614470.996705,
     "country": "이라크",
+    "category": "국제"
+  },
+  {
+    "event_key": "north_korea_kim_cuba_strike_missiles_2026",
+    "topic": "김정은, 미 쿠바 공습 비판 \"핵·미사일 확장 계속할 것\"",
+    "slug": "2026-12-30-news-north-korea-kim-cuba-strike-missiles-2026",
+    "cluster": "CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE",
+    "badge": "brief",
+    "at": 1798623653.05443,
+    "country": "북한",
     "category": "국제"
   }
 ]

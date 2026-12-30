@@ -79772,5 +79772,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798614936
+  },
+  {
+    "slug": "2026-12-30-news-north-korea-kim-cuba-strike-missiles-2026",
+    "event_ms": 1798623653054,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[정리] 북한 김정은, 미국의 쿠바 공습을 비난하며 핵무력 확장을 공언했습니다.\n\n· 김 위원장은 자국 보호를 위해 장거리 미사일 배치를 지속하겠다고 밝혔습니다 (AP·NYT).\n· 트럼프 미국 대통령에 대한 좋은 감정을 언급하면서도 공습은 비난했습니다 (로이터·WSJ).\n\n🇰🇷 북한은 무기체계 강화를 지속하겠다는 입장을 내놓았습니다.\n\n여러분은 이번 북한의 무력 증강 선언을 어떻게 보십니까?\n\n출처: AP·로이터·NYT·WSJ·FT 보도 종합",
+    "topic_tag": "세계뉴스",
+    "hashtags": [
+      "세계뉴스",
+      "국제",
+      "북한"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18226305100349096",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhkWrBulo9d",
+        "kind": "carousel",
+        "at": 1798623698
+      },
+      "instagram": {
+        "id": "17989126802900803",
+        "permalink": "https://www.instagram.com/reel/DhkXApBppwm/",
+        "kind": "reel",
+        "at": 1798623936
+      },
+      "youtube": {
+        "skipped": "유튜브는 [속보]만 ([정리]는 스레드·인스타·틱톡)",
+        "at": 1798623947
+      },
+      "tiktok": {
+        "id": "7725031029743881473",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725031029743881473",
+        "kind": "video",
+        "at": 1798624068
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798624078
   }
 ]
