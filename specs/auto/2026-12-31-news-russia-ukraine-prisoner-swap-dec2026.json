@@ -1,0 +1,138 @@
+{
+  "slug": "2026-12-31-news-russia-ukraine-prisoner-swap-dec2026",
+  "topic": "러·우크라 포로 교환 새해 휴전 앞두고 시작",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 04:37 KST",
+  "source": "Al Jazeera·Politico·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMipAFBVV95cUxPZTFTaVRjTU1EOWV4czU5b2padUU2ck9HbnFsaG8xV3VIdVVwdVE4VFVJTHNFaHpuWGhRZFZ3WXVxQnMwNmlhS2FSdV9SdmZxNjVYaGlURVlDa2dHY25DS1k2cWViNExURHpaRjVpbzhSSFFESUljUlFfT0xqWFIyb3U0R1ZDRDlta1NXbmRXWmpob1UxTllFakh0VlBUZDhtZlJRQQ",
+    "related": [
+      [
+        "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+        "Sky News"
+      ],
+      [
+        "Trump speaks with Putin before latest holiday ceasefire in Russia’s war on Ukraine",
+        "Politico"
+      ],
+      [
+        "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
+        "Al Jazeera"
+      ],
+      [
+        "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+        "Reuters"
+      ],
+      [
+        "Ukraine Brings Home 350 POWs, Including Journalist Who Filmed Russia’s Occupation of Kherson",
+        "UNITED24 Media"
+      ]
+    ],
+    "event_key": "russia_ukraine_prisoner_swap_dec2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "러·우크라 [[포로 교환]]\n새해 휴전 앞두고 시작",
+      "sub": "양국이 포로 송환을 시작했다고 외신들이 보도했습니다",
+      "chips": [],
+      "alt": "러·우크라 포로 교환 새해 휴전 앞두고 시작",
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "우크라이나"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "우크라이나\n키이우",
+      "video_only": true,
+      "map": {
+        "lat": 50.4500336,
+        "lon": 30.5241361,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "키이우"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "휴전 앞두고 교환 단행",
+          "d": "양국은 새해 휴전을 앞두고 포로 송환 조치에 나섰다고 스카이뉴스가 전했습니다."
+        },
+        {
+          "t": "우크라 350명 귀환",
+          "d": "우크라이나 측은 언론인 등을 포함해 포로 350명이 돌아왔다고 유나이티드24가 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "러시아·우크라이나 포로 교환 시작"
+      ],
+      "unconfirmed": [
+        "전체 교환 포로 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Politico",
+        "Reuters",
+        "Sky News",
+        "UNITED24 Media",
+        "2026.12.31 06:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 러시아와 우크라이나가 새해 휴전을 앞두고 포로 교환을 시작했습니다.\n\n· 양국은 새해 휴전 발효를 앞두고 포로 송환을 시작했습니다 (스카이뉴스·알자지라)\n· 우크라이나 측은 언론인을 포함해 350명의 포로가 돌아왔다고 밝혔습니다 (유나이티드24)\n\n여러분은 이번 포로 교환이 평화 정착으로 이어질 것으로 보십니까?\n\n출처: 스카이뉴스·알자지라·로이터·유나이티드24 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "러시아와 우크라이나가 포로 교환을 시작했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "스카이뉴스는 새해 휴전을 앞두고 포로 송환이 이뤄졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "유나이티드24는 우크라이나 포로 350명이 귀환했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "전체 포로 교환 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 조치를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "휴전 앞두고\n[[포로 교환]] 시작",
+  "broll": [
+    "military prisoner exchange",
+    "bus highway night"
+  ],
+  "place_en": "Kyiv, Ukraine"
+}
