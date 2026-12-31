@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "world_leaders_passport_data_leak_2026",
-    "topic": "여권 정보 유출 올트먼·왕실 피해",
-    "slug": "2026-12-11-news-world-leaders-passport-data-leak-2026",
-    "cluster": "CBMiiAFBVV95cUxNZWxvdkJzTHJaM3ZUcFVQcGhzVUNGd3hJQVduQnEzUDNpU01xeUhCQ2xBLU5TNkN2UWZaZWdWT0xWZjZHUTA3SEotUWFGX2huUnhVOHg4VDJpWXRxdHJKRXV3aHdpYjk1VEx1aktSNHJXSWlHdG1vNDJCV2I0TElwWGxleVZyNzgt0gGOAUFVX3lxTFBPNkRyZHN4MllUMW9qNXJWb1ZqUl9OVUtwaXdYbU1XanRZX2U0S0lXMk84Q3k2bkRFNnVjNVpHamFDWjJvOUFocGtKNlRqQU5OSHZ6TVVucjcyV3Z6SFFEVmFFZUc0UnoyMElySFVIVGl2dDZDM3ZBTERJdFB1ZXV3OWpmVDlicE1tWUFwTEE",
-    "badge": "breaking",
-    "at": 1796991286.3436472,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "trump_putin_ukraine_holiday_ceasefire_2026",
     "topic": "트럼프, 푸틴과 연휴 휴전 합의 발표",
     "slug": "2026-12-12-news-trump-putin-ukraine-holiday-ceasefire-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798746099.1508248,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "us_flu_outbreak_dec_2026",
+    "topic": "미국 독감 확산 비상 사망자 9,700명 육박",
+    "slug": "2027-01-01-news-us-flu-outbreak-dec-2026",
+    "cluster": "CBMingNBVV95cUxQWjg1c2loYjJGejhleVlUNGRBbmxrdWpPSlV5REJwWDdoS0lUUE1vSk9QOENwY3ltdDFJb0dUb0tIV2FaRWZxV2ttQlZWNmp5b0haMkt3U19KclZZbndmOGpMNnlvLXE2dWJvaHhWUDExVkF4SGUxZmhfc3A0WmxkYWM1YjhLd2c0RjAxU2NhOVR6clQ3VVZqT1d5d1ZmbUlpaFZmUWJvM0dUVEtRNkEwcndMR1ItelFPT2FRdHdoZ2Jqb2Q5bVNMdThGQWlwd0lCOGljMzNvazZsWjNWX2hya1VBY0tJV1RLZFp4X0NobzA2bmRrcWJyRFVyQWloQzQ1b3JaTEUySTNZWnRSQTVkQnRrWXVkQTdoUVJWZjBBeGJkR3VHZGNQUVZrWmtlQkFNRFFpSEw1M2tHclZ4OHhBMUJMY2gtNFdKSDV1UlFpLVpRZERyTHFLSC1BQzdBdU9ZcmdqcjZXeWVLNllKWTF1UjBDX244bnpZWENVUG5XS3dfNHlMalc1Yjl3aWc0ZFZtX1hLbFFOY01fRnlVdEE",
+    "badge": "breaking",
+    "at": 1798747909.500129,
+    "country": "미국",
+    "category": "재난"
   }
 ]

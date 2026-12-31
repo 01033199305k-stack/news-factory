@@ -81324,5 +81324,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798746438
+  },
+  {
+    "slug": "2027-01-01-news-us-flu-outbreak-dec-2026",
+    "event_ms": 1798745125000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 독감 확산 비상 사망자 9,700명 육박\n\n· 미국 34개 주에서 독감 유행이 심각한 상태라고 매체들이 보도했습니다 (Korea Times Chicago)\n· 올겨울 누적 감염자는 1,200만 명으로 집계됐습니다 (Korea Times Chicago)\n\n출처: Korea Times Chicago·미주중앙일보·헤럴드경제 미주판 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18135913231864189",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhoDrZxmzrT",
+        "kind": "carousel",
+        "at": 1798747958
+      },
+      "instagram": {
+        "id": "18115713059621437",
+        "permalink": "https://www.instagram.com/reel/DhoD7GERmQL/",
+        "kind": "reel",
+        "at": 1798748126
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798748136
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798748248
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798748248
   }
 ]

@@ -1,0 +1,139 @@
+{
+  "slug": "2027-01-01-news-us-flu-outbreak-dec-2026",
+  "topic": "미국 독감 확산 비상 사망자 9,700명 육박",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 04:25 KST",
+  "source": "IT조선·Korea Times Chicago·라디오코리아 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMingNBVV95cUxQWjg1c2loYjJGejhleVlUNGRBbmxrdWpPSlV5REJwWDdoS0lUUE1vSk9QOENwY3ltdDFJb0dUb0tIV2FaRWZxV2ttQlZWNmp5b0haMkt3U19KclZZbndmOGpMNnlvLXE2dWJvaHhWUDExVkF4SGUxZmhfc3A0WmxkYWM1YjhLd2c0RjAxU2NhOVR6clQ3VVZqT1d5d1ZmbUlpaFZmUWJvM0dUVEtRNkEwcndMR1ItelFPT2FRdHdoZ2Jqb2Q5bVNMdThGQWlwd0lCOGljMzNvazZsWjNWX2hya1VBY0tJV1RLZFp4X0NobzA2bmRrcWJyRFVyQWloQzQ1b3JaTEUySTNZWnRSQTVkQnRrWXVkQTdoUVJWZjBBeGJkR3VHZGNQUVZrWmtlQkFNRFFpSEw1M2tHclZ4OHhBMUJMY2gtNFdKSDV1UlFpLVpRZERyTHFLSC1BQzdBdU9ZcmdqcjZXeWVLNllKWTF1UjBDX244bnpZWENVUG5XS3dfNHlMalc1Yjl3aWc0ZFZtX1hLbFFOY01fRnlVdEE",
+    "related": [
+      [
+        "미 34개 주 독감 유행 심각…올겨울 1,200만 명 감염·9,700명 사망",
+        "Korea Times Chicago"
+      ],
+      [
+        "독감 사망자 1만명 육박…작년보다 3배 이상",
+        "미주중앙일보"
+      ],
+      [
+        "독감도 코로나도 아닌데 아프다?… 美 뒤덮은 ‘미스터리 바이러스’의 실체",
+        "IT조선"
+      ],
+      [
+        "연말 모임 앞두고 미 전역 ‘4중 바이러스’ 비상 … 독감 감염 1,000만 명 육박",
+        "라디오코리아"
+      ],
+      [
+        "캘리포니아 독감 확산 비상…553명 사망·2만여명 입원",
+        "헤럴드경제 미주판"
+      ]
+    ],
+    "event_key": "us_flu_outbreak_dec_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 독감 확산 비상\n사망자 [[9,700명]] 육박",
+      "sub": "34개 주에서 독감 유행이 심각한 수준으로 번졌습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "9,700명"
+        },
+        {
+          "k": "감염",
+          "v": "1,200만명"
+        }
+      ],
+      "alt": "미국 독감 확산 비상 사망자 9,700명 육박",
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국",
+      "video_only": true,
+      "map": {
+        "lat": 39.7837304,
+        "lon": -100.445882,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "미국"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "34개 주 확산",
+          "d": "미국 34개 주에서 독감 유행이 심각한 상태라고 매체들이 보도했습니다."
+        },
+        {
+          "t": "감염자 규모",
+          "d": "올겨울 누적 감염자는 1,200만 명으로 집계됐습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망자 9,700명 (Korea Times Chicago)",
+        "감염자 1,200만 명 (Korea Times Chicago)"
+      ],
+      "unconfirmed": [
+        "정확한 바이러스 변이 유형 조사 결과"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "IT조선",
+        "Korea Times Chicago",
+        "라디오코리아",
+        "미주중앙일보",
+        "헤럴드경제 미주판",
+        "2027.01.01 05:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 독감 확산 비상 사망자 9,700명 육박\n\n· 미국 34개 주에서 독감 유행이 심각한 상태라고 매체들이 보도했습니다 (Korea Times Chicago)\n· 올겨울 누적 감염자는 1,200만 명으로 집계됐습니다 (Korea Times Chicago)\n\n출처: Korea Times Chicago·미주중앙일보·헤럴드경제 미주판 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 전역에서 독감 유행이 심각해지면서 사망자가 9,700명에 육박했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "Korea Times Chicago는 미 34개 주에서 올겨울 1,200만 명이 감염됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "확산세가 언제 꺾일지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국을 뒤덮은\n[[독감]] 확산 사태",
+  "broll": [
+    "hospital exterior night",
+    "medical center sign"
+  ],
+  "place_en": "United States"
+}
