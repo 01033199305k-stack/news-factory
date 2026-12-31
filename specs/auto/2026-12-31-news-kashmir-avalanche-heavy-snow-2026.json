@@ -1,0 +1,137 @@
+{
+  "slug": "2026-12-31-news-kashmir-avalanche-heavy-snow-2026",
+  "topic": "인도 카슈미르 지역 눈사태로 사상자 속출",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 17:48 KST",
+  "source": "Al Jazeera·BBC·Sky News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiXkFVX3lxTE5MZXZ5VmNzNHczS20wdnNWVUJ5MVpTMDhTemxGOVZOZkU2SFRFWVBNbWk3djF4Q2VRQWMydDhkcWtVb21fZ3MwNUxHMXFlN1JDanFIazlJM2ozdUxXQVE",
+    "related": [
+      [
+        "Dozens feared dead after avalanche buries Kashmir village",
+        "BBC"
+      ],
+      [
+        "At least 60 feared dead in avalanche in Indian Kashmir",
+        "Sky News"
+      ],
+      [
+        "Heaviest snowfall in decades kills at least 25 people in Kashmir",
+        "Al Jazeera"
+      ],
+      [
+        "Extreme snowfall kills at least nine in Kashmir region",
+        "The Guardian"
+      ],
+      [
+        "At least 28 dead as northern India struck by heaviest snowfall in decades",
+        "The Independent"
+      ]
+    ],
+    "event_key": "kashmir_avalanche_heavy_snow_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "인도 카슈미르 지역\n[[눈사태]]로 사상자 속출",
+      "sub": "수십 년 만의 폭설로 대규모 인명 피해 발생",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "매체별 집계 차이 있음"
+        }
+      ],
+      "alt": "인도 카슈미르 지역 눈사태로 사상자 속출",
+      "map": {
+        "lat": 26.2644203,
+        "lon": 71.6027498,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "인도"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "인도\n카슈미르",
+      "video_only": true,
+      "map": {
+        "lat": 26.2644203,
+        "lon": 71.6027498,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카슈미르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "폭설 피해",
+          "d": "수십 년 만의 폭설이 카슈미르 지역을 강타했습니다 (Al Jazeera·The Independent)."
+        },
+        {
+          "t": "눈사태 발생",
+          "d": "마을을 덮친 눈사태로 다수 인명이 매몰됐습니다 (BBC·Sky News)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "인도 카슈미르 지역 눈사태 및 폭설 발생",
+        "수십 년 만의 폭설 기록 (Al Jazeera·The Independent)"
+      ],
+      "unconfirmed": [
+        "정확한 사망·실종자 규모 (매체별 집계 차이 있음)",
+        "한국인 피해 여부",
+        "구조 작업 진행 상황"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "Sky News",
+        "The Guardian",
+        "The Independent",
+        "2026.12.31 18:13 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 인도 카슈미르 지역에서 눈사태와 폭설로 대규모 인명 피해가 발생했습니다.\n\n· 수십 년 만의 폭설이 지역을 강타했습니다 (Al Jazeera·The Independent)\n· 눈사태가 마을을 덮쳐 다수 매몰자가 발생했습니다 (BBC·Sky News)\n\n출처: BBC·Sky News·Al Jazeera·The Guardian·The Independent 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "인도 카슈미르 지역에서 눈사태와 폭설로 대규모 인명 피해가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "스카이뉴스는 눈사태로 적어도 60명이 숨졌을 것으로 우려된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "인도 [[카슈미르]]에서\n일어난 참사는?",
+  "broll": [
+    "heavy snow mountains",
+    "snow avalanche village"
+  ],
+  "place_en": "Kashmir"
+}

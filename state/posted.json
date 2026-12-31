@@ -80741,5 +80741,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798705865
+  },
+  {
+    "slug": "2026-12-31-news-kashmir-avalanche-heavy-snow-2026",
+    "event_ms": 1798706896000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 인도 카슈미르 지역에서 눈사태와 폭설로 대규모 인명 피해가 발생했습니다.\n\n· 수십 년 만의 폭설이 지역을 강타했습니다 (Al Jazeera·The Independent)\n· 눈사태가 마을을 덮쳐 다수 매몰자가 발생했습니다 (BBC·Sky News)\n\n출처: BBC·Sky News·Al Jazeera·The Guardian·The Independent 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "인도"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17920982442488892",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhm4XB5EYZz",
+        "kind": "carousel",
+        "at": 1798708466
+      },
+      "instagram": {
+        "id": "18124213591981188",
+        "permalink": "https://www.instagram.com/reel/Dhm4mtGRdh8/",
+        "kind": "reel",
+        "at": 1798708624
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798708634
+      },
+      "tiktok": {
+        "id": "7725394758373362996",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725394758373362996",
+        "kind": "video",
+        "at": 1798708756
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798708766
   }
 ]

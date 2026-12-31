@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_states_unemployment_system_cyberattack_2026",
-    "topic": "미국 주정부 전산망 마비 실업수당 지급 차질",
-    "slug": "2026-12-11-news-us-states-unemployment-system-cyberattack-2026",
-    "cluster": "CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug",
-    "badge": "breaking",
-    "at": 1796953054.671576,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
     "event_key": "saudi_crown_prince_cancels_g20_2026",
     "topic": "사우디 왕세자 G20 정상회의 불참",
     "slug": "2026-12-11-news-saudi-crown-prince-cancels-g20-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798704939.1786091,
     "country": "튀르키예",
     "category": "사고"
+  },
+  {
+    "event_key": "kashmir_avalanche_heavy_snow_2026",
+    "topic": "인도 카슈미르 지역 눈사태로 사상자 속출",
+    "slug": "2026-12-31-news-kashmir-avalanche-heavy-snow-2026",
+    "cluster": "CBMiXkFVX3lxTE5MZXZ5VmNzNHczS20wdnNWVUJ5MVpTMDhTemxGOVZOZkU2SFRFWVBNbWk3djF4Q2VRQWMydDhkcWtVb21fZ3MwNUxHMXFlN1JDanFIazlJM2ozdUxXQVE",
+    "badge": "breaking",
+    "at": 1798708418.109173,
+    "country": "인도",
+    "category": "재난"
   }
 ]
