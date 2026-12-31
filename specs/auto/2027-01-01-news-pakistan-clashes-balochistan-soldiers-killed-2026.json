@@ -1,0 +1,144 @@
+{
+  "slug": "2027-01-01-news-pakistan-clashes-balochistan-soldiers-killed-2026",
+  "topic": "파키스탄 군 교전 군인 23명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 01:33 KST",
+  "source": "AP News·Reuters·The Hindu 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi4gFBVV95cUxNbVZsN0pXeXF2VGtmODIweHY0YWtuWXJWNFUzU1d3cWN5akNCV1VCRFhhbDlJaUotejU5aFJqVEZRMkFBOTJaRFlhb1dJc3NJZk1tZUM3NGdIN2w0QWFaQ08wMmprQUwxS0FLSHBzdHl3MkMtTW9jYWxtbEhnWnkxSkxBQnBmZ21LUGlkS2tXOEtwY3IwSDRiYUoxQWhvdml3NGZKSzZJU1duODlOQmFIakJNUnlJSXA4VWEwREFSelZNNTA3TDBkTXpFaG9oMXk1M2NfaklfaWRHR0REQ2QxUmh3",
+    "related": [
+      [
+        "45 militants, 23 Pakistani soldiers killed in clashes in Balochistan and Khyber Pakhtunkhwa",
+        "The Times of India"
+      ],
+      [
+        "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+        "The Hindu"
+      ],
+      [
+        "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
+        "Reuters"
+      ],
+      [
+        "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
+        "AP News"
+      ],
+      [
+        "Security forces kill 6 terrorists in separate operations in KP, Balochistan: state media",
+        "Dawn"
+      ]
+    ],
+    "event_key": "pakistan_clashes_balochistan_soldiers_killed_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "파키스탄 군 교전\n[[군인 23명]] 사망",
+      "sub": "발루치스탄 등 2곳 충돌… 무장대원 45명 사망",
+      "chips": [
+        {
+          "k": "군인 사망",
+          "v": "23명"
+        },
+        {
+          "k": "무장대원 사망",
+          "v": "45명"
+        }
+      ],
+      "alt": "파키스탄 군 교전 군인 23명 사망",
+      "map": {
+        "lat": 30.3308401,
+        "lon": 71.247499,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "파키스탄"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "파키스탄\n발루치스탄",
+      "video_only": true,
+      "map": {
+        "lat": 30.3308401,
+        "lon": 71.247499,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "발루치스탄"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "두 지역서 각각 교전",
+          "d": "파키스탄 발루치스탄과 키베르파크툰크화 지역에서 교전이 발생했습니다. (로이터)"
+        },
+        {
+          "t": "무장대원 45명 사망",
+          "d": "작전과 교전 과정에서 무장대원 45명이 사망했습니다. (더힌두)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "파키스탄 군인 23명 사망 (로이터)",
+        "무장대원 45명 사망 (더힌두)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 교전 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Dawn",
+        "Reuters",
+        "The Hindu",
+        "The Times of India",
+        "2027.01.01 04:32 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 파키스탄 교전으로 군인 23명 사망\n\n· 발루치스탄과 키베르파크툰크화 두 지역에서 각각 충돌 발생 (로이터)\n· 군 당국 작전 중 무장대원 45명 사망 (더힌두)\n\n출처: 로이터·AP·타임스오브인디아·더힌두·다운 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "파키스탄 교전으로 군인 23명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "발루치스탄과 키베르파크툰크화 지역에서 충돌이 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "로이터 통신은 작전 과정에서 무장대원 45명도 사망했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 교전 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "[[파키스탄]] 교전\n무슨 일이?",
+  "broll": [
+    "military vehicles desert",
+    "soldier patrol"
+  ],
+  "place_en": "Pakistan"
+}

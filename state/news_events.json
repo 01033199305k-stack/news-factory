@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "seoul_yaksu_station_car_crash_2026",
-    "topic": "서울 약수역 사거리서 승용차 돌진 사고",
-    "slug": "2026-12-11-news-seoul-yaksu-station-car-crash-2026",
-    "cluster": "CBMikAFBVV95cUxOZEtTZ1ZXSWpLVF9ubzBPbEpvWVJtLVg3aXVjeXVRbVkzbUx6QU1nMlFUd1plekJ0cTdhOGtieWZfdXdtcE5hb2VodG5WWXZ5cDRYb1NEZDNuTHdhS0dCR0R3Wl9sa1l3N0RsbTZuNlhtdjNJVmk4YTBLeDFTZExzdWZIWVVVX3lJTWxKVllYelE",
-    "badge": "breaking",
-    "at": 1796983892.9698803,
-    "country": "대한민국",
-    "category": "사고"
-  },
-  {
     "event_key": "ukraine_drone_attack_russia_ust_luga_2026",
     "topic": "러 발트해 항구·화학공장 우크라 드론 공격 받아",
     "slug": "2026-12-11-news-ukraine-drone-attack-russia-ust-luga-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798745090.8588712,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "pakistan_clashes_balochistan_soldiers_killed_2026",
+    "topic": "파키스탄 군 교전 군인 23명 사망",
+    "slug": "2027-01-01-news-pakistan-clashes-balochistan-soldiers-killed-2026",
+    "cluster": "CBMi4gFBVV95cUxNbVZsN0pXeXF2VGtmODIweHY0YWtuWXJWNFUzU1d3cWN5akNCV1VCRFhhbDlJaUotejU5aFJqVEZRMkFBOTJaRFlhb1dJc3NJZk1tZUM3NGdIN2w0QWFaQ08wMmprQUwxS0FLSHBzdHl3MkMtTW9jYWxtbEhnWnkxSkxBQnBmZ21LUGlkS2tXOEtwY3IwSDRiYUoxQWhvdml3NGZKSzZJU1duODlOQmFIakJNUnlJSXA4VWEwREFSelZNNTA3TDBkTXpFaG9oMXk1M2NfaklfaWRHR0REQ2QxUmh3",
+    "badge": "breaking",
+    "at": 1798745586.5242198,
+    "country": "파키스탄",
+    "category": "국제"
   }
 ]

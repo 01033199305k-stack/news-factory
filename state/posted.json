@@ -81222,5 +81222,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798745465
+  },
+  {
+    "slug": "2027-01-01-news-pakistan-clashes-balochistan-soldiers-killed-2026",
+    "event_ms": 1798734780000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 파키스탄 교전으로 군인 23명 사망\n\n· 발루치스탄과 키베르파크툰크화 두 지역에서 각각 충돌 발생 (로이터)\n· 군 당국 작전 중 무장대원 45명 사망 (더힌두)\n\n출처: 로이터·AP·타임스오브인디아·더힌두·다운 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "파키스탄"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18113487358957294",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhn_P7po888",
+        "kind": "carousel",
+        "at": 1798745639
+      },
+      "instagram": {
+        "id": "18615322498070249",
+        "permalink": "https://www.instagram.com/reel/Dhn_i9RyR9z/",
+        "kind": "reel",
+        "at": 1798745844
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1798745854
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798745967
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798745967
   }
 ]
