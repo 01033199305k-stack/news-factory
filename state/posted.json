@@ -80525,5 +80525,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798693593
+  },
+  {
+    "slug": "2026-12-31-news-japan-heavy-snow-cold-wave-2026",
+    "event_ms": 1798687200000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 일본 역대급 폭설과 한파로 홋카이도 교통이 마비됐습니다\n\n· 영하 32도의 역대급 한파가 덮치면서 하늘길과 철길이 마비됐다고 마켓인이 보도했습니다\n· 최강 한파와 폭설로 공항에서 밤을 지새우는 등 교통대란이 발생했습니다\n\n출처: 마켓인·KBS 뉴스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "일본"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18086178917383018",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhmhWkyDprg",
+        "kind": "carousel",
+        "at": 1798696408
+      },
+      "instagram": {
+        "id": "18107308583384164",
+        "permalink": "https://www.instagram.com/reel/DhmhnUyISDi/",
+        "kind": "reel",
+        "at": 1798696586
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798696596
+      },
+      "tiktok": {
+        "id": "7725343027803196678",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725343027803196678",
+        "kind": "video",
+        "at": 1798696718
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798696728
   }
 ]
