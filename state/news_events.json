@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_dow_jones_drop_1000_2026",
-    "topic": "뉴욕증시 다우지수 1000포인트 급락 AI 투자와 금리 우려 겹쳐",
-    "slug": "2026-12-11-news-us-dow-jones-drop-1000-2026",
-    "cluster": "CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR",
-    "badge": "breaking",
-    "at": 1796919022.8749814,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "uk_bans_eritrean_visas_2026",
     "topic": "영국, 에리트레아인 방문 비자 전면 중단",
     "slug": "2026-12-11-news-uk-bans-eritrean-visas-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798674263.8477955,
     "country": "에콰도르",
     "category": "사고"
+  },
+  {
+    "event_key": "sudan_hotel_drone_attack_journalist_killed",
+    "topic": "수단 호텔 드론 공습으로 알자지라 촬영기사 사망",
+    "slug": "2026-12-31-news-sudan-hotel-drone-attack-journalist-killed",
+    "cluster": "CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw",
+    "badge": "breaking",
+    "at": 1798693241.7709646,
+    "country": "수단",
+    "category": "총격·테러"
   }
 ]

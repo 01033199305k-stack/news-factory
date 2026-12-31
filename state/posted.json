@@ -80472,5 +80472,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798685026
+  },
+  {
+    "slug": "2026-12-31-news-sudan-hotel-drone-attack-journalist-killed",
+    "event_ms": 1798683522000,
+    "category": "총격·테러",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 수단 호텔 드론 공습으로 알자지라 촬영기사 사망\n\n· 수단의 한 호텔이 드론 공습을 받았습니다 (BBC)\n· 알자지라 소속 촬영기사가 사망했습니다 (Al Jazeera·BBC)\n\n출처: Al Jazeera·BBC 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "총격테러",
+      "수단"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18104124857424262",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhmbabxlcBd",
+        "kind": "carousel",
+        "at": 1798693294
+      },
+      "instagram": {
+        "id": "18184386622445968",
+        "permalink": "https://www.instagram.com/reel/DhmbqI8AJFm/",
+        "kind": "reel",
+        "at": 1798693451
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1798693461
+      },
+      "tiktok": {
+        "id": "7725329562443287809",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725329562443287809",
+        "kind": "video",
+        "at": 1798693583
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798693593
   }
 ]

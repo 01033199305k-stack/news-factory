@@ -1,0 +1,136 @@
+{
+  "slug": "2026-12-31-news-sudan-hotel-drone-attack-journalist-killed",
+  "topic": "수단 호텔 드론 공습으로 알자지라 촬영기사 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 11:18 KST",
+  "source": "Al Jazeera·BBC·ClashReport 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw",
+    "related": [
+      [
+        "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+        "Al Jazeera"
+      ],
+      [
+        "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+        "BBC"
+      ],
+      [
+        "Africa news today: Sudan drone attack, Nigeria crash toll hits five",
+        "DNE Africa"
+      ],
+      [
+        "Is This Image Genuine Evidence of a Strike on RSF Radar?",
+        "MultiFactCheck"
+      ],
+      [
+        "Sudan Army AKINCI Destroys Another RSF JY-11 Radar Near Ethiopian Border",
+        "ClashReport"
+      ]
+    ],
+    "event_key": "sudan_hotel_drone_attack_journalist_killed"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "수단 호텔 [[드론 공습]]으로\n알자지라 촬영기사 사망",
+      "sub": "수단 호텔을 겨냥한 드론 공습으로 언론인이 숨졌습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        }
+      ],
+      "alt": "수단 호텔 드론 공습으로 알자지라 촬영기사 사망",
+      "map": {
+        "lat": 14.5844444,
+        "lon": 29.4917691,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "수단"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "수단",
+      "video_only": true,
+      "map": {
+        "lat": 14.5844444,
+        "lon": 29.4917691,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "수단"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "호텔 공습",
+          "d": "수단의 한 호텔이 드론 공습을 받았습니다 (BBC)."
+        },
+        {
+          "t": "언론인 피해",
+          "d": "알자지라 소속 촬영기사가 사망했습니다 (Al Jazeera·BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "수단 호텔 드론 공습",
+        "알자지라 촬영기사 사망"
+      ],
+      "unconfirmed": [
+        "공습 주체 및 정확한 배후",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "ClashReport",
+        "DNE Africa",
+        "MultiFactCheck",
+        "2026.12.31 14:00 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 수단 호텔 드론 공습으로 알자지라 촬영기사 사망\n\n· 수단의 한 호텔이 드론 공습을 받았습니다 (BBC)\n· 알자지라 소속 촬영기사가 사망했습니다 (Al Jazeera·BBC)\n\n출처: Al Jazeera·BBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "수단의 한 호텔이 드론 공습을 받아 알자지라 촬영기사가 사망했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신들은 수단 지역의 호텔이 공격받았다고 전했습니다.",
+      "card": "map"
+    },
+    {
+      "text": "구체적인 공습 주체나 정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "수단 호텔에서\n벌어진 [[드론 공습]]",
+  "broll": [
+    "hotel building exterior",
+    "drone sky"
+  ],
+  "place_en": "Sudan"
+}
