@@ -1,0 +1,137 @@
+{
+  "slug": "2027-01-01-news-oil-price-jump-iran-strikes-2026",
+  "topic": "이란 공습 검토 보도에 국제 유가 6% 급등",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 03:39 KST",
+  "source": "Financial Times·Reuters·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE",
+    "related": [
+      [
+        "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes",
+        "WSJ"
+      ],
+      [
+        "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "CNBC"
+      ],
+      [
+        "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+        "The New York Times"
+      ],
+      [
+        "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+        "Financial Times"
+      ],
+      [
+        "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
+        "Reuters"
+      ]
+    ],
+    "event_key": "oil_price_jump_iran_strikes_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이란 공습 검토 보도에\n국제 [[유가 6% 급등]]",
+      "sub": "트럼프의 대이란 공격 검토 소식에 5년 만의 최대 연간 상승세 기록",
+      "chips": [
+        {
+          "k": "유가",
+          "v": "6% 급등"
+        }
+      ],
+      "alt": "이란 공습 검토 보도에 국제 유가 6% 급등",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "유가 상승세",
+          "d": "원유 가격이 6% 오르며 5년 만에 가장 큰 연간 상승폭을 기록했다고 CNBC와 로이터 등이 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "유가 6% 상승 (CNBC·로이터)",
+        "트럼프의 대이란 추가 공습 검토 보도 (WSJ·FT)"
+      ],
+      "unconfirmed": [
+        "미국의 실제 군사 행동 개시 여부",
+        "향후 원유 시장 추가 변동 추이"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNBC",
+        "Financial Times",
+        "Reuters",
+        "The New York Times",
+        "WSJ",
+        "2027.01.01 04:24 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 트럼프의 대이란 추가 공습 검토 보도에 국제 유가가 6% 급등했습니다\n\n· 원유 가격은 5년 만에 가장 큰 연간 상승폭을 기록했습니다 (CNBC·로이터)\n· 뉴욕증시 다우지수도 하락세를 보였습니다 (WSJ)\n\n미국의 추가 대이란 군사 행동 가능성에 대해 여러분은 어떻게 보십니까?\n\n출처: WSJ·CNBC·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "트럼프의 대이란 추가 공습 검토 보도에 국제 유가가 6퍼센트 급등했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC와 로이터 등은 이번 상승으로 원유 가격이 5년 만에 가장 큰 연간 상승폭을 기록했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "실제 군사 행동이 이어질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 상황, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "유가 급등"
+    }
+  ],
+  "hook": "이란 공습 검토에\n[[국제 유가]]가\n치솟은 이유는?",
+  "broll": [
+    "oil tanker sea",
+    "stock exchange screen"
+  ],
+  "place_en": "Washington, USA"
+}
