@@ -1,0 +1,141 @@
+{
+  "slug": "2026-12-31-news-israel-bomb-shelters-iran-tensions-2026",
+  "topic": "이스라엘 두 개 도시 방공호 개방",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 23:04 KST",
+  "source": "Bloomberg·Yahoo News·The Jerusalem Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMibkFVX3lxTE83S0Z4d3Z0ZGhsaVJqS09aQWIyLVJDVS1qdXQwOTVweFVnRG54N29odnFBbWxvUS13aVlKclBQb3hMQVBsT19BczYxWXNYa0JzTXgtNFhtTjBCOWNORzFCcmJvekt3ZHM1QlctOElB",
+    "related": [
+      [
+        "Amid fears of war with Iran: Two Israeli cities open bomb shelters for weekend",
+        "The Jerusalem Post"
+      ],
+      [
+        "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk",
+        "Bloomberg"
+      ],
+      [
+        "Defense minister says no change to civilian guidelines amid speculation about renewed conflict with Iran",
+        "The Times of Israel"
+      ],
+      [
+        "Israel draws up defense plan against potential Iranian chemical weapons threat",
+        "Ynetnews"
+      ],
+      [
+        "Israeli media says leadership on alert as Iran tensions rise",
+        "Yahoo"
+      ]
+    ],
+    "event_key": "israel_bomb_shelters_iran_tensions_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘 두 개 도시\n[[방공호 개방]]",
+      "sub": "이란과의 충돌 우려 속 안보 내각 소집",
+      "chips": [],
+      "alt": "이스라엘 두 개 도시 방공호 개방",
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n텔아비브",
+      "video_only": true,
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "텔아비브"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "방공호 개방",
+          "d": "이란과의 전쟁 우려 속에서 이스라엘의 두 개 도시가 주말을 대비해 방공호를 열었다고 예루살렘 포스트가 보도했습니다."
+        },
+        {
+          "t": "안보 내각 소집",
+          "d": "이스라엘은 새로운 이란의 공격 위험 속에 안보 내각을 소집했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이스라엘 2개 도시 방공호 개방 (예루살렘 포스트)",
+        "안보 내각 소집 (블룸버그)",
+        "이란발 긴장 고조"
+      ],
+      "unconfirmed": [
+        "이란의 실제 군사 행동 여부",
+        "향후 군사적 충돌 가능성"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg",
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "Yahoo",
+        "Ynetnews",
+        "2027.01.01 00:51 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘 두 개 도시 방공호 개방 (예루살렘 포스트)\n\n· 이란과의 전쟁 우려 속에서 이스라엘 2개 도시가 방공호를 열었습니다 (예루살렘 포스트)\n· 이스라엘 안보 내각이 소집되었습니다 (블룸버그)\n\n국제 사회의 긴장이 고조되는 가운데, 이번 사태가 중동 정세에 미칠 영향은 어떻게 보십니까?\n\n출처: 예루살렘 포스트·블룸버그·타임스오브이스라엘·와이넷뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘 두 개 도시가 방공호를 개방했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "예루살렘 포스트 등은 이란과의 전쟁 우려 속에서 주말을 대비해 이 같은 조치가 내려졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이스라엘 안보 내각도 소집됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이란의 구체적인 군사 행동 계획은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 중동 긴장 고조 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "중동 긴장 고조"
+    }
+  ],
+  "hook": "이스라엘이 [[방공호]]를\n연 이유는?",
+  "broll": [
+    "bomb shelter underground",
+    "israel city street"
+  ],
+  "place_en": "Tel Aviv, Israel"
+}

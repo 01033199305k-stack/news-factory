@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "salman_rushdie_attacker_sentencing_2026",
-    "topic": "살만 루슈디 흉기 습격범 추가 징역 10년 선고",
-    "slug": "2026-12-11-news-salman-rushdie-attacker-sentencing-2026",
-    "cluster": "CBMiiwFBVV95cUxPRGJvNlptMlM1Ty1TTFJnOHhUWExOWnRtOTg2OWlSbXBZNHFjRUpPdXF5SDU4SGVjTTRtZWx6QzExWF8tb3lJQ20yX3NhazR1eVl3VEZLcXE4cjl4eVJEamNiN0NBTXJUTm5yYndZdThvaEVWaXRVVDNRVzIxN3Zhdk9qMFl0Q1BTZFNz",
-    "badge": "breaking",
-    "at": 1796959772.2746964,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
-    "event_key": "ukraine_russia_missile_strike_kyiv_dnipro_2026",
-    "topic": "러시아 미사일, 키이우와 드니프로 공습 핵심 기반시설 타격 (가디언·키이우 인디펜던트)",
-    "slug": "2026-12-11-news-ukraine-russia-missile-strike-kyiv-dnipro-2026",
-    "cluster": "CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR",
-    "badge": "breaking",
-    "at": 1796960011.0087159,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "chatgpt_lawsuit_teen_deaths",
     "topic": "미국 유족들, 오픈에이아이 챗GPT 상대로 소송",
     "slug": "2026-12-11-news-chatgpt-lawsuit-teen-deaths",
@@ -2998,5 +2978,25 @@
     "at": 1798729711.924959,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "israel_bomb_shelters_iran_tensions_2026",
+    "topic": "이스라엘 두 개 도시 방공호 개방",
+    "slug": "2026-12-31-news-israel-bomb-shelters-iran-tensions-2026",
+    "cluster": "CBMibkFVX3lxTE83S0Z4d3Z0ZGhsaVJqS09aQWIyLVJDVS1qdXQwOTVweFVnRG54N29odnFBbWxvUS13aVlKclBQb3hMQVBsT19BczYxWXNYa0JzTXgtNFhtTjBCOWNORzFCcmJvekt3ZHM1QlctOElB",
+    "badge": "breaking",
+    "at": 1798732323.2531762,
+    "country": "이스라엘",
+    "category": "국제"
+  },
+  {
+    "event_key": "lebanon_hezbollah_protests_beirut_roads_2026",
+    "topic": "레바논 베이루트서 헤즈볼라 지지자 도로 봉쇄",
+    "slug": "2026-12-31-news-lebanon-hezbollah-protests-beirut-roads-2026",
+    "cluster": "CBMiowFBVV95cUxQdlZ4U25nZXQ0WWgtRXFQNUxoTFI5UzNTZWRqdWs0SEVyVTNrekN5LUU5N1VGUTZfQ3M5eVhHNE5YSmNRWVhibU54bW9tVXpvdTdBcWlfZkUtdm9jbXk2ZHFueWhCbnNhZWxGX1hnc25FaG5VOGhfNGdxRFc5Y0c3cWhIZWhQZU93YkpkU3lDMEFhT0ZiSXF2QkNQbm5UQnhTRzMw0gGoAUFVX3lxTE9rdGtkNWdwRHV3M2hTSzY1V3ZIOGVLNS0weVkxY0NaVE5fcVk3Y1dYTUJJajlRQ3p6czltX3pUUlIxalRKTWMzVkF3UVJoczA5Q2E1TGRqcnZrdUpXTkZCdjREWG1mZ2p6b0tNNEpfNW9rakJkS0tuTXltRDJFakdCRHN4Y0ZCZW1jSTd5UUF0ZDBhRUdCdUROSkt6b01jT0RIWk0weUl6NQ",
+    "badge": "breaking",
+    "at": 1798732347.9267259,
+    "country": "레바논",
+    "category": "기타 사건"
   }
 ]
