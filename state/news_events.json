@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ukraine_drone_attack_russia_ust_luga_2026",
-    "topic": "러 발트해 항구·화학공장 우크라 드론 공격 받아",
-    "slug": "2026-12-11-news-ukraine-drone-attack-russia-ust-luga-2026",
-    "cluster": "CBMiS0FVX3lxTFBPR0s4NGJIckdDamNsaF92b01pbkMxNjBBRjJuMnNIUGJpNlgzS2pLTHRtNWdJOTJaTEFXcV9jbVNPdXhMbmYyN0ZTRQ",
-    "badge": "breaking",
-    "at": 1796990943.4372673,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "world_leaders_passport_data_leak_2026",
     "topic": "여권 정보 유출 올트먼·왕실 피해",
     "slug": "2026-12-11-news-world-leaders-passport-data-leak-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798745586.5242198,
     "country": "파키스탄",
     "category": "국제"
+  },
+  {
+    "event_key": "virginia_cyberattack_state_of_emergency_2026",
+    "topic": "미 버지니아주 비상사태 선포 사이버 공격에 주방위군 투입",
+    "slug": "2027-01-01-news-virginia-cyberattack-state-of-emergency-2026",
+    "cluster": "CBMixAFBVV95cUxNeWEweTlpTnkzUU42bzFKMHlsQjBFUnJNYUFCSVBHYzVadXVONmNJVGd3bHdxcC1XSHpFODl2d1ZnYVRMYzNLbHlzbnZibldYbHhnVWFXc1hYb2RLdzBFQXJxT2FqdUhvdTgzTERmMGJvbll4UkwyQ0VMRWkxUHFoRFZYUW9XS0pQa1ktREZWSm1FSUlrYXFxOF9kekt3b0tKaXFNakJhZGVUVjVqRlFjNmphYlc2bWtxd2xMaEFMalBBd2dq",
+    "badge": "breaking",
+    "at": 1798746099.1508248,
+    "country": "미국",
+    "category": "기타 사건"
   }
 ]

@@ -1,0 +1,149 @@
+{
+  "slug": "2027-01-01-news-virginia-cyberattack-state-of-emergency-2026",
+  "topic": "미 버지니아주 비상사태 선포 사이버 공격에 주방위군 투입",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 03:53 KST",
+  "source": "NBC News·The Washington Post·Barron's 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixAFBVV95cUxNeWEweTlpTnkzUU42bzFKMHlsQjBFUnJNYUFCSVBHYzVadXVONmNJVGd3bHdxcC1XSHpFODl2d1ZnYVRMYzNLbHlzbnZibldYbHhnVWFXc1hYb2RLdzBFQXJxT2FqdUhvdTgzTERmMGJvbll4UkwyQ0VMRWkxUHFoRFZYUW9XS0pQa1ktREZWSm1FSUlrYXFxOF9kekt3b0tKaXFNakJhZGVUVjVqRlFjNmphYlc2bWtxd2xMaEFMalBBd2dq",
+    "related": [
+      [
+        "Virginia declares state of emergency, deploys National Guard over cyberattacks",
+        "The Washington Post"
+      ],
+      [
+        "Virginia governor declares state of emergency over ‘escalating cyber threats’",
+        "NBC News"
+      ],
+      [
+        "Virginia Declares Cybersecurity Emergency as AI-Powered Attacks Mount",
+        "Barron's"
+      ],
+      [
+        "Virginia Gov. Spanberger declares state of emergency over growing cyber threats",
+        "WTVR.com"
+      ],
+      [
+        "VDSS says cyberattack hit multiple state systems, TANF benefits delayed",
+        "WSET"
+      ]
+    ],
+    "event_key": "virginia_cyberattack_state_of_emergency_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미 버지니아주 [[비상사태]] 선포\n사이버 공격에 주방위군 투입",
+      "sub": "사이버 위협 급증에 주정부 시스템 피해 및 주방위군 투입",
+      "chips": [
+        {
+          "k": "대응",
+          "v": "비상사태"
+        },
+        {
+          "k": "동원",
+          "v": "주방위군"
+        }
+      ],
+      "alt": "미 버지니아주 비상사태 선포 사이버 공격에 주방위군 투입",
+      "map": {
+        "lat": 37.5385087,
+        "lon": -77.43428,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n버지니아주",
+      "video_only": true,
+      "map": {
+        "lat": 37.5385087,
+        "lon": -77.43428,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "버지니아주"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "비상사태 공식 선포",
+          "d": "버지니아 주지사가 사이버 위협에 대응해 비상사태를 선포했습니다 (워싱턴포스트·NBC 뉴스)."
+        },
+        {
+          "t": "주방위군 동원 조치",
+          "d": "주정부 시스템을 겨냥한 공격으로 주방위군을 투입했습니다 (워싱턴포스트)."
+        },
+        {
+          "t": "주정부 행정 시스템 타격",
+          "d": "복수 주정부 시스템이 공격을 받아 지원금 지급 등이 지연됐습니다 (WSET)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "버지니아주 비상사태 선포",
+        "주방위군 투입 결정",
+        "주정부 행정 전산망 피해"
+      ],
+      "unconfirmed": [
+        "공격 배후 및 해커 조직",
+        "전산망 완전 복구 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Barron's",
+        "NBC News",
+        "The Washington Post",
+        "WSET",
+        "WTVR.com",
+        "2027.01.01 04:41 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미 버지니아주 비상사태 선포, 사이버 공격에 주방위군을 투입했습니다.\n\n· 버지니아 주지사는 AI 등을 악용한 사이버 위협에 비상사태를 선포했습니다 (워싱턴포스트·배런스).\n· 주정부 전산 시스템 다수가 공격받아 일부 지원금 지급 등 행정이 지연됐습니다 (WSET).\n· 주정부는 주방위군을 배치했습니다 (워싱턴포스트).\n\n출처: 워싱턴포스트·NBC 뉴스·WSET 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 버지니아주가 사이버 공격으로 비상사태를 선포했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "워싱턴포스트는 주정부가 주방위군을 투입했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "주정부 전산망이 타격을 입으면서 지원금 지급 등 행정이 지연됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 해킹 배후는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "미국 [[버지니아]]주에\n비상사태 선포?",
+  "broll": [
+    "server room",
+    "computer screen data"
+  ],
+  "place_en": "Richmond, Virginia, United States"
+}
