@@ -80794,5 +80794,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798708766
+  },
+  {
+    "slug": "2026-12-31-news-iran-scientist-assassinated-tehran-2026",
+    "event_ms": 1798719727000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 이란 테헤란 인근에서 이란 과학자가 암살됐습니다.\n\n· 이란 관영 매체 등은 이번 피살 사건의 배후로 이스라엘을 지목했습니다 (알자지라·타임스오브이스라엘·더힌두·아랍뉴스)\n· 피살된 인물은 이란 화학무기 프로그램 책임자로 알려졌습니다 (타임스오브이스라엘)\n\n중동 정세에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: 알자지라·타임스오브이스라엘·더힌두·팔레스타인크로니클·아랍뉴스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18153516124575022",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhnSvnjofdM",
+        "kind": "carousel",
+        "at": 1798722304
+      },
+      "instagram": {
+        "id": "17950813569365276",
+        "permalink": "https://www.instagram.com/reel/DhnTBg3KGce/",
+        "kind": "reel",
+        "at": 1798722474
+      },
+      "youtube": {
+        "id": "gz7Fxqshq1g",
+        "permalink": "https://youtube.com/shorts/gz7Fxqshq1g",
+        "kind": "shorts",
+        "at": 1798722693
+      },
+      "tiktok": {
+        "id": "7725455197807447317",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725455197807447317",
+        "kind": "video",
+        "at": 1798722825
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798722835
   }
 ]
