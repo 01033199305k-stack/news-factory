@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "microsoft_windows_vulnerability_nemesiis_2026",
-    "topic": "마이크로소프트 윈도우 긴급 보안 패치 배포",
-    "slug": "2026-12-11-news-microsoft-windows-vulnerability-nemesiis-2026",
-    "cluster": "CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ",
-    "badge": "breaking",
-    "at": 1796943630.5171006,
-    "country": "미국",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "don_mclean_singer_songwriter_dies_2026",
     "topic": "'아메리칸 파이' 가수 돈 맥클린 별세",
     "slug": "2026-12-11-news-don-mclean-singer-songwriter-dies-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798696364.2086937,
     "country": "일본",
     "category": "재난"
+  },
+  {
+    "event_key": "us_iran_new_strikes_hormuz_tankers",
+    "topic": "호르무즈 해협 유조선 피격 트럼프, 대규모 대이란 공습 검토",
+    "slug": "2026-12-31-news-us-iran-new-strikes-hormuz-tankers",
+    "cluster": "CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE",
+    "badge": "breaking",
+    "at": 1798697239.296487,
+    "country": "이란",
+    "category": "국제"
   }
 ]

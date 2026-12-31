@@ -1,0 +1,146 @@
+{
+  "slug": "2026-12-31-news-us-iran-new-strikes-hormuz-tankers",
+  "topic": "호르무즈 해협 유조선 피격 트럼프, 대규모 대이란 공습 검토",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 14:57 KST",
+  "source": "Al Jazeera·Axios·Bloomberg.com 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE",
+    "related": [
+      [
+        "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+        "Bloomberg.com"
+      ],
+      [
+        "Trump Weighs New Round of Major Strikes Against Iran",
+        "The New York Times"
+      ],
+      [
+        "Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes",
+        "CNN"
+      ],
+      [
+        "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+        "Al Jazeera"
+      ],
+      [
+        "Trump meets with national security team to weigh fresh strikes on Iran",
+        "Axios"
+      ]
+    ],
+    "event_key": "us_iran_new_strikes_hormuz_tankers"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "호르무즈 해협 유조선 피격\n트럼프, 대규모 대이란 공습 검토",
+      "sub": "국가안보팀 소집해 타격 방안 논의",
+      "chips": [
+        {
+          "k": "유조선",
+          "v": "피격"
+        }
+      ],
+      "alt": "호르무즈 해협 유조선 피격 트럼프, 대규모 대이란 공습 검토",
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n호르무즈 해협",
+      "video_only": true,
+      "map": {
+        "lat": 26.4494061,
+        "lon": 56.2027702,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "호르무즈 해협"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "안보팀 회의",
+          "d": "도널드 트럼프 미국 대통령이 국가안보팀을 소집해 대이란 추가 타격 방안을 논의했습니다 (CNN·Axios)."
+        },
+        {
+          "t": "증시·원유",
+          "d": "이란 관련 보도 여파로 아시아 증시가 하락하고 브렌트유 가격이 급등했습니다 (블룸버그)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "유조선 피격 발생",
+        "미국 대안 검토 회의 소집"
+      ],
+      "unconfirmed": [
+        "미국의 군사 행동 개시 여부",
+        "정확한 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Axios",
+        "Bloomberg.com",
+        "CNN",
+        "The New York Times",
+        "2026.12.31 15:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 호르무즈 해협 유조선 피격… 미국, 대이란 공습 검토\n\n· 트럼프 대통령이 국가안보팀을 소집해 추가 타격 방안을 논의했습니다 (CNN·Axios)\n· 이란 관련 보도 여파로 아시아 증시가 하락하고 브렌트유 가격이 급등했습니다 (블룸버그)\n\n이번 미·이란 갈등 고조가 국제 유가와 경제에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: CNN·Axios·블룸버그·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "호르무즈 해협에서 유조선이 피격되는 사건이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNN 등 외신은 트럼프 미국 대통령이 국가안보팀을 소집해 대이란 추가 타격 방안을 심각하게 검토하고 있다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이 소식의 여파로 아시아 증시가 하락하고 브렌트유 가격이 급등했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "구체적인 군사 행동 개시 여부와 정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 중동 갈등 격화 상황, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "호르무즈 해협에서\n무슨 일이?",
+  "broll": [
+    "oil tanker sea",
+    "stock exchange screen"
+  ],
+  "place_en": "Strait of Hormuz"
+}
