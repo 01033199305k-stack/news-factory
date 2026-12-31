@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "milwaukee_islamic_center_shooting_2026",
-    "topic": "밀워키 이슬람 사원 총격 사건 다수 피해 우려",
-    "slug": "2026-12-12-news-milwaukee-islamic-center-shooting-2026",
-    "cluster": "CBMiiAFBVV95cUxQeXN5N1RhWjkzSzRhV2trcE5aNENWMkZaVThpSFdZdmhYNVdiTHZSU0JkYWRSZVZEaDlRVXBZS1BQZFg0YVctRU1HaW5ITWlLaFFRV1R3SVR3Z1pNb1U5bVlCTzlJOGxBZnM5Z1RFRWJsNVRZQS0xcG93MEZfZDJ1X0trMm56Wml6",
-    "badge": "breaking",
-    "at": 1797023341.7065754,
-    "country": "미국",
-    "category": "총격·테러"
-  },
-  {
-    "event_key": "yemen_taiz_houthis_clashes_airstrikes_2026",
-    "topic": "예멘 타이즈 격전 사망자 100명 달해",
-    "slug": "2026-12-12-news-yemen-taiz-houthis-clashes-airstrikes-2026",
-    "cluster": "CBMiuAFBVV95cUxQWDJGeGxWZlFrY1ljdDRlNm1heUlQVUdVZE05YmI4N0JkOU9lbFdRSGd1X1p1LUU2T2xieDYtalRoR1I2RnVYamp1NkMxSzh6X3hlQ1QwLUFuTWxqSDVzRzZFZGxjQkhhaGRkdzFlV0d1OGtEY3hiUnpJODNlVnhjM29yWU04WlAxOEZtY01uaXFwTzdFMVlLcFhxeDdMNkY0bHk5eDFsZW93eXBYa3Y4aFRnZ09OYXMz0gG-AUFVX3lxTE0yblNXeXZhS18yR3pjT2hMYVdpSURkLUk1VHhWZHk3cGpNQWl6Sk1Uak52dVZJMXhhZnQ5TzJPV0tIRXQyck5CM0dXOUEyWnBKbElRSXVrTGM3QkpFS2pxQ3hnSE53aTBxN0p4TnBwbVUwaWVwMm1EeTdEd090cEFEYmtoaGhGSmVnWmoteklUQndxVkNGb3ZZSUdLd1E1RkI2eXpoMkhQc2l0UDMtQ3FaVFRmZERqN1hxbmE3YUE",
-    "badge": "breaking",
-    "at": 1797030458.0165737,
-    "country": "예멘",
-    "category": "국제"
-  },
-  {
     "event_key": "principal_financial_401k_outage_2026",
     "topic": "미 퇴직연금 먹통 9일째 접속 불가",
     "slug": "2026-12-12-news-principal-financial-401k-outage-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798754798.7865586,
     "country": "미국",
     "category": "국제"
+  },
+  {
+    "event_key": "tel_aviv_protests_violence_2026",
+    "topic": "텔아비브 반정부 시위 체포 100명·부상 74명 발생",
+    "slug": "2027-01-01-news-tel-aviv-protests-violence-2026",
+    "cluster": "CBMikAFBVV95cUxPUUwyNmhwcUt3Mm90cFdna1NoOU95cHRjU3RBbTNBTzhDSUt0cjJFWDVQZjNxdk9QMXIxUDROYUFRaGlsWHJtTFJzYVlfQnFQeXd3RXQ5ancwMUEwNTBMd09qM1Z3ZzZCRERCY1VOYzN0cDhOUXZtUk1wNml2b01tRXM2V2JiVHAzWkM5aFNKNk4",
+    "badge": "breaking",
+    "at": 1798758506.4259303,
+    "country": "이스라엘",
+    "category": "국제"
+  },
+  {
+    "event_key": "apple_ios_vulnerability_hackers_2026",
+    "topic": "아이폰 보안 취약점 비상 해커들 악용 움직임 포착",
+    "slug": "2027-01-01-news-apple-ios-vulnerability-hackers-2026",
+    "cluster": "CBMieEFVX3lxTFBmQUVDRkRQTlctWF9malExbjVUZGF5M05lTGZrR2o2dURxNm9lRnZkdXc2ZUs3akRTMEhSTTFwNXBwY3pGaUdSSUZaX040aV9qQ09SSHJiUlZhcThPUEpjOHEwX0Nyb09OVjlqSm1pUWhTS3lFdXlSRw",
+    "badge": "breaking",
+    "at": 1798758518.3858466,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]

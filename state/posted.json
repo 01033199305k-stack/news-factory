@@ -81428,5 +81428,109 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798755183
+  },
+  {
+    "slug": "2027-01-01-news-tel-aviv-protests-violence-2026",
+    "event_ms": 1798758005000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 텔아비브 반정부 시위, 체포 100명·부상 74명 발생\n\n· 당국은 텔아비브의 반정부 시위 과정에서 100명이 체포되고 74명이 다쳤다고 밝혔습니다 (CBS 뉴스)\n· 아랍계 시민들을 향한 우익 시위대의 공격이 이어지면서 공포 분위기가 조성되고 있습니다 (뉴욕 타임스)\n\n여러분은 이번 시위 사태와 이스라엘의 정치적 갈등을 어떻게 보십니까?\n\n출처: CBS 뉴스·뉴욕 타임스·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이스라엘"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18114598658225218",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhoX6gOjpf1",
+        "kind": "carousel",
+        "at": 1798758568
+      },
+      "instagram": {
+        "id": "18086452013752797",
+        "permalink": "https://www.instagram.com/reel/DhoYWZjFEFv/",
+        "kind": "reel",
+        "at": 1798758825
+      },
+      "youtube": {
+        "id": "LK0gbhzwdAM",
+        "permalink": "https://youtube.com/shorts/LK0gbhzwdAM",
+        "kind": "shorts",
+        "at": 1798758897
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798759020
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798759020
+  },
+  {
+    "slug": "2027-01-01-news-apple-ios-vulnerability-hackers-2026",
+    "event_ms": 1798752600000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 아이폰 보안 취약점 비상, 해커들 악용 움직임 포착\n\n· 전문가들은 수백만 대의 아이폰이 해커들의 공격에 취약할 수 있다고 경고했습니다 (CBS 뉴스)\n· 공격자들이 iOS 취약점을 악용하기 위한 도구를 제작하고 있는 것으로 전해졌습니다 (로이터)\n\n여러분은 스마트폰 보안을 위해 평소 어떤 점을 가장 신경 쓰십니까?\n\n출처: CBS 뉴스·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18237980479333495",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhoX-O_DkO4",
+        "kind": "carousel",
+        "at": 1798758599
+      },
+      "instagram": {
+        "id": "18098643374697951",
+        "permalink": "https://www.instagram.com/reel/DhoYdpNx3ug/",
+        "kind": "reel",
+        "at": 1798758879
+      },
+      "youtube": {
+        "skipped": "유튜브는 한국·주요국 관련 소식만",
+        "at": 1798758907
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798759133
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798759133
   }
 ]

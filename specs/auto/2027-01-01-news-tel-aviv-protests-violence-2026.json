@@ -1,0 +1,144 @@
+{
+  "slug": "2027-01-01-news-tel-aviv-protests-violence-2026",
+  "topic": "텔아비브 반정부 시위 체포 100명·부상 74명 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 08:00 KST",
+  "source": "CBS News·Reuters·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMikAFBVV95cUxPUUwyNmhwcUt3Mm90cFdna1NoOU95cHRjU3RBbTNBTzhDSUt0cjJFWDVQZjNxdk9QMXIxUDROYUFRaGlsWHJtTFJzYVlfQnFQeXd3RXQ5ancwMUEwNTBMd09qM1Z3ZzZCRERCY1VOYzN0cDhOUXZtUk1wNml2b01tRXM2V2JiVHAzWkM5aFNKNk4",
+    "related": [
+      [
+        "Israel News Live Updates: Politics, Diplomacy, Security, and Breaking News",
+        "The Jerusalem Post"
+      ],
+      [
+        "'You Must Die Today': Arab Israelis Refuse to Be Silenced by Right-Wing Violence",
+        "Haaretz"
+      ],
+      [
+        "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes",
+        "Reuters"
+      ],
+      [
+        "100 people arrested, 74 injured in violent anti-government protests in Tel Aviv, authorities say",
+        "CBS News"
+      ],
+      [
+        "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "tel_aviv_protests_violence_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "텔아비브 반정부 시위\n[[체포 100명·부상 74명]] 발생",
+      "sub": "네타냐후 지원 집회 이후 우익 폭력과 아랍계 시민 공격",
+      "chips": [
+        {
+          "k": "체포",
+          "v": "100명"
+        },
+        {
+          "k": "부상",
+          "v": "74명"
+        }
+      ],
+      "alt": "텔아비브 반정부 시위 체포 100명·부상 74명 발생",
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이스라엘"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이스라엘\n텔아비브",
+      "video_only": true,
+      "map": {
+        "lat": 32.0852997,
+        "lon": 34.7818064,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "텔아비브"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "당국 발표",
+          "d": "당국은 텔아비브의 반정부 시위 과정에서 100명이 체포되고 74명이 다쳤다고 밝혔습니다 (CBS 뉴스)"
+        },
+        {
+          "t": "시민 사회",
+          "d": "아랍계 시민들을 향한 우익 시위대의 공격이 이어지면서 공포 분위기가 조성되고 있습니다 (뉴욕 타임스)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "체포 100명 (CBS 뉴스)",
+        "부상 74명 (CBS 뉴스)"
+      ],
+      "unconfirmed": [
+        "시위 격화에 따른 추가 충돌 가능성"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "Haaretz",
+        "Reuters",
+        "The Jerusalem Post",
+        "The New York Times",
+        "2027.01.01 08:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 텔아비브 반정부 시위, 체포 100명·부상 74명 발생\n\n· 당국은 텔아비브의 반정부 시위 과정에서 100명이 체포되고 74명이 다쳤다고 밝혔습니다 (CBS 뉴스)\n· 아랍계 시민들을 향한 우익 시위대의 공격이 이어지면서 공포 분위기가 조성되고 있습니다 (뉴욕 타임스)\n\n여러분은 이번 시위 사태와 이스라엘의 정치적 갈등을 어떻게 보십니까?\n\n출처: CBS 뉴스·뉴욕 타임스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이스라엘 텔아비브에서 반정부 시위로 100명이 체포됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CBS 뉴스는 충돌 과정에서 74명이 부상당했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "우익 시위대의 공격으로 아랍계 주민들이 공포 분위기에 놓였습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 이번 이스라엘의 사태를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "텔아비브 시위에서\n[[무슨 일이]]?",
+  "broll": [
+    "protest street crowd",
+    "police line city"
+  ],
+  "place_en": "Tel Aviv, Israel"
+}
