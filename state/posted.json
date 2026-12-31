@@ -80416,5 +80416,61 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798674961
+  },
+  {
+    "slug": "2026-12-31-usgs-us7000u9hv",
+    "event_ms": 1798683420582,
+    "images": [
+      "01_cover.png",
+      "02_map.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 인도네시아 인근 규모 6.1 지진\n\n한국 시각 12월 31일 11시 17분, 인도네시아 Boyolangu에서 남쪽 145km. 깊이 72km.\n\n• 현지 피해 집계는 아직 없음\n\n출처: USGS us7000u9hv",
+    "topic_tag": "지진",
+    "hashtags": [
+      "지진",
+      "인도네시아",
+      "세계뉴스",
+      "속보",
+      "해외뉴스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_map.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18125657705278721",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhmKrDuJapP",
+        "kind": "carousel",
+        "at": 1798684514
+      },
+      "instagram": {
+        "id": "18135889018842371",
+        "permalink": "https://www.instagram.com/reel/DhmLDADJtv4/",
+        "kind": "reel",
+        "at": 1798684733
+      },
+      "youtube": {
+        "id": "nDD0JgokZwk",
+        "permalink": "https://youtube.com/shorts/nDD0JgokZwk",
+        "kind": "shorts",
+        "at": 1798684884
+      },
+      "tiktok": {
+        "id": "7725292789264649479",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725292789264649479",
+        "kind": "video",
+        "at": 1798685016
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798685026
   }
 ]
