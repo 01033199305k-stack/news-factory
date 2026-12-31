@@ -80849,5 +80849,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798722835
+  },
+  {
+    "slug": "2026-12-31-news-california-atmospheric-river-storm-2026",
+    "event_ms": 1798723560000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 강력한 대기천 폭풍에 캘리포니아 전역이 홍수와 폭설로 몸살을 앓고 있습니다.\n\n· 로스앤젤레스 일대로 위험한 침수 위협이 번지고 있습니다 (웨더채널·CNN)\n· 거센 눈보라로 인해 주요 스키장이 문을 닫았습니다 (CNN)\n· 폭우와 도로 침수로 차량 운행 자제 권고가 내려졌습니다 (ABC7·NYT)\n\n출처: 폭스웨더·CNN·웨더채널·ABC7·뉴욕타임스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17969526792253331",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhng90tFC0G",
+        "kind": "carousel",
+        "at": 1798729759
+      },
+      "instagram": {
+        "id": "18172083025549753",
+        "permalink": "https://www.instagram.com/reel/DhnhRllQzqS/",
+        "kind": "reel",
+        "at": 1798729970
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798729981
+      },
+      "tiktok": {
+        "id": "7725486466930969876",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725486466930969876",
+        "kind": "video",
+        "at": 1798730103
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798730113
   }
 ]
