@@ -81010,5 +81010,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798733182
+  },
+  {
+    "slug": "2027-01-01-news-wall-street-2026-market-close-drop",
+    "event_ms": 1798735801000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 뉴욕증시 다우지수 500포인트 급락하며 2026년 마감\n\n· 마지막 거래 세션에서 다우지수가 500포인트 하락 (CNBC)\n· 유가가 급등하고 미 국채 수익률이 상승 (AP)\n· 월스트리트는 2022년 이후 가장 약한 한 해를 기록 (로이터)\n\n여러분은 내년 글로벌 경제 전망, 어떻게 보십니까?\n출처: CNBC·AP·로이터 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18475011895136451",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhnw6K1lbm0",
+        "kind": "carousel",
+        "at": 1798738118
+      },
+      "instagram": {
+        "id": "18116289533570202",
+        "permalink": "https://www.instagram.com/reel/DhnxR3rHSii/",
+        "kind": "reel",
+        "at": 1798738368
+      },
+      "youtube": {
+        "id": "x-p9lWTkgms",
+        "permalink": "https://youtube.com/shorts/x-p9lWTkgms",
+        "kind": "shorts",
+        "at": 1798738419
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798738551
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798738551
   }
 ]

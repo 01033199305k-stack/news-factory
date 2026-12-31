@@ -1,0 +1,149 @@
+{
+  "slug": "2027-01-01-news-wall-street-2026-market-close-drop",
+  "topic": "뉴욕증시 다우지수 500포인트 급락 혼란스러운 2026년 마감",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 01:50 KST",
+  "source": "AP News·Reuters·CNBC 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw",
+    "related": [
+      [
+        "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+        "CNBC"
+      ],
+      [
+        "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+        "Pittsburgh Post-Gazette"
+      ],
+      [
+        "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+        "AP News"
+      ],
+      [
+        "Wall St set for weakest year since 2022 as AI jitters, rate hikes hurt",
+        "Reuters"
+      ],
+      [
+        "Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",
+        "Investor's Business Daily"
+      ]
+    ],
+    "event_key": "wall_street_2026_market_close_drop"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "뉴욕증시 [[다우지수]] 500포인트 급락\n혼란스러운 2026년 마감",
+      "sub": "S&P 500 연간 상승률 6% 미만으로 축소",
+      "chips": [
+        {
+          "k": "다우지수",
+          "v": "500P 하락"
+        }
+      ],
+      "alt": "뉴욕증시 다우지수 500포인트 급락 혼란스러운 2026년 마감",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "지수 하락",
+          "d": "마지막 거래 세션에서 다우지수가 500포인트 하락했다고 CNBC가 보도했습니다."
+        },
+        {
+          "t": "유가 상승",
+          "d": "한 해를 마무리하며 유가가 급등하고 미 국채 수익률이 상승했다고 AP 통신이 전했습니다."
+        },
+        {
+          "t": "연간 실적",
+          "d": "월스트리트는 2022년 이후 가장 약한 한 해를 기록했다고 로이터가 보도했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "다우지수 500포인트 하락 (CNBC)",
+        "유가 급등 및 국채 수익률 상승 (AP·피츠버그 포스트가제트)"
+      ],
+      "unconfirmed": [
+        "지수 변동 원인",
+        "향후 증시 전망"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNBC",
+        "Investor's Business Daily",
+        "Pittsburgh Post-Gazette",
+        "Reuters",
+        "2027.01.01 02:27 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 뉴욕증시 다우지수 500포인트 급락하며 2026년 마감\n\n· 마지막 거래 세션에서 다우지수가 500포인트 하락 (CNBC)\n· 유가가 급등하고 미 국채 수익률이 상승 (AP)\n· 월스트리트는 2022년 이후 가장 약한 한 해를 기록 (로이터)\n\n여러분은 내년 글로벌 경제 전망, 어떻게 보십니까?\n출처: CNBC·AP·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "뉴욕증시 다우지수가 마지막 거래 세션에서 500포인트 하락했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC는 혼란스러운 2026년을 마무리하며 S&P 500의 연간 상승률이 6% 미만으로 줄었다고 보도했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "AP 통신은 시장이 하락 마감하는 동안 유가가 급등하고 국채 수익률이 상승했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "로이터는 AI 우려와 금리 인상의 여파로 월스트리트가 2022년 이후 가장 약한 한 해를 보냈다고 밝혔습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 내년 글로벌 경제 전망, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "내년 경제 전망은?"
+    }
+  ],
+  "hook": "혼란 속에 마감한\n[[뉴욕증시]]의 성적은?",
+  "broll": [
+    "stock exchange screen",
+    "financial district street"
+  ],
+  "place_en": "New York, USA"
+}
