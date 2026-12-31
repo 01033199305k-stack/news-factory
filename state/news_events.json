@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "don_mclean_singer_songwriter_dies_2026",
-    "topic": "'아메리칸 파이' 가수 돈 맥클린 별세",
-    "slug": "2026-12-11-news-don-mclean-singer-songwriter-dies-2026",
-    "cluster": "CBMif0FVX3lxTE8xdERRT0lQQmFjUF9hd3FieWdyODJ4R2ZxT01RaHB6YXRKc3RXMXJ3MFI0cFNScnVjTmt0RjQyV1NQb1QyZnVNYllsZXhURlQ3S1Y5cmRYX3VEeDlsZ0RXTlRnSVpjb05yeTRHTHVNNE11eEJYZGZ1LXFnMmRPRDA",
-    "badge": "breaking",
-    "at": 1796943641.1301146,
-    "country": "미국",
-    "category": "기타 사건"
-  },
-  {
-    "event_key": "israel_gadi_eisenkot_pm_2026",
-    "topic": "이스라엘 총리 교체 가디 아이젠코트 신임 총리 취임",
-    "slug": "2026-12-11-news-israel-gadi-eisenkot-pm-2026",
-    "cluster": "CBMi0AFBVV95cUxQUnFIT3NOczh5QVRNaURYMUk0U1B1SWVCZGQ4RjFNcGU4cHR1dnl2TnlLT01Ea1RGODlKWWFvV2dyNWE1UkFPQjBhdXdYNXJQdmllalFOSm1yc1lPUWdGWm9rd2tTUk4yZWMzdkFVSEZjWk53N1lDcEpsb0piQnJYSnhPcndCZWJLY0o1dkZOYThaS1h4OUxwMWgwTlZmRmZzTTdaNExDUlZCRmptX3BXUkFOejM3RGwzcTBnVDIwRC12R2l2U0Q4TlBIVEktRnVZ0gHXAUFVX3lxTE1DQzR5VWg3UmNrWVZacUxUb2JpMGIxMW9PZ3hOQ0hzNFBLRGJlSjBzdnZzRzNDWmkyb19RdkM4dnlWc1hwQ19GRko0eVdvYVRxOVIwMVFGVVFESWEtWlpvdkdGNGQxTHpXaEctNnQ2ZTRpZ09mdnNDSkpZcEp5dFduWGh3N2pVYndWdERsUGYtTER0RExzSFpyeGhDWDJWelVuSmk5UzBqbktpcW1QQmd0SU9KOTg2RVMtNm50S1J2VHRnb0xxTjJIS0x6VEhhdmZqbHRyQ1BB",
-    "badge": "breaking",
-    "at": 1796951182.5128233,
-    "country": "이스라엘",
-    "category": "국제"
-  },
-  {
     "event_key": "us_states_unemployment_system_cyberattack_2026",
     "topic": "미국 주정부 전산망 마비 실업수당 지급 차질",
     "slug": "2026-12-11-news-us-states-unemployment-system-cyberattack-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798697239.296487,
     "country": "이란",
     "category": "국제"
+  },
+  {
+    "event_key": "us_copper_tariff_15_percent_2026",
+    "topic": "미국, 정제 구리에 15% 관세 부과",
+    "slug": "2026-12-31-news-us-copper-tariff-15-percent-2026",
+    "cluster": "CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE",
+    "badge": "breaking",
+    "at": 1798704875.513832,
+    "country": "미국",
+    "category": "경제·과학"
+  },
+  {
+    "event_key": "turkey_tour_bus_crash_2026",
+    "topic": "튀르키예 관광버스 추락 23명 사망·25명 부상",
+    "slug": "2026-12-31-news-turkey-tour-bus-crash-2026",
+    "cluster": "CBMiW0FVX3lxTE5zNzFlS2dmd0tGS0NPVEx0QW5tM2t1UjJuNExCRnBBclZTTmdHZUViMmdDcTRTRXBrUUtTbWRDRHBGM0N0MHZ5TGJyMGtBVURZUmRfOHNtNG1rTzQ",
+    "badge": "breaking",
+    "at": 1798704939.1786091,
+    "country": "튀르키예",
+    "category": "사고"
   }
 ]

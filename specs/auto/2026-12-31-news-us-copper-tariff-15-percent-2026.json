@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-31-news-us-copper-tariff-15-percent-2026",
+  "topic": "미국, 정제 구리에 15% 관세 부과",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 16:23 KST",
+  "source": "Bloomberg.com·Financial Times·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE",
+    "related": [
+      [
+        "Trump imposes 15% import duty on refined copper from January 1",
+        "Reuters"
+      ],
+      [
+        "Copper Jumps After U.S. Imposes New Tariff",
+        "WSJ"
+      ],
+      [
+        "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+        "Bloomberg.com"
+      ],
+      [
+        "Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff",
+        "Seeking Alpha"
+      ],
+      [
+        "Copper jumps after Trump imposes new tariff",
+        "Financial Times"
+      ]
+    ],
+    "event_key": "us_copper_tariff_15_percent_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국, 정제 구리에\n[[15% 관세]] 부과",
+      "sub": "1월 1일부터 부과 발표 직후 국제 구리 가격 급등",
+      "chips": [
+        {
+          "k": "관세율",
+          "v": "15%"
+        },
+        {
+          "k": "적용일",
+          "v": "1월 1일"
+        }
+      ],
+      "alt": "미국, 정제 구리에 15% 관세 부과",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "1월 1일부터 적용",
+          "d": "수입산 정제 구리에 15% 관세를 부과한다고 밝혔습니다 (로이터)."
+        },
+        {
+          "t": "원자재 시장 반응",
+          "d": "발표 직후 국제 구리 가격이 급등했습니다 (WSJ·블룸버그)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "정제 구리 15% 관세 부과",
+        "1월 1일 발효"
+      ],
+      "unconfirmed": [
+        "각국 원자재 시장 및 관련 산업 파장"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg.com",
+        "Financial Times",
+        "Reuters",
+        "Seeking Alpha",
+        "WSJ",
+        "2026.12.31 17:14 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국, 수입 정제 구리에 15% 관세 부과 (로이터)\n\n· 1월 1일부터 수입산 정제 구리에 15% 관세가 발효됩니다 (로이터)\n· 관세 부과 발표 직후 국제 시장에서 구리 가격이 급등했습니다 (WSJ·블룸버그)\n\n미국 정부의 이번 관세 부과 조치, 어떻게 생각하십니까?\n\n출처: 로이터·WSJ·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국이 수입산 정제 구리에 15% 관세를 부과하기로 했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이번 조치는 1월 1일부터 적용된다고 로이터 통신이 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "발표 직후 구리 가격이 급등했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "글로벌 산업에 미칠 영향과 구체적 파장은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "미국 정부의 이번 관세 부과 조치, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[구리]] 15% 관세\n1월 1일부터 적용",
+  "broll": [
+    "copper factory",
+    "wall street index"
+  ],
+  "place_en": "Washington D.C., USA"
+}

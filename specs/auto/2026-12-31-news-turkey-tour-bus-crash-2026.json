@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-31-news-turkey-tour-bus-crash-2026",
+  "topic": "튀르키예 관광버스 추락 23명 사망·25명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2026.12.31 15:09 KST",
+  "source": "Al Jazeera·BBC·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5zNzFlS2dmd0tGS0NPVEx0QW5tM2t1UjJuNExCRnBBclZTTmdHZUViMmdDcTRTRXBrUUtTbWRDRHBGM0N0MHZ5TGJyMGtBVURZUmRfOHNtNG1rTzQ",
+    "related": [
+      [
+        "Tour bus crashes in Turkey, killing 23 and injuring 25",
+        "BBC"
+      ],
+      [
+        "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+        "The Guardian"
+      ],
+      [
+        "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+        "Al Jazeera"
+      ],
+      [
+        "23 killed as tour bus skids off icy road and plunges down slope in eastern Turkey",
+        "Ynetnews"
+      ],
+      [
+        "At least 23 people die after bus rolls off icy road in Turkey",
+        "The Independent"
+      ]
+    ],
+    "event_key": "turkey_tour_bus_crash_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "튀르키예 관광버스 추락\n[[23명 사망]]·25명 부상",
+      "sub": "빙판길에 미끄러져 경사면 아래로 구르는 사고 발생",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "23명"
+        },
+        {
+          "k": "부상",
+          "v": "25명"
+        }
+      ],
+      "alt": "튀르키예 관광버스 추락 23명 사망·25명 부상",
+      "map": {
+        "lat": 39.294076,
+        "lon": 35.2316631,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "튀르키예"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "튀르키예\n동부",
+      "video_only": true,
+      "map": {
+        "lat": 39.294076,
+        "lon": 35.2316631,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "동부"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "빙판길 도로서 미끄러짐",
+          "d": "얼어붙은 도로에서 미끄러진 관광버스가 경사면 밑으로 추락했습니다 (Ynet뉴스)."
+        },
+        {
+          "t": "대규모 사상자 발생",
+          "d": "최소 23명이 숨지고 25명이 다쳤습니다 (BBC·알자지라)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "관광버스 추락 사고",
+        "사망 23명 (BBC·가디언)",
+        "부상 25명 (BBC·알자지라)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "구체적인 사고 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "BBC",
+        "The Guardian",
+        "The Independent",
+        "Ynetnews",
+        "2026.12.31 17:15 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 튀르키예서 관광버스 추락 23명 사망 (BBC)\n\n· 튀르키예 동부에서 얼어붙은 도로를 지나던 관광버스가 추락했습니다 (Ynet뉴스)\n· 이 사고로 23명이 숨지고 25명이 다쳤습니다 (BBC·알자지라)\n\n출처: BBC·가디언·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "튀르키예 동부에서 관광버스가 추락해 23명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "BBC는 이번 사고로 23명이 사망하고 25명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "버스는 빙판길에서 미끄러져 경사면 아래로 떨어진 것으로 전해졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 탑승자 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "빙판길 [[관광버스]]\n절벽 추락 참사",
+  "broll": [
+    "bus snow road",
+    "ambulance night"
+  ],
+  "place_en": "Turkey"
+}
