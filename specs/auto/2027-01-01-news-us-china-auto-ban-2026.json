@@ -1,0 +1,150 @@
+{
+  "slug": "2027-01-01-news-us-china-auto-ban-2026",
+  "topic": "미국 정부, 중국산 자동차 15년 금지 법안에 서명했습니다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 05:06 KST",
+  "source": "AP News·Bloomberg·CNN 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA",
+    "related": [
+      [
+        "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+        "AP News"
+      ],
+      [
+        "Trump signs law banning Chinese cars from US for 15 years",
+        "CNN"
+      ],
+      [
+        "Trump signs 15-year ban on Chinese autos",
+        "Fast Company"
+      ],
+      [
+        "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
+        "WSJ"
+      ],
+      [
+        "Trump Signs Chinese Car Ban Bill in Fresh Threat to Trade Ties",
+        "Bloomberg"
+      ]
+    ],
+    "event_key": "us_china_auto_ban_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "미국 정부, 중국산 자동차 [[15년 금지]]\n법안에 서명했습니다",
+      "sub": "미국 완성차 업계에 유리한 조치로 무역 갈등이 고조되고 있습니다.",
+      "chips": [
+        {
+          "k": "금지 기간",
+          "v": "15년"
+        },
+        {
+          "k": "매체",
+          "v": "AP·CNN"
+        }
+      ],
+      "alt": "미국 정부, 중국산 자동차 15년 금지 법안에 서명했습니다",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "법안 서명",
+          "d": "도널드 트럼프 미국 대통령이 중국산 자동차의 미국 내 반입을 최소 15년 동안 금지하는 법안에 서명했다고 AP 통신 등이 보도했습니다."
+        },
+        {
+          "t": "업계 영향",
+          "d": "이번 조치는 미국 완성차 업계에 큰 승리를 안겨주는 동시에 양국 무역 갈등에 새로운 불씨를 지피고 있다고 블룸버그 등이 전했습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "중국산 자동차 15년 수입 금지",
+        "미국 대통령 법안 서명 완료"
+      ],
+      "unconfirmed": [
+        "중국 정부의 구체적 보복 조치 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Bloomberg",
+        "CNN",
+        "Fast Company",
+        "WSJ",
+        "2027.01.01 07:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 미국 정부, 중국산 자동차 15년 금지 법안에 서명했습니다\n\n· 도널드 트럼프 대통령이 중국산 자동차의 미국 내 반입을 최소 15년 동안 금지하는 법안에 서명했습니다 (AP·CNN)\n· 이번 조치는 미국 완성차 업계에 유리하게 작용하며 무역 갈등을 고조시키고 있습니다 (블룸버그·WSJ)\n\n여러분은 이번 미국의 중국산 자동차 수입 금지 조치, 어떻게 보십니까?\n\n출처: AP·CNN·블룸버그·WSJ 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 정부가 중국산 자동차의 미국 내 반입을 금지하는 법안에 서명했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신은 이번 금지 조치가 최소 15년 동안 유지된다고 전했습니다.",
+      "card": "points",
+      "screen": "15년 금지"
+    },
+    {
+      "text": "이번 조치로 미국 완성차 업계가 수혜를 입을 것으로 보입니다.",
+      "card": "points",
+      "screen": "미국 업계 수혜"
+    },
+    {
+      "text": "중국 정부의 구체적인 대응 조치는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 미국의 자동차 수입 제한 조치, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국이 내린\n[[중국산 자동차]] 금지령",
+  "broll": [
+    "car factory line",
+    "trade shipping port"
+  ],
+  "place_en": "Washington, D.C., USA"
+}
