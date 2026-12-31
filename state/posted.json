@@ -81114,5 +81114,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798739009
+  },
+  {
+    "slug": "2027-01-01-news-us-cuba-guantanamo-threat-2026",
+    "event_ms": 1798740120000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국은 하바나가 공격할 경우 관타나모 만을 방어할 준비가 되어 있다고 경고했습니다\n\n· 미국은 하바나가 공격할 경우 관타나모 만을 방어할 준비가 되어 있다고 경고했습니다 (The Independent)\n· CIA는 쿠바의 드론 위협 주장에 대해 의문을 제기했습니다 (The Telegraph)\n\n미국과 쿠바 간의 갈등이 고조되는 가운데, 이번 대치가 미칠 영향에 대해 어떻게 보십니까?\n\n출처: The Independent·The Telegraph 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18391073605232270",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhn8MaQFDdz",
+        "kind": "carousel",
+        "at": 1798744034
+      },
+      "instagram": {
+        "id": "18140343550776354",
+        "permalink": "https://www.instagram.com/reel/Dhn8d3JRD-P/",
+        "kind": "reel",
+        "at": 1798744226
+      },
+      "youtube": {
+        "id": "vk4ySrEJVUM",
+        "permalink": "https://youtube.com/shorts/vk4ySrEJVUM",
+        "kind": "shorts",
+        "at": 1798744241
+      },
+      "tiktok": {
+        "id": "7725547743350983944",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725547743350983944",
+        "kind": "video",
+        "at": 1798744373
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798744383
   }
 ]

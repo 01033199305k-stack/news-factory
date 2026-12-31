@@ -1,0 +1,140 @@
+{
+  "slug": "2027-01-01-news-us-cuba-guantanamo-threat-2026",
+  "topic": "미국, 하바나 공격 시 관타나모 만 방어 경고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 03:02 KST",
+  "source": "BBC·NBC News·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimwFBVV95cUxOSmp4Y2pOZ3lKNno2bm51ODlDdzJtZVFwNUQ0RXlrakF5T1BaaEF4QWZHUmRWSFc5RC0zYk5ucEdwOXZxM0E2UTh0OF96S2F3aUp2RW9oZ3VoWHB4dTZVTk5xN0VCUU9pejg0NU1sbkZaN1dRQTZJQ1M2bWFodG0ya0luZ1pocUZVc2R3dWg4OEstOE5KUHlEc294RQ",
+    "related": [
+      [
+        "US-Cuba strikes latest: Trump warns army ready to defend Guantanamo Bay if Havana attacks",
+        "The Independent"
+      ],
+      [
+        "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "BBC"
+      ],
+      [
+        "A drone Trump presented as a threat has a familiar design to Cuban engineers",
+        "NBC News"
+      ],
+      [
+        "CIA contradicts Trump’s claims over Cuba drone threat",
+        "The Telegraph"
+      ],
+      [
+        "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "The Guardian"
+      ]
+    ],
+    "event_key": "us_cuba_guantanamo_threat_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국, 하바나 공격 시\n[[관타나모 만]] 방어 경고",
+      "sub": "미국과 쿠바 간의 군사적 긴장 고조",
+      "chips": [
+        {
+          "k": "대응",
+          "v": "방어 경고"
+        }
+      ],
+      "alt": "미국, 하바나 공격 시 관타나모 만 방어 경고",
+      "map": {
+        "lat": 19.9185556,
+        "lon": -75.1593258,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n관타나모 만",
+      "video_only": true,
+      "map": {
+        "lat": 19.9185556,
+        "lon": -75.1593258,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "관타나모 만"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미국 정부 경고",
+          "d": "미국은 하바나가 공격할 경우 관타나모 만을 방어할 준비가 되어 있다고 경고했습니다 (The Independent)."
+        },
+        {
+          "t": "정보당국 평가 엇갈림",
+          "d": "미국 CIA는 쿠바의 드론 위협 주장에 대해 의문을 제기했습니다 (The Telegraph)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 정부의 방어 준비 경고",
+        "정보당국과 트럼프 대통령의 주장 엇갈림"
+      ],
+      "unconfirmed": [
+        "실제 군사적 충돌 가능성"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "NBC News",
+        "The Guardian",
+        "The Independent",
+        "The Telegraph",
+        "2027.01.01 04:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국은 하바나가 공격할 경우 관타나모 만을 방어할 준비가 되어 있다고 경고했습니다\n\n· 미국은 하바나가 공격할 경우 관타나모 만을 방어할 준비가 되어 있다고 경고했습니다 (The Independent)\n· CIA는 쿠바의 드론 위협 주장에 대해 의문을 제기했습니다 (The Telegraph)\n\n미국과 쿠바 간의 갈등이 고조되는 가운데, 이번 대치가 미칠 영향에 대해 어떻게 보십니까?\n\n출처: The Independent·The Telegraph 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국은 쿠바가 공격할 경우 관타나모 만을 방어할 준비가 되어 있다고 경고했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "하지만 CIA는 쿠바의 드론 위협 주장에 대해 의문을 제기했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "실제 군사적 충돌로 이어질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 미·쿠바 간의 갈등 고조, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "미·쿠바 갈등"
+    }
+  ],
+  "hook": "미국이 [[관타나모 만]]을\n방어하려는 이유는?",
+  "broll": [
+    "military base fence ocean",
+    "navy ship sea"
+  ],
+  "place_en": "Guantanamo Bay"
+}

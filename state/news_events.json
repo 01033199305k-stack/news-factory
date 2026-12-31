@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "australia_cyberattack_tsunami_2026",
-    "topic": "호주 덮친 사이버 공격에 마트 매대 텅 비어",
-    "slug": "2026-12-11-news-australia-cyberattack-tsunami-2026",
-    "cluster": "CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB",
-    "badge": "breaking",
-    "at": 1796972919.271472,
-    "country": "호주",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "pakistan_balochistan_mine_militants_attack_2026",
     "topic": "파키스탄 광산 습격 외국인 등 8명 숨져",
     "slug": "2026-12-11-news-pakistan-balochistan-mine-militants-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798738652.5573475,
     "country": "프랑스",
     "category": "총격·테러"
+  },
+  {
+    "event_key": "us_cuba_guantanamo_threat_2026",
+    "topic": "미국, 하바나 공격 시 관타나모 만 방어 경고",
+    "slug": "2027-01-01-news-us-cuba-guantanamo-threat-2026",
+    "cluster": "CBMimwFBVV95cUxOSmp4Y2pOZ3lKNno2bm51ODlDdzJtZVFwNUQ0RXlrakF5T1BaaEF4QWZHUmRWSFc5RC0zYk5ucEdwOXZxM0E2UTh0OF96S2F3aUp2RW9oZ3VoWHB4dTZVTk5xN0VCUU9pejg0NU1sbkZaN1dRQTZJQ1M2bWFodG0ya0luZ1pocUZVc2R3dWg4OEstOE5KUHlEc294RQ",
+    "badge": "breaking",
+    "at": 1798743991.1631222,
+    "country": "미국",
+    "category": "국제"
   }
 ]
