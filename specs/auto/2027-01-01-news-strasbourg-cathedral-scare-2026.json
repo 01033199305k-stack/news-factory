@@ -1,0 +1,140 @@
+{
+  "slug": "2027-01-01-news-strasbourg-cathedral-scare-2026",
+  "topic": "프랑스 스트라스부르 대성당서 소동… 2명 체포",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 01:28 KST",
+  "source": "AOL.co.uk·GB News·Il Politico Web 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihgFBVV95cUxNVUNzYW9FbkF4N3pKZ0I2WFBvVU55UWFQUjRQaFNCS21EdTZBejl2a2V2UF9NaWlyTVdtaklMNXNpMlF5azNVSWdNSFktMW5jVHMySF81U1lPUVNKUXpaTFhONFVSYUxaN0tSRjJSY0h5Z3VaN0QxLXp6NGZiV0hzeHEtZWhJQQ",
+    "related": [
+      [
+        "Moment crowd flees in panic after man yells ‘Allahu Akbar’ in packed cathedral in France as bomb squad scrambled",
+        "The Sun"
+      ],
+      [
+        "Churchgoers flee in panic as two men arrested by police after shouting 'Allahu Akbar' inside historic cathedral",
+        "GB News"
+      ],
+      [
+        "France: Two arrested after shouting 'Allah Akbar' in Strasbourg churches",
+        "Israel National News"
+      ],
+      [
+        "Strasbourg Cathedral: Crowd flees church as man 'shouts ‘Allah Akbar''",
+        "AOL.co.uk"
+      ],
+      [
+        "Strasbourg Cathedral scare: man shouting ‘Allahu akbar’ detained on New Year’s Eve",
+        "Il Politico Web"
+      ]
+    ],
+    "event_key": "strasbourg_cathedral_scare_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "프랑스 스트라스부르 대성당서\n[[소동]]… 2명 체포",
+      "sub": "군중이 대피하는 소동이 벌어졌습니다",
+      "chips": [
+        {
+          "k": "체포",
+          "v": "2명"
+        }
+      ],
+      "alt": "프랑스 스트라스부르 대성당서 소동… 2명 체포",
+      "map": {
+        "lat": 48.5818885,
+        "lon": 7.7510521,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "프랑스"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "프랑스\n스트라스부르",
+      "video_only": true,
+      "map": {
+        "lat": 48.5818885,
+        "lon": 7.7510521,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "스트라스부르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "성당 내부 소동",
+          "d": "현장에서는 군중이 대피하는 일이 발생했습니다 (더 선·GB 뉴스)."
+        },
+        {
+          "t": "경찰 대응",
+          "d": "경찰은 2명을 체포하고 폭발물 처리반을 투입했습니다 (더 선·GB 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "체포 2명 (더 선·GB 뉴스)",
+        "폭발물 처리반 투입 (더 선)"
+      ],
+      "unconfirmed": [
+        "정확한 사건 동기 및 배후",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AOL.co.uk",
+        "GB News",
+        "Il Politico Web",
+        "Israel National News",
+        "The Sun",
+        "2027.01.01 02:37 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 프랑스 스트라스부르 대성당에서 소동이 벌어져 2명이 체포됐습니다\n\n· 현장에서는 군중이 대피하는 일이 발생했습니다 (더 선·GB 뉴스)\n· 경찰은 2명을 붙잡고 폭발물 처리반을 투입했습니다 (더 선·GB 뉴스)\n\n출처: 더 선·GB 뉴스·이스라엘 나이셔널 뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "프랑스 스트라스부르 대성당에서 소동이 벌어져 2명이 체포됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "더 선은 군중이 대피하는 일이 발생했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "경찰은 폭발물 처리반을 투입했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "프랑스 [[스트라스부르]] 대성당서\n무슨 일이?",
+  "broll": [
+    "cathedral exterior night",
+    "police car lights"
+  ],
+  "place_en": "Strasbourg Cathedral, France"
+}
