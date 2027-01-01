@@ -82115,5 +82115,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798803074
+  },
+  {
+    "slug": "2027-01-01-news-ukraine-russia-ceasefire-violation-jan2027",
+    "event_ms": 1798802184000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 새해 휴전 중 우크라 6명 사망… 양측 위반 비난\n\n· 우크라이나 측은 휴전 기간 중 러시아의 공격으로 민간인 6명이 숨졌다고 밝혔습니다 (알자지라)\n· 양국은 서로 상대방이 수천 건의 휴전 협정을 위반했다고 주장했습니다 (로이터)\n· 우크라이나 현지에서는 전력 중단 속에 추가 공격 우려가 계속되고 있습니다 (가디언)\n\n출처: 로이터·알자지라·더힌두·가디언 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "우크라이나"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18123209120601878",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhp4Wqbm6SH",
+        "kind": "carousel",
+        "at": 1798809129
+      },
+      "instagram": {
+        "id": "18128454818321050",
+        "permalink": "https://www.instagram.com/reel/Dhp4rN-ArXS/",
+        "kind": "reel",
+        "at": 1798809353
+      },
+      "youtube": {
+        "id": "vviMLSwydec",
+        "permalink": "https://youtube.com/shorts/vviMLSwydec",
+        "kind": "shorts",
+        "at": 1798809432
+      },
+      "tiktok": {
+        "id": "7725827744029822228",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725827744029822228",
+        "kind": "video",
+        "at": 1798809564
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798809574
   }
 ]
