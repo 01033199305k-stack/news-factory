@@ -82331,5 +82331,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798823812
+  },
+  {
+    "slug": "2027-01-02-news-nyc-manhattan-box-truck-explosion-2027",
+    "event_ms": 1798825725000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 뉴욕 맨해튼 도심 거리에서 화물 트럭이 폭발했습니다.\n\n· 맨해튼 이스트빌리지 도로에 있던 차량이 폭발하며 부상자가 발생했습니다 (ABC7·뉴욕타임스)\n· 주변 건물의 구조 안전 점검이 진행되고 있습니다 (6abc)\n· 부상자 수는 3명에서 7명으로 매체별 집계에 차이가 있습니다 (BBC·ABC7)\n· 폭발 원인과 한국인 피해 여부는 아직 확인되지 않았습니다\n\n출처: ABC7·뉴욕타임스·BBC 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "폭발화재",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "17978702964176480",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhqhRxnGn8g",
+        "kind": "carousel",
+        "at": 1798830586
+      },
+      "instagram": {
+        "id": "17922399825505597",
+        "permalink": "https://www.instagram.com/reel/DhqhisSPf0X/",
+        "kind": "reel",
+        "at": 1798830756
+      },
+      "youtube": {
+        "id": "zkilyjaYCKM",
+        "permalink": "https://youtube.com/shorts/zkilyjaYCKM",
+        "kind": "shorts",
+        "at": 1798830876
+      },
+      "tiktok": {
+        "id": "7725919799448063253",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725919799448063253",
+        "kind": "video",
+        "at": 1798831008
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798831018
   }
 ]
