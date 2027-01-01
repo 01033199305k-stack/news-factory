@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "kyiv_car_bomb_ukrainian_general_killed_2026",
-    "topic": "키이우서 차량 폭발 우크라 장군 사망",
-    "slug": "2026-12-12-news-kyiv-car-bomb-ukrainian-general-killed-2026",
-    "cluster": "CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ",
-    "badge": "breaking",
-    "at": 1797091737.3325162,
-    "country": "우크라이나",
-    "category": "국제"
-  },
-  {
     "event_key": "strait_of_hormuz_tanker_explosions_2026",
     "topic": "호르무즈 해협서 유조선 폭발 발생",
     "slug": "2026-12-12-news-strait-of-hormuz-tanker-explosions-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1798779981.6440825,
     "country": "이란",
+    "category": "국제"
+  },
+  {
+    "event_key": "lee_zeldin_un_ambassador",
+    "topic": "트럼프 미국 대통령은 유엔 주재 미국 대사 대행으로 리즈 젤딘을 임명했습니다",
+    "slug": "2027-01-01-news-lee-zeldin-un-ambassador",
+    "cluster": "CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw",
+    "badge": "brief",
+    "at": 1798787229.4020824,
+    "country": "미국",
     "category": "국제"
   }
 ]

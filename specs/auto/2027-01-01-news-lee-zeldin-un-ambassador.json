@@ -1,0 +1,144 @@
+{
+  "slug": "2027-01-01-news-lee-zeldin-un-ambassador",
+  "topic": "트럼프 미국 대통령은 유엔 주재 미국 대사 대행으로 리즈 젤딘을 임명했습니다",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 12:45 KST",
+  "source": "AP News·Axios·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw",
+    "related": [
+      [
+        "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+        "AP News"
+      ],
+      [
+        "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+        "The New York Times"
+      ],
+      [
+        "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
+        "Reuters"
+      ],
+      [
+        "Trump chooses a replacement for Mike Waltz’s US ambassador to UN role",
+        "The Independent"
+      ],
+      [
+        "Trump names Lee Zeldin as new UN ambassador",
+        "Axios"
+      ]
+    ],
+    "event_key": "lee_zeldin_un_ambassador"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "트럼프 미국 대통령은 유엔 주재 미국 대사 대행으로 [[리즈 젤딘]]을 임명했습니다",
+      "sub": "마이크 왈츠의 뒤를 이어 임시로 직무를 수행합니다",
+      "chips": [
+        {
+          "k": "임명",
+          "v": "유엔 대사 대행"
+        }
+      ],
+      "alt": "트럼프 미국 대통령은 유엔 주재 미국 대사 대행으로 리즈 젤딘을 임명했습니다",
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n뉴욕",
+      "video_only": true,
+      "map": {
+        "lat": 40.7127281,
+        "lon": -74.0060152,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "뉴욕"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "교체 배경",
+          "d": "마이크 왈츠의 후임으로 임명됐다고 보도됐습니다"
+        },
+        {
+          "t": "기존 직책",
+          "d": "EPA(환경청) 책임자인 리즈 젤딘이 대행 업무를 맡습니다"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "리즈 젤딘 유엔 대사 대행 임명",
+        "마이크 왈츠 후임"
+      ],
+      "unconfirmed": [
+        "후임 인선 확정 시기"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Axios",
+        "Reuters",
+        "The Independent",
+        "The New York Times",
+        "2027.01.01 16:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 트럼프 미국 대통령이 유엔 주재 미국 대사 대행으로 리즈 젤딘을 임명했습니다\n\n· 마이크 왈츠의 후임으로 임시 직무를 수행합니다 (로이터·AP)\n· EPA 책임자인 리즈 젤딘이 임무를 맡습니다 (뉴욕타임스)\n\n여러분은 미국의 이번 외교라인 인사에 대해 어떻게 보십니까?\n\n출처: 로이터·AP·뉴욕타임스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 정부는 유엔 주재 미국 대사 대행으로 리즈 젤딘을 임명했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 마이크 왈츠의 후임으로 임시 직무를 수행하게 된다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "EPA 책임자인 젤딘이 유엔 대사 대행 업무를 맡습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정식 후임 인선이 언제 이뤄질지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 미국의 이번 유엔 대사 인사에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "외교 인사 평가"
+    }
+  ],
+  "hook": "유엔 미국 대사에\n[[리즈 젤딘]] 임명",
+  "broll": [
+    "united nations headquarters building",
+    "white house exterior"
+  ],
+  "place_en": "New York, USA"
+}
