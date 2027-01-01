@@ -81691,5 +81691,109 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798767967
+  },
+  {
+    "slug": "2027-01-01-news-2027",
+    "event_ms": 1798761780000,
+    "category": "총격·테러",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 익산 원룸에서 외국인 여성 2명이 둔기에 맞아 사상당했습니다.\n\n· 유력 용의자는 숨진 채 발견됐습니다 (연합뉴스)\n· 정확한 범행 경위는 조사 중입니다\n\n출처: 연합뉴스·조선일보·SBS 뉴스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "총격테러",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18114001982371592",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhowTj4F7rl",
+        "kind": "carousel",
+        "at": 1798771367
+      },
+      "instagram": {
+        "id": "17986448916160924",
+        "permalink": "https://www.instagram.com/reel/Dhow2A6BjDz/",
+        "kind": "reel",
+        "at": 1798771667
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (총격·테러)",
+        "at": 1798771713
+      },
+      "tiktok": {
+        "id": "7725665672239369478",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725665672239369478",
+        "kind": "video",
+        "at": 1798771834
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798771844
+  },
+  {
+    "slug": "2027-01-01-news-2027",
+    "event_ms": 1798768020000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 새해 첫날 제주 한림항 어선에서 화재가 발생했습니다.\n\n· 소방당국은 대응 1단계를 발령했습니다 (YTN)\n· 불이 난 어선은 2척으로 파악됐습니다 (연합뉴스)\n· 현장에는 강풍경보가 내려졌습니다 (뉴시스)\n· 인명 피해 여부는 아직 확인되지 않았습니다\n\n출처: YTN·연합뉴스·뉴시스 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "폭발화재",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18102851594115497",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhowZFpFzli",
+        "kind": "carousel",
+        "at": 1798771402
+      },
+      "instagram": {
+        "id": "18157317133561926",
+        "permalink": "https://www.instagram.com/reel/Dhow8XAvRrr/",
+        "kind": "reel",
+        "at": 1798771702
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1798771713
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798771956
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798771956
   }
 ]
