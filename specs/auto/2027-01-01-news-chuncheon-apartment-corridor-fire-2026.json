@@ -1,0 +1,145 @@
+{
+  "slug": "2027-01-01-news-chuncheon-apartment-corridor-fire-2026",
+  "topic": "춘천 아파트 복도서 화재 부상 4명·29명 대피",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 07:38 KST",
+  "source": "KBC광주방송·KBS 뉴스·강원도민일보 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiW0FVX3lxTE5BUDYzZlhwd3d4UmJiVzlXd0k5SFBWUjdMWWU0akhQUWpWbEduZGR3UzVJcU9mUkJhNEs4RG1yWjVWLTQ5cUNGSTBGdENaUGFjeWFLR2dkcXJnaWs",
+    "related": [
+      [
+        "강원도 춘천 한 아파트 복도 화재…4명 부상",
+        "KBS 뉴스"
+      ],
+      [
+        "새해 첫날 춘천 한 아파트 복도서 불…29명 대피·4명 경상",
+        "연합뉴스"
+      ],
+      [
+        "춘천 아파트 화재 4명 연기 흡입⋯새해 첫날 강원 곳곳 사고",
+        "강원일보"
+      ],
+      [
+        "한밤 중 춘천 한 아파트 복도 충전 중이던 전동 휠체어서 불",
+        "강원도민일보"
+      ],
+      [
+        "새해 첫날 아파트서 불...4명 이송·29명 대피",
+        "KBC광주방송"
+      ]
+    ],
+    "event_key": "chuncheon_apartment_corridor_fire_2026"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "춘천 아파트 복도서 화재\n[[부상 4명]]·29명 대피",
+      "sub": "전동 휠체어 충전 중 불이 시작됐습니다",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "4명"
+        },
+        {
+          "k": "대피",
+          "v": "29명"
+        }
+      ],
+      "alt": "춘천 아파트 복도서 화재 부상 4명·29명 대피",
+      "map": {
+        "lat": 37.8810569,
+        "lon": 127.7297641,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n춘천",
+      "video_only": true,
+      "map": {
+        "lat": 37.8810569,
+        "lon": 127.7297641,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "춘천"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "화재 발생 장소",
+          "d": "새해 첫날 강원도 춘천의 한 아파트 복도에서 불이 났습니다 (KBS 뉴스·연합뉴스)."
+        },
+        {
+          "t": "화재 원인",
+          "d": "복도에서 충전 중이던 전동 휠체어에서 불이 시작된 것으로 보도됐습니다 (강원도민일보)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "부상 4명 (KBS 뉴스·연합뉴스)",
+        "대피 29명 (연합뉴스·KBC광주방송)"
+      ],
+      "unconfirmed": [
+        "정확한 재산 피해 규모",
+        "전동 휠체어 발화의 상세 경위"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBC광주방송",
+        "KBS 뉴스",
+        "강원도민일보",
+        "강원일보",
+        "연합뉴스",
+        "2027.01.01 09:40 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 춘천 아파트 복도서 화재 발생해 부상 4명 (KBS 뉴스·연합뉴스)\n\n· 새해 첫날 아파트 복도에서 불이나 29명이 대피했습니다 (연합뉴스·KBC광주방송)\n· 복도에서 충전 중이던 전동 휠체어에서 불이 시작됐습니다 (강원도민일보)\n\n출처: KBS 뉴스·연합뉴스·강원일보·강원도민일보·KBC광주방송 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "새해 첫날 춘천의 한 아파트 복도에서 불이 났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "연합뉴스는 이번 화재로 4명이 다치고 29명이 대피했다고 전했습니다.",
+      "card": "points",
+      "screen": "부상 4명·대피 29명"
+    },
+    {
+      "text": "복도에서 충전 중이던 전동 휠체어에서 불이 시작됐습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 화재 경위는 아직 조사 중입니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "새해 첫날 춘천\n[[아파트 화재]]",
+  "broll": [
+    "apartment building corridor",
+    "fire engine emergency"
+  ],
+  "place_en": "Chuncheon, South Korea"
+}

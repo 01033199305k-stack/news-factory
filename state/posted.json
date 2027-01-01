@@ -81587,5 +81587,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798762382
+  },
+  {
+    "slug": "2027-01-01-news-chuncheon-apartment-corridor-fire-2026",
+    "event_ms": 1798756680000,
+    "category": "폭발·화재",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 춘천 아파트 복도서 화재 발생해 부상 4명 (KBS 뉴스·연합뉴스)\n\n· 새해 첫날 아파트 복도에서 불이나 29명이 대피했습니다 (연합뉴스·KBC광주방송)\n· 복도에서 충전 중이던 전동 휠체어에서 불이 시작됐습니다 (강원도민일보)\n\n출처: KBS 뉴스·연합뉴스·강원일보·강원도민일보·KBC광주방송 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "폭발화재",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18121063718160902",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhoidsCGkVO",
+        "kind": "carousel",
+        "at": 1798764099
+      },
+      "instagram": {
+        "id": "18670758865054309",
+        "permalink": "https://www.instagram.com/reel/Dhoiu1TxCu0/",
+        "kind": "reel",
+        "at": 1798764272
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (폭발·화재)",
+        "at": 1798764282
+      },
+      "tiktok": {
+        "id": "7725633756022770996",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725633756022770996",
+        "kind": "video",
+        "at": 1798764403
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798764413
   }
 ]

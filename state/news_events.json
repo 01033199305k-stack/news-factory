@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_congress_funding_patch_shutdown_avoided_2026",
-    "topic": "미 의회, 3개월 예산안 승인 정부 셔터다운 위기 모면",
-    "slug": "2026-12-12-news-us-congress-funding-patch-shutdown-avoided-2026",
-    "cluster": "CBMimAFBVV95cUxNMkluTnlQOU40MFpxMnNmODVVRFVRR3FhenFBRXNnU2FKOHlac1IwS2dfVElyNG8ydXVKV2FYSW9QekxlMTVYRlhpNXljQ2ItTkZWUjYwZ1o4ZDc2UklNOFpuU2dsY2JpWFFHYkhKUmV3M0QzQ0RkVmxnTkJkNnQ4QmhGOC1kek9JNng2SzdNOFhFMS1jMkJOUg",
-    "badge": "breaking",
-    "at": 1797041433.2070308,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
     "event_key": "canada_foreign_intelligence_agency_creation_2026",
     "topic": "캐나다 최초의 해외 정보기관 창설",
     "slug": "2026-12-12-news-canada-foreign-intelligence-agency-creation-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798761987.3641238,
     "country": "캐나다",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "chuncheon_apartment_corridor_fire_2026",
+    "topic": "춘천 아파트 복도서 화재 부상 4명·29명 대피",
+    "slug": "2027-01-01-news-chuncheon-apartment-corridor-fire-2026",
+    "cluster": "CBMiW0FVX3lxTE5BUDYzZlhwd3d4UmJiVzlXd0k5SFBWUjdMWWU0akhQUWpWbEduZGR3UzVJcU9mUkJhNEs4RG1yWjVWLTQ5cUNGSTBGdENaUGFjeWFLR2dkcXJnaWs",
+    "badge": "breaking",
+    "at": 1798764046.2915697,
+    "country": "대한민국",
+    "category": "폭발·화재"
   }
 ]
