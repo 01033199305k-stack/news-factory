@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "india_modi_visits_canada_reset_2026",
-    "topic": "갈등 빚던 캐나다에 모디 인도 총리 방문",
-    "slug": "2026-12-12-news-india-modi-visits-canada-reset-2026",
-    "cluster": "CBMilAFBVV95cUxNRHJNS0VWQ3NSY1BBYS10NHp2NER2UjVueEVUWTU3dDlZdkNIV0o4T3BKT2hBY0I5UGFYdTBoN1F5cDdCd1VUOXVlTEFqQXVVY3pfLWFXUjdJRkJoTGhCREFocEZjYV9ZdEZabUZPeHpvVHo5dm1QZjdnVWFROWNXQUNLMVlYVmpWWEg1a2VTdXM5a1BY",
-    "badge": "brief",
-    "at": 1797070204.1360953,
-    "country": "캐나다",
-    "category": "국제"
-  },
-  {
     "event_key": "riyadh_houthi_missile_drone_interception_tower_attack_2026",
     "topic": "사우디 리야드 향한 미사일 연합군 요격 발표",
     "slug": "2026-12-12-news-riyadh-houthi-missile-drone-interception-tower-attack-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798771308.1301584,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "los_angeles_altadena_tornado_2027",
+    "topic": "미국 로스앤젤레스 인근에 희귀 토네이도 강타",
+    "slug": "2027-01-01-news-los-angeles-altadena-tornado-2027",
+    "cluster": "CBMiW0FVX3lxTE0xU3MwNFBNLXZVSU9mMG4tNWNHRm9PV3k4bHFOcHdvb2c5dVM5aUV2Z0RteUpMYks0a3VFVVRwdkp1X1l5SXJUV3loc0hxYS1mUmRKeXM1SThCMms",
+    "badge": "breaking",
+    "at": 1798776388.4026253,
+    "country": "미국",
+    "category": "재난"
   }
 ]
