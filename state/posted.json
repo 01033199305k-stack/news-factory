@@ -81846,5 +81846,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798776717
+  },
+  {
+    "slug": "2027-01-01-news-iran-bandar-abbas-explosions-denial",
+    "event_ms": 1798771967000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 이란 남부서 폭발음이 들린 가운데 미국과 이란 모두 공습 사실을 부인했습니다\n\n· 미군 중부사령부는 오늘 밤 이란 내 미군의 공습은 없었다고 밝혔습니다 (The Times of Israel)\n· 이란 당국 또한 반다르아바스 공항 등 남부 지역에 대한 공습 보도를 부인했습니다 (Anadolu Ajansı)\n\n이번 폭발음 소동과 양측의 부인에 대해 여러분은 어떻게 보십니까?\n\n출처: The Times of Israel·The Jerusalem Post·Anadolu Ajansı 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18128308592518134",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhpA2bcDWVT",
+        "kind": "carousel",
+        "at": 1798780032
+      },
+      "instagram": {
+        "id": "18150427837590076",
+        "permalink": "https://www.instagram.com/reel/DhpBMIhh48T/",
+        "kind": "reel",
+        "at": 1798780244
+      },
+      "youtube": {
+        "id": "1_MyIu5Ciz4",
+        "permalink": "https://youtube.com/shorts/1_MyIu5Ciz4",
+        "kind": "shorts",
+        "at": 1798780260
+      },
+      "tiktok": {
+        "id": "7725702419153276161",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725702419153276161",
+        "kind": "video",
+        "at": 1798780391
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798780401
   }
 ]

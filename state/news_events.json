@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "riyadh_houthi_missile_drone_interception_tower_attack_2026",
-    "topic": "사우디 리야드 향한 미사일 연합군 요격 발표",
-    "slug": "2026-12-12-news-riyadh-houthi-missile-drone-interception-tower-attack-2026",
-    "cluster": "CBMizwFBVV95cUxPTGtCazhtNzdLU2oza3djeTNaV3M1VUhlTWFyOTg2RDhpZUtTZ0JxUTlnYjJ0bUszTENpMXBsODEzaG1uanpQQ0hXQUM5ZmR1LTFOVUZpdHZ3X0NQODZ2R1U3QkRtYUFPcG9mVkk2Y1k0dWRkQjVVd1lneGRMVVBFVWFfNDVBMlowYVZTOXNIU1ptRUVPRWIyOEdyYWJaME1oY1B5SDMycS1ob21CdmZvV0tXM0tBVWd1Y2ljc0lRdl9UTDFOclBza0NJd25tb28",
-    "badge": "breaking",
-    "at": 1797077267.7121508,
-    "country": "사우디아라비아",
-    "category": "국제"
-  },
-  {
     "event_key": "kyiv_car_bomb_ukrainian_general_killed_2026",
     "topic": "키이우서 차량 폭발 우크라 장군 사망",
     "slug": "2026-12-12-news-kyiv-car-bomb-ukrainian-general-killed-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798776388.4026253,
     "country": "미국",
     "category": "재난"
+  },
+  {
+    "event_key": "iran_bandar_abbas_explosions_denial",
+    "topic": "이란 남부서 폭발음 청취 미국·이란 공인 당국 공습 부인",
+    "slug": "2027-01-01-news-iran-bandar-abbas-explosions-denial",
+    "cluster": "CBMi6gFBVV95cUxPOWFDZEowejV1VEM2VTRpWnFZa2VVRXpzOENzQ2dsQUtBTkp2U1B1SUJWRnVLNl9nbnFsb2lpaDM3SUVudk1obFE1RFItV09sQ1lJdkgzR19vVVlXVkV0ODBDTWVkUWFBUGNsd3k4ZGtaRG4yNDJNTWJsMWRBXzNvS1RkcTdROS00SlZ2UEU5SUYycTRNUE1WUkwxWGNrQXBHdnJJd2RYeDBxOW1zRHBBSWFoZ1BuVTRCRWoxaUlYWTVGSXhlTjNYaVVuVlR4MnczYkstTHJvWHo5RFNKS2RKNUVXb3daR3lCWkHSAe8BQVVfeXFMTVZ2cnZiY0F2d0Vad3FqYkJ5cTRydHJIdTB3dDNieXVuRDBmV0hVRHNIc2YwN2xGSkwtaXUzbmF4TG1NZDlxaXZ5ZXg4U25xcU5TRy1vZmM2UWtHUFhqM3JrMFM4RmhnVlczWkpyUFJKaTZrUE5pMDM2aW9ydmhTUW80eDFzaDM5ekc5VjMtaWNRVlhKcTF5ajU5cWd3YTdIaUlLRS1naGpqWHN5TmVKVUZZbEloQU5HdDdaOUZ5RHMwOC0tc1U5R2pza01QOEh1YXF2TDZWOW1SODhTblhrdmdPYTliVHM2MDRfb2ZHVk0",
+    "badge": "breaking",
+    "at": 1798779981.6440825,
+    "country": "이란",
+    "category": "국제"
   }
 ]

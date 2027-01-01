@@ -1,0 +1,149 @@
+{
+  "slug": "2027-01-01-news-iran-bandar-abbas-explosions-denial",
+  "topic": "이란 남부서 폭발음 청취 미국·이란 공인 당국 공습 부인",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 11:52 KST",
+  "source": "Hindustan Times·Anadolu Ajansı·The Jerusalem Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMi6gFBVV95cUxPOWFDZEowejV1VEM2VTRpWnFZa2VVRXpzOENzQ2dsQUtBTkp2U1B1SUJWRnVLNl9nbnFsb2lpaDM3SUVudk1obFE1RFItV09sQ1lJdkgzR19vVVlXVkV0ODBDTWVkUWFBUGNsd3k4ZGtaRG4yNDJNTWJsMWRBXzNvS1RkcTdROS00SlZ2UEU5SUYycTRNUE1WUkwxWGNrQXBHdnJJd2RYeDBxOW1zRHBBSWFoZ1BuVTRCRWoxaUlYWTVGSXhlTjNYaVVuVlR4MnczYkstTHJvWHo5RFNKS2RKNUVXb3daR3lCWkHSAe8BQVVfeXFMTVZ2cnZiY0F2d0Vad3FqYkJ5cTRydHJIdTB3dDNieXVuRDBmV0hVRHNIc2YwN2xGSkwtaXUzbmF4TG1NZDlxaXZ5ZXg4U25xcU5TRy1vZmM2UWtHUFhqM3JrMFM4RmhnVlczWkpyUFJKaTZrUE5pMDM2aW9ydmhTUW80eDFzaDM5ekc5VjMtaWNRVlhKcTF5ajU5cWd3YTdIaUlLRS1naGpqWHN5TmVKVUZZbEloQU5HdDdaOUZ5RHMwOC0tc1U5R2pza01QOEh1YXF2TDZWOW1SODhTblhrdmdPYTliVHM2MDRfb2ZHVk0",
+    "related": [
+      [
+        "‘No American strikes in Iran tonight’: US military after blasts reported in Bandar Abbas, Qeshm | World News",
+        "Hindustan Times"
+      ],
+      [
+        "US denies carrying out strikes in Iran amid reported explosions in country’s south",
+        "The Times of Israel"
+      ],
+      [
+        "'No American strikes in Iran tonight,' CENTCOM officials tell 'Post' amid reports of explosions",
+        "The Jerusalem Post"
+      ],
+      [
+        "Iran denies reports of strikes on Bandar Abbas Airport, other areas in south",
+        "Anadolu Ajansı"
+      ],
+      [
+        "Explosions heard in Iran, including Qeshm Island",
+        "Breakingthenews.net"
+      ]
+    ],
+    "event_key": "iran_bandar_abbas_explosions_denial"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이란 남부서 폭발음 청취\n미국·이란 공인 당국 공습 부인",
+      "sub": "반다르아바스 등지서 폭발음이 들렸으나 양측 모두 군사 작전을 부인했습니다.",
+      "chips": [
+        {
+          "k": "지역",
+          "v": "반다르아바스"
+        }
+      ],
+      "alt": "이란 남부서 폭발음 청취 미국·이란 공인 당국 공습 부인",
+      "map": {
+        "lat": 27.1842023,
+        "lon": 56.2892533,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n반다르아바스",
+      "video_only": true,
+      "map": {
+        "lat": 27.1842023,
+        "lon": 56.2892533,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "반다르아바스"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미군 입장",
+          "d": "중부사령부 관계자는 오늘 밤 이란 내 미국 공습은 없었다고 밝혔습니다 (The Times of Israel)"
+        },
+        {
+          "t": "이란 입장",
+          "d": "이란 당국은 반다르아바스 공항 등 남부 지역 공습 보도를 부인했습니다 (Anadolu Ajansı)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이란 남부 폭발음 청취",
+        "미군 중부사령부 공습 부인",
+        "이란 당국 공습 보도 부인"
+      ],
+      "unconfirmed": [
+        "폭발음 발생 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Anadolu Ajansı",
+        "Breakingthenews.net",
+        "Hindustan Times",
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "2027.01.01 14:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이란 남부서 폭발음이 들린 가운데 미국과 이란 모두 공습 사실을 부인했습니다\n\n· 미군 중부사령부는 오늘 밤 이란 내 미군의 공습은 없었다고 밝혔습니다 (The Times of Israel)\n· 이란 당국 또한 반다르아바스 공항 등 남부 지역에 대한 공습 보도를 부인했습니다 (Anadolu Ajansı)\n\n이번 폭발음 소동과 양측의 부인에 대해 여러분은 어떻게 보십니까?\n\n출처: The Times of Israel·The Jerusalem Post·Anadolu Ajansı 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란 남부 지역에서 여러 차례 폭발음이 들렸습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "반다르아바스와 그슈섬 등에서 폭발 소리가 감지됐습니다.",
+      "card": "map"
+    },
+    {
+      "text": "미군 중부사령부는 오늘 밤 이란을 향한 공습은 없었다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이란 당국 역시 남부 지역 공습설을 부인했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 폭발음의 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 상황, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "이란 남부에서\n들린 [[폭발음]]",
+  "broll": [
+    "city night skyline",
+    "night street lights"
+  ],
+  "place_en": "Bandar Abbas, Iran"
+}
