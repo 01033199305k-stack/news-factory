@@ -82278,5 +82278,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798816693
+  },
+  {
+    "slug": "2027-01-01-news-europe-new-year-fireworks-deaths-2027",
+    "event_ms": 1798814278000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 유럽 새해맞이 폭죽 사고로 최소 4명 사망\n\n· 독일 등 유럽 각지에서 새해맞이 폭죽놀이 중 사고가 잇따라 최소 4명이 숨졌습니다 (뉴스1·연합뉴스·경기일보)\n· 독일 베를린에서는 폭죽으로 인한 화재 600건이 발생했습니다 (경기일보)\n\n출처: 연합뉴스·뉴스1·경기일보 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "독일"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18241239730326017",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhqTm--GnuW",
+        "kind": "carousel",
+        "at": 1798823415
+      },
+      "instagram": {
+        "id": "18136300417857812",
+        "permalink": "https://www.instagram.com/reel/DhqT4FyJrbO/",
+        "kind": "reel",
+        "at": 1798823589
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798823599
+      },
+      "tiktok": {
+        "id": "6b37deb14ded4d9c910d7fae",
+        "permalink": "",
+        "kind": "video",
+        "at": 1798823802
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798823812
   }
 ]
