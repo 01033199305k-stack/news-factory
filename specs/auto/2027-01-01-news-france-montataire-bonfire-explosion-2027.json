@@ -1,0 +1,140 @@
+{
+  "slug": "2027-01-01-news-france-montataire-bonfire-explosion-2027",
+  "topic": "새해맞이 파티서 모닥불 폭발 20여명 부상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 16:17 KST",
+  "source": "Yahoo News·AzerNews·Daily Express 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiggFBVV95cUxQZFFGeEtpS0d5eFZrOHIxbk41ZS1mSHFCQ1hKb2p3YjFfMWFFbXBmbmZMUWhMRlpwdTN5R09VT1RyY1hidjhxN3BLQ1FyVktRZTUyYkEwTmV5SjZDVVVLY05ITjNqSXh6YzdNMHlqcmN4ZW1WSHdLckQ5TWtmTHdaYUln",
+    "related": [
+      [
+        "At least 20 injured after bonfire explodes at New Year’s Eve party as massive blast shatters windows",
+        "The Sun"
+      ],
+      [
+        "Horror New Year's Eve explosion in Montataire leaves 20 injured as person left 'on fire'",
+        "Daily Express"
+      ],
+      [
+        "Around 20 injured in New Year's Eve fireworks blast in France",
+        "Yahoo"
+      ],
+      [
+        "France New Year bonfire blast injures 23: authorities",
+        "The Local France"
+      ],
+      [
+        "New Year's bonfire explosion injures around 20 people in France",
+        "AzerNews"
+      ]
+    ],
+    "event_key": "france_montataire_bonfire_explosion_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "새해맞이 파티서\n[[모닥불 폭발]] 20여명 부상",
+      "sub": "프랑스 몽타테르 파티 현장서 유리창 깨지는 폭발",
+      "chips": [
+        {
+          "k": "사상",
+          "v": "부상 20여명"
+        }
+      ],
+      "alt": "새해맞이 파티서 모닥불 폭발 20여명 부상",
+      "map": {
+        "lat": 49.2561311,
+        "lon": 2.4342569,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "프랑스"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "프랑스\n몽타테르",
+      "video_only": true,
+      "map": {
+        "lat": 49.2561311,
+        "lon": 2.4342569,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "몽타테르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "파티 현장서 폭발",
+          "d": "새해맞이 파티 모닥불에서 대형 폭발이 발생해 창문이 깨지고 약 20명이 다쳤습니다 (더선·야후)."
+        },
+        {
+          "t": "부상자 수 집계",
+          "d": "외신들은 약 20명, 현지 당국은 23명이 다쳤다고 전했습니다 (더로컬·익스프레스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "프랑스 몽타테르 새해맞이 파티 모닥불 폭발",
+        "최소 20명~23명 부상 (더선·더로컬)"
+      ],
+      "unconfirmed": [
+        "모닥불 폭발의 구체적인 원인",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AzerNews",
+        "Daily Express",
+        "The Local France",
+        "The Sun",
+        "Yahoo",
+        "2027.01.01 19:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 프랑스 새해맞이 파티서 모닥불이 폭발해 20여 명이 다쳤습니다.\n\n· 프랑스 몽타테르 새해맞이 파티에서 모닥불이 폭발해 창문이 깨지는 등 피해가 났습니다 (더선·익스프레스).\n· 외신은 약 20명, 현지 당국은 23명이 다쳤다고 밝혔습니다 (더선·더로컬).\n· 폭발이 발생한 정확한 원인은 아직 확인되지 않았습니다.\n\n출처: 더선·데일리 익스프레스·더로컬 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "프랑스의 새해맞이 파티 현장에서 대형 폭발이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "폭발은 프랑스 몽타테르의 신년 파티 모닥불에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "현지 당국과 외신은 폭발로 최소 20명에서 23명이 다쳤다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "모닥불이 갑자기 폭발한 원인은 아직 밝혀지지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "새해 파티 중\n[[모닥불]]이 쾅?",
+  "broll": [
+    "bonfire night",
+    "ambulance night"
+  ],
+  "place_en": "Montataire, France"
+}

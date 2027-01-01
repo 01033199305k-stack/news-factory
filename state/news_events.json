@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "saudi_strike_yemen_saada_prison_2026",
-    "topic": "예멘 교도소 사우디 공습 최소 41명 사망",
-    "slug": "2026-12-13-news-saudi-strike-yemen-saada-prison-2026",
-    "cluster": "CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg",
-    "badge": "breaking",
-    "at": 1797095320.8223853,
-    "country": "예멘",
-    "category": "국제"
-  },
-  {
     "event_key": "belgium_government_collapses_pm_resigns_2026",
     "topic": "벨기에 정부 붕괴 드베버 총리 사임",
     "slug": "2026-12-13-news-belgium-government-collapses-pm-resigns-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798793353.5863423,
     "country": "대한민국",
     "category": "사고"
+  },
+  {
+    "event_key": "france_montataire_bonfire_explosion_2027",
+    "topic": "새해맞이 파티서 모닥불 폭발 20여명 부상",
+    "slug": "2027-01-01-news-france-montataire-bonfire-explosion-2027",
+    "cluster": "CBMiggFBVV95cUxQZFFGeEtpS0d5eFZrOHIxbk41ZS1mSHFCQ1hKb2p3YjFfMWFFbXBmbmZMUWhMRlpwdTN5R09VT1RyY1hidjhxN3BLQ1FyVktRZTUyYkEwTmV5SjZDVVVLY05ITjNqSXh6YzdNMHlqcmN4ZW1WSHdLckQ5TWtmTHdaYUln",
+    "badge": "breaking",
+    "at": 1798798060.1133957,
+    "country": "프랑스",
+    "category": "폭발·화재"
   }
 ]
