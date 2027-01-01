@@ -81640,5 +81640,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798764413
+  },
+  {
+    "slug": "2027-01-01-news-south-korea-new-year-cold-wave-snow-2027",
+    "event_ms": 1798762020000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 새해 첫날 서울 영하 14도 강추위…서해안·제주 폭설\n\n· 새해 첫날 전남광주 지역에 폭설과 한파로 교통 차질 및 해맞이 행사 취소 (연합뉴스)\n· 서울시는 최대 5센티미터의 눈 예보에 따라 비상근무 돌입 (서울경제)\n\n출처: 한겨레·매일경제·연합뉴스·KBS 뉴스·서울경제 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "재난",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18101285150678758",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhopFbYkfOp",
+        "kind": "carousel",
+        "at": 1798767584
+      },
+      "instagram": {
+        "id": "17921659359584968",
+        "permalink": "https://www.instagram.com/reel/DhopfHSp1j5/",
+        "kind": "reel",
+        "at": 1798767844
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798767854
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798767967
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798767967
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "canada_foreign_intelligence_agency_creation_2026",
-    "topic": "캐나다 최초의 해외 정보기관 창설",
-    "slug": "2026-12-12-news-canada-foreign-intelligence-agency-creation-2026",
-    "cluster": "CBMiW0FVX3lxTE5iTnkwMkVZaC1EazcyLUVBLURhRU1hS0twZWhXTEtDYzM3Y3JPb2tNSDhCczk4ZkZRWkRRUkxjT1RKbXgydnFJN253UHJkVGlDZ1lOT3FFc3pfTW8",
-    "badge": "brief",
-    "at": 1797052082.4586232,
-    "country": "캐나다",
-    "category": "국제"
-  },
-  {
     "event_key": "serbia_explosives_factory_explosion_2026",
     "topic": "세르비아 폭발물 공장서 대형 폭발 사고 발생",
     "slug": "2026-12-12-news-serbia-explosives-factory-explosion-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798764046.2915697,
     "country": "대한민국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "south_korea_new_year_cold_wave_snow_2027",
+    "topic": "새해 첫날 서울 영하 14도 강추위… 서해안·제주 폭설",
+    "slug": "2027-01-01-news-south-korea-new-year-cold-wave-snow-2027",
+    "cluster": "CBMickFVX3lxTE5KUUFEUzhsU2V1RUtmMU13S2U2aDBPckh1cjJUdzlTby1OMTVoRGd0N19mbW5OcXdiRlplUGxBc2Nmak5aR1JuTXNmazhZa2RkN0Z2NE1oZWtWZ3JPeTBoaDAxUnYxVHdsZWc1OXl1VnhEdw",
+    "badge": "breaking",
+    "at": 1798767523.5729756,
+    "country": "대한민국",
+    "category": "재난"
   }
 ]
