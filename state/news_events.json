@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "strait_of_hormuz_tanker_explosions_2026",
-    "topic": "호르무즈 해협서 유조선 폭발 발생",
-    "slug": "2026-12-12-news-strait-of-hormuz-tanker-explosions-2026",
-    "cluster": "CBMihAFBVV95cUxOY0JBY1dpaHVhRFk3LXUtYVZqM3Y4Q244RVBjNWotUEJGZ2pQSDhxd1hIclEyRVpLQ2JfbmJQbFQzS0JHbFhld1N1b3RFam9oWFNOUXlmajNRa0plWTB2S3d0SzdEdnNtbDhuUlRJblEyODNYLWZtS0g5U3ZyT1ljNjJXQVg",
-    "badge": "breaking",
-    "at": 1797091761.9244182,
-    "country": "이란",
-    "category": "국제"
-  },
-  {
     "event_key": "saudi_strike_yemen_saada_prison_2026",
     "topic": "예멘 교도소 사우디 공습 최소 41명 사망",
     "slug": "2026-12-13-news-saudi-strike-yemen-saada-prison-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798787229.4020824,
     "country": "미국",
     "category": "국제"
+  },
+  {
+    "event_key": "goyang_hot_water_pipe_burst_2027",
+    "topic": "고양시 온수관 파열 1600세대 난방 중단",
+    "slug": "2027-01-01-news-goyang-hot-water-pipe-burst-2027",
+    "cluster": "CBMieEFVX3lxTE4xeWxmTzZmRzA4MnVJVXJMcmpZVlFwcnZRY0VZaEF1dks3bktEM1lLak53ZG1tbmcwd2dUMlpYVHZESENDdFhyZ202anZjNllGZXNGcWVuZzAwYTdoNEYtcmJWQzctQVd5VVNzZ0hFSllqUWdFY1FGStIBeEFVX3lxTFBJLVQtcEpmdHF2ZDhiUEQzYUFuZkZ1LU0xUjZjNEVuQzdmZmVLVGxxTjJja2lxVjJ5WGRlUkU4SUNNS2Q0UVZTUDFMOGktR2RuSWFxTHkwNjhldjVudXZ4ZGYyQThHTDFaR2NodFRRZnA5UkduVS1MRg",
+    "badge": "breaking",
+    "at": 1798793353.5863423,
+    "country": "대한민국",
+    "category": "사고"
   }
 ]

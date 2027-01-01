@@ -81954,5 +81954,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798787568
+  },
+  {
+    "slug": "2027-01-01-news-goyang-hot-water-pipe-burst-2027",
+    "event_ms": 1798788086000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 경기 고양시서 온수관 파열로 1,600여 세대 난방이 중단됐습니다.\n\n· 고양시 행신동 온수관 밸브 파열로 온수와 난방 공급 차질 (MBC·SBS)\n· 강추위 속 1,600여 세대 주민들이 난방 중단으로 불편 겪어 (KBS·YTN)\n· 복구 완료 시점은 아직 전해지지 않았습니다\n\n출처: MBC·SBS·KBS·YTN 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18132571906918162",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhpaWeskVfA",
+        "kind": "carousel",
+        "at": 1798793411
+      },
+      "instagram": {
+        "id": "18084159527441799",
+        "permalink": "https://www.instagram.com/reel/DhpaszFImxS/",
+        "kind": "reel",
+        "at": 1798793604
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798793615
+      },
+      "tiktok": {
+        "id": "7725759723856760084",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725759723856760084",
+        "kind": "video",
+        "at": 1798793736
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798793746
   }
 ]

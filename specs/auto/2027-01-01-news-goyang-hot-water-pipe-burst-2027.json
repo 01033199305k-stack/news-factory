@@ -1,0 +1,143 @@
+{
+  "slug": "2027-01-01-news-goyang-hot-water-pipe-burst-2027",
+  "topic": "고양시 온수관 파열 1600세대 난방 중단",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 16:21 KST",
+  "source": "KBS 뉴스·MBC 뉴스·SBS 뉴스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMieEFVX3lxTE4xeWxmTzZmRzA4MnVJVXJMcmpZVlFwcnZRY0VZaEF1dks3bktEM1lLak53ZG1tbmcwd2dUMlpYVHZESENDdFhyZ202anZjNllGZXNGcWVuZzAwYTdoNEYtcmJWQzctQVd5VVNzZ0hFSllqUWdFY1FGStIBeEFVX3lxTFBJLVQtcEpmdHF2ZDhiUEQzYUFuZkZ1LU0xUjZjNEVuQzdmZmVLVGxxTjJja2lxVjJ5WGRlUkU4SUNNS2Q0UVZTUDFMOGktR2RuSWFxTHkwNjhldjVudXZ4ZGYyQThHTDFaR2NodFRRZnA5UkduVS1MRg",
+    "related": [
+      [
+        "경기 고양시 행신동 온수관 파열‥1천600여 세대 난방·온수 공급 끊겨",
+        "MBC 뉴스"
+      ],
+      [
+        "강추위 속 고양서 온수관 밸브 파열…1,600세대 불편",
+        "SBS 뉴스"
+      ],
+      [
+        "새해 첫날 한파 속 온수관 파열·다중 추돌 잇따라",
+        "이데일리"
+      ],
+      [
+        "강추위 속 경기 고양서 온수관 파열…1,600세대 난방 끊겨",
+        "KBS 뉴스"
+      ],
+      [
+        "강추위 속 고양 1,600세대 온수 공급 차질...눈길 사고도",
+        "YTN"
+      ]
+    ],
+    "event_key": "goyang_hot_water_pipe_burst_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "고양시 온수관 파열\n[[1600세대]] 난방 중단",
+      "sub": "강추위 속 행신동 일대 공급 끊겨 주민 불편",
+      "chips": [
+        {
+          "k": "피해",
+          "v": "1,600여 세대"
+        },
+        {
+          "k": "지역",
+          "v": "경기 고양시 행신동"
+        }
+      ],
+      "alt": "고양시 온수관 파열 1600세대 난방 중단",
+      "map": {
+        "lat": 37.6581862,
+        "lon": 126.8319452,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n고양",
+      "video_only": true,
+      "map": {
+        "lat": 37.6581862,
+        "lon": 126.8319452,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "고양"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "온수관 밸브 파열",
+          "d": "경기 고양시 행신동에서 온수관 밸브가 파열돼 난방과 온수 공급이 끊겼습니다 (MBC·SBS)."
+        },
+        {
+          "t": "강추위 속 공급 차질",
+          "d": "한파 속에 1천600여 세대의 난방·온수 공급이 차질을 빚어 주민들이 불편을 겪었습니다 (KBS·YTN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "고양시 행신동 온수관 파열",
+        "1,600여 세대 난방·온수 공급 중단"
+      ],
+      "unconfirmed": [
+        "정확한 복구 완료 시점"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "KBS 뉴스",
+        "MBC 뉴스",
+        "SBS 뉴스",
+        "YTN",
+        "이데일리",
+        "2027.01.01 17:48 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 경기 고양시서 온수관 파열로 1,600여 세대 난방이 중단됐습니다.\n\n· 고양시 행신동 온수관 밸브 파열로 온수와 난방 공급 차질 (MBC·SBS)\n· 강추위 속 1,600여 세대 주민들이 난방 중단으로 불편 겪어 (KBS·YTN)\n· 복구 완료 시점은 아직 전해지지 않았습니다\n\n출처: MBC·SBS·KBS·YTN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "경기 고양시에서 온수관이 파열돼 1천600여 세대의 난방이 끊겼습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "사고는 경기 고양시 행신동 일대에서 일어났습니다.",
+      "card": "map"
+    },
+    {
+      "text": "MBC와 SBS는 강추위 속에 온수관 밸브가 파열됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 복구 완료 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "한파 속 [[온수관]]\n터진 곳은 어디?",
+  "broll": [
+    "broken pipe road",
+    "apartment building winter"
+  ],
+  "place_en": "Goyang-si, South Korea"
+}
