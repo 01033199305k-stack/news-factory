@@ -1,0 +1,135 @@
+{
+  "slug": "2027-01-01-news-israel-gaza-strikes-jan2027",
+  "topic": "이스라엘 가자 공습 최소 10명 사망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.01 17:47 KST",
+  "source": "Al Jazeera·Reuters·The Hindu 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA",
+    "related": [
+      [
+        "Israeli attacks in Gaza kill 14, including two children",
+        "Al Jazeera"
+      ],
+      [
+        "Israeli strikes in Gaza kill 13 including two children: rescue services",
+        "The Hindu"
+      ],
+      [
+        "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+        "Reuters"
+      ],
+      [
+        "Israeli strikes, gunfire, reported to kill 10 people in Gaza Strip",
+        "The Times of Israel"
+      ],
+      [
+        "Reported impact snapshot | Gaza Strip (30 December 2026)",
+        "ReliefWeb"
+      ]
+    ],
+    "event_key": "israel_gaza_strikes_jan2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이스라엘 [[가자 공습]]\n최소 10명 사망",
+      "sub": "가자지구 공습에 어린이 포함 다수 사망",
+      "chips": [],
+      "alt": "이스라엘 가자 공습 최소 10명 사망",
+      "map": {
+        "lat": -37.7137478,
+        "lon": 145.0748898,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "팔레스타인"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "팔레스타인\n가자지구",
+      "video_only": true,
+      "map": {
+        "lat": -37.7137478,
+        "lon": 145.0748898,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "가자지구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "가자지구 공격 발생",
+          "d": "가자지구에 이스라엘군의 공습과 총격이 보고됐습니다. (타임스오브이스라엘·로이터 등)"
+        },
+        {
+          "t": "어린이 피해 발생",
+          "d": "사망자 가운데 어린이 2명이 포함되어 있다고 전해졌습니다. (알자지라·힌두)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이스라엘군 가자지구 공습"
+      ],
+      "unconfirmed": [
+        "매체별 사망자 수 집계 차이 (10~14명)",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "ReliefWeb",
+        "Reuters",
+        "The Hindu",
+        "The Times of Israel",
+        "2027.01.01 20:24 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이스라엘군 가자지구 공습으로 10여 명 사망\n\n· 가자지구에 이스라엘군의 공습과 총격이 보고됐습니다 (타임스오브이스라엘·로이터)\n· 사망자 중 어린이 2명이 포함되었다고 현지 구조대가 밝혔습니다 (알자지라·힌두)\n\n질문: 중동 지역의 지속되는 충돌 상황을 어떻게 보십니까?\n출처: 로이터·알자지라·타임스오브이스라엘·힌두 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "가자지구에 이스라엘군의 공습이 이어져 10여 명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신들은 이번 공격으로 어린이 2명을 포함해 사망자가 발생했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사망자 수는 매체별 집계에 따라 10명에서 14명으로 차이가 있습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 사태를 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[가자지구]] 공습\n무슨 일이?",
+  "broll": [
+    "gaza strip smoke",
+    "damaged building rubble"
+  ],
+  "place_en": "Gaza Strip"
+}

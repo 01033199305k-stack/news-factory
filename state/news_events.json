@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "belgium_government_collapses_pm_resigns_2026",
-    "topic": "벨기에 정부 붕괴 드베버 총리 사임",
-    "slug": "2026-12-13-news-belgium-government-collapses-pm-resigns-2026",
-    "cluster": "CBMiqwFBVV95cUxOaDhRM1N4OTFzTFN5Z1E5eWJmeVpMeUw4ZURlbVk1eUtsTURocnVJQ21reHVCTkUtNnRLVHM2U0pHMmd6Z3hRTmxLYkNib1FDV2RfV1J3NW96bjJtS2dDbE5nb0w5aWVMUUo5QjlyeEhTdEY0QVdSRVRtYUh0Y095aGZRM3VySkNBSFRNaUgyTV8tbWU1LU9rSTQ2UWMyNGI4RkJ3cWRlOWR2YlE",
-    "badge": "breaking",
-    "at": 1797095385.7792256,
-    "country": "벨기에",
-    "category": "국제"
-  },
-  {
     "event_key": "us_saudi_nuclear_deal_israel_condition_2026",
     "topic": "미국, 사우디 원전 협정에 이스라엘 수교 조건 걸어",
     "slug": "2026-12-13-news-us-saudi-nuclear-deal-israel-condition-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798798060.1133957,
     "country": "프랑스",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "israel_gaza_strikes_jan2027",
+    "topic": "이스라엘 가자 공습 최소 10명 사망",
+    "slug": "2027-01-01-news-israel-gaza-strikes-jan2027",
+    "cluster": "CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA",
+    "badge": "breaking",
+    "at": 1798802680.5099158,
+    "country": "팔레스타인",
+    "category": "국제"
   }
 ]
