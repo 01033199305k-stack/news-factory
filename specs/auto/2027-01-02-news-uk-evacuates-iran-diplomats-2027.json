@@ -1,0 +1,136 @@
+{
+  "slug": "2027-01-02-news-uk-evacuates-iran-diplomats-2027",
+  "topic": "영국, 이란서 외교관 철수 군사 충돌 우려에 대피",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 05:35 KST",
+  "source": "Bloomberg·Financial Times·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiekFVX3lxTFB2RW5DVTh1QTNlUm5heldDNTE5cUl5VlptOWRvR1gtNDRtNjJ5X3k3RTd1MW5hOXEtaHczNElPQVBYczdkY181ck5IZTZEQm8teWhZandVNGFqYld1bEFBRWtETFdUWmNfenJwZ085azZBRWhOXzRyX3N3",
+    "related": [
+      [
+        "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+        "The Guardian"
+      ],
+      [
+        "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+        "CNBC"
+      ],
+      [
+        "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+        "Financial Times"
+      ],
+      [
+        "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
+        "Bloomberg"
+      ],
+      [
+        "U.K. Says It Evacuated Diplomatic Staff From Iran Over 'Security Situation'",
+        "Haaretz"
+      ]
+    ],
+    "event_key": "uk_evacuates_iran_diplomats_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "영국, 이란서 [[외교관 철수]]\n군사 충돌 우려에 대피",
+      "sub": "미국 공습 위기 속 안보 상황 이유로 결정 (FT·하레츠)",
+      "chips": [],
+      "alt": "영국, 이란서 외교관 철수 군사 충돌 우려에 대피",
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "영국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "영국\n런던",
+      "video_only": true,
+      "map": {
+        "lat": 51.5074456,
+        "lon": -0.1277653,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "런던"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "대사관 직원 대피",
+          "d": "영국 정부는 현지 안보 상황을 이유로 이란 주재 외교관과 공관 인력을 철수시켰다고 밝혔습니다 (하레츠)."
+        },
+        {
+          "t": "미 공습 위기 속 단행",
+          "d": "트럼프의 대이란 군사 공격 검토 소식이 전해지는 가운데 철수 조치가 이뤄졌습니다 (FT·가디언·CNBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "영국 정부의 이란 주재 대사관 직원 철수",
+        "철수 사유로 현지 안보 상황 명시"
+      ],
+      "unconfirmed": [
+        "철수 대상 인원 규모",
+        "공관 운영 전면 중단 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Bloomberg",
+        "CNBC",
+        "Financial Times",
+        "Haaretz",
+        "The Guardian",
+        "2027.01.02 07:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 영국 정부가 안보를 이유로 이란 주재 외교관을 철수시켰습니다.\n\n· 영국 정부는 안보 상황을 이유로 대사관 직원 대피를 결정했습니다 (하레츠·블룸버그).\n· 트럼프의 대이란 공습 검토로 긴장이 고조되는 가운데 철수가 단행됐습니다 (FT·CNBC).\n\n영국의 이번 외교관 철수 결정, 어떻게 생각하십니까?\n출처: CNBC·FT·하레츠·가디언 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "영국 정부가 이란 주재 외교관들을 철수시켰습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "CNBC와 FT는 미국의 군사 공습 우려 속에 대피가 결정됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 철수 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "중동 긴장이 고조된 상황, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "영국이 [[이란]]에서\n외교관을 철수하는 이유",
+  "broll": [
+    "embassy building flag",
+    "airport departure board"
+  ],
+  "place_en": "London, UK"
+}

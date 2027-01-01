@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "ulleungdo_heavy_rain_landslide_warning_road_closed_2026",
-    "topic": "울릉에 산사태 주의보 일주도로 5.8km 통제",
-    "slug": "2026-12-13-news-ulleungdo-heavy-rain-landslide-warning-road-closed-2026",
-    "cluster": "CBMieEFVX3lxTFBZbXF4OTh5YTRfWkNKTDNhVkx4TTAwXzAxT0RmblhpVjlKQURZeGVTdGxVVXFyRkd3amdtMGJ6emp3MVFkd0Z1QXVyREZKRE9HYmo2UlZRdDkyTFVTYTVxa0l0cHRYa2pRcWRoN01QM0ZWX241eGFRYdIBeEFVX3lxTE4zZU9zaFNnelU0T2doMWxzVXBybHdsSV8zaHRndWlTeHVRaTFnMzFNUTBqRXYwMzdRZTJPRnpCOU9qQmx3bktlRk53amp3WHVPdlAtZE9ZR1RjTDBHU1E3NXRmOERya1l6Y0VDUkpHWkRRUkoybDlIMg",
-    "badge": "breaking",
-    "at": 1797170909.1435611,
-    "country": "대한민국",
-    "category": "재난"
-  },
-  {
     "event_key": "putin_g20_zoom_attendance_miami_2026",
     "topic": "푸틴, 마이애미 G20 화상 참석 확정",
     "slug": "2026-12-14-news-putin-g20-zoom-attendance-miami-2026",
@@ -2997,6 +2987,16 @@
     "badge": "brief",
     "at": 1798837675.4550235,
     "country": "미국",
+    "category": "국제"
+  },
+  {
+    "event_key": "uk_evacuates_iran_diplomats_2027",
+    "topic": "영국, 이란서 외교관 철수 군사 충돌 우려에 대피",
+    "slug": "2027-01-02-news-uk-evacuates-iran-diplomats-2027",
+    "cluster": "CBMiekFVX3lxTFB2RW5DVTh1QTNlUm5heldDNTE5cUl5VlptOWRvR1gtNDRtNjJ5X3k3RTd1MW5hOXEtaHczNElPQVBYczdkY181ck5IZTZEQm8teWhZandVNGFqYld1bEFBRWtETFdUWmNfenJwZ085azZBRWhOXzRyX3N3",
+    "badge": "breaking",
+    "at": 1798841289.032751,
+    "country": "영국",
     "category": "국제"
   }
 ]
