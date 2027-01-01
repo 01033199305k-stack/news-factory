@@ -82170,5 +82170,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798809574
+  },
+  {
+    "slug": "2027-01-01-news-bangladesh-chinese-jets-turkish-helicopters",
+    "event_ms": 1798802683000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 방글라데시, 중국산 전투기와 튀르키예 헬기 도입 계약 체결\n\n· 방글라데시는 중국산 J-10CE 전투기 20대와 튀르키예 공격 헬기 6대를 도입하기로 했습니다 (머니컨트롤·제인스)\n· 인도 매체들은 이번 군사 장비 도입으로 인도 동부 안보에 관심이 쏠리고 있다고 전했습니다 (NDTV·비즈니스 스탠더드)\n\n방글라데시의 무기 도입 결정, 어떻게 보십니까?\n\n출처: 머니컨트롤·NDTV·비즈니스 스탠더드·제인스 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "방글라데시"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18175960516473065",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhp_TG9kSLs",
+        "kind": "carousel",
+        "at": 1798812773
+      },
+      "instagram": {
+        "id": "17937290478167373",
+        "permalink": "https://www.instagram.com/reel/Dhp_hNOIWBH/",
+        "kind": "reel",
+        "at": 1798812910
+      },
+      "youtube": {
+        "id": "GaEVRIuiY1s",
+        "permalink": "https://youtube.com/shorts/GaEVRIuiY1s",
+        "kind": "shorts",
+        "at": 1798812960
+      },
+      "tiktok": {
+        "id": "7725842891251207445",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725842891251207445",
+        "kind": "video",
+        "at": 1798813092
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798813102
   }
 ]
