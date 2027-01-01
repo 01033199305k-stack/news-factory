@@ -82225,5 +82225,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798813102
+  },
+  {
+    "slug": "2027-01-01-news-seoul-station-ktx-accident-2027",
+    "event_ms": 1798812657000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 새해 첫날 서울역으로 진입하던 KTX 열차가 선로 무단 진입자와 충돌했습니다\n\n· 20대 남성이 중상을 입었으며, 1명이 병원으로 이송됐습니다 (연합뉴스·연합뉴스TV)\n· 사상사고로 서울역 진입 KTX 열차가 정차했습니다 (조선일보)\n\n출처: 연합뉴스·연합뉴스TV·조선일보·KBC광주방송 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18160450351546813",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhqGLpGlptP",
+        "kind": "carousel",
+        "at": 1798816382
+      },
+      "instagram": {
+        "id": "18126407141063212",
+        "permalink": "https://www.instagram.com/reel/DhqGeImTlBh/",
+        "kind": "reel",
+        "at": 1798816549
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798816559
+      },
+      "tiktok": {
+        "id": "7725858321026010374",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725858321026010374",
+        "kind": "video",
+        "at": 1798816683
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798816693
   }
 ]
