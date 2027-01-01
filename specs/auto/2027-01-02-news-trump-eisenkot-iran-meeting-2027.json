@@ -1,0 +1,140 @@
+{
+  "slug": "2027-01-02-news-trump-eisenkot-iran-meeting-2027",
+  "topic": "트럼프·아이젠코트 이란 대응 회동",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 05:51 KST",
+  "source": "Axios·The Times of India·NationofChange 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA",
+    "related": [
+      [
+        "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+        "Axios"
+      ],
+      [
+        "Israel News Live Updates: Politics, Diplomacy, Security, and Breaking News",
+        "The Jerusalem Post"
+      ],
+      [
+        "'He is considering another dust off': Donald Trump discusses Iran with Israel PM Eisenkot amid fresh strike speculation",
+        "The Times of India"
+      ],
+      [
+        "Axios reveals Trump call with Eisenkot after president claimed he didn't discuss strikes with PM",
+        "The Times of Israel"
+      ],
+      [
+        "Trump, Eisenkot meeting in Mar-a-Lago as Israel continues U.S.-backed genocide in Gaza: Phyllis Bennis",
+        "NationofChange"
+      ]
+    ],
+    "event_key": "trump_eisenkot_iran_meeting_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "트럼프·[[아이젠코트]]\n이란 대응 회동",
+      "sub": "이란 공습 검토 속 미국 마라라고서 회동",
+      "chips": [],
+      "alt": "트럼프·아이젠코트 이란 대응 회동",
+      "map": {
+        "lat": -37.7675325,
+        "lon": -57.4563791,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n플로리다",
+      "video_only": true,
+      "map": {
+        "lat": -37.7675325,
+        "lon": -57.4563791,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "플로리다"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "미국서 회동",
+          "d": "트럼프와 아이젠코트가 마라라고에서 회동합니다. (Axios·타임스 오브 이스라엘)"
+        },
+        {
+          "t": "이란 대응 논의",
+          "d": "이란과 관련된 논의를 진행합니다. (Axios·타임스 오브 인디아)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미·이스라엘 관련 회동",
+        "트럼프·아이젠코트 마라라고 만남"
+      ],
+      "unconfirmed": [
+        "이란 공습 최종 결정 여부",
+        "회동 후 공식 발표 내용"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Axios",
+        "NationofChange",
+        "The Jerusalem Post",
+        "The Times of India",
+        "The Times of Israel",
+        "2027.01.02 06:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 트럼프와 아이젠코트가 이란 대응을 논의하기 위해 회동합니다.\n\n· 트럼프와 아이젠코트는 마라라고에서 만납니다 (Axios)\n· 이란에 대한 군사 공습 가능성 등을 논의합니다 (타임스 오브 인디아)\n\n이번 회동 결과를 어떻게 보십니까?\n\n출처: Axios·타임스 오브 이스라엘·타임스 오브 인디아 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "트럼프와 아이젠코트가 이란 대응을 논의하기 위해 회동합니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미국 마라라고에서 만남이 이뤄집니다.",
+      "card": "map"
+    },
+    {
+      "text": "이란에 대한 군사 공습 가능성 등이 다뤄집니다.",
+      "card": "points"
+    },
+    {
+      "text": "공습 여부 등은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "이번 회동을 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "트럼프·아이젠코트\n[[마라라고]] 회동",
+  "broll": [
+    "diplomacy meeting",
+    "white house flag"
+  ],
+  "place_en": "Mar-a-Lago, Florida"
+}

@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "russia_sarmat_missile_combat_alert_2026",
-    "topic": "푸틴 \"사르마트 핵미사일 실전 배치 완료했다\"",
-    "slug": "2026-12-13-news-russia-sarmat-missile-combat-alert-2026",
-    "cluster": "CBMixwFBVV95cUxObUY2T1ZhZUN5ZmlhVzdXbkJGazd0eTJnODVWMXUxeExPbGVNckZCTUtfb0E3NHo2cllyemFxS1E2elo5MEM1NTZ2aFBmRmQ0RVd2N203THN4Wkg1eVJST1BUYnQyZzhyX2U5UUFWNV9TNlk1ZE54bHhHN18wT2d4N1o2YnJhTDVobG5uQW5LbFEzSUpNeXlIcEpqWUl5bHFfbUVYb3hVZk9nZnMycGFHSzhnQUlodUktYjZxd1M3OS03blBJeXlj",
-    "badge": "brief",
-    "at": 1797167300.4005978,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
     "event_key": "ulleungdo_heavy_rain_landslide_warning_road_closed_2026",
     "topic": "울릉에 산사태 주의보 일주도로 5.8km 통제",
     "slug": "2026-12-13-news-ulleungdo-heavy-rain-landslide-warning-road-closed-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798830540.39947,
     "country": "미국",
     "category": "폭발·화재"
+  },
+  {
+    "event_key": "trump_eisenkot_iran_meeting_2027",
+    "topic": "트럼프·아이젠코트 이란 대응 회동",
+    "slug": "2027-01-02-news-trump-eisenkot-iran-meeting-2027",
+    "cluster": "CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA",
+    "badge": "brief",
+    "at": 1798837675.4550235,
+    "country": "미국",
+    "category": "국제"
   }
 ]
