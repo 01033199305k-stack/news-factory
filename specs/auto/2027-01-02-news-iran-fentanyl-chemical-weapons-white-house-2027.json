@@ -1,0 +1,144 @@
+{
+  "slug": "2027-01-02-news-iran-fentanyl-chemical-weapons-white-house-2027",
+  "topic": "미국 백악관, 이란의 펜타닐 무기화 시도 공개",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 22:15 KST",
+  "source": "CNN·Reuters·The Guardian 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinwFBVV95cUxNUmdtSnhhM0xmbXpzSjFMT241bnU4a1RMTXBMZmtDdjd3NjFabGRadWVFWEtFN3VaTEEyVjlweVVpMHAzYzNkbmduaHA1aG9mNVRDMFBkbmt0ODhmUk00V0I0MWhKTW5ZRHRBM2VxMFByeTFLcmVXRDVnQzlJT0daTU9RZDRsN2VhQTlmc3g2aUgwY1lCX0l6ZHd0YUI5Ymc",
+    "related": [
+      [
+        "White House intelligence release offers little to back Trump justification for Iran attack",
+        "The Guardian"
+      ],
+      [
+        "What Is Aerosolized Fentanyl?",
+        "WSJ"
+      ],
+      [
+        "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
+        "Reuters"
+      ],
+      [
+        "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+        "CNN"
+      ],
+      [
+        "Iran planned to disperse clouds of fentanyl over US cities, Trump claims",
+        "The Telegraph"
+      ]
+    ],
+    "event_key": "iran_fentanyl_chemical_weapons_white_house_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 백악관, [[이란]]의\n펜타닐 무기화 시도 공개",
+      "sub": "이란이 화학무기를 개발하려 했다고 트럼프 대통령이 주장했습니다.",
+      "chips": [
+        {
+          "k": "발표",
+          "v": "백악관"
+        }
+      ],
+      "alt": "미국 백악관, 이란의 펜타닐 무기화 시도 공개",
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n워싱턴 D.C.",
+      "video_only": true,
+      "map": {
+        "lat": 38.8950982,
+        "lon": -77.0363849,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "워싱턴 D.C."
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "무기화 시도",
+          "d": "백악관은 이란이 펜타닐을 무기화하려 했다고 정보기관 자료를 공개했습니다 (가디언·로이터)."
+        },
+        {
+          "t": "미국 주장",
+          "d": "트럼프 대통령은 이란이 미국 도시들에 펜타닐을 살포하려 했다고 주장했습니다 (데일리 텔레그래프)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "백악관 정보기관 자료 공개",
+        "트럼프 대통령의 펜타닐 살포 주장"
+      ],
+      "unconfirmed": [
+        "구체적인 실행 계획 및 임박한 위협 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "Reuters",
+        "The Guardian",
+        "The Telegraph",
+        "WSJ",
+        "2027.01.02 23:11 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 백악관, 이란의 펜타닐 무기화 시도 정보 공개\n\n· 백악관은 이란이 펜타닐을 무기화하려 했다고 정보기관 자료를 공개했습니다 (가디언·로이터)\n· 트럼프 대통령은 이란이 미국 도시들에 펜타닐을 살포하려 했다고 주장했습니다 (데일리 텔레그래프)\n\n여러분은 이번 정보 공개에 대해 어떻게 보십니까?\n\n출처: 가디언·로이터·데일리 텔레그래프 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 백악관이 이란의 펜타닐 무기화 시도와 관련된 정보기관 자료를 공개했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터 통신은 이란의 무기화 노력이 지난 2월 미·이스라엘 공격 이후 시작됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "트럼프 대통령은 이란이 미국 도시들에 펜타닐을 살포하려 했다고 주장했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "임박한 위협이 실제로 있었는지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 발표에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미국 백악관이\n폭로한 [[이란]]의 계획은?",
+  "broll": [
+    "white house washington dc",
+    "laboratory scientific research"
+  ],
+  "place_en": "Washington, D.C."
+}

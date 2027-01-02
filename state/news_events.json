@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "jerusalem_tower_fire_2026",
-    "topic": "예루살렘 고층빌딩 화재… 구조작업 진행",
-    "slug": "2026-12-15-news-jerusalem-tower-fire-2026",
-    "cluster": "CBMiVkFVX3lxTFBDYndiWDBGc0lhUWhrM0RfN3FFZUlhcEdLLTloYldIUlNBelRvSG1sSTFOVkFXTlRsYllLd0RpNmQwcUdpQlFmUUNoZlp2dV9pMk03Nkl3",
-    "badge": "breaking",
-    "at": 1797289261.9741373,
-    "country": "이스라엘",
-    "category": "폭발·화재"
-  },
-  {
     "event_key": "g20_summit_putin_trump_ukraine_2026",
     "topic": "G20 정상회의서 푸틴·트럼프 우크라이나 전쟁 두고 설전",
     "slug": "2026-12-15-news-g20-summit-putin-trump-ukraine-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798898382.4151506,
     "country": "이란",
     "category": "국제"
+  },
+  {
+    "event_key": "iran_fentanyl_chemical_weapons_white_house_2027",
+    "topic": "미국 백악관, 이란의 펜타닐 무기화 시도 공개",
+    "slug": "2027-01-02-news-iran-fentanyl-chemical-weapons-white-house-2027",
+    "cluster": "CBMinwFBVV95cUxNUmdtSnhhM0xmbXpzSjFMT241bnU4a1RMTXBMZmtDdjd3NjFabGRadWVFWEtFN3VaTEEyVjlweVVpMHAzYzNkbmduaHA1aG9mNVRDMFBkbmt0ODhmUk00V0I0MWhKTW5ZRHRBM2VxMFByeTFLcmVXRDVnQzlJT0daTU9RZDRsN2VhQTlmc3g2aUgwY1lCX0l6ZHd0YUI5Ymc",
+    "badge": "breaking",
+    "at": 1798899107.160821,
+    "country": "미국",
+    "category": "경제·과학"
   }
 ]
