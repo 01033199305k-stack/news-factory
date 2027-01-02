@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "iran_drone_attack_us_base_kuwait_2026",
-    "topic": "쿠웨이트 미군기지 이란 드론 공격 요격",
-    "slug": "2026-12-14-news-iran-drone-attack-us-base-kuwait-2026",
-    "cluster": "CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE",
-    "badge": "breaking",
-    "at": 1797228442.531531,
-    "country": "쿠웨이트",
-    "category": "국제"
-  },
-  {
     "event_key": "russia_taganrog_ukraine_drone_strike_factory_2026",
     "topic": "우크라 러 타간로그 공습 러 당국 14명 사망 발표",
     "slug": "2026-12-14-news-russia-taganrog-ukraine-drone-strike-factory-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1798862936.567521,
     "country": "아랍에미리트",
+    "category": "국제"
+  },
+  {
+    "event_key": "iran_gulf_oil_tanker_ban_deadline_2027",
+    "topic": "이란, 걸프만 유조선 통항 금지 시한 선포",
+    "slug": "2027-01-02-news-iran-gulf-oil-tanker-ban-deadline-2027",
+    "cluster": "CBMizwFBVV95cUxPc2h4YUV3SXhKZGxvUTBwSEQzelhSYjZuX202R2Y4OGFzWTc0VWR6emZjajNWM3cxZFo1b0hsY2IwSlBCUzY5WTVtNXNKRWpsb0ozRXRCeXlIVE1odGNkUjh5UkhKT2hVaVZSaDRLVXJWZUpBd1pFVDZCZ282X2hTZUc4TGxVSTAyQWx4aFVMNG0wNFE1ZndwNl9QRTVMcHhydzB1NXU1TFdiX2pvVUdzZE5FUEp1amRuVzIyVFVxMXFKeVBVX0U3Q0pRUFJTMEnSAdcBQVVfeXFMUGkxSGNiMnVjbG1mWTVfMVdWbFl4RU43VVBMODlqZHh3d1ZmdzBESEFjQkRYak5NSHF3cGpiWlBRcXNsekFMUDUtVlZWRjEwbnl6Nlk2TTdKdktoNGN5ZDNhN2Z0MWRXN3QxalRGQ3RONEhPNUhzU0s2MVlFZUhvaEVjckMzenJPZzA3b0xvaUh0Vjd0dDAtUXNKTkxFUWZuVHRkdUpqLVRpVmROa0FGMUNvMVgxcWFmU1NJdnpGeUlNeFBGUHBPVVpZTEVRcHRJZWUwbDZPMjg",
+    "badge": "brief",
+    "at": 1798873843.296183,
+    "country": "이란",
     "category": "국제"
   }
 ]
