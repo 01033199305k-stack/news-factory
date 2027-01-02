@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "colombia_cauca_armed_attack_13_killed_2026",
-    "topic": "콜롬비아 남서부 총격 최소 13명 숨져",
-    "slug": "2026-12-15-news-colombia-cauca-armed-attack-13-killed-2026",
-    "cluster": "CBMiW0FVX3lxTE5hNEd1c1ZyNDNPaTBYcDJUOWtLd1IyMy1EOXZTTU1xenA3d0VxUjhBSmtTa0RieFdwT1NKenM2d3NYakhxeGVfR1JxT2ZuUjBqSlZHOHBhUkoyRUU",
-    "badge": "breaking",
-    "at": 1797278941.5184162,
-    "country": "콜롬비아",
-    "category": "총격·테러"
-  },
-  {
     "event_key": "lebanon_hezbollah_protests_beirut_roads",
     "topic": "헤즈볼라 지지자들 도로 봉쇄 베이루트 일부 기능 마비",
     "slug": "2026-12-15-news-lebanon-hezbollah-protests-beirut-roads",
@@ -2998,5 +2988,15 @@
     "at": 1798894205.1211412,
     "country": "미국",
     "category": "기타 사건"
+  },
+  {
+    "event_key": "uae_schools_distance_learning_jan2027",
+    "topic": "아랍에미리트, 미사일 위협에 학교 수업 전면 원격 전환",
+    "slug": "2027-01-02-news-uae-schools-distance-learning-jan2027",
+    "cluster": "CBMiiAJBVV95cUxQUXE5NGZVQW1zU3hVZW1HQXExWDNteHJNRDlhc3dXSTd0bFFwdkxwZ2lLSWVjY0p2WEFoNzBMVkVkSldXMkltNUZZX2V4S0lkaUtyR3JsODhmdmZUMFRBaUQ2UUdaUUlQeG9xbVhvYzdQRWVrUFVhUnpQZ091UHM3R2xNaWZLblhnT09NRzJ4amlJVEE2ell5NmtTeUJlNG82cnBTXzdPVnlmdXpwN0FsYVI1ZDdCTlF3cmVZVE5QdkRPTlRwclJBQjJEUlJpaWhKN3lXM2FqMFdWNlptU2ZLVDZheW1LUi1sRnltLTlXcXVQM0h4OFZLZTZENnJySTQ0RWFwR1hTY2XSAY4CQVVfeXFMUFhSbFhLN0ppMjEyd2NfMzkzS2kzV2tPQnVBSGZHNlV0akxUV3MwaVJ5ejEtbndqQ1ZxelhlRk14Mkd2YXY1bm5YTFdoaTYxNDctblhSX1RLYk90SVZjXzlBMTR2TkNMZmFUUHpyUTFlVS1EdmQ1eVFNWFhSWmRTTkdyajU0TllWMVk0dFN3MGJjUThUU21YVWtBcWJiQ2Zqck1lUV9IWG5WclUzb3p2UVA4YUZRUU1DTDhfOWVVOURHNFNLam5Qd09fbWk1NTZNVjg0SkE5cXRoaVlnUjhTNGNMSjBJdzJDMXRybGdfUkZsLXd6YV92b3lGWFdCZHlmWDFxaVpsaG12Vl8zVDhB",
+    "badge": "breaking",
+    "at": 1798894591.1417835,
+    "country": "아랍에미리트",
+    "category": "국제"
   }
 ]
