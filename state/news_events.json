@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "china_gansu_earthquake_2026",
-    "topic": "중국 간쑤성 규모 5.8 지진, 매체별 집계 차이 있어",
-    "slug": "2026-12-14-news-china-gansu-earthquake-2026",
-    "cluster": "CBMiZ0FVX3lxTE5uYjRyaTJBNmxfTnB3MEVydEVQa2w2bFNyOENfNE9jeUlscks5R1MxWmRFamU0LXlJaUxYVXRLeU53X1pQZzlobXk5Z2FlTWhCWDlObjM2eG5KVmdnd3BrRmx3dUxyb00",
-    "badge": "breaking",
-    "at": 1797247349.6323464,
-    "country": "중국",
-    "category": "재난"
-  },
-  {
     "event_key": "uk_russia_energy_cyberattack_2026",
     "topic": "영국 총리, 에너지망 사이버공격 \"러시아가 배후에 있어\"",
     "slug": "2026-12-14-news-uk-russia-energy-cyberattack-2026",
@@ -2997,6 +2987,16 @@
     "badge": "breaking",
     "at": 1798876353.5224776,
     "country": "이란",
+    "category": "국제"
+  },
+  {
+    "event_key": "us_embassies_struck_drones_riyadh_baghdad_2027",
+    "topic": "사우디 주재 미국 대사관 드론 피격돼 화재 발생",
+    "slug": "2027-01-02-news-us-embassies-struck-drones-riyadh-baghdad-2027",
+    "cluster": "CBMijwJBVV95cUxPZk9nYzM2VndJa2xBS0MxZ3ZWbDJDWTE2RmFGbUY2enRZVGdYRDJjcEtWRW5JOXJ5cmZVNFE2RWRmU1VSZlNuTVJ0NHZnTXdjbExaWi1JYlRUUTBoNS1LVlQzaUpuak0yUDFoS1lyVm5RSWRNdXk2MWt6WnQ0MmJGWWhzVkxyUjIyazNENTlZdkpKVHNBUGpZTFhkaUFWNmJDeEw1M21xSFhVNEgwY2dqRF9jVTlIa2FBU2JCejRSdW1xdF9kRGVCcFdqZHNzRTMxRnh5dG8yQ3dkUld5RlFmZFc4SjNlWFM2RjlBMDVFS0t4a0hmQXpXbEQwNHA1d3RDTHhyblJmV2pIaVBBMFJz",
+    "badge": "breaking",
+    "at": 1798880956.7460964,
+    "country": "사우디아라비아",
     "category": "국제"
   }
 ]
