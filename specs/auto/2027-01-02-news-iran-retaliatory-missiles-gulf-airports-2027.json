@@ -1,0 +1,155 @@
+{
+  "slug": "2027-01-02-news-iran-retaliatory-missiles-gulf-airports-2027",
+  "topic": "이란, 중동 각국에 미사일 반격 두바이 공항 운항 전면 중단",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 10:51 KST",
+  "source": "BBC·WSJ·Gulf News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMizAFBVV95cUxQOGg5TU1qbHNkcnZYQlpKYlVvY3BIQmNSbjJ6Y20tSlNJZUZweGEtWk1DTkROSlc5Q0JpLV84WVNxQzhzRWVFUDhqTzhRQzlfMUw1QURKdVF1bUEzNDVYVUNNaW9nSjlMa0NmdGktZG5wVkJLOUFxTDZPNEE5YmlkQ05jX1VSd0h3emh5b3BZVDRpb09FMnppNHhsVjZibHhkcS1VdzFVTjJlRWsyWmt3YnRLbnN1MnBNRmI3MkhISmNmRFhYQ0Y2ak5pcko",
+    "related": [
+      [
+        "Dubai International Airport Grounds All Planes After UAE Targeted By Iranian Missiles",
+        "PYOK"
+      ],
+      [
+        "Countries across Middle East report missile threats as Iran retaliates after US-Israeli attacks",
+        "BBC"
+      ],
+      [
+        "Kuwait Says It Is Under Attack",
+        "WSJ"
+      ],
+      [
+        "Explosions heard in UAE, Iraq, after US-Israeli strikes on Iran",
+        "The Times of Israel"
+      ],
+      [
+        "Emirates temporarily suspends check-in for all flights departing Dubai",
+        "Gulf News"
+      ]
+    ],
+    "event_key": "iran_retaliatory_missiles_gulf_airports_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이란, 중동 각국에 [[미사일 반격]]\n두바이 공항 운항 전면 중단",
+      "sub": "쿠웨이트·UAE 폭발음 청취 속 에미레이트 항공 탑승 수속 중단",
+      "chips": [
+        {
+          "k": "대상",
+          "v": "두바이 공항"
+        },
+        {
+          "k": "조치",
+          "v": "운항 중단"
+        }
+      ],
+      "alt": "이란, 중동 각국에 미사일 반격 두바이 공항 운항 전면 중단",
+      "map": {
+        "lat": 25.2515424,
+        "lon": 55.3666519,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "아랍에미리트"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아랍에미리트\n두바이",
+      "video_only": true,
+      "map": {
+        "lat": 25.2515424,
+        "lon": 55.3666519,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "두바이"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "두바이 공항 전면 중단",
+          "d": "두바이 국제공항의 모든 항공기 이착륙이 중단됐고 에미레이트 항공도 탑승 수속을 일시 중단했습니다 (PYOK·걸프뉴스)."
+        },
+        {
+          "t": "쿠웨이트 피격 보고",
+          "d": "쿠웨이트는 자국이 공격받고 있다고 밝혔습니다 (WSJ)."
+        },
+        {
+          "t": "중동 전역 미사일 위협",
+          "d": "미국과 이스라엘의 공습 이후 UAE와 이라크 등 중동 각국에서 미사일 위협과 폭발음이 보고됐습니다 (BBC·타임스오브이스라엘)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "두바이 국제공항 전면 운항 중단",
+        "에미레이트 항공 출발편 수속 일시 중단",
+        "쿠웨이트 정부 피격 발표",
+        "UAE·이라크 내 폭발음 청취"
+      ],
+      "unconfirmed": [
+        "정확한 미사일 발사 수량 및 피해 규모",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Gulf News",
+        "PYOK",
+        "The Times of Israel",
+        "WSJ",
+        "2027.01.02 13:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이란의 미사일 반격으로 두바이 공항 운항이 전면 중단됐습니다.\n\n· 두바이 국제공항은 모든 항공기 운항을 멈췄고, 에미레이트 항공도 출발편 탑승 수속을 중단했습니다 (PYOK·걸프뉴스).\n· 쿠웨이트 당국은 자국이 공격을 받고 있다고 밝혔습니다 (WSJ).\n· 미국과 이스라엘의 공습 이후 UAE와 이라크 등 중동 전역에서 폭발음과 미사일 위협이 보고되고 있습니다 (BBC·타임스오브이스라엘).\n\n중동 전역으로 확산하는 이번 사태를 어떻게 보십니까?\n출처: PYOK·BBC·WSJ·걸프뉴스·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이란의 미사일 반격으로 두바이 공항의 운항이 전면 중단됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "미국과 이스라엘의 공습 이후 아랍에미리트와 쿠웨이트 등 중동 전역에서 폭발음이 이어졌습니다.",
+      "card": "map"
+    },
+    {
+      "text": "에미레이트 항공은 탑승 수속을 멈췄고 쿠웨이트는 피격 사실을 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현재 정확한 피해 규모와 한국인 피해 여부는 확인되지 않고 있습니다.",
+      "card": "check"
+    },
+    {
+      "text": "중동 전역으로 번지는 군사적 충돌, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "[[두바이 공항]] 전면 폐쇄\n무슨 일이?",
+  "broll": [
+    "airport departures board",
+    "airplane runway night"
+  ],
+  "place_en": "Dubai International Airport, United Arab Emirates"
+}
