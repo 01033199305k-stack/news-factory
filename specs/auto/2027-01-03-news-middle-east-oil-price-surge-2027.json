@@ -1,0 +1,145 @@
+{
+  "slug": "2027-01-03-news-middle-east-oil-price-surge-2027",
+  "topic": "미국·이스라엘 공습 여파로 유가 급등 전망",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.03 03:50 KST",
+  "source": "BBC·Bloomberg·NBC News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMitgFBVV95cUxPelZEMW02TzdsZ2E1dy0yWlZCdHI1d0U2WC1wYnF4Y0w3WTNGT3RQdWFfb3lBX1BMU1g0N3BYWDBkX1U5RnBwQzVEZFNlb2JneGVOVkQwVVpZRU4xMWtEcEduQ3MzMEFFNW5TY3FhdExLUzR6VDRVUXUxOFFsclQwOU1qWWpFTXBvUE1CQ0Q3bGl4aE9ZeXd3cEh4VXdra19YLWF2N0sxYWZCQVJBS0Q0eUg3SEJ3Zw",
+    "related": [
+      [
+        "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+        "Bloomberg"
+      ],
+      [
+        "Oil price seen surging towards $100 after US attacks on Iran",
+        "Reuters"
+      ],
+      [
+        "Middle East conflict likely to renew pressure on energy prices",
+        "BBC"
+      ],
+      [
+        "Oil prices set to surge after U.S. and Israel strike Iran, bringing end to falling prices",
+        "NBC News"
+      ],
+      [
+        "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "middle_east_oil_price_surge_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국·이스라엘 공습 여파로\n[[유가]] 급등 전망",
+      "sub": "배럴당 100달러를 향해 치솟을 것이란 관측이 나오고 있습니다.",
+      "chips": [
+        {
+          "k": "유가",
+          "v": "상승 전망"
+        }
+      ],
+      "alt": "미국·이스라엘 공습 여파로 유가 급등 전망",
+      "map": {
+        "lat": 39.3014159,
+        "lon": -76.5888477,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "중동"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중동",
+      "video_only": true,
+      "map": {
+        "lat": 39.3014159,
+        "lon": -76.5888477,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "중동"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "암호화폐 플랫폼 거래",
+          "d": "일부 암호화폐 플랫폼에서는 원유 영구 선물 가격이 급등했습니다 (블룸버그)."
+        },
+        {
+          "t": "에너지 가격 압박",
+          "d": "중동 지역의 분쟁이 에너지 가격에 다시 거센 상승 압력을 가할 것으로 보입니다 (BBC·로이터)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국과 이스라엘의 이란 공습",
+        "유가 상승세 전망"
+      ],
+      "unconfirmed": [
+        "정확한 최종 거래 가격 및 상승 폭",
+        "향후 공급 차질 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BBC",
+        "Bloomberg",
+        "NBC News",
+        "Reuters",
+        "The New York Times",
+        "2027.01.03 05:08 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국과 이스라엘의 이란 공습 여파로 유가 급등 전망이 제기됐습니다.\n\n· 일부 암호화폐 플랫폼에서는 원유 영구 선물 가격이 급등했습니다 (블룸버그)\n· 중동 지역의 분쟁이 에너지 가격에 다시 거센 상승 압력을 가할 것으로 보입니다 (BBC·로이터)\n\n이번 유가 급등 전망이 세계 경제에 미칠 영향에 대해 어떻게 보십니까?\n출처: 블룸버그·로이터·BBC·NBC 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국과 이스라엘의 이란 공습 여파로 유가가 급등할 것이라는 전망이 나왔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터통신 등 주요 외신은 공격 이후 유가가 배럴당 100달러를 향해 치솟을 것으로 내다봤습니다.",
+      "card": "points"
+    },
+    {
+      "text": "일부 암호화폐 플랫폼에서는 원유 영구 선물 가격이 급등세를 보였습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이번 분쟁이 에너지 시장에 미칠 정확한 타격 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 유가 상승 전망이 경제에 미칠 파장, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "유가 상승 전망"
+    }
+  ],
+  "hook": "미·이스라엘 공습에\n[[유가]] 치솟는 이유",
+  "broll": [
+    "stock exchange screen",
+    "oil refinery facility"
+  ],
+  "place_en": "Middle East"
+}

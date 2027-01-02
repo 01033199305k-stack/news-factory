@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "us_vietnam_india_trade_deal_g20_2026",
-    "topic": "미국, G20서 베트남·인도와 무역 협정 체결",
-    "slug": "2026-12-15-news-us-vietnam-india-trade-deal-g20-2026",
-    "cluster": "CBMiW0FVX3lxTFBNUEdXaTJ4bWxuVlBFckVzanFucEgxdlRuQTZSMmhWUVg4RTF5QWFvQ1VKNGNnM09GcTBITlBodkpFSHh3ZDFTazhkdG8yVy1NRVRfVlExdXdiODQ",
-    "badge": "breaking",
-    "at": 1797310591.4964693,
-    "country": "베트남",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "california_supreme_court_death_row_2026",
     "topic": "미 캘리포니아 대법원, 주지사의 사형수 감형 제동",
     "slug": "2026-12-15-news-california-supreme-court-death-row-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798916831.9746275,
     "country": "이란",
     "category": "국제"
+  },
+  {
+    "event_key": "middle_east_oil_price_surge_2027",
+    "topic": "미국·이스라엘 공습 여파로 유가 급등 전망",
+    "slug": "2027-01-03-news-middle-east-oil-price-surge-2027",
+    "cluster": "CBMitgFBVV95cUxPelZEMW02TzdsZ2E1dy0yWlZCdHI1d0U2WC1wYnF4Y0w3WTNGT3RQdWFfb3lBX1BMU1g0N3BYWDBkX1U5RnBwQzVEZFNlb2JneGVOVkQwVVpZRU4xMWtEcEduQ3MzMEFFNW5TY3FhdExLUzR6VDRVUXUxOFFsclQwOU1qWWpFTXBvUE1CQ0Q3bGl4aE9ZeXd3cEh4VXdra19YLWF2N0sxYWZCQVJBS0Q0eUg3SEJ3Zw",
+    "badge": "breaking",
+    "at": 1798920535.254684,
+    "country": "중동",
+    "category": "경제·과학"
   }
 ]
