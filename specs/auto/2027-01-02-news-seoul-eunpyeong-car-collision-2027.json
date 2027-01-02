@@ -1,0 +1,139 @@
+{
+  "slug": "2027-01-02-news-seoul-eunpyeong-car-collision-2027",
+  "topic": "서울 은평구서 차량 7대 추돌 70대 운전자 중상",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 20:32 KST",
+  "source": "JTBC·KBS 뉴스·SBS 뉴스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiVEFVX3lxTE5jMDNyQnNhQW5pSWd0Rk44U0tITkUya2FBakQwYkZ5Z0IxZ2lUTzlCTDdzSHFJaDZsUzAwQ0hZV01SSXZuVVE0akZESHpfRHJkYXBQXw",
+    "related": [
+      [
+        "차량 6대 들이받고 전봇대 충돌…70대 트럭 운전자 중상",
+        "JTBC"
+      ],
+      [
+        "서울 은평구서 차량 7대 추돌…중상 1명·경상 2명",
+        "KBS 뉴스"
+      ],
+      [
+        "서울 은평구서 신호위반에 차량 7대 추돌…70대 운전자 중상",
+        "동아일보"
+      ],
+      [
+        "서울 은평구서 차량 7대 추돌…70대 트럭 운전자 신호 위반",
+        "SBS 뉴스"
+      ],
+      [
+        "서울 은평구서 차량 7중 추돌 사고…70대 운전자 중상",
+        "문화일보"
+      ]
+    ],
+    "event_key": "seoul_eunpyeong_car_collision_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "서울 은평구서 차량 7대 추돌\n70대 운전자 [[중상]]",
+      "sub": "신호 위반 트럭이 차량 여러 대를 들이받았습니다.",
+      "chips": [
+        {
+          "k": "부상",
+          "v": "3명"
+        },
+        {
+          "k": "차량",
+          "v": "7대"
+        }
+      ],
+      "alt": "서울 은평구서 차량 7대 추돌 70대 운전자 중상",
+      "map": {
+        "lat": 37.6024,
+        "lon": 126.9293,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "대한민국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "대한민국\n서울 은평구",
+      "video_only": true,
+      "map": {
+        "lat": 37.6024,
+        "lon": 126.9293,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "서울 은평구"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사고 내용",
+          "d": "70대 트럭 운전자가 신호를 위반해 차량 7대를 들이받았습니다 (KBS 뉴스·동아일보)."
+        },
+        {
+          "t": "인명 피해",
+          "d": "운전자가 중상을 입고 부상자 2명이 발생했습니다 (KBS 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "서울 은평구 차량 7대 추돌",
+        "70대 트럭 운전자 중상"
+      ],
+      "unconfirmed": [
+        "정확한 사고 경위 및 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "JTBC",
+        "KBS 뉴스",
+        "SBS 뉴스",
+        "동아일보",
+        "문화일보",
+        "2027.01.02 22:35 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 서울 은평구서 차량 7대 추돌… 70대 운전자 중상\n\n· 70대 트럭 운전자가 신호를 위반해 차량 7대를 들이받았습니다 (KBS 뉴스·동아일보)\n· 운전자가 중상을 입고 부상자 2명이 발생했습니다 (KBS 뉴스)\n\n출처: JTBC·KBS 뉴스·동아일보·SBS 뉴스·문화일보 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "서울 은평구에서 차량 7대가 연달아 추돌하는 사고가 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "KBS 뉴스는 70대 트럭 운전자가 신호를 위반해 차량을 들이받았다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "이 사고로 운전자가 중상을 입고 부상자 2명이 발생했습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "서울 은평구서 발생한\n[[차량 7중 추돌]] 사고",
+  "broll": [
+    "car accident street",
+    "traffic collision road"
+  ],
+  "place_en": "Eunpyeong-gu, Seoul"
+}

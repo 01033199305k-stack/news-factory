@@ -83293,5 +83293,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798896828
+  },
+  {
+    "slug": "2027-01-02-news-seoul-eunpyeong-car-collision-2027",
+    "event_ms": 1798889520000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 서울 은평구서 차량 7대 추돌… 70대 운전자 중상\n\n· 70대 트럭 운전자가 신호를 위반해 차량 7대를 들이받았습니다 (KBS 뉴스·동아일보)\n· 운전자가 중상을 입고 부상자 2명이 발생했습니다 (KBS 뉴스)\n\n출처: JTBC·KBS 뉴스·동아일보·SBS 뉴스·문화일보 보도 종합",
+    "topic_tag": "사건사고",
+    "hashtags": [
+      "사건사고",
+      "사고",
+      "대한민국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18127927427472023",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhsf39pm1UC",
+        "kind": "carousel",
+        "at": 1798896959
+      },
+      "instagram": {
+        "id": "18023518232976341",
+        "permalink": "https://www.instagram.com/reel/DhsgM8NBaFo/",
+        "kind": "reel",
+        "at": 1798897149
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798897159
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798897271
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798897271
   }
 ]
