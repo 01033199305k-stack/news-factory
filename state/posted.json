@@ -83561,5 +83561,60 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798902782
+  },
+  {
+    "slug": "2027-01-02-news-cyprus-evacuation-french-warship-2027",
+    "event_ms": 1798901495000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 프랑스, 키프로스에 군함 파견 명령 및 영국 기지 인근 주민 대피령 내려\n\n· 영국 아크로티리 기지 인근에서 폭발음이 발생해 인근 마을 주민들이 대피했습니다 (폴리티코)\n· 마크롱 프랑스 대통령은 중동 갈등 고조에 따라 키프로스에 군함을 파견하라고 지시했습니다 (로이터·타임스오브이스라엘)\n· 이탈리아도 키프로스 인근 해군력을 강화했습니다 (유로뉴스)\n\n이번 키프로스 긴장 고조 사태에 대해 어떻게 생각하십니까?\n출처: 로이터·유로뉴스·폴리티코 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "키프로스"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18050107337838525",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/Dhs4H7UnB9j",
+        "kind": "carousel",
+        "at": 1798909674
+      },
+      "instagram": {
+        "id": "17989655877066814",
+        "permalink": "https://www.instagram.com/reel/Dhs4bFmhL8_/",
+        "kind": "reel",
+        "at": 1798909867
+      },
+      "youtube": {
+        "id": "LAjPUl_ABGU",
+        "permalink": "https://youtube.com/shorts/LAjPUl_ABGU",
+        "kind": "shorts",
+        "at": 1798909884
+      },
+      "tiktok": {
+        "id": "7726259295922195764",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7726259295922195764",
+        "kind": "video",
+        "at": 1798910016
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798910026
   }
 ]
