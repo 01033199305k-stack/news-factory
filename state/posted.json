@@ -83136,5 +83136,56 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798892579
+  },
+  {
+    "slug": "2027-01-02-news-times-square-us-soldier-guns-arrest-2027",
+    "event_ms": 1798884060000,
+    "category": "기타 사건",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 뉴욕 타임스스퀘어 검문소에서 총기 관련 물품을 소지한 미군이 체포됐습니다.\n\n· 새해맞이 행사 검문소에서 장전된 탄창을 소지한 남성이 적발됐습니다 (야후)\n· 수색 결과 차량 내부에서 소총과 권총 등이 발견됐습니다 (타임스오브인디아·NY포스트)\n\n출처: NY포스트·야후·타임스오브인디아 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "기타 사건",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18110178998011834",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhsatSvm2e5",
+        "kind": "carousel",
+        "at": 1798894250
+      },
+      "instagram": {
+        "id": "17937262377166978",
+        "permalink": "https://www.instagram.com/reel/Dhsa-TxBqjg/",
+        "kind": "reel",
+        "at": 1798894406
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (기타 사건)",
+        "at": 1798894416
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798894529
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798894529
   }
 ]
