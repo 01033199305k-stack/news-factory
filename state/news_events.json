@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "russia_taganrog_ukraine_drone_strike_factory_2026",
-    "topic": "우크라 러 타간로그 공습 러 당국 14명 사망 발표",
-    "slug": "2026-12-14-news-russia-taganrog-ukraine-drone-strike-factory-2026",
-    "cluster": "CBMinAFBVV95cUxQVHY0SEZ6Szlqd0ZrZTh1TkNJTkZ3R2lpMldTQTBLSTBiOHpEaElhbHRja1gwd3NZd0UxRTRCbGtSeVFHb2JwYk14T1ZEcFVUSVFJMlI4clBvSnY1YWhXc2FDeHFKT3UzeFJEZWphSkkyYnBaX2tuakw3YTRwSXRRaVljS3ZIU2szMzBfeFpnNHlLUVpFYjdkdUlScFY",
-    "badge": "breaking",
-    "at": 1797235698.4073985,
-    "country": "러시아",
-    "category": "국제"
-  },
-  {
-    "event_key": "strait_of_hormuz_missile_attack_sailors_2026",
-    "topic": "오만 인근 해상서 선박 미사일 피격, 인도 선원 2명 실종",
-    "slug": "2026-12-14-news-strait-of-hormuz-missile-attack-sailors-2026",
-    "cluster": "CBMitwFBVV95cUxQZkJ4azdJRld5WFozYm85OUpjdGFqR1FlZ2JGNVlocEpZS1BuSWhwcjdwR3B2THhBV1BINTlMcWMzQ3BOZHBQeTUzVkQ1YnQ2X3R1QXFQMGpSUUlBQ2VWYkYxSi1WamtYX1dSUVJkVk1NcXJsRjJ6S3MzM0U3YTk5TWVXaXlMckNTd2lCdXBJSDRNU1lGbUNGV2hPMzVQZ1RGdnc3LTN4YlVlalV0TE1raVNJaFJHOHc",
-    "badge": "breaking",
-    "at": 1797247247.7557216,
-    "country": "오만",
-    "category": "사고"
-  },
-  {
     "event_key": "china_gansu_earthquake_2026",
     "topic": "중국 간쑤성 규모 5.8 지진, 매체별 집계 차이 있어",
     "slug": "2026-12-14-news-china-gansu-earthquake-2026",
@@ -2996,6 +2976,26 @@
     "cluster": "CBMizwFBVV95cUxPc2h4YUV3SXhKZGxvUTBwSEQzelhSYjZuX202R2Y4OGFzWTc0VWR6emZjajNWM3cxZFo1b0hsY2IwSlBCUzY5WTVtNXNKRWpsb0ozRXRCeXlIVE1odGNkUjh5UkhKT2hVaVZSaDRLVXJWZUpBd1pFVDZCZ282X2hTZUc4TGxVSTAyQWx4aFVMNG0wNFE1ZndwNl9QRTVMcHhydzB1NXU1TFdiX2pvVUdzZE5FUEp1amRuVzIyVFVxMXFKeVBVX0U3Q0pRUFJTMEnSAdcBQVVfeXFMUGkxSGNiMnVjbG1mWTVfMVdWbFl4RU43VVBMODlqZHh3d1ZmdzBESEFjQkRYak5NSHF3cGpiWlBRcXNsekFMUDUtVlZWRjEwbnl6Nlk2TTdKdktoNGN5ZDNhN2Z0MWRXN3QxalRGQ3RONEhPNUhzU0s2MVlFZUhvaEVjckMzenJPZzA3b0xvaUh0Vjd0dDAtUXNKTkxFUWZuVHRkdUpqLVRpVmROa0FGMUNvMVgxcWFmU1NJdnpGeUlNeFBGUHBPVVpZTEVRcHRJZWUwbDZPMjg",
     "badge": "brief",
     "at": 1798873843.296183,
+    "country": "이란",
+    "category": "국제"
+  },
+  {
+    "event_key": "india_national_killed_dubai_debris_2027",
+    "topic": "두바이서 미사일 파편 맞아 인도인 사망 중동 전역으로 확전",
+    "slug": "2027-01-02-news-india-national-killed-dubai-debris-2027",
+    "cluster": "CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv",
+    "badge": "breaking",
+    "at": 1798876343.086435,
+    "country": "아랍에미리트",
+    "category": "기타 사건"
+  },
+  {
+    "event_key": "us_targets_pickaxe_mountain_iran_2027",
+    "topic": "미국, 이란 핵시설 픽액스 마운틴 타격 검토 지하 요새화된 핵심 기지",
+    "slug": "2027-01-02-news-us-targets-pickaxe-mountain-iran-2027",
+    "cluster": "CBMiogJBVV95cUxQX3o2MUh3WXVhT3h6NGQ5MjV1NlZhcEdmaDVIZFRwVTVmU0hzalZzaS0xOW83Q0tVV1o0dC1XcTdYV3BsWFJIZzNzWXhDUmNMWnhXdkZUb3ZNcHdOdl8yYnE3aEpndktmUU96VThOZ28wdFF6ODEyU3VpWmZOc2I0M0E0TGNNdGk3N0ZlSWl5SXdlM3hBV242Ykk5VXJyd3l6REQyaUhNVU5ySmJoRWdTQmJlRDFDUC1ZMzhHaWdWUEU1ZzlrZEVraDVKN3MyWFBsTl9ZNHVJUkVYcndrdFBzb0JIZUI2M2U0Nm56MVRYbXdTanBYUUVVUWp5bjFJUjBZT1VMUm5tUmZpUzBEX09LRVF2Y3laMVcyVnB5c1hLRVc3QdIBpwJBVV95cUxOdDJEaFpJYWRpUUpKNkFWUlRkdXZQazBMbnZwRWN6UFZLNE1vRElqYk9ncDZ2SzNLT0ZQV0VWY05CTlVvdTlXZ04zYkhTU2hRd3E5bXNlLXlhR2ptWHB5RzRzajFnX3NPVHZDbzEzOHJxSkxuRlZld195QkRFSnhVaWk0eGR3cGhCcU1TSTNRRWYwWE1tZDNwMllqbkhXUXczU2ZiNUVyWWZqNEREVG5lZS10Vzh5LXlUSlJwOTFXcGI1NkFCZGVkRkJHNXNPNnJkWUxJU2tldzVreVVJQUtwWWNwdTI1ZjJyMEpWSUgtdTZiX0NYaWtMNV9XOVVqTnJ6NVRuRlNfeWVEMDVTTWF3QUdqamYyc25kQ1lrUGV3NUszY3N3Ylpv",
+    "badge": "breaking",
+    "at": 1798876353.5224776,
     "country": "이란",
     "category": "국제"
   }

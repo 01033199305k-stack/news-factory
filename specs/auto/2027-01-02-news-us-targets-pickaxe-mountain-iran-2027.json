@@ -1,0 +1,136 @@
+{
+  "slug": "2027-01-02-news-us-targets-pickaxe-mountain-iran-2027",
+  "topic": "미국, 이란 핵시설 픽액스 마운틴 타격 검토 지하 요새화된 핵심 기지",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 15:56 KST",
+  "source": "Bloomberg·Hindustan Times·The Washington Post 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiogJBVV95cUxQX3o2MUh3WXVhT3h6NGQ5MjV1NlZhcEdmaDVIZFRwVTVmU0hzalZzaS0xOW83Q0tVV1o0dC1XcTdYV3BsWFJIZzNzWXhDUmNMWnhXdkZUb3ZNcHdOdl8yYnE3aEpndktmUU96VThOZ28wdFF6ODEyU3VpWmZOc2I0M0E0TGNNdGk3N0ZlSWl5SXdlM3hBV242Ykk5VXJyd3l6REQyaUhNVU5ySmJoRWdTQmJlRDFDUC1ZMzhHaWdWUEU1ZzlrZEVraDVKN3MyWFBsTl9ZNHVJUkVYcndrdFBzb0JIZUI2M2U0Nm56MVRYbXdTanBYUUVVUWp5bjFJUjBZT1VMUm5tUmZpUzBEX09LRVF2Y3laMVcyVnB5c1hLRVc3QdIBpwJBVV95cUxOdDJEaFpJYWRpUUpKNkFWUlRkdXZQazBMbnZwRWN6UFZLNE1vRElqYk9ncDZ2SzNLT0ZQV0VWY05CTlVvdTlXZ04zYkhTU2hRd3E5bXNlLXlhR2ptWHB5RzRzajFnX3NPVHZDbzEzOHJxSkxuRlZld195QkRFSnhVaWk0eGR3cGhCcU1TSTNRRWYwWE1tZDNwMllqbkhXUXczU2ZiNUVyWWZqNEREVG5lZS10Vzh5LXlUSlJwOTFXcGI1NkFCZGVkRkJHNXNPNnJkWUxJU2tldzVreVVJQUtwWWNwdTI1ZjJyMEpWSUgtdTZiX0NYaWtMNV9XOVVqTnJ6NVRuRlNfeWVEMDVTTWF3QUdqamYyc25kQ1lrUGV3NUszY3N3Ylpv",
+    "related": [
+      [
+        "'Impermeable' by design. Inside Pickaxe Mountain, the Iran nuclear site the US may hit next | HT Explainers",
+        "Hindustan Times"
+      ],
+      [
+        "Report: US has attacked Iran's Pickaxe Mountain, heavily fortified site linked to nuclear program",
+        "The Times of Israel"
+      ],
+      [
+        "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+        "The Washington Post"
+      ],
+      [
+        "Why Is Trump Threatening Iran’s Pickaxe Mountain Site?",
+        "Bloomberg"
+      ],
+      [
+        "Iran Fortifies Pickaxe Mountain Against Potential US Military Landing",
+        "ASHARQ AL-AWSAT English"
+      ]
+    ],
+    "event_key": "us_targets_pickaxe_mountain_iran_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국, 이란 핵시설 [[픽액스 마운틴]] 타격 검토\n지하 요새화된 핵심 기지",
+      "sub": "깊게 매립된 핵시설을 겨냥한 군사 작전이 거론되고 있습니다",
+      "chips": [],
+      "alt": "미국, 이란 핵시설 픽액스 마운틴 타격 검토 지하 요새화된 핵심 기지",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "지하 핵시설",
+          "d": "미국이 다음에 타격할 가능성이 있는 이란의 핵시설 픽액스 마운틴이 주목받고 있습니다 (힌두스탄 타임스·타임스 오브 이스라엘)"
+        },
+        {
+          "t": "요새화 시설",
+          "d": "해당 시설은 깊게 매립되어 있어 미국의 대형 폭탄에도 과제로 꼽히고 있습니다 (워싱턴 포스트·블룸버그)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국의 이란 픽액스 마운틴 핵시설 타격 거론",
+        "지하 깊숙이 요새화된 핵 관련 시설"
+      ],
+      "unconfirmed": [
+        "실제 군사 작전 개시 여부",
+        "시설의 정확한 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ASHARQ AL-AWSAT English",
+        "Bloomberg",
+        "Hindustan Times",
+        "The Times of Israel",
+        "The Washington Post",
+        "2027.01.02 16:52 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국, 이란 지하 핵시설 '픽액스 마운틴' 타격 검토… 요새화된 핵심 기지\n\n· 미국이 다음에 타격할 가능성이 있는 이란의 핵시설 픽액스 마운틴이 거론되고 있습니다 (힌두스탄 타임스·타임스 오브 이스라엘)\n· 해당 시설은 지하 깊게 요새화되어 있어 대형 폭탄 대응 과제로 꼽힙니다 (워싱턴 포스트·블룸버그)\n\n질문: 이번 미국의 핵시설 타격 검토가 중동 긴장에 어떤 영향을 미칠 것으로 보십니까?\n\n출처: 힌두스탄 타임스·워싱턴 포스트·블룸버그 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국이 이란의 지하 핵시설인 픽액스 마운틴 타격을 검토하고 있습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신들은 이 시설이 지하 깊숙이 요새화되어 있어 미국의 대형 폭탄에도 큰 도전 과제라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "실제 군사 작전이 개시될지는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 미국의 군사 움직임, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "미국 타격 검토"
+    }
+  ],
+  "hook": "이란 지하 핵시설\n[[픽액스 마운틴]]",
+  "broll": [
+    "mountain landscape aerial",
+    "military radar station"
+  ],
+  "place_en": "Tehran, Iran"
+}

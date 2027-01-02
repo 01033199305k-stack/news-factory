@@ -1,0 +1,142 @@
+{
+  "slug": "2027-01-02-news-india-national-killed-dubai-debris-2027",
+  "topic": "두바이서 미사일 파편 맞아 인도인 사망 중동 전역으로 확전",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 15:16 KST",
+  "source": "Reuters·The Hindu·BusinessLine 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv",
+    "related": [
+      [
+        "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+        "Reuters"
+      ],
+      [
+        "Indian national killed in Dubai after missile debris fall on building",
+        "The Hindu"
+      ],
+      [
+        "Abu Dhabi reports one person hurt by falling debris on building",
+        "The Times of Israel"
+      ],
+      [
+        "Iran claims strikes hit Israel’s Defence Ministry, US bases across Gulf; India issues advisories",
+        "ThePrint"
+      ],
+      [
+        "Indian national killed by interception debris in Dubai as US-Israel strikes and Iranian retaliation spread across Gulf",
+        "BusinessLine"
+      ]
+    ],
+    "event_key": "india_national_killed_dubai_debris_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "두바이서 미사일 파편 맞아 [[인도인]] 사망\n중동 전역으로 확전",
+      "sub": "두바이 건물에 파편이 떨어지며 사상자가 발생했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "1명"
+        },
+        {
+          "k": "요격",
+          "v": "7발"
+        }
+      ],
+      "alt": "두바이서 미사일 파편 맞아 인도인 사망 중동 전역으로 확전",
+      "map": {
+        "lat": 25.0742823,
+        "lon": 55.1885624,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "아랍에미리트"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "아랍에미리트\n두바이",
+      "video_only": true,
+      "map": {
+        "lat": 25.0742823,
+        "lon": 55.1885624,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "두바이"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "인도인 사망",
+          "d": "아랍에미리트 두바이에서 미사일 파편이 건물에 떨어져 인도 국적자 1명이 숨졌습니다 (더 힌두·비즈니스라인)"
+        },
+        {
+          "t": "사우디 요격",
+          "d": "사우디아라비아는 이란에서 발사된 미사일 7발을 요격했다고 밝혔습니다 (로이터)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "두바이 건물 미사일 파편 피격",
+        "인도 국적자 1명 사망",
+        "사우디아라비아 미사일 7발 요격 발표"
+      ],
+      "unconfirmed": [
+        "정확한 부상자 규모",
+        "추가 미사일 발사 여부",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "BusinessLine",
+        "Reuters",
+        "The Hindu",
+        "The Times of Israel",
+        "ThePrint",
+        "2027.01.02 16:52 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 두바이서 미사일 파편 맞아 인도인 1명 사망… 중동 전역으로 확전\n\n· 두바이의 한 건물에 미사일 파편이 떨어져 인도 국적자 1명이 숨졌습니다 (더 힌두·비즈니스라인)\n· 사우디아라비아는 이란에서 발사된 미사일 7발을 요격했다고 발표했습니다 (로이터)\n\n출처: 로이터·더 힌두·비즈니스라인 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "두바이에서 미사일 파편에 맞아 인도 국적자 1명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "더 힌두 등 외신은 파편이 건물에 떨어지면서 사상자가 발생했다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "사우디아라비아 측은 이란에서 발사된 미사일 7발을 요격했다고 밝혔습니다.",
+      "card": "points"
+    }
+  ],
+  "hook": "두바이 건물에 떨어진\n[[미사일]] 파편",
+  "broll": [
+    "dubai skyline night",
+    "missile defense system"
+  ],
+  "place_en": "Dubai, UAE"
+}
