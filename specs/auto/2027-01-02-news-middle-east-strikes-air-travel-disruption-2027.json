@@ -1,0 +1,140 @@
+{
+  "slug": "2027-01-02-news-middle-east-strikes-air-travel-disruption-2027",
+  "topic": "미국의 공습 여파로 중동 항공편 운항 차질",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 19:52 KST",
+  "source": "Al Jazeera·Financial Times·GOV.UK 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqgFBVV95cUxNaThRRnlfMER0cEVtdTdLeElIbDFkUHdWLWFudzlXMmtPQlV2S3ZPV2JWckFSZWtTZVdSMHdHZklTX29DaXc5emtrX2R6bUp2a0ZoZmtHb2ROQ3N5bzEtTjFoTVVnMnFPckc3Vk9xX0Q0M0o3OFNMWFRJQ0JSVG1nZUdmQzhkNWxDcEhkWkFOUTUwMVd1Z3FQb2ZCXy02bWd0NGlNY2Jpa25TZ9IBrwFBVV95cUxNeUhZT1Z0UUJBQkY5RUZqOVBfdHUzNTJIemEzdGV3VDBtV0d0b3JGT0xZZ3pGYW1WekNkLUFwUnc0VEdTcnF3c1BZTGtDalRtSjVPVElRRnZXdjdtS2JIMnU2dkUxQUo1OFFhc1g0YUd0TTFLOEJ3dDhUby1TRVNXaXJMZXhJOVhaeGZWVUhiQWtLTmZSMG1yQ0RDbEc1QjlieVluQXBOQnlOMndadFJN",
+    "related": [
+      [
+        "New wave of US-Iran strikes disrupts air travel across Middle East",
+        "Al Jazeera"
+      ],
+      [
+        "Middle East crisis updates",
+        "GOV.UK"
+      ],
+      [
+        "Attacks severely disrupt Gulf air travel",
+        "Financial Times"
+      ],
+      [
+        "All the cancelled London flights to Middle East as Trump launches strikes on Iran",
+        "London Evening Standard"
+      ],
+      [
+        "Britons face travel chaos as flight to Dubai cancelled | ITV News",
+        "ITVX"
+      ]
+    ],
+    "event_key": "middle_east_strikes_air_travel_disruption_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국의 공습 여파로\n중동 [[항공편]] 운항 차질",
+      "sub": "런던 등 주요 노선 결항 및 여행객 혼란",
+      "chips": [
+        {
+          "k": "분야",
+          "v": "항공 운항"
+        }
+      ],
+      "alt": "미국의 공습 여파로 중동 항공편 운항 차질",
+      "map": {
+        "lat": 39.3014159,
+        "lon": -76.5888477,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "중동"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중동",
+      "video_only": true,
+      "map": {
+        "lat": 39.3014159,
+        "lon": -76.5888477,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "중동"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "운항 차질",
+          "d": "미국의 공습으로 중동 지역 항공 여행이 큰 차질을 빚고 있다고 외신이 보도했습니다."
+        },
+        {
+          "t": "결항 발생",
+          "d": "런던에서 중동으로 향하는 항공편 등이 취소됐습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "중동 지역 항공 운항 차질 (알자지라·파이낸셜타임스)"
+      ],
+      "unconfirmed": [
+        "운항 정상화 시점",
+        "한국인 여행객 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Al Jazeera",
+        "Financial Times",
+        "GOV.UK",
+        "ITVX",
+        "London Evening Standard",
+        "2027.01.02 21:17 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 공습 여파로 중동 항공편 운항 차질\n\n· 미국의 공습으로 중동 지역 항공 여행 차질 (알자지라·파이낸셜타임스)\n· 런던 등 주요 노선 결항 발생\n\n중동 지역 항공편 이용객들의 불편이 해소될 수 있다고 보십니까?\n\n출처: 알자지라·파이낸셜타임스·이브닝스탠더드 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국의 공습 여파로 중동 지역 항공편 운항에 차질이 빚어졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "알자지라는 런던에서 중동으로 향하는 항공편 등이 취소됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "운항 정상화 시점은 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 항공편 차질 사태, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "운항 차질 확산"
+    }
+  ],
+  "hook": "중동 공습 여파로\n[[항공편]] 운항 차질",
+  "broll": [
+    "airport terminal flight board",
+    "airplane taking off"
+  ],
+  "place_en": "Middle East"
+}

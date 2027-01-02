@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "eu_russia_hybrid_attacks_new_sanctions_2026",
-    "topic": "EU, 러시아 하이브리드 공격 새 공식 제재 발표",
-    "slug": "2026-12-15-news-eu-russia-hybrid-attacks-new-sanctions-2026",
-    "cluster": "CBMi2AFBVV95cUxOdG16bk8wUGxFWkxESUFGb1RiVDc2Y3ZxSHRaYzVyei1HTk4wRDQ2R0h4YjNHTHhKVG9mVjNneVJfOUtVSGNybXpYRVNYd1p1ZVhzaUw3cUlZcjlDSnFNV0VvVmhvQjdhakxtY3E4OHd4THFLbk5aUzJscndrTm03YktGajhIZGtvdEJUS2x2RF9qcldnZnFIc043elgtR0hFT0dkdXZBT3JWSVQ2V1AtNDgyZXJacThiVWIydlo4amxmdnNwNS1mLU1QRXJxSjNCd2pGcHMtQzM",
-    "badge": "breaking",
-    "at": 1797268061.8112962,
-    "country": "벨기에",
-    "category": "국제"
-  },
-  {
     "event_key": "yemen_hodeidah_hospital_prison_strike_2026",
     "topic": "예멘 병원·교도소 공습으로 사망 50명 이상",
     "slug": "2026-12-14-news-yemen-hodeidah-hospital-prison-strike-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798891327.3913934,
     "country": "중동",
     "category": "국제"
+  },
+  {
+    "event_key": "middle_east_strikes_air_travel_disruption_2027",
+    "topic": "미국의 공습 여파로 중동 항공편 운항 차질",
+    "slug": "2027-01-02-news-middle-east-strikes-air-travel-disruption-2027",
+    "cluster": "CBMiqgFBVV95cUxNaThRRnlfMER0cEVtdTdLeElIbDFkUHdWLWFudzlXMmtPQlV2S3ZPV2JWckFSZWtTZVdSMHdHZklTX29DaXc5emtrX2R6bUp2a0ZoZmtHb2ROQ3N5bzEtTjFoTVVnMnFPckc3Vk9xX0Q0M0o3OFNMWFRJQ0JSVG1nZUdmQzhkNWxDcEhkWkFOUTUwMVd1Z3FQb2ZCXy02bWd0NGlNY2Jpa25TZ9IBrwFBVV95cUxNeUhZT1Z0UUJBQkY5RUZqOVBfdHUzNTJIemEzdGV3VDBtV0d0b3JGT0xZZ3pGYW1WekNkLUFwUnc0VEdTcnF3c1BZTGtDalRtSjVPVElRRnZXdjdtS2JIMnU2dkUxQUo1OFFhc1g0YUd0TTFLOEJ3dDhUby1TRVNXaXJMZXhJOVhaeGZWVUhiQWtLTmZSMG1yQ0RDbEc1QjlieVluQXBOQnlOMndadFJN",
+    "badge": "breaking",
+    "at": 1798892237.9464653,
+    "country": "중동",
+    "category": "경제·과학"
   }
 ]

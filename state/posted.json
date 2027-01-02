@@ -83083,5 +83083,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798891687
+  },
+  {
+    "slug": "2027-01-02-news-middle-east-strikes-air-travel-disruption-2027",
+    "event_ms": 1798887150000,
+    "category": "경제·과학",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 공습 여파로 중동 항공편 운항 차질\n\n· 미국의 공습으로 중동 지역 항공 여행 차질 (알자지라·파이낸셜타임스)\n· 런던 등 주요 노선 결항 발생\n\n중동 지역 항공편 이용객들의 불편이 해소될 수 있다고 보십니까?\n\n출처: 알자지라·파이낸셜타임스·이브닝스탠더드 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "경제과학",
+      "중동"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18114101003576468",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhsW9HYIe4f",
+        "kind": "carousel",
+        "at": 1798892283
+      },
+      "instagram": {
+        "id": "18003540630046987",
+        "permalink": "https://www.instagram.com/reel/DhsXM5OBskf/",
+        "kind": "reel",
+        "at": 1798892433
+      },
+      "youtube": {
+        "id": "zCez7Vd4z3I",
+        "permalink": "https://youtube.com/shorts/zCez7Vd4z3I",
+        "kind": "shorts",
+        "at": 1798892456
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798892579
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798892579
   }
 ]
