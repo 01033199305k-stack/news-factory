@@ -1,0 +1,146 @@
+{
+  "slug": "2027-01-02-news-saudi-arabia-intercepts-missiles-2027",
+  "topic": "사우디, 이란 발사 탄도미사일 요격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 21:53 KST",
+  "source": "Reuters·WSJ·Arab News 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqAFBVV95cUxOdWN0dHl3Mm4tYVZKMDdiVkRoWURlanFxMVBXanBkZXR1dGZDS1ExMUlzSEJ5UWY3Z0NienlIUWZkd1NzZ0NmVnd2THVXVzBlYU90NldGZk1wb2k2UnZwX2tqemRKbGN6SVVESUxHVnZsM3Znd211OW9abkktZm40WEdkOVNpSE5YcXZmT3hUdkNhVV9uVDhndXoyNG1zbVdUN3ZkdnRSdjI",
+    "related": [
+      [
+        "Israel says it targeted Iran’s supreme leader in the attacks. US drops ‘Mother of All Bombs.’",
+        "The Boston Globe"
+      ],
+      [
+        "Saudi Arabia Intercepts Ballistic Missiles South of Riyadh",
+        "WSJ"
+      ],
+      [
+        "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+        "Reuters"
+      ],
+      [
+        "12 killed in Saudi Arabia by Iranian attacks as casualties rise across region",
+        "Arab News"
+      ],
+      [
+        "Kuwait’s air defences respond to hostile Iranian missile attacks",
+        "Times Kuwait"
+      ]
+    ],
+    "event_key": "saudi_arabia_intercepts_missiles_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "사우디, 이란 발사\n[[탄도미사일]] 요격",
+      "sub": "리야드 남부 상공서 미사일 요격 성공",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "12명"
+        }
+      ],
+      "alt": "사우디, 이란 발사 탄도미사일 요격",
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "사우디아라비아"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "사우디아라비아\n리야드",
+      "video_only": true,
+      "map": {
+        "lat": 24.638916,
+        "lon": 46.7160104,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "리야드"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사우디 공군",
+          "d": "사우디아라비아 당국은 리야드 남부에서 탄도미사일들을 요격했다고 발표했습니다 (로이터·월스트리트저널)."
+        },
+        {
+          "t": "인명 피해",
+          "d": "이란의 공격으로 사우디아라비아에서 12명이 숨졌다고 아랍뉴스 등이 전했습니다 (아랍뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사우디아라비아 미사일 요격",
+        "사우디 사망 12명"
+      ],
+      "unconfirmed": [
+        "추가 미사일 발사 여부",
+        "정확한 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Arab News",
+        "Reuters",
+        "The Boston Globe",
+        "Times Kuwait",
+        "WSJ",
+        "2027.01.02 22:27 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 사우디아라비아에서 이란이 발사한 탄도미사일이 요격됐습니다\n\n· 사우디 당국은 리야드 남부 상공에서 미사일을 요격했다고 발표했습니다 (로이터·월스트리트저널)\n· 이란의 공격으로 사우디에서 12명이 숨졌습니다 (아랍뉴스)\n\n여러분은 이번 중동 사태 확전 우려에 대해 어떻게 보십니까?\n\n출처: 로이터·월스트리트저널·아랍뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "사우디아라비아 상공에서 이란이 발사한 탄도미사일이 요격됐습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터통신 등은 리야드 남부에서 미사일 방어 체계가 가동됐다고 전했습니다.",
+      "card": "map",
+      "screen": "사우디 리야드"
+    },
+    {
+      "text": "이란의 공격으로 사우디에서 12명이 숨졌습니다.",
+      "card": "points"
+    },
+    {
+      "text": "추가 미사일 발사 여부는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 중동 사태 확전 우려에 대해 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "확전 우려, 여러분 생각은?"
+    }
+  ],
+  "hook": "사우디 상공에서\n[[미사일]] 요격된 사연은?",
+  "broll": [
+    "missile defense system",
+    "sky night city"
+  ],
+  "place_en": "Riyadh, Saudi Arabia"
+}
