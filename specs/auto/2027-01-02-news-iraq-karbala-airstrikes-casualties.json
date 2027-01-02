@@ -1,0 +1,140 @@
+{
+  "slug": "2027-01-02-news-iraq-karbala-airstrikes-casualties",
+  "topic": "이라크 카르발라 공습으로 사상자 발생",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 21:14 KST",
+  "source": "India Today·Reuters·Iran International 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMixAFBVV95cUxQWmV4WC1wU2RreEFpU290SkszV3VOVnBma1VEVDNrMEk3RElLVXpqaFdmc2pkeE1lLVRpeGMyd29RRG8zanpsR2tzZnlzLTMzZUt0TUR5UEYtZE5Bd0pKLWRIYjdRTi03ZThwVXNCc1ZFSy1EVHIwQW5aU2sxaDRWNG51UWwwVWxqV3Nrdk9sLUw1czg0S3puRjFqNEhycDZqNDRXb0p4UG5TWS1zTUpTQ0J2aEZTSmlrQVJOdjBRVThLWmdl",
+    "related": [
+      [
+        "Video: Missile strikes behind Iraqi reporter as she speaks on camera in Karbala",
+        "India Today"
+      ],
+      [
+        "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+        "Reuters"
+      ],
+      [
+        "Airstrikes Hit Iraq's Holy City Of Karbala",
+        "Rediff.com"
+      ],
+      [
+        "Attacks kill 42 in Iraq as Lebanon fears being dragged into Iran war",
+        "Iran International"
+      ],
+      [
+        "Iraq says three sites belonging to Iran-backed militia hit in attacks",
+        "The Times of Israel"
+      ]
+    ],
+    "event_key": "iraq_karbala_airstrikes_casualties"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "이라크 카르발라 공습으로\n[[사상자]] 발생",
+      "sub": "친이란 민병대 시설 타격",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "10명 이상 (로이터)"
+        }
+      ],
+      "alt": "이라크 카르발라 공습으로 사상자 발생",
+      "map": {
+        "lat": 32.5984057,
+        "lon": 44.0157931,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이라크"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이라크\n카르발라",
+      "video_only": true,
+      "map": {
+        "lat": 32.5984057,
+        "lon": 44.0157931,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카르발라"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "인명 피해",
+          "d": "이라크 민병대 공습으로 최소 10명이 숨졌다고 로이터가 보도했습니다."
+        },
+        {
+          "t": "피해 지역",
+          "d": "이라크 카르발라 등에 공습이 발생했다고 보도되었습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이라크 카르발라 등 공습 발생",
+        "민병대 관련 시설 타격"
+      ],
+      "unconfirmed": [
+        "정확한 전체 사망자 수 매체별 집계 차이 있음"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "India Today",
+        "Iran International",
+        "Rediff.com",
+        "Reuters",
+        "The Times of Israel",
+        "2027.01.03 00:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 이라크 카르발라 공습으로 사상자 발생\n\n· 이라크 민병대 공습으로 최소 10명이 숨졌습니다 (로이터)\n· 이라크 카르발라 등에 공습이 발생했습니다\n\n출처: 로이터·인디아투데이·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "이라크 카르발라 등지에서 공습이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "로이터는 민병대 공습으로 최소 10명이 숨졌다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "타임스오브이스라엘은 이라크 내 친이란 민병대 시설이 타격받았다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "계속되는 무력 충돌, 여러분은 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "충돌 발생"
+    }
+  ],
+  "hook": "이라크 성지\n[[카르발라]] 공습 발생",
+  "broll": [
+    "middle east city smoke",
+    "damaged building ruins"
+  ],
+  "place_en": "Karbala, Iraq"
+}

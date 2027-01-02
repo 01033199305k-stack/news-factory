@@ -83508,5 +83508,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798900275
+  },
+  {
+    "slug": "2027-01-02-news-iraq-karbala-airstrikes-casualties",
+    "event_ms": 1798892083000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 이라크 카르발라 공습으로 사상자 발생\n\n· 이라크 민병대 공습으로 최소 10명이 숨졌습니다 (로이터)\n· 이라크 카르발라 등에 공습이 발생했습니다\n\n출처: 로이터·인디아투데이·타임스오브이스라엘 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이라크"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18241809004323895",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhsqXZSHBvN",
+        "kind": "carousel",
+        "at": 1798902460
+      },
+      "instagram": {
+        "id": "17926639827463519",
+        "permalink": "https://www.instagram.com/reel/Dhsqnvuiag-/",
+        "kind": "reel",
+        "at": 1798902634
+      },
+      "youtube": {
+        "id": "MNY9p4qDK6I",
+        "permalink": "https://youtube.com/shorts/MNY9p4qDK6I",
+        "kind": "shorts",
+        "at": 1798902659
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798902782
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798902782
   }
 ]

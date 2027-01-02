@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "morocco_appoints_first_ambassador_israel_2026",
-    "topic": "모로코, 이스라엘에 첫 대사 공식 임명",
-    "slug": "2026-12-15-news-morocco-appoints-first-ambassador-israel-2026",
-    "cluster": "CBMiW0FVX3lxTFBpSVgyWEdDZk9zOGV5bWRyZ2QxWG8zT0YzcXZVLUFjN3FYWmJVWWFYeWsxSFUzN1FNejhCNEl0X25zTkZ2ZWF2UHpBVnF2T2dfbkNjUmV4WUphblE",
-    "badge": "breaking",
-    "at": 1797296823.4819157,
-    "country": "모로코",
-    "category": "국제"
-  },
-  {
     "event_key": "brazil_indigenous_leader_raoni_dies_2026",
     "topic": "아마존 환경 보호 앞장선 원주민 지도자 별세",
     "slug": "2026-12-15-news-brazil-indigenous-leader-raoni-dies-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798899403.47344,
     "country": "인도",
     "category": "재난"
+  },
+  {
+    "event_key": "iraq_karbala_airstrikes_casualties",
+    "topic": "이라크 카르발라 공습으로 사상자 발생",
+    "slug": "2027-01-02-news-iraq-karbala-airstrikes-casualties",
+    "cluster": "CBMixAFBVV95cUxQWmV4WC1wU2RreEFpU290SkszV3VOVnBma1VEVDNrMEk3RElLVXpqaFdmc2pkeE1lLVRpeGMyd29RRG8zanpsR2tzZnlzLTMzZUt0TUR5UEYtZE5Bd0pKLWRIYjdRTi03ZThwVXNCc1ZFSy1EVHIwQW5aU2sxaDRWNG51UWwwVWxqV3Nrdk9sLUw1czg0S3puRjFqNEhycDZqNDRXb0p4UG5TWS1zTUpTQ0J2aEZTSmlrQVJOdjBRVThLWmdl",
+    "badge": "breaking",
+    "at": 1798902414.9893978,
+    "country": "이라크",
+    "category": "국제"
   }
 ]
