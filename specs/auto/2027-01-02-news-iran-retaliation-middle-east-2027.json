@@ -1,0 +1,145 @@
+{
+  "slug": "2027-01-02-news-iran-retaliation-middle-east-2027",
+  "topic": "미·이스라엘 공습에 이란, 중동 전역 미사일 반격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 20:51 KST",
+  "source": "Axios·CNN·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ",
+    "related": [
+      [
+        "Iran retaliates across Middle East after US and Israel reignite war",
+        "CNN"
+      ],
+      [
+        "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+        "The New York Times"
+      ],
+      [
+        "Live updates: Iran retaliates after U.S., Israel launch fresh round of strikes",
+        "The Washington Post"
+      ],
+      [
+        "Israel tells U.S. Khamenei was in building it \"flattened\"",
+        "Axios"
+      ],
+      [
+        "Khamenei, IRGC chief killed in overnight airstrike, Israeli sources say; Iran said to deny",
+        "The Times of Israel"
+      ]
+    ],
+    "event_key": "iran_retaliation_middle_east_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미·이스라엘 공습에\n이란, [[중동 전역]] 미사일 반격",
+      "sub": "이스라엘 측 “하메네이 있던 건물 파괴”",
+      "chips": [
+        {
+          "k": "대응",
+          "v": "미사일 반격"
+        },
+        {
+          "k": "지역",
+          "v": "중동 전역"
+        }
+      ],
+      "alt": "미·이스라엘 공습에 이란, 중동 전역 미사일 반격",
+      "map": {
+        "lat": 39.3014159,
+        "lon": -76.5888477,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "중동"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "중동",
+      "video_only": true,
+      "map": {
+        "lat": 39.3014159,
+        "lon": -76.5888477,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "중동"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "이란 미사일 발사",
+          "d": "미국과 이스라엘의 공습 이후 이란이 중동 전역에서 미사일로 보복에 나섰다고 뉴욕타임스 등이 보도했습니다."
+        },
+        {
+          "t": "지도부 타격 주장",
+          "d": "이스라엘 측은 하메네이가 있던 건물을 파괴했다고 밝혔으며, 이란은 사망 주장을 부인한 것으로 전해졌습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국·이스라엘 공습",
+        "이란의 중동 전역 미사일 보복"
+      ],
+      "unconfirmed": [
+        "최고지도자 하메네이 생사 여부",
+        "정확한 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Axios",
+        "CNN",
+        "The New York Times",
+        "The Times of Israel",
+        "The Washington Post",
+        "2027.01.02 21:01 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국과 이스라엘의 공습 이후 이란이 중동 전역에 미사일로 보복에 나섰습니다.\n\n· 이스라엘 측은 하메네이가 있던 건물을 완전히 파괴했다고 미국에 밝혔습니다 (Axios)\n· 이란은 미국과 이스라엘의 공격에 대응해 중동 전역에 미사일을 발사했습니다 (뉴욕타임스)\n\n이번 사태 격화에 대해 어떻게 생각하십니까?\n출처: CNN·뉴욕타임스·워싱턴포스트·Axios·타임스오브이스라엘 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국과 이스라엘의 공습 이후 이란이 중동 전역에 미사일로 보복에 나섰습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "이스라엘 측은 하메네이가 있던 건물을 완전히 파괴했다고 밝혔습니다.",
+      "card": "points"
+    },
+    {
+      "text": "하메네이의 생사 여부에 대해서는 주장이 엇갈리고 있습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 사태 격화, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "중동 사태 격화"
+    }
+  ],
+  "hook": "미·이스라엘 공습에\n[[이란]]의 반격 시작?",
+  "broll": [
+    "missile launch smoke",
+    "middle east city skyline"
+  ],
+  "place_en": "Middle East"
+}
