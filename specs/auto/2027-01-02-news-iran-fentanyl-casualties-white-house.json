@@ -1,0 +1,150 @@
+{
+  "slug": "2027-01-02-news-iran-fentanyl-casualties-white-house",
+  "topic": "미·이스라엘 공습으로 100명 사망 발표",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 22:15 KST",
+  "source": "CBS News·France 24·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMinwFBVV95cUxNUmdtSnhhM0xmbXpzSjFMT241bnU4a1RMTXBMZmtDdjd3NjFabGRadWVFWEtFN3VaTEEyVjlweVVpMHAzYzNkbmduaHA1aG9mNVRDMFBkbmt0ODhmUk00V0I0MWhKTW5ZRHRBM2VxMFByeTFLcmVXRDVnQzlJT0daTU9RZDRsN2VhQTlmc3g2aUgwY1lCX0l6ZHd0YUI5Ymc",
+    "related": [
+      [
+        "White House intelligence release offers little to back Trump justification for Iran attack",
+        "The Guardian"
+      ],
+      [
+        "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
+        "Reuters"
+      ],
+      [
+        "Live: Nearly 100 people killed and 389 wounded in US-Israeli strikes, Iran says",
+        "France 24"
+      ],
+      [
+        "Amid new Iran strikes, White House releases report alleging Iran \"expanding its efforts to target US officials\"",
+        "CBS News"
+      ],
+      [
+        "Iran planned to disperse clouds of fentanyl over US cities, Trump claims",
+        "The Telegraph"
+      ]
+    ],
+    "event_key": "iran_fentanyl_casualties_white_house"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미·이스라엘 공습으로\n[[100명]] 사망 발표",
+      "sub": "백악관은 이란의 대미 공격 시도 문서를 공개했습니다",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "100명"
+        },
+        {
+          "k": "부상",
+          "v": "389명"
+        }
+      ],
+      "alt": "미·이스라엘 공습으로 100명 사망 발표",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사상자 발생",
+          "d": "이란 측은 미·이스라엘 공습으로 약 100명이 숨지고 389명이 다쳤다고 밝혔습니다 (프랑스 24)"
+        },
+        {
+          "t": "백악관 보고서",
+          "d": "백악관은 이란이 미국 관리들을 표적으로 삼으려는 노력을 확대하고 있다는 보고서를 발표했습니다 (CBS 뉴스)"
+        },
+        {
+          "t": "펜타닐 무기화",
+          "d": "이란의 펜타닐 무기화 시도는 지난 2월 미·이스라엘 공격 이후 시작됐다고 소식통이 전했습니다 (로이터)"
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 100명 (프랑스 24)",
+        "부상 389명 (프랑스 24)",
+        "백악관 보고서 공개 (CBS 뉴스)"
+      ],
+      "unconfirmed": [
+        "공습 정당성 관련 정보의 정확성",
+        "한국인 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CBS News",
+        "France 24",
+        "Reuters",
+        "The Guardian",
+        "The Telegraph",
+        "2027.01.02 22:59 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미·이스라엘 공습으로 100명 사망 발표\n\n· 이란 측은 미·이스라엘 공습으로 약 100명이 숨지고 389명이 다쳤다고 밝혔습니다 (프랑스 24)\n· 백악관은 이란이 미국 관리들을 표적으로 삼으려는 노력을 확대하고 있다는 보고서를 발표했습니다 (CBS 뉴스)\n· 이란의 펜타닐 무기화 시도는 지난 2월 미·이스라엘 공격 이후 시작됐다고 소식통이 전했습니다 (로이터)\n\n여러분은 이번 백악관의 발표와 충돌 상황, 어떻게 보십니까?\n\n출처: 프랑스 24·CBS 뉴스·로이터 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미·이스라엘의 공습으로 약 100명이 숨졌다고 이란 측이 밝혔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "프랑스 24는 부상자도 389명에 달한다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "백악관은 이란이 미국 관리들을 표적으로 삼으려 했다는 보고서를 공개했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "여러분은 이번 충돌 격화, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "미·이스라엘 공습으로\n[[100명]] 사망?",
+  "broll": [
+    "white house exterior",
+    "smoke city skyline"
+  ],
+  "place_en": "Tehran, Iran"
+}
