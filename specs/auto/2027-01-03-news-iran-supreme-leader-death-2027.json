@@ -1,0 +1,137 @@
+{
+  "slug": "2027-01-03-news-iran-supreme-leader-death-2027",
+  "topic": "트럼프 ",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.03 02:40 KST",
+  "source": "www.dt.co.kr·뉴스핌·연합뉴스 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxOQVhidGJhMHVMblZpZlc5Yi1GVDlLVUtEdmpUNHUwV0EzbTF5T2VnNWQycmpqYUttTFBONk40cFBIdlpIa3RKMzk1endpa3U1dzVwN2JXVk1OV1JVaS1kQndiYWluZS1odG1fN2ZNLVlGZmhWUzhvZk5WeUFVTTJmXzhuQkg",
+    "related": [
+      [
+        "[속보] 트럼프 \"이란 최고 지도자 모즈타바 사망\"",
+        "조선일보"
+      ],
+      [
+        "트럼프 \"모즈타바 하메네이 사망…美에 엄청난 군사적 승리\"",
+        "연합뉴스"
+      ],
+      [
+        "트럼프 \"이란 최고지도자, 고위 장성들과 함께 사망\" [미, 이란戰 재개]",
+        "파이낸셜뉴스"
+      ],
+      [
+        "[속보] 이스라엘 총리실 “아이젠코트-트럼프 통화로 ‘이란 최고지도자 제거’ 알려”",
+        "www.dt.co.kr"
+      ],
+      [
+        "\"이란 최고지도자 미디어의 텔레그램 계정에 코란 구절 올라와\"",
+        "뉴스핌"
+      ]
+    ],
+    "event_key": "iran_supreme_leader_death_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "brief",
+      "title": "트럼프 ",
+      "sub": "이란 최고지도자 사망 공식 확인",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "최고지도자"
+        }
+      ],
+      "alt": "트럼프 ",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "고위 장성 동반 사망",
+          "d": "도널드 트럼프 미국 대통령은 이란 최고지도자가 고위 장성들과 함께 사망했다고 밝혔습니다 (조선일보·연합뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "이란 최고지도자 모즈타바 사망",
+        "고위 장성들 동반 사망"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 사망 경위 및 후속 정국"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "www.dt.co.kr",
+        "뉴스핌",
+        "연합뉴스",
+        "조선일보",
+        "파이낸셜뉴스",
+        "2027.01.03 04:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[정리] 트럼프 미국 대통령은 이란 최고지도자 모즈타바 하메네이가 사망했다고 밝혔습니다\n\n· 트럼프 대통령은 이를 미국의 엄청난 군사적 승리라고 발표했습니다 (조선일보·연합뉴스)\n· 이란 최고지도자가 고위 장성들과 함께 사망했다고 전해졌습니다 (파이낸셜뉴스)\n\n여러분은 이번 사태가 중동 정세에 어떤 영향을 미칠 것으로 보십니까?\n출처: 조선일보·연합뉴스·파이낸셜뉴스 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "트럼프 미국 대통령은 이란 최고지도자 모즈타바 하메네이가 사망했다고 밝혔습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "연합뉴스는 고위 장성들과 함께 숨졌으며 미국의 군사적 승리라고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 사망 경위는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 사태가 중동 정세에 어떤 영향을 미칠 것으로 보십니까?",
+      "card": "ask",
+      "screen": "중동 정세 영향은?"
+    }
+  ],
+  "hook": "이란 최고지도자\n[[모즈타바]] 사망?",
+  "broll": [
+    "government building flag",
+    "middle east street"
+  ],
+  "place_en": "Tehran, Iran"
+}
