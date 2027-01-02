@@ -1,15 +1,5 @@
 [
   {
-    "event_key": "g20_summit_putin_trump_ukraine_2026",
-    "topic": "G20 정상회의서 푸틴·트럼프 우크라이나 전쟁 두고 설전",
-    "slug": "2026-12-15-news-g20-summit-putin-trump-ukraine-2026",
-    "cluster": "CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04",
-    "badge": "breaking",
-    "at": 1797289811.6215937,
-    "country": "브라질",
-    "category": "국제"
-  },
-  {
     "event_key": "morocco_appoints_first_ambassador_israel_2026",
     "topic": "모로코, 이스라엘에 첫 대사 공식 임명",
     "slug": "2026-12-15-news-morocco-appoints-first-ambassador-israel-2026",
@@ -2998,5 +2988,15 @@
     "at": 1798899107.160821,
     "country": "미국",
     "category": "경제·과학"
+  },
+  {
+    "event_key": "kashmir_avalanches_72_deaths_2027",
+    "topic": "히말라야 카슈미르서 눈사태 발생 사망 72명 (AP·알자지라)",
+    "slug": "2027-01-02-news-kashmir-avalanches-72-deaths-2027",
+    "cluster": "CBMiiwFBVV95cUxPVUQyN3MwOFJvODRzR1UwajE1QVVseGhRZnRkQnVlZVB2VWdMUE91RnBFdEUwQ1NKZzhfVDBIdEZmbzB2dnlab0ZTeXAtQlI2eTI2aERCeDB6SVRERmtfYWhWMUFYcUNNZFZHY202RjU4d0swdUFkTlhyMTRJMHNYUlJyMW9PUkcySDlB",
+    "badge": "breaking",
+    "at": 1798899403.47344,
+    "country": "인도",
+    "category": "재난"
   }
 ]

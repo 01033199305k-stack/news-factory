@@ -1,0 +1,143 @@
+{
+  "slug": "2027-01-02-news-kashmir-avalanches-72-deaths-2027",
+  "topic": "히말라야 카슈미르서 눈사태 발생 사망 72명 (AP·알자지라)",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 21:40 KST",
+  "source": "AP News·Al Jazeera·BBC 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMiiwFBVV95cUxPVUQyN3MwOFJvODRzR1UwajE1QVVseGhRZnRkQnVlZVB2VWdMUE91RnBFdEUwQ1NKZzhfVDBIdEZmbzB2dnlab0ZTeXAtQlI2eTI2aERCeDB6SVRERmtfYWhWMUFYcUNNZFZHY202RjU4d0swdUFkTlhyMTRJMHNYUlJyMW9PUkcySDlB",
+    "related": [
+      [
+        "Kashmir avalanches death toll rises to 72, several still missing",
+        "AP News"
+      ],
+      [
+        "Rescuers brave freezing cold in third day of searching after Kashmir avalanches kill 72",
+        "Fox News"
+      ],
+      [
+        "Kashmir's locals become lifeline for tourists stranded in snowfall",
+        "BBC"
+      ],
+      [
+        "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
+        "AP News"
+      ],
+      [
+        "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+        "Al Jazeera"
+      ]
+    ],
+    "event_key": "kashmir_avalanches_72_deaths_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "히말라야 카슈미르서 [[눈사태]] 발생\n사망 [[72명]] (AP·알자지라)",
+      "sub": "구조대원들이 영하의 추위 속에서 실종자 수색 작업을 이어가고 있습니다.",
+      "chips": [
+        {
+          "k": "사망",
+          "v": "72명"
+        },
+        {
+          "k": "지역",
+          "v": "카슈미르"
+        }
+      ],
+      "alt": "히말라야 카슈미르서 눈사태 발생 사망 72명 (AP·알자지라)",
+      "map": {
+        "lat": 26.2644203,
+        "lon": 71.6027498,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "인도"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "인도\n카슈미르",
+      "video_only": true,
+      "map": {
+        "lat": 26.2644203,
+        "lon": 71.6027498,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "카슈미르"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "사흘째 수색",
+          "d": "구조대원들이 혹독한 추위 속에서 실종자 수색을 사흘째 이어가고 있습니다 (폭스뉴스)."
+        },
+        {
+          "t": "주민 지원",
+          "d": "현지 주민들이 폭설에 고립된 관광객들을 돕고 있습니다 (BBC)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "사망 72명 (AP·알자지라)",
+        "눈사태 발생 (AP)"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 실종자 수"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "Al Jazeera",
+        "BBC",
+        "Fox News",
+        "2027.01.02 23:16 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 히말라야 카슈미르서 눈사태 발생, 사망 72명 (AP·알자지라)\n\n· 구조대원들이 영하의 추위 속에서 사흘째 실종자 수색을 이어가고 있습니다 (폭스뉴스)\n· 폭설로 고립된 관광객들을 현지 주민들이 돕고 있습니다 (BBC)\n\n출처: AP·폭스뉴스·BBC·알자지라 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "히말라야 카슈미르 지역에서 눈사태가 발생해 72명이 숨졌습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "AP 통신 등은 영하의 추위 속에서 구조대원들이 실종자 수색을 이어가고 있다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "현지 주민들은 폭설로 고립된 관광객들을 돕고 있습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 실종자 수는 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "히말라야 [[카슈미르]]에서\n일어난 일은?",
+  "broll": [
+    "snow mountain avalanche",
+    "winter rescue snow"
+  ],
+  "place_en": "Kashmir"
+}
