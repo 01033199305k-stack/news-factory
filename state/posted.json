@@ -82494,5 +82494,111 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798841652
+  },
+  {
+    "slug": "2027-01-02-news-us-israel-strikes-iran-jan2027",
+    "event_ms": 1798845973000,
+    "category": "국제",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국과 이스라엘이 이란을 향해 공습을 시작했습니다\n\n· 테헤란 등 여러 도시에서 폭발이 일어났다고 이란 국영 매체가 전했습니다 (AP·로이터·NYT)\n· 트럼프 미국 대통령은 이란에 대한 공습 사실을 밝혔습니다 (CNBC)\n\n여러분은 이번 군사 행동이 중동 정세에 어떤 영향을 미칠 것으로 보십니까?\n출처: AP·로이터·CNN·CNBC·NYT 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "국제",
+      "이란"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18119157464141721",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhrDd80GDCw",
+        "kind": "carousel",
+        "at": 1798848512
+      },
+      "instagram": {
+        "id": "18137924665856703",
+        "permalink": "https://www.instagram.com/reel/DhrEDdJO2zg/",
+        "kind": "reel",
+        "at": 1798848905
+      },
+      "youtube": {
+        "id": "N35kLw7ZRSs",
+        "permalink": "https://youtube.com/shorts/N35kLw7ZRSs",
+        "kind": "shorts",
+        "at": 1798848985
+      },
+      "tiktok": {
+        "id": "7725997558631337268",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7725997558631337268",
+        "kind": "video",
+        "at": 1798849117
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798849127
+  },
+  {
+    "slug": "2027-01-02-news-jetblue-plane-landing-gear-collapse",
+    "event_ms": 1798843363000,
+    "category": "사고",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 플로리다 공항에서 여객기가 앞바퀴가 접힌 채 착륙하는 사고가 발생했습니다\n\n· 제트블루 여객기가 착륙 장치 이상으로 활주로에 내려앉았다고 당국이 밝혔습니다 (NBC 6·CNN)\n· 사고 직후 연방항공청은 해당 공항에 운항 중단 조치를 내렸습니다 (WSVN)\n\n출처: 뉴욕타임스·로이터·CNN 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "사고",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18005346981028637",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhrDigxmJbJ",
+        "kind": "carousel",
+        "at": 1798848550
+      },
+      "instagram": {
+        "id": "18359140006251983",
+        "permalink": "https://www.instagram.com/reel/DhrERErqzIZ/",
+        "kind": "reel",
+        "at": 1798848958
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (사고)",
+        "at": 1798848995
+      },
+      "tiktok": {
+        "skipped": "틱톡 하루 한도: This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a ",
+        "at": 1798849240
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798849240
   }
 ]

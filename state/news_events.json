@@ -1,25 +1,5 @@
 [
   {
-    "event_key": "putin_g20_zoom_attendance_miami_2026",
-    "topic": "푸틴, 마이애미 G20 화상 참석 확정",
-    "slug": "2026-12-14-news-putin-g20-zoom-attendance-miami-2026",
-    "cluster": "CBMikgFBVV95cUxQcm9YanpTY3BpMGVGSDBrU2tLZEtqNFA1RE5KTVFPUFJ4RVBfZ29nejREd3cwZlI5ZzAzeF9Yc0JnWF8xM0RYMC0zMUFWTmdHNnhYaGlFeWFtY2hfT1Zvai1icUhuX21QY2dxa2E5OWdNMk44blFrNHo2TWNKYW1mWDNDM2FLR1NyNUlNSlhwVkZUZw",
-    "badge": "brief",
-    "at": 1797181714.9747522,
-    "country": "미국",
-    "category": "국제"
-  },
-  {
-    "event_key": "canada_india_free_trade_agreement_tariffs_2026",
-    "topic": "캐나다·인도 무역 협정 거의 모든 관세 철폐",
-    "slug": "2026-12-14-news-canada-india-free-trade-agreement-tariffs-2026",
-    "cluster": "CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1",
-    "badge": "breaking",
-    "at": 1797203230.964946,
-    "country": "캐나다",
-    "category": "경제·과학"
-  },
-  {
     "event_key": "us_indiana_bloomington_mall_shooting_2026",
     "topic": "미국 쇼핑몰서 총격 1명 사망·고객 대피",
     "slug": "2026-12-14-news-us-indiana-bloomington-mall-shooting-2026",
@@ -2998,5 +2978,25 @@
     "at": 1798841289.032751,
     "country": "영국",
     "category": "국제"
+  },
+  {
+    "event_key": "us_israel_strikes_iran_jan2027",
+    "topic": "미국과 이스라엘, 이란에 공습 단행",
+    "slug": "2027-01-02-news-us-israel-strikes-iran-jan2027",
+    "cluster": "CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE",
+    "badge": "breaking",
+    "at": 1798848439.6150854,
+    "country": "이란",
+    "category": "국제"
+  },
+  {
+    "event_key": "jetblue_plane_landing_gear_collapse",
+    "topic": "미국 플로리다 공항서 제트블루 여객기 착륙 사고",
+    "slug": "2027-01-02-news-jetblue-plane-landing-gear-collapse",
+    "cluster": "CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ",
+    "badge": "breaking",
+    "at": 1798848460.2973816,
+    "country": "미국",
+    "category": "사고"
   }
 ]

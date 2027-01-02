@@ -1,0 +1,141 @@
+{
+  "slug": "2027-01-02-news-us-israel-strikes-iran-jan2027",
+  "topic": "미국과 이스라엘, 이란에 공습 단행",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 08:26 KST",
+  "source": "AP News·CNN·Reuters 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE",
+    "related": [
+      [
+        "Blasts hit across Iran in apparent resumption of US strikes",
+        "Reuters"
+      ],
+      [
+        "US and Israel launch renewed airstrikes against Iran: Live updates",
+        "CNN"
+      ],
+      [
+        "Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes",
+        "The New York Times"
+      ],
+      [
+        "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+        "AP News"
+      ],
+      [
+        "Trump says the U.S. has launched airstrikes against Iran",
+        "CNBC"
+      ]
+    ],
+    "event_key": "us_israel_strikes_iran_jan2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국과 이스라엘, 이란에\n[[공습]] 단행",
+      "sub": "테헤란 등 주요 도시서 연쇄 폭발",
+      "chips": [
+        {
+          "k": "공습",
+          "v": "미국·이스라엘"
+        }
+      ],
+      "alt": "미국과 이스라엘, 이란에 공습 단행",
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "이란"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "이란\n테헤란",
+      "video_only": true,
+      "map": {
+        "lat": 35.6892523,
+        "lon": 51.3896004,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "테헤란"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "테헤란 폭발",
+          "d": "이란 국영 매체는 테헤란 등 여러 도시에서 폭발이 일어났다고 보도했습니다 (AP)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국과 이스라엘의 이란 공습",
+        "테헤란 등 주요 도시 폭발"
+      ],
+      "unconfirmed": [
+        "정확한 피해 규모와 시설 타격 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "AP News",
+        "CNBC",
+        "CNN",
+        "Reuters",
+        "The New York Times",
+        "2027.01.02 09:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국과 이스라엘이 이란을 향해 공습을 시작했습니다\n\n· 테헤란 등 여러 도시에서 폭발이 일어났다고 이란 국영 매체가 전했습니다 (AP·로이터·NYT)\n· 트럼프 미국 대통령은 이란에 대한 공습 사실을 밝혔습니다 (CNBC)\n\n여러분은 이번 군사 행동이 중동 정세에 어떤 영향을 미칠 것으로 보십니까?\n출처: AP·로이터·CNN·CNBC·NYT 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국과 이스라엘이 이란을 향해 공습을 단행했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "테헤란을 비롯한 여러 도시에서 폭발이 일어났다고 AP 통신 등이 전했습니다.",
+      "card": "map",
+      "screen": "이란 테헤란 등"
+    },
+    {
+      "text": "트럼프 미국 대통령은 이란에 대한 공습 사실을 확인했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 군사 행동이 중동 정세에 어떤 영향을 미칠 것으로 보십니까?",
+      "card": "ask",
+      "screen": "여러분 생각은?"
+    }
+  ],
+  "hook": "이란에서\n[[연쇄 폭발]]이\n일어난 이유는?",
+  "broll": [
+    "city skyline night",
+    "smoke rising city"
+  ],
+  "place_en": "Tehran, Iran"
+}

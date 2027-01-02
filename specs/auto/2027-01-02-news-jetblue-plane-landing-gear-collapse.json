@@ -1,0 +1,137 @@
+{
+  "slug": "2027-01-02-news-jetblue-plane-landing-gear-collapse",
+  "topic": "미국 플로리다 공항서 제트블루 여객기 착륙 사고",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 07:42 KST",
+  "source": "CNN·Reuters·The New York Times 등 5개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ",
+    "related": [
+      [
+        "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
+        "The New York Times"
+      ],
+      [
+        "JetBlue flight lands in Florida with nose gear up",
+        "Reuters"
+      ],
+      [
+        "JetBlue plane's nose gear collapses upon landing at Fort Lauderdale airport, officials say",
+        "NBC 6 South Florida"
+      ],
+      [
+        "FAA issues ground stop at FLL after JetBlue flight’s landing gear collapsed on runway",
+        "WSVN"
+      ],
+      [
+        "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+        "CNN"
+      ]
+    ],
+    "event_key": "jetblue_plane_landing_gear_collapse"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 플로리다 공항서\n제트블루 여객기 [[착륙 사고]]",
+      "sub": "앞바퀴 접힌 채 활주로 내려앉아",
+      "chips": [
+        {
+          "k": "항공기",
+          "v": "제트블루"
+        }
+      ],
+      "alt": "미국 플로리다 공항서 제트블루 여객기 착륙 사고",
+      "map": {
+        "lat": 26.1223084,
+        "lon": -80.1433786,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n포트로더데일",
+      "video_only": true,
+      "map": {
+        "lat": 26.1223084,
+        "lon": -80.1433786,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "포트로더데일"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "공항 운항 중단",
+          "d": "미국 연방항공청은 사고 직후 해당 공항에 운항 중단 조치를 내렸습니다 (WSVN)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "제트블루 여객기 앞바퀴 고장 착륙",
+        "플로리다 공항 활주로 사고"
+      ],
+      "unconfirmed": [
+        "탑승객 인명 피해 여부",
+        "정확한 사고 원인"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "CNN",
+        "NBC 6 South Florida",
+        "Reuters",
+        "The New York Times",
+        "WSVN",
+        "2027.01.02 09:07 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 플로리다 공항에서 여객기가 앞바퀴가 접힌 채 착륙하는 사고가 발생했습니다\n\n· 제트블루 여객기가 착륙 장치 이상으로 활주로에 내려앉았다고 당국이 밝혔습니다 (NBC 6·CNN)\n· 사고 직후 연방항공청은 해당 공항에 운항 중단 조치를 내렸습니다 (WSVN)\n\n출처: 뉴욕타임스·로이터·CNN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 플로리다 공항에서 여객기가 바퀴가 접힌 채 착륙하는 사고가 일어났습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "제트블루 항공기 앞바퀴가 내려오지 않은 채 활주로에 내려앉았다고 CNN이 전했습니다.",
+      "card": "map",
+      "screen": "미국 플로리다"
+    },
+    {
+      "text": "미국 연방항공청은 사고 직후 해당 공항에 운항 중단 조치를 내렸습니다.",
+      "card": "points"
+    },
+    {
+      "text": "탑승객 인명 피해와 정확한 사고 원인은 아직 확인되지 않았습니다.",
+      "card": "check"
+    }
+  ],
+  "hook": "플로리다 공항서\n여객기가 [[착륙]]할 때\n무슨 일이?",
+  "broll": [
+    "airplane runway emergency",
+    "airport fire truck"
+  ],
+  "place_en": "Fort Lauderdale, Florida"
+}
