@@ -1,0 +1,126 @@
+{
+  "slug": "2027-01-02-news-jordan-uae-missile-threat-intercept-2027",
+  "topic": "요르단, 영공서 미사일 요격",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 09:42 KST",
+  "source": "Hindustan Times·WSJ·Ammon News 등 3개 매체 보도 종합",
+  "news": {
+    "id": "CBMi1AFBVV95cUxQZDM3ZjNzdXF2ZjJhYjZxQjA1LUtJRmx1UVM1OVJheUJnVEZBTWNFTDJxY3NaTWtVd1FKeEs3VXNwSXVkeUdacDZvSFJuUmVDblV2RFhaZ2UzVVlOMkRMV0RiaFVHbVQ2T1NfX1hwYU1BaEQ1RXdENlFUZXJrZVhQbUwzQWpURXVXYkRkQmNJWWZpdjZQMV80QTN0eW52OTRWUnFnekZReHI3M2lhS3poMVprMlJwZExjMmZ1S2hpLURNRTVRZkptUklLUXgycmRzS2RWVdIB2gFBVV95cUxPWm5mSV80OENWazdoX2NRNHZHbHdZdkpZaksxakpmUDl2MktpX05yS29falRXOWNnRGdjNWQ2Y1A5VHRQRDU4N0dkM3RtUjFOQ0hCOVMwMlpuVlhCU3pnV2oxbGRPMC1Sa3prYXdvWGpadFVDTmlaYzRuUEppVGV4aVdtbHp1QTdDMGFKSVRnME50bGRmTHBSbnZJcWJ5NHRFUjdYMS1HYWJaaDE1T0xhRGNENTFjd19lTWlkSGUzV0drb3plVmV4Mm82NDdLaGthRElSUWpmOXREQQ",
+    "related": [
+      [
+        "UAE, Jordan respond to ‘missile threat’ after US-Israel launch strikes on Iran | World News",
+        "Hindustan Times"
+      ],
+      [
+        "PSD urges citizens to stay indoors and keep away from windows",
+        "Ammon News"
+      ],
+      [
+        "Jordan Says It Intercepted Missiles in Its Airspace",
+        "WSJ"
+      ]
+    ],
+    "event_key": "jordan_uae_missile_threat_intercept_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "요르단, 영공서\n[[미사일 요격]]",
+      "sub": "시민들에게 실내 대피령 내려",
+      "chips": [],
+      "alt": "요르단, 영공서 미사일 요격",
+      "map": {
+        "lat": 31.9515694,
+        "lon": 35.9239625,
+        "zoom": 2.2,
+        "h": 400,
+        "label": "요르단"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "요르단\n암만",
+      "video_only": true,
+      "map": {
+        "lat": 31.9515694,
+        "lon": 35.9239625,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "암만"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "요르단 영공",
+          "d": "요르단 정부는 자국 영공에서 미사일을 요격했다고 밝혔습니다 (월스트리트저널)."
+        },
+        {
+          "t": "대피령",
+          "d": "요르단 공공안전국은 시민들에게 실내에 머물며 창문에서 멀어질 것을 당부했습니다 (암만 뉴스)."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "요르단 영공 미사일 요격 (월스트리트저널)",
+        "시민 실내 대피령 (암만 뉴스)"
+      ],
+      "unconfirmed": [
+        "미사일 발사 주체",
+        "추가 피해 여부"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "Ammon News",
+        "Hindustan Times",
+        "WSJ",
+        "2027.01.02 12:06 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 요르단이 영공에 진입한 미사일을 요격했습니다\n\n· 요르단 정부는 자국 영공에서 미사일을 요격했다고 밝혔습니다 (월스트리트저널)\n· 공공안전국은 시민들에게 실내에 머물며 창문에서 멀어질 것을 당부했습니다 (암만 뉴스)\n\n국민 여러분은 이번 중동 상황에 대해 어떻게 생각하십니까?\n출처: 힌두스탄 타임스·암만 뉴스·월스트리트저널 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "요르단 영공에서 미사일이 요격되는 상황이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "공공안전국은 시민들에게 실내에 머물며 창문에서 멀어질 것을 당부했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "미사일의 발사 주체는 아직 확인되지 않았습니다.",
+      "card": "check"
+    },
+    {
+      "text": "여러분은 이번 중동 사태 확산, 어떻게 보십니까?",
+      "card": "ask",
+      "screen": "중동 사태 확산"
+    }
+  ],
+  "hook": "요르단 영공에서\n벌어진 일은?",
+  "broll": [
+    "missile defense sky",
+    "city skyline night"
+  ],
+  "place_en": "Amman, Jordan"
+}
