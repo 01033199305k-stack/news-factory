@@ -1,0 +1,140 @@
+{
+  "slug": "2027-01-02-news-southern-california-flood-threat-rose-bowl-2027",
+  "topic": "미국 캘리포니아 폭우 로즈볼 경기 연기",
+  "brand": "지금 세계",
+  "theme": "night",
+  "time": "2027.01.02 20:02 KST",
+  "source": "The New York Times·USA Today·ESPN 등 4개 매체 보도 종합",
+  "news": {
+    "id": "CBMihAFBVV95cUxNMEplenFzVzc3NXZQSTd2d0ZGRk1CV0ZLMzFpQWlKdWRSQXgwejd3T1hQTUtqcF8ySmRMbmt6S0NVb0M1bDdlSWh6akpOZDJ1dENTcUxLYWphMEQ3azdFUUR2NWdRMFg1Ml90MkR0WFVjNGNMYUZnTGpZSEItRTRSSE1xaWs",
+    "related": [
+      [
+        "Live Updates: Southern California Faces Flood Threat Ahead of Delayed Rose Parade",
+        "The New York Times"
+      ],
+      [
+        "Rose Bowl on Jan. 2? Why Texas-Wake Forest CFP game is today after torrential rain",
+        "USA Today"
+      ],
+      [
+        "Weather Updates",
+        "Tournament of Roses"
+      ],
+      [
+        "Sources: Persistent storm plaguing region forces Rose Bowl to move to Saturday",
+        "ESPN"
+      ],
+      [
+        "Texas vs Wake Forest live updates as Rose Bowl is postponed: Start time and updated weather forecast - The Athletic",
+        "The New York Times"
+      ]
+    ],
+    "event_key": "southern_california_flood_threat_rose_bowl_2027"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "breaking",
+      "title": "미국 캘리포니아 폭우\n[[로즈볼]] 경기 연기",
+      "sub": "폭우 속 경기 일정 변경",
+      "chips": [
+        {
+          "k": "지역",
+          "v": "캘리포니아"
+        },
+        {
+          "k": "영향",
+          "v": "경기 연기"
+        }
+      ],
+      "alt": "미국 캘리포니아 폭우 로즈볼 경기 연기",
+      "map": {
+        "lat": 36.7014631,
+        "lon": -118.755997,
+        "zoom": 1.0,
+        "h": 400,
+        "label": "미국"
+      }
+    },
+    {
+      "type": "map",
+      "eyebrow": "어디서",
+      "title": "미국\n캘리포니아",
+      "video_only": true,
+      "map": {
+        "lat": 36.7014631,
+        "lon": -118.755997,
+        "zoom": 0.6,
+        "h": 700,
+        "ring": 18,
+        "label": "캘리포니아"
+      },
+      "alt": "발생 위치 지도"
+    },
+    {
+      "type": "points",
+      "title": "핵심 정리",
+      "items": [
+        {
+          "t": "폭우와 홍수",
+          "d": "미국 남부 캘리포니아 지역에 폭우와 홍수 위협이 있다고 보도되었습니다."
+        },
+        {
+          "t": "행사 연기",
+          "d": "악천후로 인해 로즈볼 경기가 연기되었습니다."
+        }
+      ],
+      "alt": "핵심 정리"
+    },
+    {
+      "type": "check",
+      "confirmed": [
+        "미국 캘리포니아 폭우",
+        "로즈볼 경기 일정 연기"
+      ],
+      "unconfirmed": [
+        "한국인 피해 여부",
+        "정확한 재산 피해 규모"
+      ],
+      "alt": "확인된 사실과 아직 확인되지 않은 사항"
+    },
+    {
+      "type": "outro",
+      "sources": [
+        "ESPN",
+        "The New York Times",
+        "Tournament of Roses",
+        "USA Today",
+        "2027.01.02 20:46 KST 기준"
+      ],
+      "cta": "세계 사건·사고,\n확인된 것만 가장 빠르게",
+      "cta_sub": "팔로우하고 먼저 받아보세요",
+      "alt": "출처와 팔로우 안내"
+    }
+  ],
+  "caption": {
+    "threads": "[속보] 미국 캘리포니아 지역에 폭우와 홍수 위협이 발생했습니다\n\n· 미국 남부 캘리포니아에 폭우와 홍수 위협이 있다고 뉴욕타임스가 보도했습니다\n· 악천후가 이어지면서 로즈볼 경기가 연기됐습니다 (ESPN)\n\n출처: 뉴욕타임스·ESPN 보도 종합",
+    "hashtags": []
+  },
+  "narration": [
+    {
+      "text": "미국 캘리포니아 지역에 폭우와 홍수 위협이 발생했습니다.",
+      "card": "cover"
+    },
+    {
+      "text": "외신은 악천후로 인해 로즈볼 경기가 연기됐다고 전했습니다.",
+      "card": "points"
+    },
+    {
+      "text": "정확한 피해 규모와 한국인 피해 여부는 아직 확인되지 않았습니다.",
+      "card": "check",
+      "screen": "한국인 피해 여부"
+    }
+  ],
+  "hook": "캘리포니아를 강타한\n[[폭우]]",
+  "broll": [
+    "flood water street",
+    "heavy rain stadium"
+  ],
+  "place_en": "California, United States"
+}

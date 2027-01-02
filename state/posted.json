@@ -82977,5 +82977,58 @@
     "video": "video.mp4",
     "status": "done",
     "at": 1798888725
+  },
+  {
+    "slug": "2027-01-02-news-southern-california-flood-threat-rose-bowl-2027",
+    "event_ms": 1798887722000,
+    "category": "재난",
+    "images": [
+      "01_cover.png",
+      "02_points.png",
+      "03_check.png",
+      "04_outro.png"
+    ],
+    "text": "[속보] 미국 캘리포니아 지역에 폭우와 홍수 위협이 발생했습니다\n\n· 미국 남부 캘리포니아에 폭우와 홍수 위협이 있다고 뉴욕타임스가 보도했습니다\n· 악천후가 이어지면서 로즈볼 경기가 연기됐습니다 (ESPN)\n\n출처: 뉴욕타임스·ESPN 보도 종합",
+    "topic_tag": "해외사건사고",
+    "hashtags": [
+      "해외사건사고",
+      "재난",
+      "미국"
+    ],
+    "uploaded": [
+      "01_cover.jpg",
+      "02_points.jpg",
+      "03_check.jpg",
+      "04_outro.jpg",
+      "video.mp4"
+    ],
+    "done": {
+      "threads": {
+        "id": "18109504430529288",
+        "permalink": "https://www.threads.com/@jigeum.segye/post/DhsTciokcJ6",
+        "kind": "carousel",
+        "at": 1798890444
+      },
+      "instagram": {
+        "id": "17931533712448795",
+        "permalink": "https://www.instagram.com/reel/DhsTooNAtjU/",
+        "kind": "reel",
+        "at": 1798890578
+      },
+      "youtube": {
+        "skipped": "유튜브는 국제·경제 소식만 (재난)",
+        "at": 1798890588
+      },
+      "tiktok": {
+        "id": "7726176226863353109",
+        "permalink": "https://tiktok.com/@jigeum.segye/video/7726176226863353109",
+        "kind": "video",
+        "at": 1798890710
+      }
+    },
+    "attempts": {},
+    "video": "video.mp4",
+    "status": "done",
+    "at": 1798890720
   }
 ]
